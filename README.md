@@ -51,3 +51,9 @@ Guía independiente basada en las clases de Canal USB, el programa FS-1112 y ref
 Las figuras estáticas están centradas, con ancho máximo de 520 px y enlaces para ampliarlas; el texto permanece en flujo normal. `npm run build` genera también `dist/cuaderno-fisica-sin-conexion.zip`, disponible desde la portada. El ZIP contiene el sitio completo y sus fuentes tipográficas locales; no incluye las fuentes de construcción. Descomprimir y abrir `index.html` permite estudiar sin conexión (los videos externos necesitan Internet).
 
 La selección conserva los 42 apartados de clase y las tres reconstrucciones identificadas. La búsqueda consulta únicamente las ocho clases para evitar resultados duplicados. Cada clase incluye al menos diez recomendaciones únicas de Sears. La exclusión de contenido de un examen concreto requiere el alcance indicado por el profesor.
+
+## Móvil y tablet
+
+Hasta 1100 px, el encabezado tiene un menú desplegable, la clase actual se centra en la barra horizontal y el índice de clase comienza plegado. En tablet, la lectura usa una columna amplia. Los controles tienen objetivos táctiles de al menos 44 px; las fórmulas largas y gráficas conservan desplazamiento local. `plataforma/dist/responsive.css` y `responsive.js` contienen esta adaptación. El menú y el índice siguen utilizables sin JavaScript.
+
+La comprobación de interacción está en `plataforma/qa/responsive-browser.js` (servidor local en el puerto 8774). Se revisaron anchos de 320, 390, 768, 820, 1024 y 1280 px, navegación horizontal, teclado, enlaces a apartados y simuladores.

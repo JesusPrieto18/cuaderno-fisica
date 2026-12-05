@@ -214,7 +214,7 @@ def lesson_body(lesson,lessons):
     number=lesson['number']; c=lesson['coverage']
     side='<aside class="sidebar course-sidebar"><details open><summary>En esta clase</summary><nav aria-label="Apartados de la clase"><ol>'+''.join(f'<li><a href="#{anchor}">{esc(title)}</a></li>' for anchor,title in lesson['toc'])+'</ol></nav></details><p><a href="index.html#recorrido">Todas las clases</a></p><p><a href="formulario.html">Formulario</a></p><p><a href="ampliaciones.html">Ampliaciones opcionales</a></p></aside>'
     head=f'<h1>Clase {number}. {esc(lesson["title"])}</h1><p class="course-lead">{esc(lesson["intro"])}</p>'
-    head+=f'<p class="course-download"><a href="textos/clases/clase-{number}.txt" download>Descargar el TXT fuente de esta clase</a> · <a href="#practica">Ir a la práctica</a></p>'
+    head+=f'<p class="course-download"><a href="textos/clases/clase-{number}.txt" download>Descargar TXT fuente</a> <a href="#practica">Ir a la práctica</a></p>'
     if c['missing_video_ids']:
         head+='<p class="editorial-note">Esta clase conserva '+str(c['parts_available'])+' de '+str(c['parts_expected'])+' partes con subtítulos. El <a href="#reconstruccion">desarrollo inferido de la parte 2</a> aparece junto a los conceptos que completa.</p>'
     controls='<div class="tools"><button data-complete aria-pressed="false">Marcar como estudiada</button><button class="secondary" data-expand>Mostrar respuestas y fuentes</button><button class="secondary" data-print>Imprimir clase</button></div><p data-storage role="status" class="meta"></p>'

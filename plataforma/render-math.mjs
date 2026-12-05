@@ -23,6 +23,9 @@ for(const name of fs.readdirSync(dist).filter(x=>x.endsWith('.html'))){
  if(!document.querySelector('link[href="math-layout.css"]')){const link=document.createElement('link');link.rel='stylesheet';link.href='math-layout.css';document.head.append(link);}
  const prior=document.querySelector('link[href="reading.css"]');if(prior)prior.remove();const reading=document.createElement('link');reading.rel='stylesheet';reading.href='reading.css';document.head.append(reading);
  const oldCourse=document.querySelector('link[href="course.css"]');if(oldCourse)oldCourse.remove();const courseStyle=document.createElement('link');courseStyle.rel='stylesheet';courseStyle.href='course.css';document.head.append(courseStyle);
+ for(const selector of ['link[href="responsive.css"]','script[src="responsive.js"]'])document.querySelector(selector)?.remove();
+ const responsive=document.createElement('link');responsive.rel='stylesheet';responsive.href='responsive.css';document.head.append(responsive);
+ const navigation=document.createElement('script');navigation.src='responsive.js';navigation.defer=true;document.head.append(navigation);
  if(!checkOnly)fs.writeFileSync(file,document.toString());
  counts.pages++;
 }
