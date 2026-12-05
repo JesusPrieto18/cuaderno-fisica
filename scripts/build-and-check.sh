@@ -9,4 +9,3 @@ node qa/validate-content.mjs
 node qa/check-links.mjs
 node qa/revision-v3.mjs
 npm run test:math
-

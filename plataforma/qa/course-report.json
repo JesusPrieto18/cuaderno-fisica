@@ -14,5 +14,5 @@
   "navigation": "passed",
   "progressAndPersistence": "passed",
   "search": "passed",
-  "browserLayout": "not verified: Chrome cannot start because sandbox denies its socket operation"
+  "browserLayout": "not evaluated by this DOM check"
 }

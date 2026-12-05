@@ -11,4 +11,3 @@ shutil.copytree(SOURCE, TARGET, ignore=shutil.ignore_patterns('lab', 'modulos', 
 (TARGET / '.nojekyll').touch()
 assert (TARGET / 'index.html').is_file()
 print(f'Sitio preparado: {sum(p.is_file() for p in TARGET.rglob("*"))} archivos')
-

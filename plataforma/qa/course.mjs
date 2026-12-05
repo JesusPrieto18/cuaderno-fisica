@@ -107,6 +107,6 @@ const report={classes:8,sourceSections:sections,sourceParagraphsIncludingReconst
  inferredBridges:3,figuresInClasses:figures,newFigures:10,complementaryExercises:8,
  referenceTopics:24,searchEntries:32,textCoverage:'complete',downloads:'identical to source TXT',
  sourceOrder:'passed',navigation:'passed',progressAndPersistence:'passed',search:'passed',
- browserLayout:'not verified: Chrome cannot start because sandbox denies its socket operation'};
+ browserLayout:'not evaluated by this DOM check'};
 fs.writeFileSync('qa/course-report.json',JSON.stringify(report,null,2)+'\n');
 console.log(report);
