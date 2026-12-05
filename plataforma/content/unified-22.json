@@ -1,0 +1,172 @@
+{
+  "classes": {
+    "22": {
+      "sections": {
+        "1": "<p>Para pasar de la muestra a la base molar o másica, usa la misma restricción de volumen o presión. En las fichas, <span data-tex=\"C_V\">C_V</span> y <span data-tex=\"C_p\">C_p</span> representan las capacidades <em>molares</em> que la clase escribe con subíndice m.</p><div class=\"equation\" data-tex=\"C_{V,m}=\\frac{1}{n}\\left(\\frac{\\partial U}{\\partial T}\\right)_V,\\qquad c_V=\\frac{C_{V,m}}{M}\">C_{V,m}=\\frac{1}{n}\\left(\\frac{\\partial U}{\\partial T}\\right)_V,\\qquad c_V=\\frac{C_{V,m}}{M}</div><ul><li><span data-tex=\"U\">U</span>: energía interna (J)</li><li><span data-tex=\"n\">n</span>: cantidad de sustancia (mol)</li><li><span data-tex=\"T\">T</span>: temperatura absoluta (K).</li><li><span data-tex=\"C_{V,m},C_{p,m}\">C_{V,m},C_{p,m}</span>: capacidades molares a volumen y presión constantes (J mol⁻¹ K⁻¹)</li><li><span data-tex=\"c_V\">c_V</span>: calor específico a volumen constante (J kg⁻¹ K⁻¹)</li><li><span data-tex=\"M\">M</span>: masa molar (kg mol⁻¹).</li><li><span data-tex=\"f\">f</span>: número de términos cuadráticos activos, adimensional</li><li><span data-tex=\"k_B\">k_B</span>: constante de Boltzmann (J K⁻¹)</li><li><span data-tex=\"R\">R</span>: constante molar de los gases (J mol⁻¹ K⁻¹). La derivada mantiene fijo el volumen <span data-tex=\"V\">V</span> (m³), la cantidad y la composición.</li></ul>",
+        "2": "<p>El balance de la clase se aplica a un sistema cerrado cuando son despreciables los cambios de energía cinética y potencial del conjunto. El trabajo incluye cualquier transferencia mecánica; para identificarlo solo con trabajo de volumen debe excluirse, por ejemplo, la agitación. La notación diferencial distingue una propiedad de estado de una transferencia:</p><div class=\"equation\" data-tex=\"\\mathrm dU=\\delta Q-\\delta W\">\\mathrm dU=\\delta Q-\\delta W</div><ul><li><span data-tex=\"U,Q,W\">U,Q,W</span>: energía interna, calor recibido y trabajo realizado, respectivamente, en J. <span data-tex=\"\\mathrm dU\">\\mathrm dU</span> es un diferencial exacto</li><li><span data-tex=\"\\delta Q,\\delta W\">\\delta Q,\\delta W</span> son transferencias elementales dependientes del camino, también en J.</li><li><span data-tex=\"\\Delta U=n\\int_{T_i}^{T_f}C_{V,m}(T)\\,\\mathrm dT\">\\Delta U=n\\int_{T_i}^{T_f}C_{V,m}(T)\\,\\mathrm dT</span>: integral para un gas ideal de cantidad y composición fijas</li><li><span data-tex=\"n\">n</span> en mol, <span data-tex=\"C_{V,m}\">C_{V,m}</span> en J mol⁻¹ K⁻¹ y <span data-tex=\"T\">T</span> en K. Los subíndices i y f indican inicio y final.</li></ul><p>Esta integral de energía interna sirve aunque el camino real no sea isócoro; el subíndice de la capacidad indica cómo se define, no cómo debe realizarse el proceso.</p>",
+        "3": "<p>La presión que determina el trabajo de frontera es la resistencia exterior. Solo en el límite de equilibrio mecánico puede sustituirse por la presión uniforme del gas:</p><div class=\"equation\" data-tex=\"W=\\int_{V_i}^{V_f}p_{\\mathrm{ext}}\\,\\mathrm dV\\quad\\longrightarrow\\quad W=nRT\\int_{V_i}^{V_f}\\frac{\\mathrm dV}{V}=nRT\\ln\\frac{V_f}{V_i}\">W=\\int_{V_i}^{V_f}p_{\\mathrm{ext}}\\,\\mathrm dV\\quad\\longrightarrow\\quad W=nRT\\int_{V_i}^{V_f}\\frac{\\mathrm dV}{V}=nRT\\ln\\frac{V_f}{V_i}</div><p>La segunda expresión exige gas ideal, cantidad fija e isoterma reversible. El argumento del logaritmo es un cociente adimensional. Para la expansión libre no se integra la curva hipotética de equilibrio del gas: se usa la resistencia exterior nula.</p><ul><li><span data-tex=\"W\">W</span>: trabajo realizado (J)</li><li><span data-tex=\"p_{\\mathrm{ext}}\">p_{\\mathrm{ext}}</span>: presión exterior resistente (Pa)</li><li><span data-tex=\"V_i,V_f,V\">V_i,V_f,V</span>: volúmenes inicial, final y variable de integración (m³).</li><li><span data-tex=\"n\">n</span>: cantidad (mol)</li><li><span data-tex=\"R\">R</span>: constante molar (J mol⁻¹ K⁻¹)</li><li><span data-tex=\"T\">T</span>: temperatura absoluta constante (K). El producto Pa·m³ equivale a J.</li></ul>",
+        "4": "<p>Para trasladar el ejemplo al SI, si se adopta la caloría termoquímica:</p><div class=\"equation\" data-tex=\"1\\,\\mathrm{cal}_{\\mathrm{th}}=4{,}184\\,\\mathrm J\">1\\,\\mathrm{cal}_{\\mathrm{th}}=4{,}184\\,\\mathrm J</div><p>Multiplica todos los datos energéticos por el mismo factor antes de operar. Para revisar una solución por tramos, suma por separado los calores y los trabajos: ambos son aditivos a lo largo del camino, aunque no sean funciones de estado.</p><ul><li><span data-tex=\"Q_{IB},Q_{BF}\">Q_{IB},Q_{BF}</span>: calores recibidos en cada tramo (J en SI)</li><li><span data-tex=\"W_{IB},W_{BF}\">W_{IB},W_{BF}</span>: trabajos realizados en esos tramos (J). I, B y F son etiquetas de estados, sin unidades.</li><li><span data-tex=\"U_I,U_B,U_F\">U_I,U_B,U_F</span>: energías internas de los estados (J). Cambiar su referencia mediante una misma constante no altera sus diferencias ni los balances.</li></ul><p>La condición de volumen constante anula el trabajo de frontera; identificarlo con todo el trabajo supone que no hay otras formas de trabajo.</p>",
+        "5": "<p>La relación de Mayer se obtiene aplicando la primera ley a un calentamiento isobárico cuasiestático del gas ideal, cerrado, de composición fija y con solo trabajo de volumen:</p><div class=\"equation\" data-tex=\"nC_{p,m}\\,\\mathrm dT=nC_{V,m}\\,\\mathrm dT+p\\,\\mathrm dV=n(C_{V,m}+R)\\,\\mathrm dT\">nC_{p,m}\\,\\mathrm dT=nC_{V,m}\\,\\mathrm dT+p\\,\\mathrm dV=n(C_{V,m}+R)\\,\\mathrm dT</div><p>La ecuación de estado a presión constante da el último paso. Así, el calor adicional a presión constante financia la expansión. En la deducción adiabática de la clase, el paso de diferenciales a estados se escribe:</p><div class=\"equation\" data-tex=\"\\int_{p_i}^{p_f}\\frac{\\mathrm dp}{p}=-\\gamma\\int_{V_i}^{V_f}\\frac{\\mathrm dV}{V},\\qquad \\ln\\frac{p_f}{p_i}=-\\gamma\\ln\\frac{V_f}{V_i}\">\\int_{p_i}^{p_f}\\frac{\\mathrm dp}{p}=-\\gamma\\int_{V_i}^{V_f}\\frac{\\mathrm dV}{V},\\qquad \\ln\\frac{p_f}{p_i}=-\\gamma\\ln\\frac{V_f}{V_i}</div><ul><li><span data-tex=\"p\">p</span>: presión absoluta (Pa)</li><li><span data-tex=\"V\">V</span>: volumen (m³)</li><li><span data-tex=\"T\">T</span>: temperatura absoluta (K)</li><li><span data-tex=\"n\">n</span>: cantidad (mol).</li><li><span data-tex=\"C_{p,m},C_{V,m},R\">C_{p,m},C_{V,m},R</span>: capacidades molares y constante molar de los gases (J mol⁻¹ K⁻¹)</li><li><span data-tex=\"\\gamma=C_{p,m}/C_{V,m}\">\\gamma=C_{p,m}/C_{V,m}</span>: cociente adimensional, constante para sacar fuera de la integral. i y f designan estados inicial y final.</li></ul><p>Los logaritmos operan sobre cocientes sin unidades. Al exponenciar se recupera la ley de potencia. El trabajo adiabático se obtiene después como la disminución de energía interna, con el signo de la clase.</p>"
+      },
+      "formulas": [
+        {
+          "topic": "equiparticion-grados-libertad",
+          "title": "Equipartición por término",
+          "section": 1
+        },
+        {
+          "topic": "capacidades-calorificas",
+          "title": "Energía y capacidad isocórica",
+          "section": 1
+        },
+        {
+          "topic": "primera-ley-signos",
+          "title": "Primera ley",
+          "section": 2
+        },
+        {
+          "topic": "procesos-termodinamicos",
+          "title": "Energía interna con capacidad variable",
+          "section": 2
+        },
+        {
+          "topic": "trabajo-pv-trayectoria",
+          "title": "Trabajo en una trayectoria",
+          "section": 3
+        },
+        {
+          "topic": "procesos-termodinamicos",
+          "title": "Isoterma reversible",
+          "section": 3
+        },
+        {
+          "section": 3,
+          "formula": {
+            "title": "Expansión libre aislada de un gas ideal",
+            "latex": "p_{\\mathrm{ext}}=0,\\qquad W=0,\\qquad Q=0,\\qquad\\Delta U=0,\\qquad T_f=T_i",
+            "conditions": "Gas ideal cerrado que se expande hacia el vacío en un recipiente exterior rígido y aislado; sin otros trabajos ni cambios netos de energía cinética o potencial macroscópicas. Estados extremos de equilibrio; no se supone una sucesión reversible de estados.",
+            "symbols": [
+              {
+                "latex": "p_{\\mathrm{ext}}",
+                "meaning": "presión exterior resistente",
+                "unit": "\\mathrm{Pa}"
+              },
+              {
+                "latex": "W",
+                "meaning": "trabajo realizado por el gas",
+                "unit": "\\mathrm{J}"
+              },
+              {
+                "latex": "Q",
+                "meaning": "calor recibido por el gas",
+                "unit": "\\mathrm{J}"
+              },
+              {
+                "latex": "\\Delta U",
+                "meaning": "energía interna final menos inicial",
+                "unit": "\\mathrm{J}"
+              },
+              {
+                "latex": "T_i,T_f",
+                "meaning": "temperaturas absolutas inicial y final",
+                "unit": "\\mathrm{K}"
+              }
+            ]
+          }
+        },
+        {
+          "topic": "primera-ley-signos",
+          "title": "Ciclo cerrado",
+          "section": 4
+        },
+        {
+          "topic": "capacidades-calorificas",
+          "title": "Trabajo isobárico",
+          "section": 5
+        },
+        {
+          "topic": "capacidades-calorificas",
+          "title": "Mayer y razón de capacidades",
+          "section": 5
+        },
+        {
+          "topic": "procesos-termodinamicos",
+          "title": "Calor isocórico e isobárico",
+          "section": 5
+        },
+        {
+          "topic": "procesos-termodinamicos",
+          "title": "Adiabática reversible",
+          "section": 5
+        },
+        {
+          "topic": "procesos-termodinamicos",
+          "title": "Trabajo adiabático",
+          "section": 5
+        }
+      ],
+      "recommendations": [
+        {
+          "topic": "capacidades-calorificas",
+          "number": "18.41"
+        },
+        {
+          "topic": "capacidades-calorificas",
+          "number": "18.42"
+        },
+        {
+          "topic": "capacidades-calorificas",
+          "number": "18.43"
+        },
+        {
+          "topic": "trabajo-pv-trayectoria",
+          "number": "19.4"
+        },
+        {
+          "topic": "trabajo-pv-trayectoria",
+          "number": "19.1"
+        },
+        {
+          "topic": "primera-ley-signos",
+          "number": "19.8"
+        },
+        {
+          "topic": "primera-ley-signos",
+          "number": "19.12"
+        },
+        {
+          "topic": "primera-ley-signos",
+          "number": "19.16"
+        },
+        {
+          "topic": "procesos-termodinamicos",
+          "number": "19.20"
+        },
+        {
+          "topic": "procesos-termodinamicos",
+          "number": "19.22"
+        },
+        {
+          "topic": "procesos-termodinamicos",
+          "number": "19.23"
+        },
+        {
+          "topic": "procesos-termodinamicos",
+          "number": "19.25"
+        },
+        {
+          "topic": "capacidades-calorificas",
+          "number": "19.30"
+        },
+        {
+          "topic": "procesos-termodinamicos",
+          "number": "19.28"
+        },
+        {
+          "topic": "procesos-termodinamicos",
+          "number": "19.33"
+        }
+      ]
+    }
+  }
+}

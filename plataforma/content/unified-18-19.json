@@ -1,0 +1,317 @@
+{
+  "classes": {
+    "18": {
+      "sections": {
+        "1": "<p>Para recuperar la masa cuando la densidad no es uniforme, se suman las masas de los elementos de volumen: <span data-tex=\"m=\\int_V\\rho\\,dV\">m=\\int_V\\rho\\,dV</span>. La densidad media solo puede sustituir a la local para calcular la masa total del mismo volumen.</p><ul><li><span data-tex=\"\\rho\">\\rho</span>: densidad local (kg/m³).</li><li><span data-tex=\"m,dm\">m,dm</span>: masa total y masa elemental (kg).</li><li><span data-tex=\"V,dV\">V,dV</span>: volumen total y volumen elemental (m³).</li><li><span data-tex=\"\\bar\\rho\">\\bar\\rho</span>: densidad media (kg/m³).</li></ul>",
+        "2": "<p>Al sumar fuerzas sobre una superficie curva se suman vectores: <span data-tex=\"\\mathbf F=-\\int_S p\\,\\mathbf n\\,dA\">\\mathbf F=-\\int_S p\\,\\mathbf n\\,dA</span>. En una pared con fluido a ambos lados, hay que incluir la presión de cada cara antes de obtener la fuerza neta.</p><ul><li><span data-tex=\"p\">p</span>: presión local (Pa).</li><li><span data-tex=\"\\mathbf F,dF_{\\mathrm{normal}}\">\\mathbf F,dF_{\\mathrm{normal}}</span>: fuerza resultante y magnitud elemental normal (N).</li><li><span data-tex=\"S,A,dA\">S,A,dA</span>: superficie de integración, área y área elemental (m²).</li><li><span data-tex=\"\\mathbf n\">\\mathbf n</span>: normal unitaria exterior al cuerpo, dirigida hacia el fluido (adimensional).</li></ul>",
+        "3": "<p>La integración necesita un dato de presión en una altura de referencia. En un campo gravitatorio vertical, el resultado general es <span data-tex=\"p(z_2)-p(z_1)=-\\int_{z_1}^{z_2}\\rho(z)g(z)\\,dz\">p(z_2)-p(z_1)=-\\int_{z_1}^{z_2}\\rho(z)g(z)\\,dz</span>. El producto densidad por gravedad por longitud tiene unidades de presión; permite comprobar dimensionalmente el balance.</p><ul><li><span data-tex=\"p,p(0)\">p,p(0)</span>: presión local y presión de referencia (Pa).</li><li><span data-tex=\"\\rho\">\\rho</span>: densidad local (kg/m³).</li><li><span data-tex=\"g\">g</span>: magnitud de la aceleración gravitatoria (m/s²).</li><li><span data-tex=\"z,z_1,z_2\">z,z_1,z_2</span>: coordenada vertical ascendente y alturas de los extremos (m).</li><li><span data-tex=\"h,dh\">h,dh</span>: profundidad descendente y espesor elemental (m).</li><li><span data-tex=\"A\">A</span>: área horizontal de la lámina (m²).</li></ul>",
+        "4": "<p>Aquí las presiones son absolutas. El origen de altura corresponde a los valores de referencia de presión y densidad. El exponente <span data-tex=\"\\rho_0gz/p_0\">\\rho_0gz/p_0</span> es adimensional: usar presión manométrica en ese cociente alteraría el modelo.</p><ul><li><span data-tex=\"p,p_0\">p,p_0</span>: presión absoluta local y en el origen (Pa).</li><li><span data-tex=\"\\rho,\\rho_0\">\\rho,\\rho_0</span>: densidad local y en el origen (kg/m³).</li><li><span data-tex=\"z\">z</span>: altura sobre el origen (m).</li><li><span data-tex=\"g\">g</span>: magnitud de la aceleración gravitatoria (m/s²).</li></ul>",
+        "5": "<p>La presión manométrica es <span data-tex=\"p_{\\mathrm{man}}=p_{\\mathrm{gas}}-p_{\\mathrm{atm}}\">p_{\\mathrm{man}}=p_{\\mathrm{gas}}-p_{\\mathrm{atm}}</span> y puede ser negativa sin que la presión absoluta lo sea. Al atravesar una interfaz se conserva la presión si se desprecia el salto debido a tensión superficial. En la fórmula del manómetro del catálogo, la rama izquierda toca el gas y la derecha está abierta a la atmósfera.</p><ul><li><span data-tex=\"p_{\\mathrm{man}},p_{\\mathrm{gas}},p_{\\mathrm{atm}}\">p_{\\mathrm{man}},p_{\\mathrm{gas}},p_{\\mathrm{atm}}</span>: presión relativa, presión absoluta del gas y presión atmosférica local (Pa).</li><li><span data-tex=\"\\rho,\\rho_1,\\rho_2\">\\rho,\\rho_1,\\rho_2</span>: densidad del líquido manométrico y de cada capa (kg/m³).</li><li><span data-tex=\"h,h_1,h_2\">h,h_1,h_2</span>: desniveles verticales de las columnas (m).</li><li><span data-tex=\"g\">g</span>: magnitud de la aceleración gravitatoria (m/s²).</li></ul>",
+        "6": "<p>Para comparar dos estados de equilibrio con igual densidad y geometría, <span data-tex=\"p_{\\mathrm{nuevo}}(z)-p_{\\mathrm{anterior}}(z)=\\Delta p_0\">p_{\\mathrm{nuevo}}(z)-p_{\\mathrm{anterior}}(z)=\\Delta p_0</span>: el término de profundidad se cancela. La prensa ideal aplica este incremento a dos áreas; exige la misma altura y presión exterior, y pistones sin peso ni rozamiento. El empuje requiere que el fluido pueda ejercer presión bajo el cuerpo; un contacto sellado con el fondo exige revisar las fuerzas.</p><ul><li><span data-tex=\"p_{\\mathrm{nuevo}},p_{\\mathrm{anterior}},\\Delta p_0\">p_{\\mathrm{nuevo}},p_{\\mathrm{anterior}},\\Delta p_0</span>: presiones antes y después e incremento aplicado (Pa).</li><li><span data-tex=\"z\">z</span>: altura del punto considerado (m).</li><li><span data-tex=\"E\">E</span>: magnitud del empuje (N).</li><li><span data-tex=\"\\rho_{\\mathrm{fluido}}\">\\rho_{\\mathrm{fluido}}</span>: densidad del fluido desplazado (kg/m³).</li><li><span data-tex=\"V_{\\mathrm{desplazado}}\">V_{\\mathrm{desplazado}}</span>: volumen ocupado antes por el fluido (m³).</li><li><span data-tex=\"m\">m</span>: masa total del cuerpo (kg).</li><li><span data-tex=\"g\">g</span>: magnitud de la aceleración gravitatoria (m/s²).</li></ul>"
+      },
+      "formulas": [
+        {
+          "topic": "fluidos-y-densidad",
+          "title": "Densidad local y masa de un cuerpo",
+          "section": 1
+        },
+        {
+          "topic": "fluidos-y-densidad",
+          "title": "Peso",
+          "section": 1
+        },
+        {
+          "topic": "presion-y-equilibrio-hidrostatico",
+          "title": "Presión local y fuerza de contacto",
+          "section": 2
+        },
+        {
+          "topic": "presion-y-equilibrio-hidrostatico",
+          "title": "Equilibrio hidrostático local e integrado",
+          "section": 3
+        },
+        {
+          "topic": "presion-y-equilibrio-hidrostatico",
+          "title": "Presión a profundidad uniforme",
+          "section": 3
+        },
+        {
+          "formula": {
+            "title": "Atmósfera con densidad proporcional a la presión",
+            "latex": "\\frac{\\rho}{\\rho_0}=\\frac{p}{p_0},\\qquad p(z)=p_0\\exp\\!\\left(-\\frac{\\rho_0gz}{p_0}\\right)",
+            "conditions": "Equilibrio; z positivo hacia arriba con p(0)=p₀; g constante y ρ/ρ₀=p/p₀. Para gas ideal de composición fija, temperatura constante. Presiones absolutas.",
+            "symbols": [
+              {
+                "latex": "p,p_0",
+                "meaning": "Presión local y de referencia",
+                "unit": "\\mathrm{Pa}"
+              },
+              {
+                "latex": "\\rho,\\rho_0",
+                "meaning": "Densidad local y de referencia",
+                "unit": "\\mathrm{kg}/\\mathrm{m}^3"
+              },
+              {
+                "latex": "z",
+                "meaning": "Altura sobre la referencia",
+                "unit": "\\mathrm{m}"
+              },
+              {
+                "latex": "g",
+                "meaning": "Magnitud de la gravedad",
+                "unit": "\\mathrm{m}/\\mathrm{s}^2"
+              }
+            ]
+          },
+          "section": 4
+        },
+        {
+          "topic": "presion-y-equilibrio-hidrostatico",
+          "title": "Presión manométrica",
+          "section": 5
+        },
+        {
+          "topic": "manometros",
+          "title": "Recorrido de presión por tramos",
+          "section": 5
+        },
+        {
+          "topic": "manometros",
+          "title": "Manómetro de un líquido",
+          "section": 5
+        },
+        {
+          "topic": "pascal-y-prensa-hidraulica",
+          "title": "Transmisión del incremento de presión",
+          "section": 6
+        },
+        {
+          "topic": "pascal-y-prensa-hidraulica",
+          "title": "Ventaja mecánica ideal",
+          "section": 6
+        },
+        {
+          "topic": "arquimedes-y-peso-aparente",
+          "title": "Arquímedes en fluido uniforme",
+          "section": 6
+        }
+      ],
+      "recommendations": [
+        {
+          "topic": "fluidos-y-densidad",
+          "number": "14.1"
+        },
+        {
+          "topic": "fluidos-y-densidad",
+          "number": "14.3"
+        },
+        {
+          "topic": "fluidos-y-densidad",
+          "number": "14.7"
+        },
+        {
+          "topic": "presion-y-equilibrio-hidrostatico",
+          "number": "14.8"
+        },
+        {
+          "topic": "presion-y-equilibrio-hidrostatico",
+          "number": "14.11"
+        },
+        {
+          "topic": "presion-y-equilibrio-hidrostatico",
+          "number": "14.13"
+        },
+        {
+          "topic": "presion-y-equilibrio-hidrostatico",
+          "number": "14.12"
+        },
+        {
+          "topic": "presion-y-equilibrio-hidrostatico",
+          "number": "14.14"
+        },
+        {
+          "topic": "manometros",
+          "number": "14.16"
+        },
+        {
+          "topic": "manometros",
+          "number": "14.18"
+        },
+        {
+          "topic": "manometros",
+          "number": "14.20"
+        },
+        {
+          "topic": "pascal-y-prensa-hidraulica",
+          "number": "14.25"
+        },
+        {
+          "topic": "pascal-y-prensa-hidraulica",
+          "number": "14.24"
+        },
+        {
+          "topic": "pascal-y-prensa-hidraulica",
+          "number": "14.23"
+        }
+      ]
+    },
+    "19": {
+      "sections": {
+        "1": "<p>Para un cable que tira hacia arriba, el balance es <span data-tex=\"T+E-P=0\">T+E-P=0</span>. Una tensión calculada negativa indica que ese cable no puede mantener el equilibrio supuesto: habría que cambiar el vínculo. Las fórmulas de flotación libre se recuperan cuando no actúa el cable.</p><ul><li><span data-tex=\"T,E,P\">T,E,P</span>: tensión, empuje y peso (N).</li><li><span data-tex=\"\\rho_f,\\rho_c\">\\rho_f,\\rho_c</span>: densidad del líquido y densidad del cuerpo; media si es heterogéneo (kg/m³).</li><li><span data-tex=\"g\">g</span>: magnitud de la gravedad (m/s²).</li><li><span data-tex=\"V_s,V_c\">V_s,V_c</span>: volumen sumergido y volumen exterior total (m³).</li><li><span data-tex=\"A\">A</span>: sección horizontal del prisma (m²).</li><li><span data-tex=\"H,x\">H,x</span>: altura total y profundidad sumergida del prisma (m).</li></ul>",
+        "2": "<p>En SI, los datos son <span data-tex=\"\\rho_{\\mathrm{hielo}}=920\\,\\mathrm{kg}/\\mathrm{m}^3\">\\rho_{\\mathrm{hielo}}=920\\,\\mathrm{kg}/\\mathrm{m}^3</span> y <span data-tex=\"\\rho_{\\mathrm{mar}}=1030\\,\\mathrm{kg}/\\mathrm{m}^3\">\\rho_{\\mathrm{mar}}=1030\\,\\mathrm{kg}/\\mathrm{m}^3</span>. El cociente no cambia al convertir ambas densidades con el mismo factor; cada fracción de volumen carece de unidades.</p><ul><li><span data-tex=\"\\rho_{\\mathrm{hielo}},\\rho_{\\mathrm{mar}}\">\\rho_{\\mathrm{hielo}},\\rho_{\\mathrm{mar}}</span>: densidades del hielo y del agua marina del ejemplo (kg/m³).</li><li><span data-tex=\"V_s,V_{\\mathrm{total}},V_{\\mathrm{emergido}}\">V_s,V_{\\mathrm{total}},V_{\\mathrm{emergido}}</span>: volúmenes sumergido, total y fuera del líquido (m³).</li></ul>",
+        "3": "<p>La comparación presupone que el bloque conserva masa y volumen entre inmersiones: no absorbe líquido ni se disuelve. Las proporciones 2/3 y 0,90 son fracciones de volumen, adimensionales; deben corresponder al mismo volumen exterior.</p><ul><li><span data-tex=\"\\rho_{\\mathrm{bloque}},\\rho_{\\mathrm{agua}},\\rho_{\\mathrm{aceite}}\">\\rho_{\\mathrm{bloque}},\\rho_{\\mathrm{agua}},\\rho_{\\mathrm{aceite}}</span>: densidades del bloque y de los dos líquidos (kg/m³).</li></ul>",
+        "4": "<p>La coordenada de oscilación se mide desde el equilibrio, no desde el extremo de la varilla. Su fuerza restauradora equivale a la de un resorte con <span data-tex=\"k=\\rho_f gA\">k=\\rho_f gA</span>. La solución <span data-tex=\"x(t)=a\\cos(\\omega t+\\phi)\">x(t)=a\\cos(\\omega t+\\phi)</span> conserva el modelo mientras <span data-tex=\"0&lt;L+x(t)&lt;L_0\">0&lt;L+x(t)&lt;L_0</span>. Esta condición mantiene una porción sumergida y otra emergida durante todo el movimiento.</p><ul><li><span data-tex=\"x,a\">x,a</span>: desplazamiento descendente y amplitud de oscilación (m).</li><li><span data-tex=\"t\">t</span>: tiempo (s).</li><li><span data-tex=\"\\phi\">\\phi</span>: fase inicial (rad).</li><li><span data-tex=\"\\omega\">\\omega</span>: frecuencia angular (rad/s).</li><li><span data-tex=\"k\">k</span>: constante restauradora equivalente (N/m).</li><li><span data-tex=\"m\">m</span>: masa de la varilla (kg).</li><li><span data-tex=\"A\">A</span>: área transversal constante (m²).</li><li><span data-tex=\"L,L_0\">L,L_0</span>: longitud sumergida de equilibrio y longitud total (m).</li><li><span data-tex=\"\\rho_f,\\rho_c\">\\rho_f,\\rho_c</span>: densidades del líquido y de la varilla (kg/m³).</li><li><span data-tex=\"g\">g</span>: magnitud de la aceleración gravitatoria (m/s²).</li><li><span data-tex=\"T\">T</span>: período de oscilación; no es la tensión del apartado 1 (s).</li></ul>",
+        "5": "<p>Para cuantificar el descenso causado por la moneda en un recipiente de sección horizontal constante, se divide el cambio de volumen desplazado entre esa sección: <span data-tex=\"\\Delta h=\\frac{m_{\\mathrm{moneda}}}{A_{\\mathrm{rec}}}\\left(\\frac{1}{\\rho_{\\mathrm{moneda}}}-\\frac{1}{\\rho_{\\mathrm{agua}}}\\right)\">\\Delta h=\\frac{m_{\\mathrm{moneda}}}{A_{\\mathrm{rec}}}\\left(\\frac{1}{\\rho_{\\mathrm{moneda}}}-\\frac{1}{\\rho_{\\mathrm{agua}}}\\right)</span>. Se supone que la moneda termina totalmente sumergida y que no se pierde agua; el aporte del hielo al cambio se cancela como en el argumento de la clase.</p><ul><li><span data-tex=\"\\Delta h\">\\Delta h</span>: nivel final menos nivel inicial; negativo para descenso (m).</li><li><span data-tex=\"m,m_{\\mathrm{moneda}}\">m,m_{\\mathrm{moneda}}</span>: masa del hielo y masa de la moneda (kg).</li><li><span data-tex=\"A_{\\mathrm{rec}}\">A_{\\mathrm{rec}}</span>: sección horizontal del recipiente (m²).</li><li><span data-tex=\"\\rho_{\\mathrm{agua}},\\rho_{\\mathrm{moneda}}\">\\rho_{\\mathrm{agua}},\\rho_{\\mathrm{moneda}}</span>: densidades del agua y de la moneda (kg/m³).</li><li><span data-tex=\"V_s\">V_s</span>: volumen de agua desplazado por el hielo flotante (m³).</li></ul>"
+      },
+      "formulas": [
+        {
+          "topic": "flotacion-y-carga",
+          "title": "Flotación libre",
+          "section": 1
+        },
+        {
+          "topic": "flotacion-y-carga",
+          "title": "Fracción sumergida",
+          "section": 1
+        },
+        {
+          "topic": "flotacion-y-carga",
+          "title": "Calado y francobordo de un prisma",
+          "section": 1
+        },
+        {
+          "topic": "arquimedes-y-peso-aparente",
+          "title": "Peso aparente en cable superior",
+          "section": 1
+        },
+        {
+          "formula": {
+            "title": "Oscilación vertical de una varilla flotante",
+            "latex": "m\\ddot x=-\\rho_f gAx,\\qquad\\omega=\\sqrt{\\frac{\\rho_f gA}{m}},\\qquad T=\\frac{2\\pi}{\\omega}",
+            "conditions": "Sección constante, orientación vertical fija, gravedad y densidad uniformes. Sin disipación ni masa de fluido arrastrada. La varilla permanece parcialmente sumergida.",
+            "symbols": [
+              {
+                "latex": "m",
+                "meaning": "Masa de la varilla",
+                "unit": "\\mathrm{kg}"
+              },
+              {
+                "latex": "x",
+                "meaning": "Desplazamiento hacia abajo desde el equilibrio",
+                "unit": "\\mathrm{m}"
+              },
+              {
+                "latex": "\\ddot x",
+                "meaning": "Segunda derivada temporal del desplazamiento",
+                "unit": "\\mathrm{m}/\\mathrm{s}^2"
+              },
+              {
+                "latex": "\\rho_f",
+                "meaning": "Densidad del líquido",
+                "unit": "\\mathrm{kg}/\\mathrm{m}^3"
+              },
+              {
+                "latex": "g",
+                "meaning": "Magnitud de la gravedad",
+                "unit": "\\mathrm{m}/\\mathrm{s}^2"
+              },
+              {
+                "latex": "A",
+                "meaning": "Área transversal de la varilla",
+                "unit": "\\mathrm{m}^2"
+              },
+              {
+                "latex": "\\omega",
+                "meaning": "Frecuencia angular",
+                "unit": "\\mathrm{rad}/\\mathrm{s}"
+              },
+              {
+                "latex": "T",
+                "meaning": "Período",
+                "unit": "\\mathrm{s}"
+              },
+              {
+                "latex": "\\pi",
+                "meaning": "Constante circular",
+                "unit": "1"
+              }
+            ]
+          },
+          "section": 4
+        },
+        {
+          "formula": {
+            "title": "Cambio de nivel al hundirse la moneda",
+            "latex": "\\Delta h=\\frac{m_{\\mathrm{moneda}}}{A_{\\mathrm{rec}}}\\left(\\frac{1}{\\rho_{\\mathrm{moneda}}}-\\frac{1}{\\rho_{\\mathrm{agua}}}\\right)",
+            "conditions": "Hielo y moneda inicialmente flotan juntos en agua; al derretirse el hielo, la moneda queda totalmente sumergida. Recipiente de sección constante, sin pérdidas de agua ni variaciones de densidad; densidad de la moneda mayor que la del agua.",
+            "symbols": [
+              {
+                "latex": "\\Delta h",
+                "meaning": "Nivel final menos nivel inicial",
+                "unit": "\\mathrm{m}"
+              },
+              {
+                "latex": "m_{\\mathrm{moneda}}",
+                "meaning": "Masa de la moneda",
+                "unit": "\\mathrm{kg}"
+              },
+              {
+                "latex": "A_{\\mathrm{rec}}",
+                "meaning": "Área horizontal del recipiente",
+                "unit": "\\mathrm{m}^2"
+              },
+              {
+                "latex": "\\rho_{\\mathrm{moneda}},\\rho_{\\mathrm{agua}}",
+                "meaning": "Densidades de moneda y agua",
+                "unit": "\\mathrm{kg}/\\mathrm{m}^3"
+              }
+            ]
+          },
+          "section": 5
+        }
+      ],
+      "recommendations": [
+        {
+          "topic": "flotacion-y-carga",
+          "number": "14.29"
+        },
+        {
+          "topic": "flotacion-y-carga",
+          "number": "14.28"
+        },
+        {
+          "topic": "arquimedes-y-peso-aparente",
+          "number": "14.32"
+        },
+        {
+          "topic": "arquimedes-y-peso-aparente",
+          "number": "14.27"
+        },
+        {
+          "topic": "arquimedes-y-peso-aparente",
+          "number": "14.33"
+        },
+        {
+          "topic": "arquimedes-y-peso-aparente",
+          "number": "14.30"
+        },
+        {
+          "topic": "flotacion-y-carga",
+          "number": "14.26"
+        },
+        {
+          "topic": "flotacion-y-carga",
+          "number": "14.31"
+        },
+        {
+          "topic": "flotacion-y-carga",
+          "number": "14.19"
+        },
+        {
+          "topic": "flotacion-y-carga",
+          "number": "14.23"
+        }
+      ]
+    }
+  }
+}

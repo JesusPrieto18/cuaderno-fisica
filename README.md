@@ -2,7 +2,7 @@
 
 Plataforma estática de estudio de hidrostática y termodinámica, organizada por las clases 18–25. Incluye explicaciones universitarias, fórmulas KaTeX, ejercicios y laboratorios interactivos. No requiere base de datos ni cuenta para estudiar. El progreso se guarda en cada navegador, sin sincronización entre dispositivos.
 
-Este repositorio es la copia de trabajo para GitHub Pages. Reúne la plataforma y las fuentes de las clases que antes estaban fuera del repositorio de Sites. La migración conserva el contenido actual; su unificación pedagógica se realizará en una revisión posterior.
+Este repositorio es la copia de trabajo para GitHub Pages. Reúne la plataforma y las fuentes de las clases que antes estaban fuera del repositorio de Sites. El recorrido unifica clases, aclaraciones, símbolos y práctica en ocho páginas. Las antiguas páginas de temas redirigen al apartado correspondiente. El formulario comparte una selección editorial con las clases; las ampliaciones se consultan por separado, sin afirmar que estén excluidas del examen.
 
 ## Construcción local
 
@@ -24,7 +24,7 @@ Abrir http://localhost:8769. Las fórmulas se generan antes de publicar y sus fu
 
 - `plataforma/`: generadores, estilos, scripts y versión HTML.
 - `plataforma/dist/modulos/`: contenido editable de los temas.
-- `plataforma/content/`: integración, deducciones y diagramas de las clases.
+- `plataforma/content/`: integración, deducciones y diagramas de las clases. Los archivos `unified-*.json` seleccionan aclaraciones, fórmulas y referencias de Sears; `unified.py` genera la consulta común.
 - `conocimiento/`: fuentes editoriales, textos depurados, trazabilidad y reconstrucciones identificadas.
 - `subtitulos/`: índice y subtítulos necesarios para regenerar las fuentes, sin herramientas descargadas ni metadatos de acceso temporal.
 - `scripts/`: construcción, comprobación y empaquetado.
@@ -45,3 +45,9 @@ La documentación dentro de `plataforma/` y `conocimiento/` conserva notas hist�
 ## Fuentes y atribución
 
 Guía independiente basada en las clases de Canal USB, el programa FS-1112 y referencias a Sears–Zemansky y Douglas Figueroa. Las figuras de terceros conservan su atribución; sus derechos y las licencias de las bibliotecas no se modifican por publicar este repositorio. Consultar la página de fuentes de la plataforma y los avisos incluidos en los recursos.
+
+## Lectura y respaldo sin conexión
+
+Las figuras estáticas están centradas, con ancho máximo de 520 px y enlaces para ampliarlas; el texto permanece en flujo normal. `npm run build` genera también `dist/cuaderno-fisica-sin-conexion.zip`, disponible desde la portada. El ZIP contiene el sitio completo y sus fuentes tipográficas locales; no incluye las fuentes de construcción. Descomprimir y abrir `index.html` permite estudiar sin conexión (los videos externos necesitan Internet).
+
+La selección conserva los 42 apartados de clase y las tres reconstrucciones identificadas. La búsqueda consulta únicamente las ocho clases para evitar resultados duplicados. Cada clase incluye al menos diez recomendaciones únicas de Sears. La exclusión de contenido de un examen concreto requiere el alcance indicado por el profesor.

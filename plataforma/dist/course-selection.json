@@ -1,0 +1,938 @@
+{
+  "formulas": [
+    {
+      "id": "formula-densidad-local-y-masa-de-un-cuerpo",
+      "title": "Densidad local y masa de un cuerpo",
+      "contexts": [
+        {
+          "class": 18,
+          "section": 1,
+          "url": "clase-18.html#apartado-1"
+        }
+      ]
+    },
+    {
+      "id": "formula-peso",
+      "title": "Peso",
+      "contexts": [
+        {
+          "class": 18,
+          "section": 1,
+          "url": "clase-18.html#apartado-1"
+        }
+      ]
+    },
+    {
+      "id": "formula-presion-local-y-fuerza-de-contacto",
+      "title": "Presión local y fuerza de contacto",
+      "contexts": [
+        {
+          "class": 18,
+          "section": 2,
+          "url": "clase-18.html#apartado-2"
+        }
+      ]
+    },
+    {
+      "id": "formula-equilibrio-hidrostatico-local-e-integrado",
+      "title": "Equilibrio hidrostático local e integrado",
+      "contexts": [
+        {
+          "class": 18,
+          "section": 3,
+          "url": "clase-18.html#apartado-3"
+        }
+      ]
+    },
+    {
+      "id": "formula-presion-a-profundidad-uniforme",
+      "title": "Presión a profundidad uniforme",
+      "contexts": [
+        {
+          "class": 18,
+          "section": 3,
+          "url": "clase-18.html#apartado-3"
+        }
+      ]
+    },
+    {
+      "id": "formula-atmosfera-con-densidad-proporcional-a-la-presion",
+      "title": "Atmósfera con densidad proporcional a la presión",
+      "contexts": [
+        {
+          "class": 18,
+          "section": 4,
+          "url": "clase-18.html#apartado-4"
+        }
+      ]
+    },
+    {
+      "id": "formula-presion-manometrica",
+      "title": "Presión manométrica",
+      "contexts": [
+        {
+          "class": 18,
+          "section": 5,
+          "url": "clase-18.html#apartado-5"
+        }
+      ]
+    },
+    {
+      "id": "formula-recorrido-de-presion-por-tramos",
+      "title": "Recorrido de presión por tramos",
+      "contexts": [
+        {
+          "class": 18,
+          "section": 5,
+          "url": "clase-18.html#apartado-5"
+        }
+      ]
+    },
+    {
+      "id": "formula-manometro-de-un-liquido",
+      "title": "Manómetro de un líquido",
+      "contexts": [
+        {
+          "class": 18,
+          "section": 5,
+          "url": "clase-18.html#apartado-5"
+        }
+      ]
+    },
+    {
+      "id": "formula-transmision-del-incremento-de-presion",
+      "title": "Transmisión del incremento de presión",
+      "contexts": [
+        {
+          "class": 18,
+          "section": 6,
+          "url": "clase-18.html#apartado-6"
+        }
+      ]
+    },
+    {
+      "id": "formula-ventaja-mecanica-ideal",
+      "title": "Ventaja mecánica ideal",
+      "contexts": [
+        {
+          "class": 18,
+          "section": 6,
+          "url": "clase-18.html#apartado-6"
+        }
+      ]
+    },
+    {
+      "id": "formula-arquimedes-en-fluido-uniforme",
+      "title": "Arquímedes en fluido uniforme",
+      "contexts": [
+        {
+          "class": 18,
+          "section": 6,
+          "url": "clase-18.html#apartado-6"
+        }
+      ]
+    },
+    {
+      "id": "formula-flotacion-libre",
+      "title": "Flotación libre",
+      "contexts": [
+        {
+          "class": 19,
+          "section": 1,
+          "url": "clase-19.html#apartado-1"
+        }
+      ]
+    },
+    {
+      "id": "formula-fraccion-sumergida",
+      "title": "Fracción sumergida",
+      "contexts": [
+        {
+          "class": 19,
+          "section": 1,
+          "url": "clase-19.html#apartado-1"
+        }
+      ]
+    },
+    {
+      "id": "formula-calado-y-francobordo-de-un-prisma",
+      "title": "Calado y francobordo de un prisma",
+      "contexts": [
+        {
+          "class": 19,
+          "section": 1,
+          "url": "clase-19.html#apartado-1"
+        }
+      ]
+    },
+    {
+      "id": "formula-peso-aparente-en-cable-superior",
+      "title": "Peso aparente en cable superior",
+      "contexts": [
+        {
+          "class": 19,
+          "section": 1,
+          "url": "clase-19.html#apartado-1"
+        }
+      ]
+    },
+    {
+      "id": "formula-oscilacion-vertical-de-una-varilla-flotante",
+      "title": "Oscilación vertical de una varilla flotante",
+      "contexts": [
+        {
+          "class": 19,
+          "section": 4,
+          "url": "clase-19.html#apartado-4"
+        }
+      ]
+    },
+    {
+      "id": "formula-cambio-de-nivel-al-hundirse-la-moneda",
+      "title": "Cambio de nivel al hundirse la moneda",
+      "contexts": [
+        {
+          "class": 19,
+          "section": 5,
+          "url": "clase-19.html#apartado-5"
+        }
+      ]
+    },
+    {
+      "id": "formula-ley-cero",
+      "title": "Ley cero",
+      "contexts": [
+        {
+          "class": 20,
+          "section": 1,
+          "url": "clase-20.html#apartado-1"
+        }
+      ]
+    },
+    {
+      "id": "formula-conversiones-de-escala",
+      "title": "Conversiones de escala",
+      "contexts": [
+        {
+          "class": 20,
+          "section": 2,
+          "url": "clase-20.html#apartado-2"
+        }
+      ]
+    },
+    {
+      "id": "formula-diferencias-de-temperatura",
+      "title": "Diferencias de temperatura",
+      "contexts": [
+        {
+          "class": 20,
+          "section": 2,
+          "url": "clase-20.html#apartado-2"
+        }
+      ]
+    },
+    {
+      "id": "formula-conteo-cantidad-y-masa",
+      "title": "Conteo, cantidad y masa",
+      "contexts": [
+        {
+          "class": 20,
+          "section": 3,
+          "url": "clase-20.html#apartado-3"
+        }
+      ]
+    },
+    {
+      "id": "formula-ecuacion-de-estado-ideal",
+      "title": "Ecuación de estado ideal",
+      "contexts": [
+        {
+          "class": 20,
+          "section": 3,
+          "url": "clase-20.html#apartado-3"
+        },
+        {
+          "class": 25,
+          "section": 1,
+          "url": "clase-25.html#apartado-1"
+        }
+      ]
+    },
+    {
+      "id": "formula-comparacion-de-estados-cerrados",
+      "title": "Comparación de estados cerrados",
+      "contexts": [
+        {
+          "class": 20,
+          "section": 3,
+          "url": "clase-20.html#apartado-3"
+        }
+      ]
+    },
+    {
+      "id": "formula-trabajo-elemental-de-frontera",
+      "title": "Trabajo elemental de frontera",
+      "contexts": [
+        {
+          "class": 20,
+          "section": 4,
+          "url": "clase-20.html#apartado-4"
+        }
+      ]
+    },
+    {
+      "id": "formula-trabajo-en-una-trayectoria",
+      "title": "Trabajo en una trayectoria",
+      "contexts": [
+        {
+          "class": 20,
+          "section": 4,
+          "url": "clase-20.html#apartado-4"
+        },
+        {
+          "class": 22,
+          "section": 3,
+          "url": "clase-22.html#apartado-3"
+        },
+        {
+          "class": 25,
+          "section": 2,
+          "url": "clase-25.html#apartado-2"
+        }
+      ]
+    },
+    {
+      "id": "formula-isoterma-reversible",
+      "title": "Isoterma reversible",
+      "contexts": [
+        {
+          "class": 20,
+          "section": 4,
+          "url": "clase-20.html#apartado-4"
+        },
+        {
+          "class": 22,
+          "section": 3,
+          "url": "clase-22.html#apartado-3"
+        },
+        {
+          "class": 23,
+          "section": 3,
+          "url": "clase-23.html#apartado-3"
+        }
+      ]
+    },
+    {
+      "id": "formula-tiempo-de-vuelo-y-fuerza-media",
+      "title": "Tiempo de vuelo y fuerza media",
+      "contexts": [
+        {
+          "class": 20,
+          "section": 5,
+          "url": "clase-20.html#apartado-5"
+        }
+      ]
+    },
+    {
+      "id": "formula-isotropia",
+      "title": "Isotropía",
+      "contexts": [
+        {
+          "class": 20,
+          "section": 5,
+          "url": "clase-20.html#apartado-5"
+        }
+      ]
+    },
+    {
+      "id": "formula-presion-y-densidad",
+      "title": "Presión y densidad",
+      "contexts": [
+        {
+          "class": 20,
+          "section": 5,
+          "url": "clase-20.html#apartado-5"
+        }
+      ]
+    },
+    {
+      "id": "formula-dilatacion-lineal-libre",
+      "title": "Dilatación lineal libre",
+      "contexts": [
+        {
+          "class": 21,
+          "section": 1,
+          "url": "clase-21.html#apartado-1"
+        }
+      ]
+    },
+    {
+      "id": "formula-trabajo-en-expansion-libre",
+      "title": "Trabajo en expansión libre",
+      "contexts": [
+        {
+          "class": 21,
+          "section": 2,
+          "url": "clase-21.html#apartado-2"
+        }
+      ]
+    },
+    {
+      "id": "formula-energia-y-temperatura",
+      "title": "Energía y temperatura",
+      "contexts": [
+        {
+          "class": 21,
+          "section": 3,
+          "url": "clase-21.html#apartado-3"
+        }
+      ]
+    },
+    {
+      "id": "formula-definicion-discreta-de-rms",
+      "title": "Definición discreta de rms",
+      "contexts": [
+        {
+          "class": 21,
+          "section": 3,
+          "url": "clase-21.html#apartado-3"
+        }
+      ]
+    },
+    {
+      "id": "formula-rapidez-termica-rms",
+      "title": "Rapidez térmica rms",
+      "contexts": [
+        {
+          "class": 21,
+          "section": 3,
+          "url": "clase-21.html#apartado-3"
+        }
+      ]
+    },
+    {
+      "id": "formula-calor-sensible-y-capacidad-total",
+      "title": "Calor sensible y capacidad total",
+      "contexts": [
+        {
+          "class": 21,
+          "section": 4,
+          "url": "clase-21.html#apartado-4"
+        }
+      ]
+    },
+    {
+      "id": "formula-calor-con-capacidad-variable",
+      "title": "Calor con capacidad variable",
+      "contexts": [
+        {
+          "class": 21,
+          "section": 4,
+          "url": "clase-21.html#apartado-4"
+        }
+      ]
+    },
+    {
+      "id": "formula-caloria-termoquimica",
+      "title": "Caloría termoquímica",
+      "contexts": [
+        {
+          "class": 21,
+          "section": 4,
+          "url": "clase-21.html#apartado-4"
+        }
+      ]
+    },
+    {
+      "id": "formula-capacidad-molar-y-calor-especifico",
+      "title": "Capacidad molar y calor específico",
+      "contexts": [
+        {
+          "class": 21,
+          "section": 4,
+          "url": "clase-21.html#apartado-4"
+        }
+      ]
+    },
+    {
+      "id": "formula-transicion-de-fase",
+      "title": "Transición de fase",
+      "contexts": [
+        {
+          "class": 21,
+          "section": 5,
+          "url": "clase-21.html#apartado-5"
+        }
+      ]
+    },
+    {
+      "id": "formula-equiparticion-por-termino",
+      "title": "Equipartición por término",
+      "contexts": [
+        {
+          "class": 22,
+          "section": 1,
+          "url": "clase-22.html#apartado-1"
+        }
+      ]
+    },
+    {
+      "id": "formula-energia-y-capacidad-isocorica",
+      "title": "Energía y capacidad isocórica",
+      "contexts": [
+        {
+          "class": 22,
+          "section": 1,
+          "url": "clase-22.html#apartado-1"
+        },
+        {
+          "class": 25,
+          "section": 1,
+          "url": "clase-25.html#apartado-1"
+        }
+      ]
+    },
+    {
+      "id": "formula-primera-ley",
+      "title": "Primera ley",
+      "contexts": [
+        {
+          "class": 22,
+          "section": 2,
+          "url": "clase-22.html#apartado-2"
+        }
+      ]
+    },
+    {
+      "id": "formula-energia-interna-con-capacidad-variable",
+      "title": "Energía interna con capacidad variable",
+      "contexts": [
+        {
+          "class": 22,
+          "section": 2,
+          "url": "clase-22.html#apartado-2"
+        }
+      ]
+    },
+    {
+      "id": "formula-expansion-libre-aislada-de-un-gas-ideal",
+      "title": "Expansión libre aislada de un gas ideal",
+      "contexts": [
+        {
+          "class": 22,
+          "section": 3,
+          "url": "clase-22.html#apartado-3"
+        }
+      ]
+    },
+    {
+      "id": "formula-ciclo-cerrado",
+      "title": "Ciclo cerrado",
+      "contexts": [
+        {
+          "class": 22,
+          "section": 4,
+          "url": "clase-22.html#apartado-4"
+        }
+      ]
+    },
+    {
+      "id": "formula-trabajo-isobarico",
+      "title": "Trabajo isobárico",
+      "contexts": [
+        {
+          "class": 22,
+          "section": 5,
+          "url": "clase-22.html#apartado-5"
+        },
+        {
+          "class": 25,
+          "section": 3,
+          "url": "clase-25.html#apartado-3"
+        }
+      ]
+    },
+    {
+      "id": "formula-mayer-y-razon-de-capacidades",
+      "title": "Mayer y razón de capacidades",
+      "contexts": [
+        {
+          "class": 22,
+          "section": 5,
+          "url": "clase-22.html#apartado-5"
+        },
+        {
+          "class": 25,
+          "section": 1,
+          "url": "clase-25.html#apartado-1"
+        }
+      ]
+    },
+    {
+      "id": "formula-calor-isocorico-e-isobarico",
+      "title": "Calor isocórico e isobárico",
+      "contexts": [
+        {
+          "class": 22,
+          "section": 5,
+          "url": "clase-22.html#apartado-5"
+        },
+        {
+          "class": 25,
+          "section": 4,
+          "url": "clase-25.html#apartado-4"
+        }
+      ]
+    },
+    {
+      "id": "formula-adiabatica-reversible",
+      "title": "Adiabática reversible",
+      "contexts": [
+        {
+          "class": 22,
+          "section": 5,
+          "url": "clase-22.html#apartado-5"
+        },
+        {
+          "class": 23,
+          "section": 3,
+          "url": "clase-23.html#apartado-3"
+        }
+      ]
+    },
+    {
+      "id": "formula-trabajo-adiabatico",
+      "title": "Trabajo adiabático",
+      "contexts": [
+        {
+          "class": 22,
+          "section": 5,
+          "url": "clase-22.html#apartado-5"
+        },
+        {
+          "class": 25,
+          "section": 5,
+          "url": "clase-25.html#apartado-5"
+        }
+      ]
+    },
+    {
+      "id": "formula-balance-y-eficiencia-de-un-motor",
+      "title": "Balance y eficiencia de un motor",
+      "contexts": [
+        {
+          "class": 23,
+          "section": 2,
+          "url": "clase-23.html#apartado-2"
+        }
+      ]
+    },
+    {
+      "id": "formula-trabajo-de-un-ciclo-cuasiestatico",
+      "title": "Trabajo de un ciclo cuasiestático",
+      "contexts": [
+        {
+          "class": 23,
+          "section": 2,
+          "url": "clase-23.html#apartado-2"
+        }
+      ]
+    },
+    {
+      "id": "formula-balance-del-refrigerador",
+      "title": "Balance del refrigerador",
+      "contexts": [
+        {
+          "class": 23,
+          "section": 2,
+          "url": "clase-23.html#apartado-2"
+        }
+      ]
+    },
+    {
+      "id": "formula-coeficientes-de-rendimiento",
+      "title": "Coeficientes de rendimiento",
+      "contexts": [
+        {
+          "class": 23,
+          "section": 2,
+          "url": "clase-23.html#apartado-2"
+        }
+      ]
+    },
+    {
+      "id": "formula-calores-de-las-isotermas-de-carnot",
+      "title": "Calores de las isotermas de Carnot",
+      "contexts": [
+        {
+          "class": 23,
+          "section": 3,
+          "url": "clase-23.html#apartado-3"
+        }
+      ]
+    },
+    {
+      "id": "formula-limite-de-carnot",
+      "title": "Límite de Carnot",
+      "contexts": [
+        {
+          "class": 23,
+          "section": 5,
+          "url": "clase-23.html#apartado-5"
+        }
+      ]
+    },
+    {
+      "id": "formula-definicion-de-entropia",
+      "title": "Definición de entropía",
+      "contexts": [
+        {
+          "class": 24,
+          "section": 1,
+          "url": "clase-24.html#apartado-1"
+        }
+      ]
+    },
+    {
+      "id": "formula-conjunto-aislado-y-depositos",
+      "title": "Conjunto aislado y depósitos",
+      "contexts": [
+        {
+          "class": 24,
+          "section": 2,
+          "url": "clase-24.html#apartado-2"
+        }
+      ]
+    },
+    {
+      "id": "formula-entropia-en-la-expansion-libre-ideal-aislada",
+      "title": "Entropía en la expansión libre ideal aislada",
+      "contexts": [
+        {
+          "class": 24,
+          "section": 3,
+          "url": "clase-24.html#apartado-3"
+        }
+      ]
+    },
+    {
+      "id": "formula-entropia-isotermica-y-de-transicion",
+      "title": "Entropía isotérmica y de transición",
+      "contexts": [
+        {
+          "class": 24,
+          "section": 5,
+          "url": "clase-24.html#apartado-5"
+        }
+      ]
+    },
+    {
+      "id": "formula-calentamiento-sensible",
+      "title": "Calentamiento sensible",
+      "contexts": [
+        {
+          "class": 24,
+          "section": 5,
+          "url": "clase-24.html#apartado-5"
+        }
+      ]
+    },
+    {
+      "id": "formula-temperatura-de-equilibrio",
+      "title": "Temperatura de equilibrio",
+      "contexts": [
+        {
+          "class": 24,
+          "section": 5,
+          "url": "clase-24.html#apartado-5"
+        }
+      ]
+    },
+    {
+      "id": "formula-identidad-diferencial-del-gas-ideal",
+      "title": "Identidad diferencial del gas ideal",
+      "contexts": [
+        {
+          "class": 25,
+          "section": 6,
+          "url": "clase-25.html#apartado-6"
+        }
+      ]
+    },
+    {
+      "id": "formula-cambio-de-entropia-del-gas-ideal",
+      "title": "Cambio de entropía del gas ideal",
+      "contexts": [
+        {
+          "class": 25,
+          "section": 6,
+          "url": "clase-25.html#apartado-6"
+        }
+      ]
+    }
+  ],
+  "optional": [
+    "Equilibrio y estabilidad angular local",
+    "Tres rapideces características",
+    "Distribución de Maxwell",
+    "Momentos y probabilidades",
+    "Demostración gaussiana de equipartición",
+    "Factor de compresibilidad",
+    "Criterios energéticos de activación",
+    "Adiabática con capacidad variable",
+    "Balance de volumen de control"
+  ],
+  "recommendations": {
+    "18": [
+      "14.1",
+      "14.3",
+      "14.7",
+      "14.8",
+      "14.11",
+      "14.25",
+      "14.13",
+      "14.12",
+      "14.14",
+      "14.16",
+      "14.18",
+      "14.20",
+      "14.24",
+      "14.23"
+    ],
+    "19": [
+      "14.32",
+      "14.29",
+      "14.28",
+      "14.27",
+      "14.33",
+      "14.30",
+      "14.26",
+      "14.31",
+      "14.19",
+      "14.23"
+    ],
+    "20": [
+      "17.1",
+      "17.3",
+      "17.9",
+      "18.1",
+      "18.3",
+      "18.16",
+      "17.8",
+      "18.5",
+      "18.2",
+      "18.7",
+      "18.4",
+      "18.24",
+      "19.3",
+      "19.5",
+      "18.37"
+    ],
+    "21": [
+      "18.32",
+      "18.30",
+      "18.39",
+      "17.33",
+      "17.48",
+      "18.33",
+      "18.36",
+      "17.35",
+      "17.38",
+      "17.42",
+      "17.44",
+      "17.49",
+      "17.52",
+      "17.53"
+    ],
+    "22": [
+      "18.41",
+      "18.42",
+      "19.1",
+      "19.20",
+      "18.43",
+      "19.4",
+      "19.8",
+      "19.12",
+      "19.16",
+      "19.22",
+      "19.23",
+      "19.25",
+      "19.30",
+      "19.28",
+      "19.33"
+    ],
+    "23": [
+      "20.1",
+      "20.2",
+      "20.4",
+      "20.9",
+      "20.10",
+      "20.13",
+      "20.14",
+      "20.3",
+      "20.12",
+      "20.15",
+      "20.16",
+      "20.20",
+      "20.24",
+      "20.37",
+      "20.51"
+    ],
+    "24": [
+      "20.25",
+      "20.30",
+      "20.31",
+      "20.29",
+      "20.27",
+      "20.36",
+      "20.26",
+      "20.28",
+      "20.32",
+      "20.33",
+      "20.62",
+      "20.58",
+      "20.63"
+    ],
+    "25": [
+      "19.1",
+      "19.9",
+      "19.26",
+      "19.4",
+      "19.3",
+      "19.6",
+      "19.10",
+      "19.12",
+      "19.16",
+      "19.22",
+      "19.28",
+      "19.33",
+      "20.59"
+    ]
+  },
+  "legacy": {
+    "hidrostatica-fluidos-y-densidad.html": "clase-18.html#apartado-1",
+    "hidrostatica-presion-y-equilibrio-hidrostatico.html": "clase-18.html#apartado-2",
+    "hidrostatica-manometros.html": "clase-18.html#apartado-5",
+    "hidrostatica-pascal-y-prensa-hidraulica.html": "clase-18.html#apartado-6",
+    "hidrostatica-arquimedes-y-peso-aparente.html": "clase-18.html#apartado-6",
+    "hidrostatica-flotacion-y-carga.html": "clase-19.html#apartado-1",
+    "calor-temperatura-equilibrio-escalas.html": "clase-20.html#apartado-1",
+    "calor-calor-capacidad-equivalente.html": "clase-21.html#apartado-4",
+    "calor-calorimetria-cambios-fase.html": "clase-21.html#apartado-5",
+    "calor-trabajo-pv-trayectoria.html": "clase-20.html#apartado-4",
+    "calor-primera-ley-signos.html": "clase-22.html#apartado-2",
+    "calor-procesos-termodinamicos.html": "clase-22.html#apartado-3",
+    "cinetica-gas-ideal-mol-avogadro.html": "clase-20.html#apartado-3",
+    "cinetica-modelo-molecular-presion.html": "clase-20.html#apartado-5",
+    "cinetica-temperatura-rapidez-rms.html": "clase-21.html#apartado-3",
+    "cinetica-equiparticion-grados-libertad.html": "clase-22.html#apartado-1",
+    "cinetica-capacidades-calorificas.html": "clase-22.html#apartado-2",
+    "cinetica-limites-y-aplicaciones.html": "clase-22.html#apartado-5",
+    "entropia-direccion-y-reversibilidad.html": "clase-23.html#apartado-1",
+    "entropia-enunciados-y-maquinas.html": "clase-23.html#apartado-2",
+    "entropia-refrigeradores-y-bombas.html": "clase-23.html#apartado-2",
+    "entropia-carnot-y-limites.html": "clase-23.html#apartado-3",
+    "entropia-calcular-entropia.html": "clase-24.html#apartado-1",
+    "entropia-balances-y-desigualdad.html": "clase-24.html#apartado-2"
+  }
+}

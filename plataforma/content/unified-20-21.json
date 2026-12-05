@@ -1,0 +1,336 @@
+{
+  "classes": {
+    "20": {
+      "sections": {
+        "1": "<p>Para comparar lecturas del termómetro de gas, debe mantenerse la misma cantidad de gas y esperar el equilibrio con el cuerpo. La presión de referencia se mide con ese mismo instrumento y volumen; una presión manométrica no puede sustituir directamente a una absoluta.</p><ul><li><span data-tex=\"T\"></span>: temperatura absoluta (<span data-tex=\"\\mathrm K\"></span>).</li><li><span data-tex=\"p,p_{\\mathrm{triple}}\"></span>: presiones absolutas del gas en la medición y en la referencia del punto triple (<span data-tex=\"\\mathrm{Pa}\"></span>).</li></ul>",
+        "2": "<p>Las conversiones de escala actúan sobre lecturas numéricas. En cambio, un cociente de temperaturas en una ley de gases exige temperaturas absolutas: <span data-tex=\"T_f/T_i\"></span> no se obtiene dividiendo lecturas Celsius.</p><ul><li><span data-tex=\"T_i,T_f\"></span>: temperaturas absolutas inicial y final (<span data-tex=\"\\mathrm K\"></span>).</li><li><span data-tex=\"T_f/T_i\"></span>: razón de temperaturas absolutas (<span data-tex=\"1\"></span>).</li></ul>",
+        "3": "<p>Atención al cambio de notación del catálogo: allí <span data-tex=\"m\"></span> puede designar una partícula; en el texto de clase designa la muestra. La comprobación dimensional <span data-tex=\"\\mathrm{Pa}\\,\\mathrm{m^3}=\\mathrm J\"></span> permite revisar ambos miembros de la ecuación de estado.</p><ul><li><span data-tex=\"m_0=M/N_A\"></span>: masa de una partícula en la notación de clase (<span data-tex=\"\\mathrm{kg}\"></span>).</li><li><span data-tex=\"M\"></span>: masa molar (<span data-tex=\"\\mathrm{kg\\,mol^{-1}}\"></span>).</li><li><span data-tex=\"N_A\"></span>: número de entidades por mol (<span data-tex=\"\\mathrm{mol^{-1}}\"></span>).</li><li><span data-tex=\"k_B\"></span>: constante de Boltzmann (<span data-tex=\"\\mathrm{J\\,K^{-1}}\"></span>).</li><li><span data-tex=\"N\"></span>: conteo de partículas, adimensional (<span data-tex=\"1\"></span>).</li></ul>",
+        "4": "<p>La notación <span data-tex=\"\\delta W\"></span> recuerda que el trabajo depende de la trayectoria, mientras que <span data-tex=\"\\mathrm dV\"></span> es un cambio de una variable de estado. En la integral isotérmica, los volúmenes inicial y final deben estar expresados en la misma unidad antes de formar el cociente.</p><ul><li><span data-tex=\"W,\\delta W\"></span>: trabajo realizado por el gas y su aporte elemental (<span data-tex=\"\\mathrm J\"></span>).</li><li><span data-tex=\"V_i,V_f,\\mathrm dV\"></span>: volúmenes inicial y final y cambio infinitesimal (<span data-tex=\"\\mathrm{m^3}\"></span>).</li><li><span data-tex=\"A\"></span>: área del pistón (<span data-tex=\"\\mathrm{m^2}\"></span>).</li><li><span data-tex=\"x,\\mathrm dx\"></span>: posición y desplazamiento infinitesimal del pistón (<span data-tex=\"\\mathrm m\"></span>).</li></ul>",
+        "5": "<p>El promedio molecular se evalúa en el marco de reposo del recipiente, sin movimiento colectivo del gas. La fuerza deducida es una media sobre muchos impactos, no la fuerza instantánea durante un choque. El símbolo de masa de las fichas moleculares equivale a <span data-tex=\"m_0\"></span> en la clase.</p><ul><li><span data-tex=\"m_0\"></span>: masa de una molécula (<span data-tex=\"\\mathrm{kg}\"></span>).</li><li><span data-tex=\"L\"></span>: lado de la caja (<span data-tex=\"\\mathrm m\"></span>).</li><li><span data-tex=\"v_x,v_y,v_z\"></span>: componentes de la velocidad molecular (<span data-tex=\"\\mathrm{m\\,s^{-1}}\"></span>).</li><li><span data-tex=\"\\langle v^2\\rangle\"></span>: promedio del cuadrado de la rapidez (<span data-tex=\"\\mathrm{m^2\\,s^{-2}}\"></span>).</li><li><span data-tex=\"\\rho\"></span>: densidad másica del gas (<span data-tex=\"\\mathrm{kg\\,m^{-3}}\"></span>).</li><li><span data-tex=\"\\Delta t\"></span>: tiempo entre impactos en la misma pared (<span data-tex=\"\\mathrm s\"></span>).</li></ul>"
+      },
+      "formulas": [
+        {
+          "topic": "temperatura-equilibrio-escalas",
+          "title": "Ley cero",
+          "section": 1
+        },
+        {
+          "topic": "temperatura-equilibrio-escalas",
+          "title": "Conversiones de escala",
+          "section": 2
+        },
+        {
+          "topic": "temperatura-equilibrio-escalas",
+          "title": "Diferencias de temperatura",
+          "section": 2
+        },
+        {
+          "topic": "gas-ideal-mol-avogadro",
+          "title": "Conteo, cantidad y masa",
+          "section": 3
+        },
+        {
+          "topic": "gas-ideal-mol-avogadro",
+          "title": "Ecuación de estado ideal",
+          "section": 3
+        },
+        {
+          "topic": "gas-ideal-mol-avogadro",
+          "title": "Comparación de estados cerrados",
+          "section": 3
+        },
+        {
+          "topic": "trabajo-pv-trayectoria",
+          "title": "Trabajo elemental de frontera",
+          "section": 4
+        },
+        {
+          "topic": "trabajo-pv-trayectoria",
+          "title": "Trabajo en una trayectoria",
+          "section": 4
+        },
+        {
+          "topic": "procesos-termodinamicos",
+          "title": "Isoterma reversible",
+          "section": 4
+        },
+        {
+          "topic": "modelo-molecular-presion",
+          "title": "Tiempo de vuelo y fuerza media",
+          "section": 5
+        },
+        {
+          "topic": "modelo-molecular-presion",
+          "title": "Isotropía",
+          "section": 5
+        },
+        {
+          "topic": "modelo-molecular-presion",
+          "title": "Presión y densidad",
+          "section": 5
+        }
+      ],
+      "recommendations": [
+        {
+          "topic": "temperatura-equilibrio-escalas",
+          "number": "17.1"
+        },
+        {
+          "topic": "temperatura-equilibrio-escalas",
+          "number": "17.3"
+        },
+        {
+          "topic": "temperatura-equilibrio-escalas",
+          "number": "17.9"
+        },
+        {
+          "topic": "temperatura-equilibrio-escalas",
+          "number": "17.8"
+        },
+        {
+          "topic": "gas-ideal-mol-avogadro",
+          "number": "18.1"
+        },
+        {
+          "topic": "gas-ideal-mol-avogadro",
+          "number": "18.3"
+        },
+        {
+          "topic": "gas-ideal-mol-avogadro",
+          "number": "18.5"
+        },
+        {
+          "topic": "gas-ideal-mol-avogadro",
+          "number": "18.2"
+        },
+        {
+          "topic": "gas-ideal-mol-avogadro",
+          "number": "18.7"
+        },
+        {
+          "topic": "gas-ideal-mol-avogadro",
+          "number": "18.4"
+        },
+        {
+          "topic": "modelo-molecular-presion",
+          "number": "18.16"
+        },
+        {
+          "topic": "modelo-molecular-presion",
+          "number": "18.24"
+        },
+        {
+          "topic": "modelo-molecular-presion",
+          "number": "18.37"
+        },
+        {
+          "topic": "trabajo-pv-trayectoria",
+          "number": "19.3"
+        },
+        {
+          "topic": "trabajo-pv-trayectoria",
+          "number": "19.5"
+        }
+      ]
+    },
+    "21": {
+      "sections": {
+        "1": "<p>La dilatación libre presupone que los apoyos permiten cambiar la longitud. Si una barra está sujeta por ambos extremos, su cambio de longitud no se obtiene aplicando directamente la fórmula de dilatación libre: aparecen esfuerzos. La condición matemática de la aproximación lineal es <span data-tex=\"|\\alpha\\Delta T|\\ll1\"></span>.</p><ul><li><span data-tex=\"\\alpha\"></span>: coeficiente de dilatación lineal (<span data-tex=\"\\mathrm{K^{-1}}\"></span>).</li><li><span data-tex=\"\\Delta T\"></span>: temperatura final menos inicial (<span data-tex=\"\\mathrm K\"></span>).</li><li><span data-tex=\"L_0,L,\\Delta L\"></span>: longitud inicial, final y variación (<span data-tex=\"\\mathrm m\"></span>).</li></ul>",
+        "2": "<p>Una expansión libre puede unir dos estados de equilibrio sin recorrer una curva de estados de equilibrio intermedios: no se calcula su trabajo dibujando una isoterma entre los extremos. El criterio de trabajo nulo se refiere a la presión resistente en la frontera móvil.</p><ul><li><span data-tex=\"p_{\\mathrm{ext}}\"></span>: presión exterior resistente (<span data-tex=\"\\mathrm{Pa}\"></span>).</li><li><span data-tex=\"W\"></span>: trabajo de frontera realizado por el gas (<span data-tex=\"\\mathrm J\"></span>).</li><li><span data-tex=\"V_i,V_f\"></span>: volúmenes de los estados inicial y final (<span data-tex=\"\\mathrm{m^3}\"></span>).</li></ul>",
+        "3": "<p>Para calcular rms con datos discretos, primero se elevan las rapideces al cuadrado, luego se promedian y finalmente se extrae la raíz. La masa molar debe convertirse de gramos por mol a kilogramos por mol antes de usar la constante de los gases en SI.</p><ul><li><span data-tex=\"v_{\\mathrm{rms}},v_i\"></span>: rapidez cuadrática media y rapidez de la partícula de índice i (<span data-tex=\"\\mathrm{m\\,s^{-1}}\"></span>).</li><li><span data-tex=\"N\"></span>: número de partículas promediadas (<span data-tex=\"1\"></span>).</li><li><span data-tex=\"\\langle\\varepsilon_{\\mathrm{tr}}\\rangle\"></span>: energía cinética traslacional media por partícula (<span data-tex=\"\\mathrm J\"></span>).</li><li><span data-tex=\"K_{\\mathrm{tr}}\"></span>: energía cinética traslacional de toda la muestra (<span data-tex=\"\\mathrm J\"></span>).</li><li><span data-tex=\"M\"></span>: masa molar (<span data-tex=\"\\mathrm{kg\\,mol^{-1}}\"></span>).</li></ul>",
+        "4": "<p>Si el calor específico cambia apreciablemente dentro del intervalo, sumar aportes infinitesimales conduce a la integral de la ficha. No se utiliza un único valor tabulado fuera de sus condiciones. La letra C de capacidad calorífica no representa una lectura Celsius.</p><ul><li><span data-tex=\"Q\"></span>: calor recibido por la muestra (<span data-tex=\"\\mathrm J\"></span>).</li><li><span data-tex=\"m\"></span>: masa de la muestra (<span data-tex=\"\\mathrm{kg}\"></span>).</li><li><span data-tex=\"c(T)\"></span>: calor específico en el proceso elegido (<span data-tex=\"\\mathrm{J\\,kg^{-1}\\,K^{-1}}\"></span>).</li><li><span data-tex=\"C\"></span>: capacidad calorífica total del cuerpo (<span data-tex=\"\\mathrm{J\\,K^{-1}}\"></span>).</li><li><span data-tex=\"C_m\"></span>: capacidad calorífica molar (<span data-tex=\"\\mathrm{J\\,mol^{-1}\\,K^{-1}}\"></span>).</li><li><span data-tex=\"M\"></span>: masa molar (<span data-tex=\"\\mathrm{kg\\,mol^{-1}}\"></span>).</li><li><span data-tex=\"T_i,T_f\"></span>: temperaturas inicial y final del tramo sin transición (<span data-tex=\"\\mathrm K\"></span>).</li></ul>",
+        "5": "<p>Antes de pasar a la fase final, comprueba que la energía disponible alcanza para transformar toda la masa. Si no alcanza, queda una mezcla de fases a la temperatura de transición. En la ficha, la masa transformada puede ser menor que la masa total; el calor latente tabulado es positivo y el sentido del proceso determina el signo del calor.</p><ul><li><span data-tex=\"m_{\\mathrm{tr}}\"></span>: masa que efectivamente cambia de fase (<span data-tex=\"\\mathrm{kg}\"></span>).</li><li><span data-tex=\"L,L_f,L_v\"></span>: calores latentes específicos de la transición, fusión y vaporización (<span data-tex=\"\\mathrm{J\\,kg^{-1}}\"></span>).</li><li><span data-tex=\"Q\"></span>: calor recibido, negativo cuando se cede (<span data-tex=\"\\mathrm J\"></span>).</li></ul>"
+      },
+      "formulas": [
+        {
+          "formula": {
+            "title": "Dilatación lineal libre",
+            "latex": "\\alpha=\\frac1L\\frac{\\mathrm dL}{\\mathrm dT};\\qquad\\Delta L\\simeq\\alpha L_0\\Delta T;\\qquad L\\simeq L_0(1+\\alpha\\Delta T)",
+            "conditions": "Dilatación libre, coeficiente aproximadamente constante en el intervalo y |alpha Delta T| mucho menor que 1; sin cambio de fase.",
+            "symbols": [
+              {
+                "latex": "\\alpha",
+                "meaning": "coeficiente de dilatación lineal",
+                "unit": "\\mathrm{K^{-1}}"
+              },
+              {
+                "latex": "L,L_0",
+                "meaning": "longitudes final e inicial",
+                "unit": "\\mathrm m"
+              },
+              {
+                "latex": "\\Delta L",
+                "meaning": "longitud final menos inicial",
+                "unit": "\\mathrm m"
+              },
+              {
+                "latex": "T,\\Delta T",
+                "meaning": "temperatura absoluta y su incremento",
+                "unit": "\\mathrm K"
+              }
+            ]
+          },
+          "section": 1
+        },
+        {
+          "formula": {
+            "title": "Trabajo en expansión libre",
+            "latex": "W=\\int_{V_i}^{V_f}p_{\\mathrm{ext}}\\,\\mathrm dV=0\\qquad(p_{\\mathrm{ext}}=0)",
+            "conditions": "Expansión contra vacío; solo trabajo de frontera. No requiere una trayectoria cuasiestática del gas.",
+            "symbols": [
+              {
+                "latex": "W",
+                "meaning": "trabajo de frontera realizado por el gas",
+                "unit": "\\mathrm J"
+              },
+              {
+                "latex": "p_{\\mathrm{ext}}",
+                "meaning": "presión resistente exterior",
+                "unit": "\\mathrm{Pa}"
+              },
+              {
+                "latex": "V,V_i,V_f",
+                "meaning": "volumen, volumen inicial y volumen final",
+                "unit": "\\mathrm{m^3}"
+              }
+            ]
+          },
+          "section": 2
+        },
+        {
+          "topic": "temperatura-rapidez-rms",
+          "title": "Energía y temperatura",
+          "section": 3
+        },
+        {
+          "topic": "temperatura-rapidez-rms",
+          "title": "Definición discreta de rms",
+          "section": 3
+        },
+        {
+          "topic": "temperatura-rapidez-rms",
+          "title": "Rapidez térmica rms",
+          "section": 3
+        },
+        {
+          "topic": "calor-capacidad-equivalente",
+          "title": "Calor sensible y capacidad total",
+          "section": 4
+        },
+        {
+          "topic": "calor-capacidad-equivalente",
+          "title": "Calor con capacidad variable",
+          "section": 4
+        },
+        {
+          "topic": "calor-capacidad-equivalente",
+          "title": "Caloría termoquímica",
+          "section": 4
+        },
+        {
+          "formula": {
+            "title": "Capacidad molar y calor específico",
+            "latex": "Q=nC_m\\Delta T;\\qquad C_m=Mc",
+            "conditions": "Masa y composición fijas, sin cambio de fase; capacidad constante en el proceso especificado (indicar presión o volumen constante para gases).",
+            "symbols": [
+              {
+                "latex": "Q",
+                "meaning": "calor recibido",
+                "unit": "\\mathrm J"
+              },
+              {
+                "latex": "n",
+                "meaning": "cantidad de sustancia",
+                "unit": "\\mathrm{mol}"
+              },
+              {
+                "latex": "C_m",
+                "meaning": "capacidad calorífica molar",
+                "unit": "\\mathrm{J\\,mol^{-1}\\,K^{-1}}"
+              },
+              {
+                "latex": "\\Delta T",
+                "meaning": "temperatura final menos inicial",
+                "unit": "\\mathrm K"
+              },
+              {
+                "latex": "M",
+                "meaning": "masa molar",
+                "unit": "\\mathrm{kg\\,mol^{-1}}"
+              },
+              {
+                "latex": "c",
+                "meaning": "calor específico por unidad de masa",
+                "unit": "\\mathrm{J\\,kg^{-1}\\,K^{-1}}"
+              }
+            ]
+          },
+          "section": 4
+        },
+        {
+          "topic": "calorimetria-cambios-fase",
+          "title": "Transición de fase",
+          "section": 5
+        }
+      ],
+      "recommendations": [
+        {
+          "topic": "temperatura-rapidez-rms",
+          "number": "18.32"
+        },
+        {
+          "topic": "temperatura-rapidez-rms",
+          "number": "18.30"
+        },
+        {
+          "topic": "temperatura-rapidez-rms",
+          "number": "18.33"
+        },
+        {
+          "topic": "temperatura-rapidez-rms",
+          "number": "18.39"
+        },
+        {
+          "topic": "temperatura-rapidez-rms",
+          "number": "18.36"
+        },
+        {
+          "topic": "calor-capacidad-equivalente",
+          "number": "17.33"
+        },
+        {
+          "topic": "calor-capacidad-equivalente",
+          "number": "17.35"
+        },
+        {
+          "topic": "calor-capacidad-equivalente",
+          "number": "17.38"
+        },
+        {
+          "topic": "calor-capacidad-equivalente",
+          "number": "17.42"
+        },
+        {
+          "topic": "calorimetria-cambios-fase",
+          "number": "17.48"
+        },
+        {
+          "topic": "calorimetria-cambios-fase",
+          "number": "17.44"
+        },
+        {
+          "topic": "calorimetria-cambios-fase",
+          "number": "17.49"
+        },
+        {
+          "topic": "calorimetria-cambios-fase",
+          "number": "17.52"
+        },
+        {
+          "topic": "calorimetria-cambios-fase",
+          "number": "17.53"
+        }
+      ]
+    }
+  }
+}

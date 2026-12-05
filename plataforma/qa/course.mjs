@@ -31,7 +31,7 @@ for(let number=18;number<=25;number++){
   assert.equal(blocks.length,expected.length);
   blocks.forEach((block,i)=>assert.equal(norm(original(block)),norm(expected[i]),`Párrafo ${number}:${index}:${i}`));
   assert(element.querySelector('figure img'));
-  assert(element.querySelector('.course-links a'));
+  assert(!element.querySelector('.course-links a'), 'No duplicar la lectura en temas paralelos');
   sections++;paragraphs+=blocks.length;
  }
  const reconstruction=data.reconstructions.find(r=>r.class_number===number);
@@ -67,7 +67,8 @@ for(const module of ['hidrostatica','calor','cinetica','entropia']){
  const m=JSON.parse(fs.readFileSync(`dist/modulos/${module}.json`));
  for(const p of m.pages){
   const doc=read(`${module}-${p.id}.html`);
-  assert(doc.querySelector('.course-context a'),`Vuelta a las clases: ${p.id}`);
+  assert(doc.querySelector('link[rel=canonical]'),`Enlace antiguo: ${p.id}`);
+  assert(!doc.querySelector('.exercise'), 'Las páginas antiguas no duplican el contenido');
  }
 }
 
@@ -94,10 +95,10 @@ assert([...reloaded.querySelectorAll('.lesson details')].every(el=>el.open));
 const updated=read('index.html');activate(updated);
 assert.match(updated.querySelector('[data-progress-text]').textContent,/^2 clases/);
 
-// Buscar recupera las nuevas explicaciones, además de los temas de consulta.
+// Buscar conduce al texto único de las clases.
 const search=read('buscar.html');const ctx=activate(search);
 vm.runInContext(fs.readFileSync('dist/search-index.js','utf8'),ctx);
-assert.equal(ctx.window.SEARCH_INDEX.length,32);
+assert.equal(ctx.window.SEARCH_INDEX.length,8);
 for(const [word,url] of [['iceberg','clase-19.html'],['dilatacion','clase-20.html'],['cámaras','clase-25.html']]){
  search.querySelector('#search').value=word;
  search.querySelector('#search').dispatchEvent(new search.defaultView.Event('input'));
@@ -105,7 +106,7 @@ for(const [word,url] of [['iceberg','clase-19.html'],['dilatacion','clase-20.htm
 }
 const report={classes:8,sourceSections:sections,sourceParagraphsIncludingReconstructions:paragraphs,
  inferredBridges:3,figuresInClasses:figures,newFigures:10,complementaryExercises:8,
- referenceTopics:24,searchEntries:32,textCoverage:'complete',downloads:'identical to source TXT',
+ legacyRedirects:24,searchEntries:8,textCoverage:'complete',downloads:'identical to source TXT',
  sourceOrder:'passed',navigation:'passed',progressAndPersistence:'passed',search:'passed',
  browserLayout:'not evaluated by this DOM check'};
 fs.writeFileSync('qa/course-report.json',JSON.stringify(report,null,2)+'\n');

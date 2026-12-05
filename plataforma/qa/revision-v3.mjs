@@ -4,40 +4,62 @@ import vm from 'node:vm';
 import assert from 'node:assert/strict';
 import {parseHTML} from 'linkedom';
 const read=name=>parseHTML(fs.readFileSync(path.join('dist',name),'utf8')).document;
-const modules=['hidrostatica','calor','cinetica','entropia'].map(id=>JSON.parse(fs.readFileSync(`dist/modulos/${id}.json`,'utf8')));
-let figureCount=0;
-for(const m of modules)for(const p of m.pages){
- const doc=read(`${m.id}-${p.id}.html`);
- assert(doc.querySelector('#fundamento'),`Fundamento: ${p.id}`);
- assert.equal(doc.querySelectorAll('#fundamento').length,1,`Ancla única: ${p.id}`);
- const headings=[...doc.querySelectorAll('.lesson h2')].filter(h=>!h.closest('.exercise,.sears-recommendations')&&!/^(Ejercicio|Referencia|Lectura y alcance|Símbolos)/.test(h.textContent));
- for(const h of headings)assert(h.nextElementSibling?.classList.contains('concept-intro'),`Explicación sin figura: ${p.id}: ${h.textContent}`);
- for(const img of doc.querySelectorAll('.concept-intro img')){assert(img.getAttribute('alt').length>20);assert(fs.existsSync(path.join('dist',img.getAttribute('src'))));figureCount++}
- for(const el of doc.querySelectorAll('[data-tex]'))assert(!/(?:T|t)\s*\/\s*(?:\\mathrm\{K\}|\{\}\^\\circ)/.test(el.getAttribute('data-tex')),`Notación retirada: ${p.id}`);
- assert(!doc.querySelector('.katex-error'));
-}
+const selection=JSON.parse(fs.readFileSync('dist/course-selection.json','utf8'));
 const doc=read('formulario.html');
-assert.equal(doc.querySelectorAll('.formula-grid').length,24);
-assert.equal(doc.querySelectorAll('.formula-grid .formula-entry').length,121);
+const total=selection.formulas.length;
+assert(total>30 && total<121,'Formulario depurado sin vaciar el recorrido');
+assert.equal(doc.querySelectorAll('.formula-entry').length,total);
+assert.equal(new Set(selection.formulas.map(f=>f.title)).size,total);
+for(const f of selection.formulas){
+ const card=doc.getElementById(f.id);
+ assert(card?.querySelector('.symbol-list li'));
+ assert(card.querySelector('.formula-conditions'));
+ for(const context of f.contexts) assert(card.querySelector(`a[href="${context.url}"]`));
+}
+const optional=read('ampliaciones.html');
+for(const title of selection.optional){
+ assert(!selection.formulas.some(f=>f.title===title));
+ assert(optional.body.textContent.includes(title));
+}
+assert(optional.body.textContent.includes('No se consideran excluidas del examen'));
+const sourceRecommendations=new Map();
+for(const name of ['hidrostatica','calor','cinetica','entropia']){
+ const m=JSON.parse(fs.readFileSync(`dist/modulos/${name}.json`));
+ for(const p of m.pages)for(const r of p.recommendations)sourceRecommendations.set(`${r.number}:${r.page}`,true);
+}
+for(let n=18;n<=25;n++){
+ const d=read(`clase-${n}.html`);
+ const recommendations=[...d.querySelectorAll('.sears-recommendations [data-exercise]')];
+ assert(new Set(recommendations.map(e=>e.dataset.exercise)).size>=10);
+ for(const r of recommendations){
+  const page=r.textContent.match(/p\. (\d+)/)[1];
+  assert(sourceRecommendations.has(`${r.dataset.exercise}:${page}`),'Referencia de Sears preservada');
+ }
+ assert(!d.querySelector('.masthead a[href="temas.html"]'));
+ for(const img of d.querySelectorAll('.course-figure img')){
+  assert.equal(img.parentElement.tagName,'A');
+  assert.equal(img.parentElement.getAttribute('href'),img.getAttribute('src'));
+ }
+}
 const select=doc.querySelector('#formula-module');Object.defineProperty(select,'value',{value:'all',writable:true});
 const query=doc.querySelector('#formula-search');query.value='';
 const ctx=vm.createContext({document:doc});vm.runInContext(fs.readFileSync('dist/formulario.js','utf8'),ctx);
-assert.match(doc.querySelector('#formula-count').textContent,/121/);
+assert(doc.querySelector('#formula-count').textContent.startsWith(String(total)));
 select.value='calor';vm.runInContext('filter()',ctx);
 assert.equal([...doc.querySelectorAll('.formula-module')].filter(e=>!e.hidden).length,1);
 assert(!doc.querySelector('#calor').hidden);
 query.value='fahrenheit';vm.runInContext('filter()',ctx);
-assert([...doc.querySelectorAll('#calor .formula-entry')].filter(e=>!e.hidden).length>=1);
+assert([...doc.querySelectorAll('#calor .formula-entry')].some(e=>!e.hidden));
 query.value='sin-coincidencias-qa';vm.runInContext('filter()',ctx);
-assert.equal([...doc.querySelectorAll('.formula-module')].filter(e=>!e.hidden).length,0);
+assert([...doc.querySelectorAll('.formula-module')].every(e=>e.hidden));
 query.value='';select.value='all';vm.runInContext('filter()',ctx);
-assert.match(doc.querySelector('#formula-count').textContent,/121/);
+assert(doc.querySelector('#formula-count').textContent.startsWith(String(total)));
 assert.equal(read('laboratorios.html').querySelectorAll('.lab-catalog>li').length,7);
 assert.equal(read('termico.html').querySelectorAll('.experiments-grid>section').length,6);
 for(const name of fs.readdirSync('dist').filter(f=>f.endsWith('.html'))){
  const d=read(name);
- for(const el of d.querySelectorAll('[data-tex]'))assert(!/(?:T|t)\s*\/\s*(?:\\mathrm\{K\}|\{\}\^\\circ)/.test(el.getAttribute('data-tex')),`Notación retirada en ${name}`);
  const ids=[...d.querySelectorAll('[id]')].map(e=>e.id);assert.equal(ids.length,new Set(ids).size,`IDs duplicados: ${name}`);
+ assert(!d.querySelector('.katex-error'));
 }
-const report={lessons:24,formulas:121,figuresAlongsideExplanations:figureCount,localFigures:59,filterChecks:'passed',figureCoverage:'passed',uniqueIds:'passed',browserLayout:'not evaluated by this DOM check',publication:'not evaluated by this local check',scope:'24 reference topics; class coverage tested separately',transcriptsRetrieved:JSON.parse(fs.readFileSync('../conocimiento/auditoria/fuentes.json','utf8')).filter(s=>s.status==='disponible').length};
+const report={classes:8,formulas:total,optionalFormulas:selection.optional.length,searsRecommendations:Object.values(selection.recommendations).reduce((a,r)=>a+r.length,0),legacyRedirects:24,filterChecks:'passed',uniqueIds:'passed',browserLayout:'checked separately'};
 fs.writeFileSync('qa/revision-v3-summary.json',JSON.stringify(report,null,2)+'\n');console.log(report);

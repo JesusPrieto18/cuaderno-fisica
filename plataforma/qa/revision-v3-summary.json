@@ -1,13 +1,10 @@
 {
-  "lessons": 24,
-  "formulas": 121,
-  "figuresAlongsideExplanations": 125,
-  "localFigures": 59,
+  "classes": 8,
+  "formulas": 65,
+  "optionalFormulas": 9,
+  "searsRecommendations": 109,
+  "legacyRedirects": 24,
   "filterChecks": "passed",
-  "figureCoverage": "passed",
   "uniqueIds": "passed",
-  "browserLayout": "not evaluated by this DOM check",
-  "publication": "not evaluated by this local check",
-  "scope": "24 reference topics; class coverage tested separately",
-  "transcriptsRetrieved": 35
+  "browserLayout": "checked separately"
 }

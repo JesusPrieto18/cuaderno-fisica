@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-05",
+  "scope": "local unified site before publication",
+  "viewportWidths": [
+    1440,
+    390,
+    320
+  ],
+  "classes": 8,
+  "figureChecks": 126,
+  "figureMaxWidth": 520,
+  "formulas": 65,
+  "recommendations": 109,
+  "redirects": "passed",
+  "search": "passed",
+  "simulator": "passed",
+  "javascriptErrors": [],
+  "offline": {
+    "archiveFiles": 201,
+    "internalLinks": "passed",
+    "fontLoaded": true,
+    "mathExpressionsInSampleClass": 209,
+    "gasSimulator": "passed"
+  }
+}

@@ -1,0 +1,358 @@
+{
+  "classes": {
+    "23": {
+      "sections": {
+        "1": "<p>Un depósito térmico ideal conserva su temperatura aunque intercambie calor; un cuerpo finito generalmente cambia de temperatura. Para una transferencia reversible, la diferencia de temperatura entre el cuerpo y el depósito debe tender a cero. El equilibrio mecánico requiere asimismo diferencias infinitesimales de presión y ausencia de fricción.</p>",
+        "2": "<p>Todos los intercambios del balance deben corresponder al mismo ciclo. En el catálogo, H y C designan las mismas fuentes que h y c en la clase. Si se dan potencias en vez de energías por ciclo, hay que mantener una misma base temporal.</p><ul><li><span data-tex=\"Q_h,Q_c,W_{\\mathrm{salida}},W_{\\mathrm{entrada}}\">Q_h,Q_c,W_{\\mathrm{salida}},W_{\\mathrm{entrada}}</span>: magnitudes de energía por ciclo, en J.</li><li><span data-tex=\"\\eta,\\mathrm{COP}_R\">\\eta,\\mathrm{COP}_R</span>: cocientes adimensionales, unidad 1.</li></ul>",
+        "3": "<p>La cancelación de los volúmenes requiere la misma cantidad de gas y capacidades molares constantes en las dos adiabáticas. Escribiendo cada una y dividiendo se obtiene:</p><div class=\"equation\" data-tex=\"T_hV_B^{\\gamma-1}=T_cV_C^{\\gamma-1},\\quad T_hV_A^{\\gamma-1}=T_cV_D^{\\gamma-1}\\quad\\Longrightarrow\\quad (V_B/V_A)^{\\gamma-1}=(V_C/V_D)^{\\gamma-1}.\">T_hV_B^{\\gamma-1}=T_cV_C^{\\gamma-1},\\quad T_hV_A^{\\gamma-1}=T_cV_D^{\\gamma-1}\\quad\\Longrightarrow\\quad (V_B/V_A)^{\\gamma-1}=(V_C/V_D)^{\\gamma-1}.</div><p>Como <span data-tex=\"\\gamma&gt;1\">\\gamma&gt;1</span>, las razones de volúmenes son iguales. Los logaritmos de las isotermas tienen argumentos adimensionales; el calor de la compresión es negativo para el gas, aunque su magnitud rechazada sea positiva.</p><ul><li><span data-tex=\"T_h,T_c\">T_h,T_c</span>: temperaturas de las fuentes, en K.</li><li><span data-tex=\"V_A,V_B,V_C,V_D\">V_A,V_B,V_C,V_D</span>: volúmenes en los cuatro vértices del ciclo, en m³; A inicia la expansión caliente.</li><li><span data-tex=\"n\">n</span>: cantidad de gas, en mol.</li><li><span data-tex=\"R\">R</span>: constante molar de los gases, en J mol⁻¹ K⁻¹.</li><li><span data-tex=\"C_{p,m},C_{V,m}\">C_{p,m},C_{V,m}</span>: capacidades caloríficas molares a presión y volumen constantes, en J mol⁻¹ K⁻¹.</li><li><span data-tex=\"\\gamma=C_{p,m}/C_{V,m}\">\\gamma=C_{p,m}/C_{V,m}</span>: razón adimensional de capacidades, unidad 1.</li></ul>",
+        "4": "<p>En el acoplamiento por contradicción se puede ajustar el número de ciclos de cada dispositivo para igualar el trabajo intercambiado. Al elegir como sistema el conjunto de ambas máquinas, ese trabajo interno desaparece del balance; solo quedan los intercambios con las fuentes y el posible trabajo externo. La prueba exige que ambas sustancias de trabajo recuperen su estado inicial.</p>",
+        "5": "<p>Para aplicar el límite, las dos fuentes deben conservar sus temperaturas durante la operación. Si una fuente es un cuerpo finito que se enfría, no basta sustituir sus temperaturas inicial y final como si fueran dos depósitos constantes. La igualdad exige reversibilidad del conjunto, incluidos los contactos térmicos.</p><ul><li><span data-tex=\"\\eta_{\\mathrm{real}},\\eta_{\\mathrm{Carnot}}\">\\eta_{\\mathrm{real}},\\eta_{\\mathrm{Carnot}}</span>: rendimientos real y reversible, adimensionales.</li><li><span data-tex=\"T_h,T_c\">T_h,T_c</span>: temperaturas absolutas de los depósitos caliente y frío, en K.</li></ul>"
+      },
+      "formulas": [
+        {
+          "topic": "enunciados-y-maquinas",
+          "title": "Balance y eficiencia de un motor",
+          "section": 2
+        },
+        {
+          "topic": "enunciados-y-maquinas",
+          "title": "Trabajo de un ciclo cuasiestático",
+          "section": 2
+        },
+        {
+          "topic": "refrigeradores-y-bombas",
+          "title": "Balance del refrigerador",
+          "section": 2
+        },
+        {
+          "topic": "refrigeradores-y-bombas",
+          "title": "Coeficientes de rendimiento",
+          "section": 2
+        },
+        {
+          "topic": "carnot-y-limites",
+          "title": "Calores de las isotermas de Carnot",
+          "section": 3
+        },
+        {
+          "topic": "carnot-y-limites",
+          "title": "Adiabáticas reversibles",
+          "section": 3
+        },
+        {
+          "topic": "carnot-y-limites",
+          "title": "Integral de una isoterma ideal",
+          "section": 3
+        },
+        {
+          "topic": "carnot-y-limites",
+          "title": "Límite de Carnot",
+          "section": 5
+        }
+      ],
+      "recommendations": [
+        {
+          "topic": "enunciados-y-maquinas",
+          "number": "20.1"
+        },
+        {
+          "topic": "enunciados-y-maquinas",
+          "number": "20.2"
+        },
+        {
+          "topic": "enunciados-y-maquinas",
+          "number": "20.4"
+        },
+        {
+          "topic": "enunciados-y-maquinas",
+          "number": "20.3"
+        },
+        {
+          "topic": "refrigeradores-y-bombas",
+          "number": "20.9"
+        },
+        {
+          "topic": "refrigeradores-y-bombas",
+          "number": "20.10"
+        },
+        {
+          "topic": "refrigeradores-y-bombas",
+          "number": "20.12"
+        },
+        {
+          "topic": "carnot-y-limites",
+          "number": "20.13"
+        },
+        {
+          "topic": "carnot-y-limites",
+          "number": "20.14"
+        },
+        {
+          "topic": "carnot-y-limites",
+          "number": "20.15"
+        },
+        {
+          "topic": "carnot-y-limites",
+          "number": "20.16"
+        },
+        {
+          "topic": "carnot-y-limites",
+          "number": "20.20"
+        },
+        {
+          "topic": "carnot-y-limites",
+          "number": "20.24"
+        },
+        {
+          "topic": "carnot-y-limites",
+          "number": "20.37"
+        },
+        {
+          "topic": "carnot-y-limites",
+          "number": "20.51"
+        }
+      ]
+    },
+    "24": {
+      "sections": {
+        "1": "<p>La independencia del camino se demuestra recorriendo un camino reversible de ida y otro de vuelta: si la integral cerrada es nula, las dos integrales de ida coinciden. El diferencial exacto corresponde a la entropía; el calor depende del camino. Los extremos deben ser estados de equilibrio.</p><ul><li><span data-tex=\"S_i,S_f,\\Delta S\">S_i,S_f,\\Delta S</span>: entropías inicial, final y su diferencia, en J K⁻¹.</li><li><span data-tex=\"\\delta Q_{\\mathrm{rev}}\">\\delta Q_{\\mathrm{rev}}</span>: calor elemental recibido en el camino reversible, en J.</li><li><span data-tex=\"T\">T</span>: temperatura absoluta del sistema en ese camino, en K.</li></ul>",
+        "2": "<p>El entorno relevante incluye las fuentes y cualquier cuerpo que cambie de estado. Un depósito que entrega calor al sistema pierde entropía; para un cuerpo finito cuya temperatura varía, el cociente calor/temperatura constante debe sustituirse por una integral.</p><ul><li><span data-tex=\"\\Delta S_{\\mathrm{sistema}},\\Delta S_{\\mathrm{entorno}},\\Delta S_{\\mathrm{total}}\">\\Delta S_{\\mathrm{sistema}},\\Delta S_{\\mathrm{entorno}},\\Delta S_{\\mathrm{total}}</span>: cambios de entropía de cada parte y del conjunto, en J K⁻¹.</li></ul>",
+        "3": "<p>La pared exterior es rígida y aislante; el gas no empuja una carga al ocupar el vacío. Los estados inicial y final se toman después de alcanzar equilibrio. Que la energía interna del gas ideal dependa solo de la temperatura permite elegir la isoterma auxiliar; esa conclusión no se extiende automáticamente a un gas real.</p><ul><li><span data-tex=\"Q,W,\\Delta U\">Q,W,\\Delta U</span>: calor, trabajo realizado por el gas y cambio de energía interna del proceso real, en J.</li><li><span data-tex=\"n\">n</span>: cantidad fija de gas, en mol.</li><li><span data-tex=\"R\">R</span>: constante molar, en J mol⁻¹ K⁻¹.</li><li><span data-tex=\"T_i,T_f\">T_i,T_f</span>: temperaturas inicial y final, en K.</li><li><span data-tex=\"V_i,V_f\">V_i,V_f</span>: volúmenes inicial y final, en m³.</li><li><span data-tex=\"\\Delta S_{\\mathrm{gas}}\">\\Delta S_{\\mathrm{gas}}</span>: cambio de entropía del gas, en J K⁻¹.</li></ul>",
+        "4": "<p>En ambos dispositivos hipotéticos el fluido de trabajo completa un ciclo. Por eso basta sumar los cambios de las fuentes para evaluar el cambio total; no basta verificar la conservación de energía. Las fuentes se modelan como depósitos a temperatura constante.</p><ul><li><span data-tex=\"Q\">Q</span>: magnitud positiva del calor transferido, en J.</li><li><span data-tex=\"T_c,T_h\">T_c,T_h</span>: temperaturas fría y caliente, en K.</li><li><span data-tex=\"\\Delta S_{\\mathrm{total}}\">\\Delta S_{\\mathrm{total}}</span>: variación de entropía de todos los participantes, en J K⁻¹.</li></ul>",
+        "5": "<p>Para cada cuerpo sin transición, el camino auxiliar reversible de calentamiento o enfriamiento usa una sucesión de depósitos a temperaturas infinitesimalmente próximas. Así aparece el logaritmo, en lugar de dividir el calor total por la temperatura final:</p><div class=\"equation\" data-tex=\"\\Delta S_j=\\int_{T_j}^{T_{\\mathrm{final}}}\\frac{C_j}{T}\\,\\mathrm dT=C_j\\ln\\frac{T_{\\mathrm{final}}}{T_j}.\">\\Delta S_j=\\int_{T_j}^{T_{\\mathrm{final}}}\\frac{C_j}{T}\\,\\mathrm dT=C_j\\ln\\frac{T_{\\mathrm{final}}}{T_j}.</div><p>El modelo desprecia capacidad térmica del recipiente, pérdidas y trabajo macroscópico; si alguno importa, debe incluirse en el balance energético antes de obtener la temperatura común.</p><ul><li><span data-tex=\"j=1,2\">j=1,2</span>: índice de cuerpo, sin unidad.</li><li><span data-tex=\"C_j=m_jc_j\">C_j=m_jc_j</span>: capacidad térmica total del cuerpo j, en J K⁻¹.</li><li><span data-tex=\"m,m_j\">m,m_j</span>: masa de hielo o del cuerpo j, en kg.</li><li><span data-tex=\"c_j\">c_j</span>: calor específico del cuerpo j, en J kg⁻¹ K⁻¹.</li><li><span data-tex=\"L_f\">L_f</span>: calor latente específico de fusión, en J kg⁻¹.</li><li><span data-tex=\"T,T_j,T_{\\mathrm{final}},T_{\\mathrm{fusion}}\">T,T_j,T_{\\mathrm{final}},T_{\\mathrm{fusion}}</span>: temperatura de integración, inicial de cada cuerpo, final común y de fusión, en K.</li><li><span data-tex=\"\\Delta S_j\">\\Delta S_j</span>: cambio de entropía del cuerpo j, en J K⁻¹.</li></ul>"
+      },
+      "formulas": [
+        {
+          "topic": "calcular-entropia",
+          "title": "Definición de entropía",
+          "section": 1
+        },
+        {
+          "topic": "balances-y-desigualdad",
+          "title": "Conjunto aislado y depósitos",
+          "section": 2
+        },
+        {
+          "section": 3,
+          "formula": {
+            "title": "Entropía en la expansión libre ideal aislada",
+            "latex": "\\Delta S_{\\mathrm{gas}}=nR\\int_{V_i}^{V_f}\\frac{\\mathrm dV}{V}=nR\\ln\\frac{V_f}{V_i}=\\Delta S_{\\mathrm{total}}>0",
+            "conditions": "Gas ideal de cantidad fija; expansión hacia el vacío en recipiente exterior rígido y aislado, con volumen final mayor que el inicial. Estados extremos en equilibrio; integral calculada por una isoterma reversible auxiliar, no por el calor real.",
+            "symbols": [
+              {
+                "latex": "\\Delta S_{\\mathrm{gas}}",
+                "meaning": "Cambio de entropía del gas",
+                "unit": "\\mathrm{J\\,K^{-1}}"
+              },
+              {
+                "latex": "\\Delta S_{\\mathrm{total}}",
+                "meaning": "Cambio de entropía del gas y entorno aislado",
+                "unit": "\\mathrm{J\\,K^{-1}}"
+              },
+              {
+                "latex": "n",
+                "meaning": "Cantidad de gas",
+                "unit": "\\mathrm{mol}"
+              },
+              {
+                "latex": "R",
+                "meaning": "Constante molar de los gases",
+                "unit": "\\mathrm{J\\,mol^{-1}\\,K^{-1}}"
+              },
+              {
+                "latex": "V",
+                "meaning": "Volumen en el camino auxiliar",
+                "unit": "\\mathrm{m^3}"
+              },
+              {
+                "latex": "V_i,V_f",
+                "meaning": "Volúmenes inicial y final",
+                "unit": "\\mathrm{m^3}"
+              }
+            ]
+          }
+        },
+        {
+          "topic": "calcular-entropia",
+          "title": "Entropía isotérmica y de transición",
+          "section": 5
+        },
+        {
+          "topic": "calcular-entropia",
+          "title": "Calentamiento sensible",
+          "section": 5
+        },
+        {
+          "topic": "direccion-y-reversibilidad",
+          "title": "Temperatura de equilibrio",
+          "section": 5
+        }
+      ],
+      "recommendations": [
+        {
+          "topic": "calcular-entropia",
+          "number": "20.25"
+        },
+        {
+          "topic": "calcular-entropia",
+          "number": "20.30"
+        },
+        {
+          "topic": "calcular-entropia",
+          "number": "20.31"
+        },
+        {
+          "topic": "calcular-entropia",
+          "number": "20.29"
+        },
+        {
+          "topic": "balances-y-desigualdad",
+          "number": "20.27"
+        },
+        {
+          "topic": "calcular-entropia",
+          "number": "20.36"
+        },
+        {
+          "topic": "calcular-entropia",
+          "number": "20.26"
+        },
+        {
+          "topic": "calcular-entropia",
+          "number": "20.28"
+        },
+        {
+          "topic": "calcular-entropia",
+          "number": "20.32"
+        },
+        {
+          "topic": "calcular-entropia",
+          "number": "20.33"
+        },
+        {
+          "topic": "calcular-entropia",
+          "number": "20.62"
+        },
+        {
+          "topic": "calcular-entropia",
+          "number": "20.58"
+        },
+        {
+          "topic": "balances-y-desigualdad",
+          "number": "20.63"
+        }
+      ]
+    },
+    "25": {
+      "sections": {
+        "1": "<p>Construye una tabla de estados antes de la tabla de intercambios. Las presiones son absolutas y los logaritmos comparan magnitudes expresadas en las mismas unidades. En las fichas que escriben capacidades sin el subíndice m, estas siguen siendo molares cuando aparecen multiplicadas por la cantidad de gas.</p><ul><li><span data-tex=\"p_0,p\">p_0,p</span>: presión inicial de referencia y presión del gas, en Pa.</li><li><span data-tex=\"V_0,V\">V_0,V</span>: volumen inicial de referencia y volumen del gas, en m³.</li><li><span data-tex=\"T_0,T_f,T\">T_0,T_f,T</span>: temperaturas inicial, final y genérica, en K.</li><li><span data-tex=\"n\">n</span>: cantidad fija de sustancia, en mol.</li><li><span data-tex=\"R,C_{V,m},C_{p,m}\">R,C_{V,m},C_{p,m}</span>: constante molar y capacidades molares a volumen y presión constantes, en J mol⁻¹ K⁻¹.</li><li><span data-tex=\"Q,W,U,\\Delta U\">Q,W,U,\\Delta U</span>: calor recibido, trabajo realizado, energía interna y su variación, en J.</li><li><span data-tex=\"S,\\Delta S\">S,\\Delta S</span>: entropía y su variación, en J K⁻¹.</li></ul>",
+        "2": "<p>El trabajo isotérmico indicado supone expansión mecánicamente reversible y solo trabajo de volumen. El calor del calentamiento isócoro sigue de la primera ley aunque se caliente mediante una diferencia finita de temperatura. Para calcular entropía por calor dividido entre temperatura se necesita, en cambio, un camino auxiliar reversible.</p><ul><li><span data-tex=\"W_A,Q_A,\\Delta U_A\">W_A,Q_A,\\Delta U_A</span>: trabajo, calor y cambio de energía interna del camino A, en J.</li><li><span data-tex=\"\\Delta S_A\">\\Delta S_A</span>: cambio de entropía del gas en el camino A, en J K⁻¹.</li></ul>",
+        "3": "<p>La presión que se usa en el área de trabajo debe coincidir con la presión resistente sobre el pistón en el límite cuasiestático. Una comprobación adicional entre los dos caminos es que la diferencia de calores sea igual a la diferencia de trabajos, porque comparten los extremos. El signo negativo del trabajo isotérmico de B corresponde a energía mecánica recibida por el gas.</p><ul><li><span data-tex=\"W_B,Q_B,\\Delta U_B,W_{\\mathrm{isotermo}},W_{\\mathrm{isobarico}}\">W_B,Q_B,\\Delta U_B,W_{\\mathrm{isotermo}},W_{\\mathrm{isobarico}}</span>: trabajo total, calor, cambio interno y trabajos de los tramos del camino B, en J.</li><li><span data-tex=\"\\Delta S_B\">\\Delta S_B</span>: cambio de entropía del gas en el camino B, en J K⁻¹.</li></ul>",
+        "4": "<p>La relación del tramo isócoro requiere cantidad fija de gas ideal, capacidad molar constante y ausencia de otros trabajos. No permite deducir la forma de los otros tramos: dos extremos a igual temperatura no determinan una isoterma.</p><ul><li><span data-tex=\"Q_{CA}\">Q_{CA}</span>: calor recibido durante el tramo C→A, en J.</li><li><span data-tex=\"T_A,T_C\">T_A,T_C</span>: temperaturas de sus extremos, en K.</li><li><span data-tex=\"n\">n</span>: cantidad de gas, en mol.</li><li><span data-tex=\"C_{V,m}\">C_{V,m}</span>: capacidad calorífica molar a volumen constante, en J mol⁻¹ K⁻¹.</li></ul>",
+        "5": "<p>Se desprecia la variación de energía cinética y potencial del pistón. La compresión de B utiliza equilibrio mecánico en cada instante; un pistón adiabático por sí solo no garantiza esta condición. La solución también debe mantener positivos los volúmenes de ambas cámaras.</p><ul><li><span data-tex=\"A,B\">A,B</span>: etiquetas de cámaras; aquí no designan los caminos anteriores.</li><li><span data-tex=\"p_f,p_0\">p_f,p_0</span>: presiones final común e inicial, en Pa.</li><li><span data-tex=\"r=p_f/p_0,\\gamma=C_{p,m}/C_{V,m}\">r=p_f/p_0,\\gamma=C_{p,m}/C_{V,m}</span>: razón de presiones y razón de capacidades, adimensionales.</li><li><span data-tex=\"V_0,V_{Af},V_{Bf}\">V_0,V_{Af},V_{Bf}</span>: volumen inicial de cada cámara y volúmenes finales, en m³.</li><li><span data-tex=\"T_0,T_{Af},T_{Bf}\">T_0,T_{Af},T_{Bf}</span>: temperatura inicial y temperaturas finales, en K.</li><li><span data-tex=\"Q_A,W_{\\mathrm{por}\\,A},W_{\\mathrm{sobre}\\,B},\\Delta U_A\">Q_A,W_{\\mathrm{por}\\,A},W_{\\mathrm{sobre}\\,B},\\Delta U_A</span>: calor recibido por A, trabajo de A, trabajo recibido por B y cambio interno de A, en J.</li></ul>",
+        "6": "<p>La identidad usada para reconstruir el resultado se obtiene combinando la primera ley reversible con el trabajo de volumen y la definición de entropía:</p><div class=\"equation\" data-tex=\"T\\,\\mathrm dS=\\mathrm dU+p\\,\\mathrm dV=nC_{V,m}\\,\\mathrm dT+\\frac{nRT}{V}\\,\\mathrm dV.\">T\\,\\mathrm dS=\\mathrm dU+p\\,\\mathrm dV=nC_{V,m}\\,\\mathrm dT+\\frac{nRT}{V}\\,\\mathrm dV.</div><p>Dividir entre la temperatura e integrar produce los dos términos logarítmicos. Aunque la deducción usa un camino reversible, el resultado evalúa la diferencia entre estados. Para B, la relación adiabática hace que ambos términos se cancelen. En A, conocer el calor total no basta para hallar la entropía de una fuente cuya temperatura no esté especificada.</p><ul><li><span data-tex=\"T,p,V\">T,p,V</span>: temperatura, presión y volumen del gas en el camino auxiliar, en K, Pa y m³.</li><li><span data-tex=\"U,S\">U,S</span>: energía interna y entropía, en J y J K⁻¹.</li><li><span data-tex=\"n\">n</span>: cantidad fija de gas en cada cámara, en mol.</li><li><span data-tex=\"C_{V,m},R\">C_{V,m},R</span>: capacidad molar a volumen constante y constante molar, en J mol⁻¹ K⁻¹.</li><li><span data-tex=\"\\Delta S_A,\\Delta S_B\">\\Delta S_A,\\Delta S_B</span>: cambios de entropía de las cámaras, en J K⁻¹.</li></ul>"
+      },
+      "formulas": [
+        {
+          "topic": "procesos-termodinamicos",
+          "title": "Ecuación de estado",
+          "section": 1
+        },
+        {
+          "topic": "capacidades-calorificas",
+          "title": "Energía y capacidad isocórica",
+          "section": 1
+        },
+        {
+          "topic": "capacidades-calorificas",
+          "title": "Mayer y razón de capacidades",
+          "section": 1
+        },
+        {
+          "topic": "trabajo-pv-trayectoria",
+          "title": "Trabajo en una trayectoria",
+          "section": 2
+        },
+        {
+          "topic": "trabajo-pv-trayectoria",
+          "title": "Trabajo isobárico",
+          "section": 3
+        },
+        {
+          "topic": "procesos-termodinamicos",
+          "title": "Calor isocórico e isobárico",
+          "section": 4
+        },
+        {
+          "topic": "procesos-termodinamicos",
+          "title": "Trabajo adiabático",
+          "section": 5
+        },
+        {
+          "topic": "calcular-entropia",
+          "title": "Identidad diferencial del gas ideal",
+          "section": 6
+        },
+        {
+          "topic": "calcular-entropia",
+          "title": "Cambio de entropía del gas ideal",
+          "section": 6
+        }
+      ],
+      "recommendations": [
+        {
+          "topic": "trabajo-pv-trayectoria",
+          "number": "19.1"
+        },
+        {
+          "topic": "trabajo-pv-trayectoria",
+          "number": "19.4"
+        },
+        {
+          "topic": "trabajo-pv-trayectoria",
+          "number": "19.3"
+        },
+        {
+          "topic": "trabajo-pv-trayectoria",
+          "number": "19.6"
+        },
+        {
+          "topic": "primera-ley-signos",
+          "number": "19.9"
+        },
+        {
+          "topic": "primera-ley-signos",
+          "number": "19.10"
+        },
+        {
+          "topic": "primera-ley-signos",
+          "number": "19.12"
+        },
+        {
+          "topic": "primera-ley-signos",
+          "number": "19.16"
+        },
+        {
+          "topic": "procesos-termodinamicos",
+          "number": "19.22"
+        },
+        {
+          "topic": "procesos-termodinamicos",
+          "number": "19.26"
+        },
+        {
+          "topic": "procesos-termodinamicos",
+          "number": "19.28"
+        },
+        {
+          "topic": "procesos-termodinamicos",
+          "number": "19.33"
+        },
+        {
+          "topic": "balances-y-desigualdad",
+          "number": "20.59"
+        }
+      ]
+    }
+  }
+}

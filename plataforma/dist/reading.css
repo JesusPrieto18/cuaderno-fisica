@@ -66,3 +66,23 @@ body:not(:has(.masthead)) .reading strong{font-size:1.6rem}
 .concept-figure img[src*="ley-cero"]{min-width:560px}
 .concept-figure[data-overflow=true]::after{content:"Desplaza la figura horizontalmente para ver todos los detalles.";display:block;position:sticky;left:0;max-width:100%;font-size:1rem;line-height:1.5;margin-top:.75rem;color:var(--muted)}
 @media print{.concept-figure img[src$=".svg"],.concept-figure img[src*="ley-cero"]{min-width:0}.concept-figure[data-overflow=true]::after{display:none}}
+
+/* Figuras estáticas en el flujo de lectura. Estos overrides siguen a los
+   breakpoints y superan los selectores de math-layout.css y de imágenes SVG. */
+.concept-intro{display:block;margin:1.25rem 0 1.5rem}
+figure.concept-figure,.concept-intro figure.concept-figure{
+ box-sizing:border-box;width:100%;max-width:520px;min-width:0;
+ margin:1.25rem auto;padding:1rem;overflow:visible;
+}
+figure.concept-figure svg,figure.concept-figure img[src]{
+ display:block;width:100%;min-width:0;max-width:100%;height:auto;
+ max-height:none;object-fit:contain;margin-inline:auto;
+}
+figure.concept-figure>a:has(img),figure.concept-figure>a:has(svg){
+ display:block;max-width:100%;cursor:zoom-in;
+}
+figure.concept-figure figcaption{
+ font-size:1rem;line-height:1.6;margin-top:.75rem;overflow-wrap:anywhere;
+}
+/* Las imágenes se ajustan al contenedor; no requieren el aviso de scroll. */
+figure.concept-figure[data-overflow=true]::after{display:none}

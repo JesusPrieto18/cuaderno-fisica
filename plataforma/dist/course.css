@@ -47,3 +47,14 @@
  .inferred-section{background:white;padding:1rem}
  .course-section{break-inside:auto}
 }
+
+/* Mantener el texto seguido y las ilustraciones centradas también en clases
+   y secciones inferidas, por encima de sus reglas específicas anteriores. */
+.course-section>.concept-intro{display:block}
+.course-lesson figure.course-figure,.inferred-section>figure.course-figure{
+ box-sizing:border-box;width:100%;max-width:520px;min-width:0;
+ margin:1.25rem auto;padding:1rem;
+}
+.course-lesson figure.course-figure img[src]{
+ width:100%;max-width:100%;min-width:0;height:auto;max-height:none;
+}
