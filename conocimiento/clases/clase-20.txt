@@ -1,0 +1,141 @@
+CLASE 20: Temperatura, gas ideal y modelo molecular
+
+BASE DE CONOCIMIENTO DEPURADA
+Edición conceptual de los subtítulos: no es una cita literal ni una transcripción palabra por palabra.
+4/5 partes con subtítulos. Se conservan el enfoque, las demostraciones y los ejemplos identificados.
+La notación se normaliza y las correcciones se distinguen del dictado original.
+
+COBERTURA INCOMPLETA:
+- Parte 2: https://www.youtube.com/watch?v=oFp7vvhK0tk
+
+Los apéndices rotulados como reconstrucción aportan continuidad didáctica; no recuperan los subtítulos ausentes.
+
+1. DESCRIPCIÓN MACROSCÓPICA Y MEDICIÓN DE TEMPERATURA
+
+Un sistema macroscópico contiene demasiadas partículas para seguirlas individualmente. La termodinámica describe estados mediante magnitudes como presión, volumen y temperatura. La teoría cinética relaciona esas magnitudes con un modelo de partículas.
+
+La sensación de frío o calor depende de la experiencia previa del observador y del intercambio de energía con la piel. Para medir se elige una propiedad termométrica reproducible, por ejemplo la longitud de una columna de líquido o la presión de un gas a volumen constante, y se la calibra.
+
+La clase presenta la calibración histórica del termómetro de gas con el punto triple del agua: T ≈ (273,16 K)(p/p_triple), bajo condiciones de volumen fijo y gas suficientemente diluido. El cociente de presiones es adimensional. Esta es una explicación de una realización termométrica, no la definición actual del kelvin.
+
+Actualización editorial verificada con BIPM/NIST: desde 2019 el kelvin se define fijando la constante de Boltzmann. El punto triple conserva su importancia como referencia experimental. No se presenta la definición histórica como vigente.
+
+Referencias de la clase:
+- Parte 1, 08:00–28:00: https://www.youtube.com/watch?v=3Kmdc6bGeJU&t=480s
+
+2. CORRECCIÓN DE LAS ESCALAS Y LÍMITES DE LA COBERTURA
+
+En este tramo, los subtítulos confunden el desplazamiento Celsius–kelvin con el valor del punto triple. Para la plataforma se adoptan estas relaciones corregidas entre las lecturas numéricas T_C, T_K y T_F de los termómetros:
+
+  T_K = T_C + 273,15.
+  T_F = (9/5)T_C + 32.
+  T_C = (5/9)(T_F - 32).
+
+La fusión del agua pura a presión atmosférica se aproxima por 0 °C, equivalente a 273,15 K. El punto triple está aproximadamente a 273,16 K, o 0,01 °C, y tiene otra presión. El kelvin se escribe K, sin signo de grado. Para diferencias, un incremento de 1 K tiene la misma magnitud que uno de 1 °C.
+
+La parte 2/5 no tiene subtítulos recuperados. El apéndice ofrece una reconstrucción didáctica de equilibrio térmico, dilatación y gas ideal, identificada como inferencia. La dilatación aparece retomada en la clase 21, que sirve como fuente explícita de ese repaso.
+
+Referencias de la clase:
+- Parte 1, 26:00–30:12: https://www.youtube.com/watch?v=3Kmdc6bGeJU&t=1560s
+
+3. MOL, MASA MOLAR Y ECUACIÓN DE ESTADO
+
+Conviene separar cuatro cantidades: N es el número de partículas; n, la cantidad de sustancia en moles; m, la masa total; y M, la masa molar. Sus relaciones son N = n N_A y n = m/M. N_A es la constante de Avogadro. Si M se expresa en kg/mol, m debe expresarse en kg.
+
+La ecuación de estado del gas ideal es pV = nRT = N k_B T, con R = N_A k_B. Aquí T es temperatura absoluta, p es presión absoluta y V es el volumen ocupado por el gas. En unidades SI puede usarse R ≈ 8,314 J/(mol K).
+
+La masa molecular relativa es adimensional; la masa de una molécula y la masa molar tienen unidades diferentes. Se corrigen expresiones orales como “peso molecular” cuando lo que se utiliza en una división de masas es M.
+
+Referencias de la clase:
+- Parte 3, 00:00–02:00: https://www.youtube.com/watch?v=wuKpEqa1_dg&t=0s
+- Parte 4, 00:00–04:00: https://www.youtube.com/watch?v=Jifip8xcG88&t=0s
+
+4. TRABAJO DURANTE UNA EXPANSIÓN ISOTÉRMICA
+
+Un pistón de área A que se desplaza dx cambia el volumen en dV = A dx. En el límite cuasiestático con equilibrio mecánico, el trabajo realizado por el gas es delta W = p dV.
+
+Para n constante y temperatura T constante, p = nRT/V. Entonces:
+
+  W = integral de V_i a V_f de (nRT/V)dV
+    = nRT ln(V_f/V_i).
+
+La expansión da W > 0; la compresión, W < 0. El trabajo es el área con signo bajo la curva en el plano p–V. Esta expresión presupone una evolución para la que la presión del gas representa la presión de frontera. No debe aplicarse a la expansión libre contra vacío, que no realiza trabajo de frontera.
+
+Referencias de la clase:
+- Parte 4, 04:00–14:00: https://www.youtube.com/watch?v=Jifip8xcG88&t=240s
+
+5. DEDUCCIÓN MICROSCÓPICA DE LA PRESIÓN
+
+El modelo considera muchas moléculas de masa m_0, volumen propio despreciable, movimiento aleatorio y choques elásticos con las paredes. En equilibrio no hay una dirección espacial preferida.
+
+En una caja cúbica de lado L, una molécula con componente v_x entrega a una pared un impulso de módulo 2m_0|v_x|. El intervalo entre impactos sucesivos contra esa misma pared es 2L/|v_x|. La fuerza media de esa molécula sobre la pared es m_0 v_x²/L. Dividir entre L² y sumar las N moléculas da:
+
+  p = (m_0/V) suma(v_x²).
+  <v_x²> = <v_y²> = <v_z²> = <v²>/3.
+  p = (N m_0/3V)<v²> = (rho/3)<v²>.
+
+Al comparar pV con N k_B T se obtiene (1/2)m_0<v²> = (3/2)k_B T. La energía cinética media TRASLACIONAL es proporcional a la temperatura absoluta. No se debe confundir <v²> con <v>² ni con la velocidad media vectorial, que puede ser cero aunque la presión no lo sea.
+
+Referencias de la clase:
+- Parte 4, 17:00–30:26: https://www.youtube.com/watch?v=Jifip8xcG88&t=1020s
+- Parte 5, 00:00–06:29: https://www.youtube.com/watch?v=ioYC25q2hFY&t=0s
+
+======================================================================
+APÉNDICE: RECONSTRUCCIÓN DIDÁCTICA INFERIDA — NO TRANSCRIPCIÓN
+
+RECONSTRUCCIÓN DIDÁCTICA INFERIDA — NO TRANSCRIPCIÓN
+CLASE 20 — PARTE 2
+Equilibrio térmico, dilatación y paso al gas ideal
+Video sin subtítulos: https://www.youtube.com/watch?v=oFp7vvhK0tk
+
+CONFIANZA: Alta para los temas de enlace; no determinada para el orden, los ejemplos y la extensión del video ausente.
+
+EVIDENCIA DISPONIBLE
+- 3Kmdc6bGeJU (29:31–30:12): La parte 1 introduce explícitamente el equilibrio térmico al terminar.
+  https://www.youtube.com/watch?v=3Kmdc6bGeJU
+- wuKpEqa1_dg (00:00–02:00): La parte 3 comienza con la unidad de masa atómica y llega al número de moles.
+  https://www.youtube.com/watch?v=wuKpEqa1_dg
+- 5ACMDGu_b7k (03:00–12:00): La clase 21 repasa la dilatación lineal y pV = nRT como contenidos anteriores; esto no prueba su ubicación exacta en la parte ausente.
+  https://www.youtube.com/watch?v=5ACMDGu_b7k
+
+Los tiempos anteriores pertenecen a videos disponibles, no al tramo ausente.
+
+ALCANCE
+Este texto enlaza el final de la parte 1 con el inicio de la parte 3. La selección se apoya también en el repaso de la clase siguiente. El desarrollo matemático y la redacción son editoriales; no reproducen palabras ni tiempos del video ausente.
+
+1. EQUILIBRIO TÉRMICO Y LEY CERO
+Si dos cuerpos pueden intercambiar energía térmica, una diferencia de temperatura favorece un intercambio neto. En equilibrio térmico sus temperaturas coinciden y no hay transferencia neta de calor entre ellos. Igual temperatura no significa igual energía interna: esta también depende de la cantidad y naturaleza de la materia.
+
+La ley cero establece que, si A y B están por separado en equilibrio térmico con C, A y B están en equilibrio térmico entre sí. Es la base del uso de un termómetro: su lectura, una vez alcanzado el equilibrio y si la medición altera poco el cuerpo, permite asignar una temperatura. Es un principio experimental; no se deduce de una ecuación anterior.
+
+2. DILATACIÓN LINEAL
+Al variar la temperatura, muchas dimensiones materiales cambian. Para un material y unas condiciones mecánicas determinados se define localmente alpha = (1/L)(dL/dT). Si alpha puede considerarse constante, integrar da L = L_0 exp(alpha Delta T). Para |alpha Delta T| mucho menor que 1, exp(x) ≈ 1 + x, y resulta:
+
+  Delta L ≈ alpha L_0 Delta T.
+  L ≈ L_0(1 + alpha Delta T).
+
+Alpha tiene unidades K^(-1); para diferencias de temperatura se puede usar el mismo valor numérico de Delta T en K o en °C. El coeficiente depende del material y del intervalo térmico. La aproximación no describe de forma universal cambios de fase ni materiales con comportamiento anómalo.
+
+Como extensión editorial, en un sólido isotrópico que se dilata libremente las tres longitudes se multiplican por 1 + alpha Delta T. Por ello V/V_0 ≈ (1 + alpha Delta T)^3 ≈ 1 + 3 alpha Delta T, despreciando potencias de segundo y tercer orden. Así beta ≈ 3 alpha. Esta extensión no está confirmada como contenido del tramo perdido.
+
+3. DEL ESTADO MACROSCÓPICO A LAS PARTÍCULAS
+Un gas en equilibrio puede describirse mediante presión absoluta p, volumen V, temperatura absoluta T y cantidad de sustancia n. El modelo de gas ideal relaciona estas variables:
+
+  pV = nRT.
+
+Para una cantidad fija, las regularidades experimentales pV = constante a T fija y V/T = constante a p fija motivan pV/T = constante. La proporcionalidad con n conduce a nR. Esto organiza leyes experimentales dentro de un modelo; no demuestra que todo gas real sea ideal. El modelo suele ser más adecuado a baja densidad y lejos de la condensación.
+
+La conexión con la parte 3 requiere distinguir masa de una partícula, masa molar y número de partículas. La unidad de masa atómica u es un doceavo de la masa de un átomo libre de carbono-12 en reposo y en su estado fundamental; aproximadamente 1,66 × 10^(-27) kg. No es exactamente la masa del protón. Para masa total m y masa molar M:
+
+  n = m/M; N = n N_A; pV = N k_B T; R = N_A k_B.
+
+N cuenta partículas y n se mide en mol. Si M está en kg/mol, m debe estar en kg. En la ecuación del gas se usa T en K; no se sustituye directamente la lectura Celsius.
+
+LO QUE NO PUEDE RESTITUIRSE
+No conocemos el orden exacto, los ejemplos numéricos ni los dibujos de esta parte. Estos apartados proporcionan una continuidad conceptual utilizable, sin afirmar que agoten los treinta minutos del video.
+
+CRITERIO DE USO
+
+Usar esta edición como fuente pedagógica principal del curso. Los libros apoyan la comprobación física.
+Las notas personales del usuario aún no se han incorporado. Los huecos no equivalen a temas que el profesor haya omitido.
+Consultar el registro de correcciones y cobertura antes de convertir un fragmento en una explicación o un ejercicio web.

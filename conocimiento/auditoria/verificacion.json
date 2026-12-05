@@ -1,0 +1,14 @@
+{
+  "classes": 8,
+  "videos": 38,
+  "videos_with_captions": 35,
+  "missing": [
+    "oFp7vvhK0tk",
+    "Pom4WCH4LGs",
+    "611euyOB_NU"
+  ],
+  "inferred_bridges": 3,
+  "transcript_blocks": 698,
+  "checks": "passed",
+  "limits": "No verifica fidelidad al audio, pizarra ni que las reconstrucciones coincidan con los videos ausentes. Comprueba la coherencia física del ciclo bajo sus hipótesis."
+}

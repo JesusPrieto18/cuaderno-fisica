@@ -1,0 +1,48 @@
+Transcripción automática o manual de YouTube. Sin revisión editorial.
+Tiempos relativos al video; VTT original conservado.
+
+[00:00:00.240] y este es un resultado
+[00:00:06.120] extraordinario repito sin ninguna
+[00:00:08.519] modestia es un resultado
+[00:00:14.040] extraordinario ya van a ver Por
+[00:00:17.359] qué mi modelo elemental
+[00:00:20.880] sencillo dice que yo espero una
+[00:00:24.560] presión igual a un
+[00:00:27.480] tercio de qué Esta es la masa de Cada
+[00:00:34.680] molécula multiplicado por el número de
+[00:00:37.160] moléculas es la masa Total que hay ahí
+[00:00:39.840] dentro en forma molecular la masa de una
+[00:00:42.760] por el número de moléculas dividido el
+[00:00:45.440] volumen que ocupa es la masa total de
+[00:00:48.000] gas dividido el volumen es la densidad
+[00:00:49.920] del
+[00:00:51.920] gas es la masa del gas dividida el
+[00:00:55.879] volumen por la velocidad cuadrática
+[00:00:58.920] media
+[00:01:01.440] y aquí viene lo
+[00:01:03.720] extraordinario digo extraordinario
+[00:01:06.159] porque esto que acabo de hacer yo este
+[00:01:08.920] pequeño modelito mecánico que acabo de
+[00:01:10.840] hacer yo es la base de una cosa
+[00:01:14.119] extraordinariamente vasta importante que
+[00:01:16.880] se llama la termodinámica
+[00:01:20.960] estadística de las cuales un
+[00:01:23.119] semiconductor es uno de sus
+[00:01:28.520] subproductos yo
+[00:01:30.560] sé experimentalmente que esto es
+[00:01:36.960] válido y acá me aparece otra expresión
+[00:01:40.040] para la
+[00:01:42.560] presión entonces si yo a esta presión la
+[00:01:46.240] multiplico por el
+[00:01:48.040] volumen me queda un
+[00:01:51.560] tercio de la densidad por el volumen del
+[00:01:56.159] gas por la velocidad cuadrática media
+[00:02:00.520] a esto lo multipliqué por el volumen del
+[00:02:03.399] gas pero
+[00:02:06.039] esto el producto de la presión por el
+[00:02:08.920] volumen en un estado de equilibrio como
+[00:02:11.400] el que acabo de considerar es igual al
+[00:02:14.400] número de moles por la constante de los
+[00:02:16.560] gases por la
+[00:02:19.080] temperatura y acá a
+[00:02:22.040] esto hay que ponerle signo de

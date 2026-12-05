@@ -1,0 +1,25 @@
+{
+  "lessons": 24,
+  "formula_entries": 121,
+  "exercise_recommendations": 251,
+  "minimum_unique_recommendations_per_lesson": 10,
+  "lesson_figures": 24,
+  "interactive_experiences": 7,
+  "static_math": {
+    "version": "0.19.1",
+    "pages": 32,
+    "expressions": 4028,
+    "display": 272,
+    "inline": 3756,
+    "errors": []
+  },
+  "browser_checks": [
+    "24 lessons at390px without page overflow",
+    "sticky header after scroll",
+    "module and text filters in formula compendium",
+    "math readable with JavaScript disabled",
+    "thermal laboratory at390px",
+    "local links and anchors across32pages"
+  ],
+  "physics_review": "121 catalog entries reviewed independently; isotherm amount corrected to0.1mol; reversible assumption added to variable-capacity adiabatic formula; eight Sears references independently spot-checked."
+}

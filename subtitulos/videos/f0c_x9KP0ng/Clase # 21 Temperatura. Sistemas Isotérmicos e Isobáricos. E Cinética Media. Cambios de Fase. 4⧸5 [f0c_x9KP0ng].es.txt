@@ -1,0 +1,477 @@
+Transcripción automática o manual de YouTube. Sin revisión editorial.
+Tiempos relativos al video; VTT original conservado.
+
+[00:00:02.560] Pero entonces resulta
+[00:00:05.359] esto Si eso es así Ahora empiezan a
+[00:00:08.360] pasar cosas por
+[00:00:14.120] qué ahora empiezan a pasar cosas
+[00:00:19.880] porque
+[00:00:22.199] esto
+[00:00:23.840] esto esto no lo voy a borrar porque
+[00:00:26.240] estoy muy entusiasmado esto
+[00:00:30.160] escribir
+[00:00:31.079] así la
+[00:00:35.280] densidad por el volumen del gas por el
+[00:00:38.320] valor
+[00:00:39.559] medio del módulo al cuadrado de la
+[00:00:42.480] velocidad es igual a tres
+[00:00:46.840] veces el número de moles por r por
+[00:00:51.480] t ahora la densidad qu era la densidad
+[00:00:55.719] era la masa total o sea
+[00:01:00.399] la masa Total que era el número de
+[00:01:03.320] moléculas por la masa de cada una sobre
+[00:01:06.799] el
+[00:01:07.520] volumen esto es la densidad la masa de
+[00:01:10.960] Cada molécula por el número de moléculas
+[00:01:13.400] me da la masa total dividida el volumen
+[00:01:16.280] por el volumen se me va el volumen por
+[00:01:19.040] el cuadrado de la
+[00:01:21.159] velocidad media es igual a
+[00:01:24.320] 3nr por
+[00:01:27.479] t muy bien
+[00:01:34.520] Pero esto lo puedo escribir
+[00:01:41.040] así el número de moléculas que tengo por
+[00:01:44.240] la
+[00:01:45.680] masa entre
+[00:01:48.600] dos por el cuadrado de la
+[00:01:51.719] velocidad es igual a 3 2 porque dividí
+[00:01:56.640] por
+[00:01:58.000] 2 Qué es el de
+[00:02:01.600] moles el número de moléculas que tengo
+[00:02:04.360] dividido el número de
+[00:02:12.200] abogadro
+[00:02:17.080] Ajá muy bien y aquí qué me quedó me
+[00:02:22.239] quedó una cosa
+[00:02:23.840] importantísima me quedó que la energía
+[00:02:27.599] cinética media
+[00:02:32.239] de una de las moléculas de gas es
+[00:02:36.879] igual a 3
+[00:02:40.760] Med de la constante de los gases sobre
+[00:02:44.800] el número de abogadro por la temperatura
+[00:02:54.120] absoluta
+[00:02:57.200] esto se conoce como k
+[00:03:00.800] la constante de
+[00:03:02.159] wsman es una constante que aparece con
+[00:03:04.799] mucha frecuencia en la mecánica
+[00:03:07.920] estadística quiere decir
+[00:03:10.879] que la energía cinética media de una
+[00:03:15.640] molécula
+[00:03:18.200] cualquiera sea es 3 medios de una
+[00:03:22.560] constante por la temperatura
+[00:03:25.640] absoluta y ahora lo leo al
+[00:03:28.760] revés temperatura es la medida de la
+[00:03:32.599] energía cinética media de una molécula y
+[00:03:36.680] conecté una variable
+[00:03:39.760] termodinámica de estado que era la
+[00:03:43.360] temperatura con algo que para mí ya
+[00:03:45.879] tiene mucho sentido energía cinética
+[00:03:49.120] media de una molécula quiere decir que
+[00:03:51.599] la temperatura es la medida de la
+[00:03:54.280] energía cinética media
+[00:03:57.560] molecular entonces ido un poco de esas
+[00:04:02.319] frases como la temperatura caracteriza
+[00:04:05.319] el estado térmico que estaban bien Es
+[00:04:08.239] verdad Pero ahora resulta que
+[00:04:10.640] caracterizar el estado térmico es
+[00:04:13.720] determinar la energía cinética media de
+[00:04:17.400] los constituyentes del gas que son las
+[00:04:20.880] moléculas más aún lo puedo escribir de
+[00:04:24.479] otra manera
+[00:04:32.919] si
+[00:04:35.320] multiplico por el número de
+[00:04:42.000] abogadro a ambos lados ya voy a escuchar
+[00:04:46.080] la pregunta un segundo Por
+[00:04:51.639] favor si multiplico por n ambos lados
+[00:04:55.800] qué me queda
+[00:04:57.600] acá el número de multiplicado por la
+[00:05:00.840] masa de cada
+[00:05:02.240] partícula qué es
+[00:05:04.400] esto Esto es la
+[00:05:07.520] masa de n0
+[00:05:11.639] partículas si cada una tiene masa m y
+[00:05:14.960] hay 6 por 10 a la 23 entonces la masa
+[00:05:19.080] total es esta quiere decir que esta es
+[00:05:22.000] la
+[00:05:23.479] masa del número de abogadro de
+[00:05:25.960] partículas O sea la masa de un mol es
+[00:05:30.240] esto si tengo un mol tengo 6 * 10 a la
+[00:05:33.479] 23 partículas si cada una tiene masa m
+[00:05:37.000] esto es la masa molar de ese gas
+[00:05:40.520] entonces
+[00:05:42.039] 1/2 de la masa
+[00:05:47.199] molar por el
+[00:05:50.080] cuadrado por la velocidad cuadrática
+[00:05:52.680] media es igual a 3 Med de
+[00:05:57.360] RT y es un este
+[00:06:00.199] resultado es tan extraordinario como
+[00:06:04.160] este dice que un
+[00:06:09.120] mol de cualquier
+[00:06:11.759] cosa los químicos tenían
+[00:06:15.240] razón con su
+[00:06:17.319] deseo de caracterizar los
+[00:06:19.639] comportamientos en función de los
+[00:06:21.919] números de partículas un mol de
+[00:06:24.960] cualquier
+[00:06:26.440] cosa tiene
+[00:06:29.680] la misma energía cinética media que un
+[00:06:33.599] mol de cualquier otra cosa y esa energía
+[00:06:37.039] cinética media depende solo de la
+[00:06:38.960] temperatura
+[00:06:40.759] absoluta Entonces la
+[00:06:43.680] temperatura es la medida de la energía
+[00:06:47.400] cinética media de una molécula y la
+[00:06:51.599] temperatura de la energía cinética media
+[00:06:54.960] de un
+[00:06:56.120] mol todos los moles de distintos gases a
+[00:07:01.400] igual temperatura tienen la misma
+[00:07:03.800] energía cinética media No necesariamente
+[00:07:07.440] la misma velocidad cuadrática media pero
+[00:07:11.039] sí la energía entonces resulta que la
+[00:07:14.560] temperatura es la medida de la energía
+[00:07:19.280] interna del gas pensando bueno la
+[00:07:23.400] asociación fue un poco rápida asociando
+[00:07:26.039] que para mi gas la única manera de tener
+[00:07:29.000] energía es energía cinética entonces
+[00:07:32.160] aparece algo que enriquece mi
+[00:07:34.479] descripción termodinámica porque esto ya
+[00:07:37.240] no es más una cosa ahí media vaga que
+[00:07:40.680] caracteriza el estado térmico esto lo
+[00:07:43.319] que
+[00:07:45.400] caracteriza es la energía cinética media
+[00:07:48.759] de una molécula y caracteriza la energía
+[00:07:51.960] cinética media de un mol de
+[00:07:54.720] gas Entonces la temperatura aparece y
+[00:07:59.800] este concepto como el
+[00:08:02.879] indicador para un gas ideal de el estado
+[00:08:07.479] térmico en el sentido que el estado
+[00:08:11.120] térmico es la medida de la energía
+[00:08:14.800] cinética que almacena el gas y que
+[00:08:18.440] cambia Obviamente con este parámetro que
+[00:08:21.360] es la
+[00:08:23.000] temperatura bien yo esto ya lo había
+[00:08:26.319] dicho en la clase anterior pero lo volví
+[00:08:28.159] a hacer es importante
+[00:08:32.399] enfatizar muy
+[00:08:39.519] bien
+[00:08:43.240] Ahora ahora vamos a encontrarnos con el
+[00:08:46.360] otro
+[00:08:48.399] personaje que va a
+[00:08:51.680] alterar la energía cinética media
+[00:08:56.920] de un estado
+[00:09:02.200] molecular el otro personaje
+[00:09:06.959] termodinámico que se llama el
+[00:09:15.880] calor durante mucho tiempo se creyó que
+[00:09:20.000] el
+[00:09:23.720] calor era una
+[00:09:27.560] cosa que
+[00:09:30.440] llevaba
+[00:09:32.959] materia que se le
+[00:09:35.399] metía a los sistemas para que se
+[00:09:39.200] calentaran hoy se sabe que no es así hoy
+[00:09:43.440] se sabe que el calor que siempre se lo
+[00:09:46.920] conoce o se lo denota perdón con la
+[00:09:50.160] letra Q es
+[00:09:56.399] energía en tránsito
+[00:10:05.640] quiere decir que cuando yo tengo un
+[00:10:07.480] cuerpo a cierta temperatura
+[00:10:11.279] agua a temperatura
+[00:10:15.240] t0 y tengo aquí otro cuerpo a
+[00:10:19.079] temperatura t1 mayor que t0 y lo dejo
+[00:10:23.760] caer qué ocurre al cabo de un cierto
+[00:10:27.120] tiempo cuando se alcanza el equilibrio
+[00:10:30.399] térmico aquí se llega a una temperatura
+[00:10:34.000] T2 que es menor que t1 mayor que t0 y el
+[00:10:41.079] cuerpo está aquí adentro y todo está en
+[00:10:43.040] equilibrio
+[00:10:45.120] térmico Entonces yo tengo un cuerpo con
+[00:10:47.839] un cierto estado térmico tengo un
+[00:10:50.600] sistema con otro estado térmico
+[00:10:52.680] caracterizado por la temperatura si los
+[00:10:56.279] junto el sistema alcanza una temperatura
+[00:10:59.440] de
+[00:11:00.079] equilibrio menor que la que tenía el
+[00:11:03.320] cuerpo supongamos caliente mayor que la
+[00:11:07.320] que tenía el baño supongamos frío y esa
+[00:11:11.040] temperatura de
+[00:11:13.240] equilibrio proviene del hecho de que ha
+[00:11:16.279] habido calor en tránsito dicho en otros
+[00:11:20.519] términos al sistema le entró q
+[00:11:29.360] el calor entonces aparece como energía
+[00:11:32.680] en
+[00:11:33.839] tránsito no es algo que la materia tenga
+[00:11:37.800] guardada no la materia lo que tiene
+[00:11:41.480] guardado es energía en forma de energía
+[00:11:46.000] cinética o en el caso de moléculas que
+[00:11:51.040] no son pelotitas que rebotan la puede
+[00:11:53.880] tener también almacenada en forma de
+[00:11:55.720] energía potencial Pero esto ese estado
+[00:12:01.000] energético interno de la
+[00:12:04.240] materia
+[00:12:06.480] caracterizado por la
+[00:12:08.440] temperatura el calor es energía que
+[00:12:12.240] fluye que entra energía en tránsito el
+[00:12:16.800] calor no está
+[00:12:20.440] aquí ni está aquí pero basta con que yo
+[00:12:24.959] ponga dos cuerpos Con distinta
+[00:12:27.560] temperatura en contacto para haya un
+[00:12:29.680] flujo energético entre este y este y eso
+[00:12:33.320] se llama el
+[00:12:35.480] calor si es un flujo energético debe
+[00:12:39.240] tener alguna relación con la energía
+[00:12:41.760] mecánica la que yo conozco efectivamente
+[00:12:44.800] la
+[00:12:46.639] tiene la tiene un
+[00:12:50.680] señor que se le
+[00:12:53.320] ocurrió una
+[00:12:56.320] experiencia a ver cómo dibujo esto
+[00:13:14.399] el señor se llamaba
+[00:13:18.320] jul el señor eh Por es la unidad de
+[00:13:22.959] energía y a ese señor se le
+[00:13:26.480] ocurrió que est forma energética llamada
+[00:13:30.760] el
+[00:13:32.880] calor que fluye entre cuerpos de
+[00:13:35.920] distinta
+[00:13:37.360] temperatura tiene que tener algún
+[00:13:39.839] equivalente en forma mecánica y uno
+[00:13:42.680] tiene que poder
+[00:13:44.320] calentar sin necesidad de recurrir a
+[00:13:46.920] cosas
+[00:13:47.920] calientes entonces hizo este
+[00:13:55.720] experimento con muchísimo cuidado porque
+[00:13:58.320] es difícil hacerlo
+[00:14:03.240] bien
+[00:14:09.320] enroll alrededor de un eje una
+[00:14:12.639] cuerda puso dos cuerpos de masa m los
+[00:14:17.480] dejó caer al caer estas hélices agitaron
+[00:14:22.440] el
+[00:14:23.279] líquido puso aquí un termómetro
+[00:14:30.079] y observó el aumento de temperatura del
+[00:14:33.959] líquido producido por la agitación
+[00:14:36.600] mecánica es una experiencia muy difícil
+[00:14:39.759] de hacer porque hay pérdidas y las
+[00:14:43.120] pérdidas son difíciles de cuantificar
+[00:14:45.600] Pero cuando la experiencia está bien
+[00:14:47.480] hecha muestra que todo el trabajo
+[00:14:53.759] mecánico que se mete aquí
+[00:14:56.759] adentro genera un aumento de
+[00:15:00.839] temperatura que
+[00:15:03.320] permite equilibrar o
+[00:15:07.120] comparar las unidades de trabajo
+[00:15:09.720] mecánico con las
+[00:15:12.639] unidades
+[00:15:15.240] de energía térmica o calor las unidades
+[00:15:20.839] para el
+[00:15:22.040] calor se definen así se dice que una
+[00:15:26.560] caloría
+[00:15:29.079] es la cantidad de
+[00:15:32.160] calor que hay que entregarle a 1
+[00:15:36.880] G de agua para que aumente su
+[00:15:40.639] temperatura en 1 grado
+[00:15:43.399] centado O sea la caloría
+[00:15:46.519] Ah una
+[00:15:49.440] caloría
+[00:15:51.079] genera un aumento de
+[00:15:54.000] temperatura de 1 gr Cent en 1 G de
+[00:16:03.199] agua Esa es la medida de cantidad de
+[00:16:07.079] calor Mejor dicho la unidad entonces
+[00:16:10.880] mediante este experimento se llegó a la
+[00:16:14.120] equivalencia de la cantidad de calor con
+[00:16:18.240] la cantidad de trabajo y resultó que una
+[00:16:22.279] caloría es igual a
+[00:16:26.199] 4,18 jou
+[00:16:51.319] Y a partir de esas unidades uno puede
+[00:16:54.440] definir C
+[00:16:59.360] el calor
+[00:17:08.000] específico el calor específico es la
+[00:17:11.319] cantidad de
+[00:17:12.720] calor que hay que
+[00:17:15.199] entregar por unidad de masa para lograr
+[00:17:19.480] un aumento de
+[00:17:21.400] temperatura de 1 grado
+[00:17:24.319] Cent dicho en otros
+[00:17:27.039] términos dicho en otro
+[00:17:31.840] términos la cantidad de calor que
+[00:17:34.400] ingresa en un cuerpo de calor específico
+[00:17:38.440] c y masa
+[00:17:45.840] m la cantidad de calor que ingresa en un
+[00:17:49.000] cuerpo de calor específico c y masa m
+[00:17:52.880] produce un aumento de
+[00:17:55.200] temperatura Delta t eh dado por esta
+[00:18:00.159] definición calor específico cantidad de
+[00:18:03.039] calor que hay que
+[00:18:04.520] entregar para aumentar la temperatura de
+[00:18:08.600] un cuerpo en un grado un incremento de
+[00:18:12.679] temperatura de un grado Kelvin es lo
+[00:18:14.480] mismo que un incremento de temperatura
+[00:18:16.640] de 1 grado centado porque las dos
+[00:18:18.720] escalas lo que tienen es nada más que un
+[00:18:21.120] corrimiento de origen Entonces por
+[00:18:24.600] ejemplo la capacidad calorífica del agua
+[00:18:30.039] es uno una
+[00:18:32.880] caloría gram
+[00:18:36.080] grado eh
+[00:19:03.159] bueno a
+[00:19:06.360] ver no tengo
+[00:19:18.559] aquí no tengo aquí una tabla de de
+[00:19:22.080] calores
+[00:19:23.919] específicos precisamente la caloría se
+[00:19:27.280] utilizó Def la caloría como cantidad de
+[00:19:30.480] calor para que en el agua hiciera falta
+[00:19:33.840] una caloría para elevarle la
+[00:19:37.520] temperatura a un gr un gramo de agua es
+[00:19:42.000] un dedalito de un cm de lado en un
+[00:19:48.640] grado
+[00:19:51.000] bien
+[00:19:53.280] Ahora el efecto del calor ingresado
+[00:19:58.880] tema No
+[00:20:00.760] necesariamente es el de producir un
+[00:20:03.240] aumento de
+[00:20:04.760] temperatura el calor que es energía en
+[00:20:07.440] tránsito Recuerden el calor no está en
+[00:20:10.320] el cuerpo sino que se
+[00:20:14.080] transfiere por la presencia de
+[00:20:16.840] diferencias de
+[00:20:18.480] temperatura el efecto del ingreso del
+[00:20:21.240] calor No necesariamente es el de
+[00:20:25.760] aumentar la temperatura existen
+[00:20:29.720] en los
+[00:20:36.200] cuales el calor
+[00:20:39.720] genera cambios de fase
+[00:21:04.520] agua cristales de
+[00:21:06.960] hielo en equilibrio con el agua cuando
+[00:21:10.279] la presión es la presión atmosférica eso
+[00:21:12.840] ocurre a
+[00:21:18.600] 273,16 el ingreso de
+[00:21:24.400] calor en este caso no modifica la
+[00:21:36.120] sino que genera un Cambio de
+[00:21:39.360] fase el ingreso de calor da lugar a que
+[00:21:43.600] una cierta masa de hielo se funda Y pase
+[00:21:48.720] de agua en el estado agregado hielo a
+[00:21:51.960] agua líquida ese calor se llama el calor
+[00:21:55.120] latente de fusión
+[00:21:59.679] que es la cantidad de calor que hay que
+[00:22:03.679] entregar
+[00:22:06.320] para fundir m gr de
+[00:22:12.000] sustancia O sea la cantidad de calor que
+[00:22:15.200] tengo que entregar calor de fusión para
+[00:22:18.600] fundir m gr es la masa que voy a fundir
+[00:22:24.279] por el calor latente de fusión en el
+[00:22:27.360] agua
+[00:22:31.000] este calor de fusión en el agua es casi
+[00:22:34.799] 80 no no exactamente Déjenme
+[00:22:39.080] ver es muy grande es 79
+[00:22:51.039] 79,6
+[00:22:52.840] calorías por
+[00:22:55.840] gramo quiere decir que si yo tengo una
+[00:22:58.039] mezcla de agua con hielo y quiero fundir
+[00:23:01.679] el hielo tengo que
+[00:23:04.760] entregar casi 80
+[00:23:07.720] calorías que son como 320 joules para
+[00:23:11.880] fundir 1 G de
+[00:23:15.480] hielo el proceso fíjense bien se produce
+[00:23:18.799] a temperatura
+[00:23:20.159] constante el proceso de fusión esa
+[00:23:23.640] temperatura constante cuando esta mezcla
+[00:23:27.200] en equilibrio de hielo y agua recibe una
+[00:23:30.919] cierta cantidad de calor funde
+[00:23:35.000] hielo consumiendo
+[00:23:37.559] 79,6 calorías por gramo de
+[00:23:40.840] hielo y sigue fundiendo en la medida que
+[00:23:46.559] entre calor necesario para fundir tantos
+[00:23:50.640] gramos si el calor que
+[00:23:54.240] ingresa es tal que logra fundir la la
+[00:23:58.600] totalidad de hielo allí recién allí
+[00:24:03.039] cuando solo tenga la fase líquida a
+[00:24:05.919] ingreso subsiguiente de calor le sigue
+[00:24:09.880] aumento progresivo de temperatura a
+[00:24:13.080] través de esta expresión pero hay que
+[00:24:15.640] tener cuidado porque el Cambio de fase
+[00:24:19.440] se hace a temperatura
+[00:24:21.520] constante lo mismo va a ocurrir con el
+[00:24:25.679] calor latente de vaporización
+[00:24:28.640] que es la cantidad de calor que tengo
+[00:24:30.919] que entregar por unidad de
+[00:24:34.320] masa para
+[00:24:36.279] pasar esa sustancia de estado líquido
+[00:24:39.919] estado
+[00:24:41.039] vapor ese calor de
+[00:24:45.520] vaporización eh si no me acuerdo mal Son
+[00:24:53.399] 539
+[00:24:55.360] calorías por gramo por
+[00:24:58.919] gr es
+[00:25:01.039] altísima la cantidad de energía que hay
+[00:25:03.840] que
+[00:25:04.679] entregar para hacer cambiar de fase
+[00:25:07.799] líquida a vapor 1 gr de agua
+[00:25:12.200] 539 calorías por
+[00:25:16.159] gramo Ok alrededor de estos valores hay
+[00:25:20.240] muchos
+[00:25:24.880] comportamientos de la vida
+[00:25:27.320] cotidiana que ustedes deberían leer
+[00:25:30.399] están muy bien explicados en el libro y
+[00:25:32.520] yo se los voy a dejar para que ustedes
+[00:25:34.799] los vayan viendo para que yo pueda
+[00:25:36.480] avanzar un poco
+[00:25:38.640] más en la descripción de
+[00:25:42.360] este la termodinámica
+[00:26:00.679] as
+[00:26:30.320] antes de seguir
+[00:26:31.919] adelante
+[00:26:39.480] con con el primer principio de la
+[00:26:43.640] termodinámica Déjenme
+[00:26:56.960] asociar la la unidad de calor
+[00:27:00.000] específico es una de las
+[00:27:02.440] medidas que vamos a hacer
+[00:27:06.679] este que caracterizan las
+[00:27:13.399] sustancias en lo que se refiere a
+[00:27:15.840] ingreso de energía térmica y aumento de
+[00:27:18.880] su temperatura con frecuencia se utiliza
+[00:27:22.960] no solo el calor específico sino c el
+[00:27:26.720] llamado calor
+[00:27:32.960] molar a diferencia del calor específico
+[00:27:36.679] que es la cantidad de calor que hay que
+[00:27:38.760] entregar por unidad de masa para lograr
+[00:27:42.440] un aumento de temperatura de 1 gr el
+[00:27:45.600] calor
+[00:27:47.640] molar es la cantidad de calor que hay
+[00:27:51.080] que entregar por
+[00:27:55.440] mol para lograr un aumento de
+[00:27:58.799] temperatura Delta
+[00:28:01.679] t donde n es el número de
+[00:28:12.399] moles
+[00:28:14.679] comoo el número de
+[00:28:17.480] moles es
+[00:28:19.840] igual a la
+[00:28:22.600] masa de sustancia sobre el peso
+[00:28:26.000] molecular
+[00:28:29.720] de ahí va a salir la relación entre el
+[00:28:33.240] calor molar y el calor
+[00:28:39.960] específico con frecuencia vamos a
+[00:28:42.279] utilizar más el calor molar que el calor
+[00:28:46.080] específico el calor molar es la cantidad
+[00:28:49.039] de calor que hay que entregar a un mol
+[00:28:51.200] de sustancia para que aumente su
+[00:28:53.760] temperatura en un grado el calor
+[00:28:56.159] específico es la cantidad de calor que
+[00:28:58.200] que entregar a 1 gramo de sustancia para
+[00:29:01.000] que aumente su temperatura en 1 grado
+[00:29:04.519] Bueno voy a dejar entonces para la
+[00:29:06.279] próxima clase
+[00:29:08.840] la la introducción de el primer
+[00:29:11.919] principio de la
+[00:29:15.200] termodinámica Ah un
+[00:29:18.320] momento alguien me preguntó me
+[00:29:21.640] dijo que yo eligiera problemas adaptados
+[00:29:27.039] del libro de
+[00:29:29.640] friedman del capítulo
+[00:29:32.120] 19 que es el de primer principio de la
+[00:29:36.679] termodinámica entonces tengo 40
+[00:29:41.159] 41
+[00:29:42.799] 42
+[00:29:45.600] 43
+[00:29:50.760] 44
+[00:29:53.000] 45
+[00:29:55.240] 46 47
+[00:30:01.840] 48
+[00:30:08.679] 49 50
+[00:30:11.200] 51 52

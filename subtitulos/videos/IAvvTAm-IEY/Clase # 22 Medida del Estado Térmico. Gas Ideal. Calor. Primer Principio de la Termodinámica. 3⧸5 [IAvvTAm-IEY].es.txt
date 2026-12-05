@@ -1,0 +1,69 @@
+Transcripción automática o manual de YouTube. Sin revisión editorial.
+Tiempos relativos al video; VTT original conservado.
+
+[00:00:00.000] Por una lámina,
+[00:00:05.120] eh,
+[00:00:07.440] puede ser una lámina plástica, puede ser
+[00:00:09.680] algo que tenga
+[00:00:13.000] un huequito que yo lo pueda abrir
+[00:00:15.960] con una llave
+[00:00:19.800] o una lámina plástica, una membrana
+[00:00:21.800] plástica que la pueda romper.
+[00:00:24.640] La rompo o bien
+[00:00:27.920] esta llavecita que tenía acá
+[00:00:30.920] la abro y entonces el gas qué hace, se
+[00:00:34.120] escapa
+[00:00:36.240] y pasado un cierto tiempo
+[00:00:39.080] con qué me encuentro,
+[00:00:41.480] con que todas las moléculas que tenía
+[00:00:43.280] acá pasado un cierto tiempo la voy a
+[00:00:45.640] tener desparramadas
+[00:00:47.640] en todo el recinto
+[00:00:50.200] y no voy a tener más arriba ni más
+[00:00:52.440] abajo. No hay razón para que el gas
+[00:00:54.880] prefiera el arriba y el abajo.
+[00:00:57.240] Se va a uniformizar
+[00:00:59.720] y el gas va a ocupar un volumen mayor,
+[00:01:06.480] va a tener una presión menor porque va a
+[00:01:09.200] seguir cumpliéndose la ecuación general
+[00:01:11.320] de estado,
+[00:01:12.600] pero la temperatura permanece igual.
+[00:01:17.440] Se mide.
+[00:01:18.840] En una expansión libre como se llama
+[00:01:20.880] esto, libre porque el gas
+[00:01:23.640] eh, evoluciona libremente.
+[00:01:26.960] En una expansión libre la temperatura
+[00:01:28.840] permanece constante.
+[00:01:31.600] Si vamos a ver los dos estados finales
+[00:01:33.960] son iguales.
+[00:01:37.720] Si yo aseguré
+[00:01:39.560] que este volumen final acá es igual a
+[00:01:42.600] este volumen
+[00:01:44.560] y que las condiciones iniciales eran las
+[00:01:47.400] mismas, bueno, supongamos que el volumen
+[00:01:50.680] se duplicó
+[00:01:52.040] y aquí también el volumen se duplicó.
+[00:01:54.600] Entonces la presión cayó a la mitad
+[00:01:57.600] y la temperatura no cambió, yo puedo
+[00:01:59.600] hacer este experimento con un termómetro
+[00:02:02.360] metido acá
+[00:02:04.160] que muestra que la temperatura no
+[00:02:05.720] cambia, el gas no se enfría
+[00:02:08.600] ni se calienta.
+[00:02:10.840] Esta es una experiencia sobre la cual
+[00:02:12.520] voy a volver muy a menudo.
+[00:02:15.080] Se llama una expansión libre, es muy
+[00:02:16.560] importante.
+[00:02:17.840] El gas,
+[00:02:19.320] le abro camino,
+[00:02:20.960] se expande.
+[00:02:23.000] Desde el punto de vista de la ingeniería
+[00:02:25.680] no gané nada,
+[00:02:27.600] pero nada,
+[00:02:29.680] porque tenía una posibilidad de que el
+[00:02:32.520] gas trabajara y me diera trabajo
+[00:02:34.480] mecánico, pues no me la dio,
+[00:02:37.040] porque yo no recuperé ese trabajo.
+[00:02:40.240] La temperatura no cambió,
+[00:02:43.080] de modo que
+[00:02:44.680] el trabajo realizado en esta tra

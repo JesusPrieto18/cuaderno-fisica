@@ -1,0 +1,566 @@
+Transcripción automática o manual de YouTube. Sin revisión editorial.
+Tiempos relativos al video; VTT original conservado.
+
+[00:00:00.320] química ya es otra cosa. Pero no te
+[00:00:02.560] olvides que ahora estamos viviendo en un
+[00:00:05.920] universo muy reducido. Estamos viviendo
+[00:00:08.559] en el universo en el cual la materia
+[00:00:11.480] obedece a la ecuación
+[00:00:14.559] general de los gases ideales. Y estamos
+[00:00:17.439] en un universo donde no hay fricción.
+[00:00:21.880] Porque cuando hay fricción, chao, nada
+[00:00:24.279] es reversible porque no puedes volver
+[00:00:27.080] sobre el mismo camino, porque ya las
+[00:00:29.400] condiciones cambiaron porque has perdido
+[00:00:31.040] energía. Cuando hay
+[00:00:33.840] fricción, necesariamente la fricción da
+[00:00:37.360] lugar a disipación de energía, quiere
+[00:00:40.280] decir que tu estado final no puede ser
+[00:00:42.000] igual al inicial. Entonces, la evolución
+[00:00:45.920] reversible es una abstracción
+[00:00:48.920] física muy útil.
+[00:00:52.199] no
+[00:00:54.160] es 100%
+[00:00:57.239] realizable. Por
+[00:00:59.800] ejemplo, si tú tienes una mezcla de
+[00:01:03.559] hielo y
+[00:01:05.119] agua, tú puedes
+[00:01:08.400] hacer ingresando calor al sistema, que
+[00:01:13.400] parte del hielo se
+[00:01:15.360] derrita y al cabo de tu evolución tú
+[00:01:18.640] tienes hielo y agua. más agua que hielo.
+[00:01:22.600] Entró calor y todo sigue a la misma
+[00:01:25.640] temperatura. Es reversible,
+[00:01:28.560] sí, porque tú puedes sacar calor de esa
+[00:01:34.200] mezcla, parte del agua se hace
+[00:01:37.960] hielo y vuelves al estado
+[00:01:40.640] inicial. Esos son estados
+[00:01:42.759] aproximadamente reversibles. Fíjate que
+[00:01:45.320] ahí la temperatura no cambia. Ahora,
+[00:01:48.479] algo inevitablemente reversible. Tengo
+[00:01:52.600] agua a 20 gr, agua a 30 gr, la misma
+[00:01:56.280] cantidad, las mezclo. Tengo agua a 25
+[00:01:59.960] porque las masas eran iguales. Okay. En
+[00:02:03.159] la
+[00:02:04.200] vida, sin agregar
+[00:02:07.039] ninguna en la
+[00:02:09.399] vida, eso va a decir la mitad del agua
+[00:02:12.800] vuelvo a 30 y la otra mitad me pongo a
+[00:02:15.800] 20. Y sin embargo, eso no contradice el
+[00:02:19.360] primer
+[00:02:20.319] principio. O sea, hay cosas que pasan y
+[00:02:22.599] cosas que no pasan. Por un lado. Por
+[00:02:25.480] otro lado, para aproximarme a las cosas
+[00:02:29.000] que pueden ir y volver por el mismo
+[00:02:31.480] camino, es que estoy con el concepto de
+[00:02:34.480] la evolución reversible y la
+[00:02:36.760] irreversible.
+[00:02:39.080] Ah,
+[00:02:40.920] okay. Entonces aparece acá una función
+[00:02:46.120] que se llama la
+[00:02:53.519] entropía. Aparece la función entropía y
+[00:02:57.200] es una
+[00:02:59.120] función de las coordenadas
+[00:03:01.159] termodinámicas. Quiere decir que el
+[00:03:03.519] cambio de entropía desde la situación
+[00:03:06.360] inicial a la final en el ciclo de Carnó,
+[00:03:09.840] ¿cuánto va a ser? Cero. Un gran cero.
+[00:03:13.519] ¿Por qué? porque esta es una evolución
+[00:03:16.879] reversible y
+[00:03:20.239] cíclica. El segundo principio de la
+[00:03:23.560] termodinámica en otra versión, ahora
+[00:03:26.680] viene una tercera versión del segundo
+[00:03:30.560] principio de la termodinámica, dice
+[00:03:33.560] que el cambio de entropía en una
+[00:03:39.319] evolución es igual a 0.
+[00:03:44.120] Si el
+[00:03:49.159] proceso es
+[00:03:54.200] reversible. Eh, bueno, acá voy a poner
+[00:03:58.000] total.
+[00:04:00.439] Y el cambio de
+[00:04:02.680] entropía de una
+[00:04:04.879] evolución o de un proceso o de un de una
+[00:04:10.560] transformación es mayor que cero la
+[00:04:17.120] total. Si el
+[00:04:23.520] proceso
+[00:04:25.400] es irreversible.
+[00:04:30.160] como proceso, dice
+[00:04:33.000] acá
+[00:04:34.759] proceso. Como los las evoluciones
+[00:04:40.080] naturales son casi siempre
+[00:04:44.639] irreversibles, en los procesos
+[00:04:47.800] naturales hay un aumento de entropía.
+[00:04:54.400] Entonces ahí viene toda una serie de
+[00:04:56.919] generalización y es que la entropía del
+[00:04:59.039] universo no deja de aumentar. Bueno, sí,
+[00:05:01.880] la entropía aumenta, eso no quiere, no
+[00:05:04.039] tiene nada de venenoso para nosotros.
+[00:05:06.479] Aumenta, bueno, aumenta. Es una medida
+[00:05:09.720] esta función s, yo no puedo progresar
+[00:05:12.560] mucho en la en la cuestión, es una
+[00:05:15.080] medida del desorden del sistema. No solo
+[00:05:18.039] es esta definición termodinámica. para
+[00:05:22.319] una
+[00:05:24.440] evolución eh diferencial, sino que a su
+[00:05:27.880] vez cuando uno hace el análisis
+[00:05:30.520] estadístico de las evoluciones de los
+[00:05:32.919] sistemas físicos, resulta que la
+[00:05:35.000] entropía es una medida del desorden
+[00:05:37.840] interno del sistema y eso muestra que en
+[00:05:42.479] realidad la dirección o el o el o el
+[00:05:45.280] sentido del progreso natural de los
+[00:05:49.000] sucesos es hacia estados
+[00:05:52.120] cada vez más desordenados.
+[00:05:55.360] Muy
+[00:05:56.560] bien.
+[00:05:58.199] Entonces, hay que tener cuidado con esto
+[00:06:02.440] que de las variaciones de entropía,
+[00:06:06.400] cuando digo, perdón, acá me
+[00:06:12.240] falta, acá me falta poner el cero.
+[00:06:14.599] Cuando digo total, digo cambio de
+[00:06:18.000] entropía del proceso
+[00:06:20.960] del del sistema que estoy considerando y
+[00:06:24.680] de su
+[00:06:26.160] entorno. Ah, entonces vamos a hacer
+[00:06:29.479] algún ejemplo del proceso y de su
+[00:06:33.360] entorno. Vamos a
+[00:06:35.680] tomar un proceso francamente
+[00:06:40.039] irreversible.
+[00:06:43.440] ¿Qué?
+[00:06:47.759] La variación
+[00:06:49.880] que si puede ser negativa. Sí,
+[00:06:54.560] la variación de entropía puede ser
+[00:06:56.120] negativa. Lo que ocurre es que en un
+[00:06:58.919] proceso
+[00:07:00.240] reversible, si la variación de
+[00:07:02.879] entropía es negativa para una parte del
+[00:07:05.879] proceso, es positiva para la otra y suma
+[00:07:11.319] cero si el proceso es reversible. Pero
+[00:07:14.520] la entropía puede disminuir, claro está.
+[00:07:17.120] Bueno,
+[00:07:17.879] mira
+[00:07:21.440] acá, aquí en esta parte del ciclo de
+[00:07:26.160] carnón, la entropie va a
+[00:07:29.000] disminuir. El
+[00:07:30.759] sistema tiene un delta Q negativo, la
+[00:07:34.240] temperatura se mantiene constante. Aquí
+[00:07:37.120] en esta compresión isotérmica la
+[00:07:38.879] entropía disminuye.
+[00:07:41.199] Pero si yo le agrego el cambio de
+[00:07:46.720] entropía de la fuente
+[00:07:49.960] térmica que está recibiendo esta
+[00:07:52.440] cantidad de calor.
+[00:08:14.879] Acá este calor en la hipótesis que no lo
+[00:08:19.199] pierda, que sería lo que se llama
+[00:08:21.520] disipación.
+[00:08:23.879] Hm. Ese calor entra acá y aumenta la
+[00:08:27.319] entropía de este
+[00:08:29.840] sistema. Entonces, en ese proceso, en
+[00:08:33.039] esa compresión
+[00:08:34.519] isotérmica, el cambio de
+[00:08:37.159] entropía de la sustancia que trabaja más
+[00:08:40.760] el cambio de entropía de la fuente cero.
+[00:08:43.120] ¿Por qué? Porque es una evolución
+[00:08:45.880] reversible. Si fuera irreversible sería
+[00:08:49.320] positiva. ¿Me explico? O sea, la
+[00:08:51.480] entropía, claro que puede
+[00:08:55.480] disminuir. Okay, entonces vamos a hacer
+[00:08:57.640] una
+[00:09:01.399] cosa. Ahora vamos a hacer una cosa.
+[00:09:04.600] Vamos a
+[00:09:07.600] hacer, vamos a
+[00:09:11.480] calcular el cambio de entropía.
+[00:09:36.240] para este una a ver para algo eh bien
+[00:09:42.360] irreversible, para una eh ¿cómo se
+[00:09:45.040] llama? Una expansión libre.
+[00:09:55.600] ¿Se acuerdan de la expansión libre?
+[00:10:00.320] tenía en un recinto
+[00:10:05.839] adiabático, o sea, que por aquí no entra
+[00:10:08.120] ni sale
+[00:10:09.320] calor. un tabique, una
+[00:10:12.600] pared con un
+[00:10:14.920] orificio que lo podía cerrar o abrir a
+[00:10:18.720] mi voluntad con una
+[00:10:21.920] llave y acá tenía un gas a una presión
+[00:10:26.160] inicial, un cierto volumen
+[00:10:28.560] inicial, una cierta temperatura inicial
+[00:10:31.519] y un cierto número de
+[00:10:33.680] moles. Esa era la expansión libre.
+[00:10:36.800] Bueno, no, esa no es la expansión libre.
+[00:10:38.360] Expansión libre es la que viene ahora.
+[00:10:40.560] Abro la
+[00:10:41.839] llave. Acá no hay nada, ninguna
+[00:10:45.399] molécula. Obviamente es una abstracción,
+[00:10:47.800] vacío absoluto.
+[00:10:50.519] Imaginemos. Abro la llave, el gas se
+[00:10:53.360] mete para ahí. Al cabo de un cierto
+[00:10:55.079] tiempo tengo presiones
+[00:10:58.839] igualadas, obviamente va a
+[00:11:01.120] disminuir, el volumen que ocupa el gas
+[00:11:04.240] aumenta, disminuye la presión y la
+[00:11:06.959] temperatura se mantiene constante. O
+[00:11:09.639] sea, la energía interna del gas cambia.
+[00:11:12.800] La velocidad cuadrática media de las
+[00:11:14.639] moléculas es la misma.
+[00:11:16.959] Tengo la misma
+[00:11:19.360] energía interna
+[00:11:22.440] almacenada. No entró
+[00:11:24.800] calor, no entró trabajo, no salió calor,
+[00:11:28.720] no salió trabajo, no cambió la energía
+[00:11:32.600] interna, pero la situación termodinámica
+[00:11:35.360] es otra.
+[00:11:38.399] Entonces, si yo hago un diagrama presión
+[00:11:41.560] volumen, ¿qué va a pasar? Estaba
+[00:11:47.120] acá y terminé por acá.
+[00:11:53.920] A, P
+[00:11:55.200] sub0, B
+[00:11:57.959] sub0, eh, B sub 1, P sub 1. Y yo estoy
+[00:12:04.480] seguro que estos dos puntos los enlaza o
+[00:12:08.639] los enhebra un
+[00:12:10.519] isoterma, pero no la quiero dibujar
+[00:12:14.880] llena porque no es verdad que el sistema
+[00:12:17.880] vaya por un isoterma, no va por la
+[00:12:20.600] isoterma. ¿Por qué? Porque que vaya por
+[00:12:23.440] el isoterma quiere decir que la
+[00:12:25.920] presión va disminuyendo paulatinamente
+[00:12:29.480] mientras aumenta el volumen. Yo no puedo
+[00:12:32.720] decir eso. Ahí hay un estado de desorden
+[00:12:34.959] interno que no me permite decir cuánto
+[00:12:37.639] vale la presión y el volumen
+[00:12:41.720] intermedio. ¿Lo podría remediar? Bueno,
+[00:12:44.560] sí, si voy de a poquito. Abr cierro,
+[00:12:47.480] abre y cierro, abrir y cierro. de manera
+[00:12:49.279] de tener presiones y volúmenes
+[00:12:52.680] definidas, pero de todas
+[00:12:57.320] maneras, una vez que el sistema llegó
+[00:13:00.720] acá, el sistema no
+[00:13:03.959] vuelve. No hay manera de invertir y de
+[00:13:08.560] ordenar esto. Ahora el sistema está más
+[00:13:12.040] desordenado que antes porque la
+[00:13:13.519] probabilidad de encontrar una molécula
+[00:13:15.399] es menor porque antes la tenía encerrada
+[00:13:18.160] acá.
+[00:13:19.040] Las tenía, perdón, encerradas acá. Ahora
+[00:13:21.440] las tengo distribuidas en un volumen más
+[00:13:23.920] grande. La probabilidad de encontrarla
+[00:13:25.920] es más chica y el sistema no se vuelve a
+[00:13:28.519] meter ahí. Poder
+[00:13:31.680] podría, poder podría. El primer
+[00:13:35.040] principio no lo no lo impide. Est es una
+[00:13:38.639] experiencia que que hizo pensar
+[00:13:41.320] muchísimo a a
+[00:13:44.839] este a la física o a los físicos.
+[00:13:48.680] Es más, en algún momento se hablaba de
+[00:13:51.720] este se inventó una cosa que se llamaba
+[00:13:53.360] el demonio de Maxwell, porque Maxwell
+[00:13:55.480] trabajó en esto y entonces decían,
+[00:13:58.360] "Bueno, supongamos que pongo acá un
+[00:14:00.440] pequeño un pequeño demonio, un
+[00:14:02.480] Satancito, que cada molécula que agarra,
+[00:14:05.399] ¡Pin, la mete ahí adentro y no la deja
+[00:14:07.399] salir." Bueno, el demonio de Maxwell,
+[00:14:09.920] ¿qué haría? ¿Convertiría en reversible
+[00:14:12.639] algo que no lo es?
+[00:14:14.920] Muy bien. Entonces, ¿cuánto vale el
+[00:14:16.560] aumento de
+[00:14:20.399] entropía? Bueno, yo no puedo
+[00:14:24.240] calcular, no puedo calcular desde 0
+[00:14:27.800] hasta 1 el aumento de entropía. No lo
+[00:14:31.199] puedo calcular
+[00:14:37.600] así. Yo tendría que calcular esta
+[00:14:40.440] integral desde el estado inicial hasta
+[00:14:43.040] el estado final.
+[00:14:44.440] Pero no lo puedo calcular. ¿Por qué?
+[00:14:47.639] Bueno, no lo puedo calcular porque a
+[00:14:49.920] priori no lo puedo calcular porque no sé
+[00:14:51.600] por dónde va. Entonces, ¿qué temperatura
+[00:14:54.160] meto ahí? Si de repente se calienta o o
+[00:14:57.240] se enfría y qué calor meto acá si aquí
+[00:15:00.480] en realidad no está entrando calor,
+[00:15:04.040] entonces, ¿qué es lo que hago? Digo,
+[00:15:05.399] "Ah, bueno, pero no importa, lo voy a
+[00:15:07.639] calcular." ¿Por qué lo voy a calcular?
+[00:15:10.519] Porque el tropie es una función de
+[00:15:12.759] estado. Hay una
+[00:15:16.040] s de 0 y hay una s de
+[00:15:21.120] 1. Yo lo sé, es función de
+[00:15:24.440] estado. Mi argumentación dice que en un
+[00:15:27.279] ciclo cerrado es cero. Es una cosa que
+[00:15:30.160] solo depende de los estados
+[00:15:31.480] termodinámicos. Entonces, ¿cómo la
+[00:15:33.079] calculo? Ah, bueno, muy simple. Me vengo
+[00:15:36.319] con una trayectoria reversible que
+[00:15:39.759] enlace, que
+[00:15:41.399] empate este estado con este estado y la
+[00:15:44.920] calculo. Ay, ¿será la misma? Sí, porque
+[00:15:48.519] es una función de estado y no de camino.
+[00:15:51.639] La calcule por el camino que la calcule,
+[00:15:54.800] esta diferencia depende de este estado y
+[00:15:57.880] de este estado. Eso dice la función
+[00:16:00.800] entropía. Entonces, ¿cómo hago para
+[00:16:02.560] calcularla? Bueno, hay que ser un
+[00:16:04.480] poquito creativo,
+[00:16:07.519] eventualmente un poco perezoso, no viene
+[00:16:09.519] mal para hacer el menor trabajo posible.
+[00:16:12.959] Y hay que
+[00:16:14.720] calcular cómo haría yo para llevar al
+[00:16:17.880] sistema desde este estado a este estado
+[00:16:19.880] por una trayectoria
+[00:16:21.959] reversible. Ah, bueno, eso no es muy
+[00:16:24.000] difícil. ¿Qué hay que hacer?
+[00:16:27.560] Hay que
+[00:16:30.399] dilatarlo a temperatura
+[00:16:33.759] constante. Bueno, perfecto. Entonces yo
+[00:16:38.160] tomo el gas.
+[00:16:42.959] tomó el gas que
+[00:16:45.440] estaba a p
+[00:16:48.399] sub0 b
+[00:16:50.480] sub0 t sub0 y hago una evolución
+[00:16:57.639] reversible
+[00:17:01.880] isotérmica. Eso es.
+[00:17:04.880] Lo
+[00:17:06.799] pongo, dejo que entre una pequeña
+[00:17:10.959] cantidad de
+[00:17:13.679] calor, de modo que el
+[00:17:16.120] gas sin calentarse haga
+[00:17:20.880] trabajo. Le dejo entrar una nueva
+[00:17:23.600] cantidad de calor de modo que el gas sin
+[00:17:26.000] calentarse haga trabajo y se vaya
+[00:17:29.200] dilatando. Eso hago. O sea, el proceso
+[00:17:34.160] reversible habitual de expansión
+[00:17:37.919] isotérmica, un isoterma reversible que
+[00:17:41.679] yo uso para enlazar ese estado inicial,
+[00:17:44.960] ese estado final. Muy bien. Entonces,
+[00:17:46.760] ¿cuánto vale delta S?
+[00:17:49.400] Ah, bueno, si voy por una
+[00:17:53.039] isoterma, delta S vale delta
+[00:17:56.679] Q, la cantidad de calor diferencial que
+[00:18:00.120] va entrando pasito a pasito dividido la
+[00:18:04.720] temperatura a la cual ingresa ese calor.
+[00:18:08.360] es una evolución como esta,
+[00:18:10.080] eh, es un isoterma reversible, entra
+[00:18:14.159] calor, que no se usa para calentar el
+[00:18:17.080] gas, pero sí para hacer trabajo. Muy
+[00:18:20.080] bien. Entonces, si es un gas
+[00:18:23.960] ideal, esa cantidad de calor que
+[00:18:28.440] entra, como no va a haber cambio de
+[00:18:30.880] temperatura en el gas, no va a haber
+[00:18:33.520] cambio de energía interna.
+[00:18:35.799] Entonces, todo ese calor que entra va a
+[00:18:38.640] trabajo.
+[00:18:41.039] Entonces será P diferencial B, o
+[00:18:44.880] sea,
+[00:18:46.799] un pequeña cantidad de trabajo. Fíjense
+[00:18:50.679] que al trabajo le vuelvo a meter el
+[00:18:52.840] diferencial ese
+[00:18:56.360] raro, ¿no? D, el delta, porque el
+[00:19:00.000] trabajo tampoco es
+[00:19:01.679] función exacta, no es
+[00:19:05.840] función solo de las coordenadas, pero si
+[00:19:09.559] entra una cantidad minúscula o
+[00:19:12.520] diferencial de calor, entra una cantidad
+[00:19:16.039] se convierte en una cantidad diferencial
+[00:19:18.000] de trabajo. Me lo asegura quién, el
+[00:19:20.799] primer principio de la termodinámica en
+[00:19:23.480] su forma diferencial. Si entra delta Q,
+[00:19:27.919] tiene que haber un aumento de U más un
+[00:19:32.600] trabajo mecánico realizado. Fíjense bien
+[00:19:36.080] que a estas dos le meto el diferencial
+[00:19:39.200] raro, el diferencial que no es función
+[00:19:43.159] de camino. A esta le pongo el
+[00:19:45.240] diferencial habitual porque u sí es
+[00:19:47.840] función de punto, solo depende de las
+[00:19:50.880] coordenadas. Pero ocurre que si la
+[00:19:53.000] temperatura no cambia, esta cosa no
+[00:19:54.799] cambia.
+[00:19:56.360] Entonces, todo el calor que entra se
+[00:19:58.000] transfiere a trabajo, cosa que ya hemos
+[00:20:00.159] visto, es una expansión isotérmica. Muy
+[00:20:02.760] bien. Pero el trabajo para un gas ideal
+[00:20:05.440] se escribe así y esta evolución se hace
+[00:20:08.760] a temperatura constante. Entonces, ¿eso
+[00:20:11.440] qué me va a quedar? Me va a quedar la
+[00:20:14.200] integral de ¿Cuánto vale la presión de
+[00:20:16.919] un gas ideal? Vale n * r * t sobre
+[00:20:22.880] t sobre b, perdón.
+[00:20:25.600] NRT sobre B diferencial de B sobre T.
+[00:20:31.960] Esta es la expresión de la presión para
+[00:20:35.840] un gas ideal que va por estados de
+[00:20:39.640] equilibrio. Si no, no podría escribir
+[00:20:41.320] esto. Como va sucesivamente por estado
+[00:20:44.120] de equilibrio, la presión siempre está
+[00:20:46.400] definida y siempre va satisfaciendo la
+[00:20:49.640] ecuación de estado de los gases. Muy
+[00:20:51.200] bien. Entonces esta t se va con esta t y
+[00:20:54.240] esto me queda en
+[00:20:56.280] r por el
+[00:20:59.520] logaritmo neperiano del volumen
+[00:21:03.799] final
+[00:21:06.240] 1 sobre
+[00:21:10.039] B0. Esto es el incremento de
+[00:21:13.320] entropía. Es positivo. Sí. Sí, claro. B1
+[00:21:16.720] es más grande que B0.
+[00:21:19.760] es
+[00:21:21.159] positivo. Ahora, acá hay todo como
+[00:21:26.520] una
+[00:21:29.120] este pareciera como una pequeña trampa
+[00:21:32.200] porque uno dice, "A ver, un
+[00:21:33.919] momento, este es el cambio de entropía
+[00:21:36.440] del gas en la expansión
+[00:21:39.520] libre. Me da
+[00:21:42.159] positivo. Sin embargo, yo lo hice
+[00:21:45.120] reversiblemente. ¿Por qué no me da cero?
+[00:21:49.679] Repito la
+[00:21:51.080] pregunta. Acabo de calcular el cambio de
+[00:21:53.799] entropía del
+[00:21:55.200] gas en la expansión libre. Me apoyé en
+[00:21:59.240] el hecho de que la entropía es función
+[00:22:01.200] de
+[00:22:02.080] estado. Entonces dije, bueno, como yo no
+[00:22:04.520] sé por dónde va, enlazo estos puntos con
+[00:22:08.320] una expansión isotérmica, calculo el
+[00:22:11.200] cambio de entropía y chao. Y lo hice muy
+[00:22:14.200] fácil.
+[00:22:15.840] ¿Dónde está el hecho que lo calculé por
+[00:22:20.760] una trayectoria reversible? Y bueno,
+[00:22:24.960] acá yo dije que iba por un isoterma
+[00:22:28.720] reversible. Bien.
+[00:22:31.279] Y entonces el cambio de entropía me dio
+[00:22:34.840] positivo. Y si en
+[00:22:37.559] lugar de haber hecho una expansión
+[00:22:40.760] libre, yo hubiera hecho una
+[00:22:44.400] expansión isotérmica del gas, ¿qué
+[00:22:47.720] hubiera
+[00:22:48.720] pasado? ¿Me va a dar
+[00:22:52.600] igual? Es mi pregunta. A ver si pescan
+[00:22:55.720] la la lo que está subyacente acá. o una
+[00:22:59.559] expansión
+[00:23:00.720] libre o agarrar el gas y hacerle una
+[00:23:04.000] expansión isotérmica. Los estados
+[00:23:06.000] finales son
+[00:23:08.559] iguales. Si hago la expansión libre,
+[00:23:11.360] esta es la variación de
+[00:23:13.799] entropía. Si hago una expansión
+[00:23:19.080] isotérmica, ¿cuál
+[00:23:21.080] será la variación de entropía de la
+[00:23:24.600] evolución? Vamos a calcularla.
+[00:23:40.200] Expansión isotérmica.
+[00:23:49.520] Ahora, para la expansión isotérmica
+[00:23:52.080] puedo decir
+[00:23:54.799] esto. Ahora sí la puedo llenar. ¿Por
+[00:23:58.360] qué? Ah, porque yo sé que el gas pasa de
+[00:24:00.640] aquí a aquí, de aquí, aquí, de aquí a
+[00:24:02.919] aquí. Ahora no hay
+[00:24:05.080] duda, es otra evolución. Eh, lo que pasa
+[00:24:08.760] que los estados finales son iguales,
+[00:24:10.880] terminan igual, pero el camino es otro.
+[00:24:15.159] Bien.
+[00:24:16.440] ¿Cuánto vale la variación de
+[00:24:18.679] entropía? La variación de entropía del
+[00:24:21.919] sistema o del
+[00:24:24.880] gas, la acabo de calcular, es esa, es
+[00:24:30.640] nr por el
+[00:24:33.480] logaritmo de la del volumen final sobre
+[00:24:37.640] el volumen inicial. Ajá. ¿Y por qué dije
+[00:24:41.559] yo que la variación de entropía total
+[00:24:43.640] era cero? ¿Por qué me falta agregar la
+[00:24:47.880] variación de entropía del
+[00:24:50.760] entorno? Cuando yo hago una expansión
+[00:24:55.159] isotérmica, hay un entorno al
+[00:24:58.399] gas. ¿Qué es quién?
+[00:25:01.440] y es la fuente que está entregando calor
+[00:25:05.559] para convertirla en
+[00:25:07.760] trabajo. Quiere decir que hay un entorno
+[00:25:10.480] que está entregando calor. ¿Cuál es la
+[00:25:13.240] variación de entropía de ese entorno?
+[00:25:17.039] ¿Cuál es el delta S del entorno o las
+[00:25:20.520] fuentes o el o el esa variación de
+[00:25:24.080] entropía será la integral de la cantidad
+[00:25:28.000] de
+[00:25:29.039] calor que sale del que sale del entorno
+[00:25:34.520] para entrar en el
+[00:25:36.240] sistema? Visto del punto de vista del
+[00:25:38.760] entorno, él genera calor, él entrega
+[00:25:40.679] calor. Hay una fuente térmica que está
+[00:25:43.679] entregando calor sin cambiar su
+[00:25:45.200] temperatura.
+[00:25:47.399] Muy bien. Entonces, perdón, me olvidé
+[00:25:52.360] acá. Entonces, ¿qué cantidad de calor va
+[00:25:55.200] a suministrar la fuente térmica? La
+[00:25:58.039] misma que la que entra para la expansión
+[00:26:01.799] isotérmica. Muy bien. Y como la
+[00:26:04.320] expansión es isotérmica, esta t sale
+[00:26:07.159] fuera. Quiere decir que aquí me va a
+[00:26:10.320] quedar el delta
+[00:26:13.000] Q que ingresa en el sistema sobre T.
+[00:26:17.760] Pero desde el entorno ese delta Q es
+[00:26:20.679] negativo porque la fuente térmica
+[00:26:23.559] entrega calor, se le
+[00:26:26.000] va. Piénsenlo así.
+[00:26:29.640] Acá hay una fuente térmica que está
+[00:26:33.120] siempre a temperatura T, pero que ha
+[00:26:35.520] entregado Q.
+[00:26:37.440] Prueba está que ese Q se convierte en
+[00:26:39.120] trabajo mecánico y ese Q que entra aquí
+[00:26:42.679] es el que sale de acá en la hipótesis de
+[00:26:45.760] no
+[00:26:47.600] pérdidas.
+[00:26:49.200] Entonces ese
+[00:26:52.720] Q es
+[00:26:54.799] igual a - n r
+[00:27:00.600] t logaritmo del volumen final sobre el
+[00:27:05.200] volumen inicial.
+[00:27:07.240] sobre
+[00:27:10.159] t y entonces esta delta s del
+[00:27:14.600] entorno más esta s del gas suma cer.
+[00:27:22.760] Entonces, en el proceso
+[00:27:25.279] reversible, la variación total de
+[00:27:27.559] entropie es
+[00:27:30.279] cero. Tengo una fuente que entregó
+[00:27:33.039] calor, hubo una expansión
+[00:27:36.279] isotérmica y es efectivamente reversible
+[00:27:39.320] porque yo este esta evolución la puedo
+[00:27:41.679] revertir.
+[00:27:44.159] Puedo hacer que el calor regrese a la
+[00:27:48.760] fuente ingresando trabajo al sistema y
+[00:27:52.600] todo está como era
+[00:27:54.679] antes, propio de los de las evoluciones
+[00:27:58.880] reversibles, delta s total igual a 0.
+[00:28:02.600] Pero, ¿dónde está el el el
+[00:28:08.240] la no quiero decir la trampa? ¿Dónde
+[00:28:11.320] está la diferencia entre una cosa y
+[00:28:13.120] otra? que si a mí me preguntan para la
+[00:28:15.919] expansión libre, ¿cuánto vale el cambio
+[00:28:17.679] de entropía?
+[00:28:20.200] Este, pero que y el de la fuente no, no
+[00:28:22.919] hay fuente en la expansión libre no hay
+[00:28:24.720] fuente. El gas
+[00:28:26.919] hizo, se expandió y hay un aumento de
+[00:28:30.159] entropía.
+[00:28:31.799] En el caso de la expansión
+[00:28:35.039] isotérmica, la variación de entropía
+[00:28:37.360] total es la del gas más la de la fuente
+[00:28:41.720] térmica, que fue la que generó el calor,
+[00:28:44.840] ah, que permitía que el gas se dilatara
+[00:28:48.120] sin pérdida de energía
+[00:28:50.000] interna. Ok.
+[00:29:19.240] son
+[00:29:21.679] generalizaciones, ¿no? Porque de un
+[00:29:23.600] estado de equilibrio no está
+[00:29:26.360] mal, ¿no?
+[00:29:28.880] Un estado de equilibrio no es el estado
+[00:29:30.600] de máxima entropía, porque puedes pasar
+[00:29:32.960] de un estado de equilibrio a otro estado
+[00:29:35.279] de equilibrio con un cambio de entropía
+[00:29:38.200] del
+[00:29:39.200] sistema. ¿Cierto? Que si pasas de un
+[00:29:41.320] estado de equilibrio a otro estado de
+[00:29:42.880] equilibrio a través de una evolución
+[00:29:46.320] reversible, la entropía total no va a
+[00:29:48.799] cambiar, pero si pasas a través de una
+[00:29:50.519] evolución irreversible, la entropía
+[00:29:52.799] total te va a
+[00:29:55.320] aumentar. Así que no, no.
+[00:29:59.880] No,
+[00:30:01.519] no, no te olvides que la entropie es una
+[00:30:04.200] función

@@ -1,0 +1,502 @@
+Transcripción automática o manual de YouTube. Sin revisión editorial.
+Tiempos relativos al video; VTT original conservado.
+
+[00:00:00.760] y la va a tener por igual en valor medio
+[00:00:03.840] la que tiene en un sentido la va a tener
+[00:00:05.839] en el otro y la va a tener en el tercero
+[00:00:08.639] porque no tiene por qué haber dentro del
+[00:00:11.360] recinto direcciones
+[00:00:14.400] privilegiadas
+[00:00:15.920] Entonces si una molécula de gas
+[00:00:19.800] monoatómico tiene una energía cinética
+[00:00:22.640] media que es 3 Med de kt es porque cada
+[00:00:26.920] grado de libertad de los tres que tiene
+[00:00:30.039] se lleva se lleva un medio de kt de
+[00:00:34.879] energía
+[00:00:37.079] cinética Ese es mi argumento es un
+[00:00:40.680] argumento estadístico y muy razonable si
+[00:00:44.239] no tengo direcciones privilegiadas estas
+[00:00:47.120] moléculas solo
+[00:00:48.879] pueden recibir energía en forma de
+[00:00:51.520] energía cinética no hay otra
+[00:00:54.800] manera si van a recibir energía en forma
+[00:00:57.879] de energía cinética y la energía
+[00:01:00.160] cinética total es 3 Med de
+[00:01:03.439] kt Bueno tengo que admitir que cada
+[00:01:06.119] grado de libertad consumirá un medio de
+[00:01:10.119] kt entonces un medio de kt por grado de
+[00:01:13.520] libertad hace 3 Med de kt en general y
+[00:01:18.200] entonces cb es 3 Med de r porque cb es
+[00:01:23.000] la cantidad de calor que hay que
+[00:01:24.680] entregar por mol para aumentar la
+[00:01:28.920] temperatura en una
+[00:01:31.240] unidad y estoy viendo el calor como una
+[00:01:35.119] forma energética que ingresa en un
+[00:01:38.040] sistema que lo único que puede hacer con
+[00:01:40.720] esa energía es moverse más
+[00:01:42.920] rápido muy bien pero entonces este
+[00:01:47.960] resultado no debe ser válido para
+[00:01:51.360] moléculas biat
+[00:01:53.799] cómicas Por qué Porque un gas de
+[00:01:57.399] moléculas
+[00:01:58.840] diatómicas
+[00:02:00.880] al cual esta fórmula ya no le
+[00:02:04.479] sirve las moléculas diatómicas que las
+[00:02:07.479] podemos
+[00:02:09.560] pensar como un átomo y otro
+[00:02:15.680] átomo hidrógeno 2 oxígeno 2 nitrógeno 2
+[00:02:20.879] etcétera etcétera ya no son
+[00:02:24.560] pelotitas ya pueden absorber energía de
+[00:02:28.160] mayor manera
+[00:02:31.360] pueden
+[00:02:35.000] desplazarse a lo largo de sus tres ejes
+[00:02:38.720] el centro de masa de la molécula se
+[00:02:40.879] puede mover en tres
+[00:02:42.720] direcciones y a su vez puede
+[00:02:45.720] rotar a lo largo de este eje Según como
+[00:02:50.959] la estoy dibujando yo puede rotar a lo
+[00:02:54.080] largo de ese eje o puede rotar a lo
+[00:02:57.040] largo de este eje obviamente la rota a
+[00:03:00.280] lo largo del eje que une las moléculas
+[00:03:02.599] no consume energía es decir su m su
+[00:03:05.239] energía cinética de rotación a lo largo
+[00:03:07.799] de este eje sería nula Entonces esta
+[00:03:10.480] molécula Cuántos grados de libertad
+[00:03:12.360] tiene tiene tres para el centro de masa
+[00:03:15.799] y 2 grados de libertad de
+[00:03:18.519] rotación y hay un principio que hay que
+[00:03:21.360] tomarlo como un axioma porque a este
+[00:03:23.480] nivel no se puede
+[00:03:28.080] demostrar porque
+[00:03:30.400] se analiza a
+[00:03:32.760] través de la termodinámica
+[00:03:35.959] estadística
+[00:03:37.760] cuántica que cada grado de
+[00:03:41.319] libertad consume la misma cantidad de
+[00:03:43.799] energía o dicho en otros términos de
+[00:03:46.799] toda la energía que hay se distribuye
+[00:03:50.519] equitativamente en todos los grados de
+[00:03:52.760] libertad que hay es la sociedad ideal la
+[00:03:56.040] riqueza se divide por el número de
+[00:04:00.200] cajitas que esa molécula puede
+[00:04:06.159] aceptar para almacenar esa energía la
+[00:04:10.680] puede almacenar en energía cinética de
+[00:04:15.040] rotación a lo largo del eje X en energía
+[00:04:18.479] cinética de rotación a lo largo del eje
+[00:04:21.680] y en energía cinética de rotación a lo
+[00:04:25.120] largo del eje Z en energía cinética de
+[00:04:29.720] de rotación a lo largo Perdón esta era
+[00:04:34.080] de traslación de rotación a lo largo del
+[00:04:38.840] eje Z y energía cinética de rotación a
+[00:04:43.960] lo largo del eje
+[00:04:45.880] Y ustedes me pueden preguntar Bueno no
+[00:04:48.880] pero un momento y la molécula no puede
+[00:04:51.960] hacer así porque si está amarrada tiene
+[00:04:56.240] un estado de fuerzas entre los dos
+[00:04:58.840] átomos no puede vibrar s puede vibrar es
+[00:05:02.960] más vibra pero la energía que usa para
+[00:05:07.240] vibrar es
+[00:05:09.600] despreciable en este primer modelo
+[00:05:12.600] frente a la energía cinética del centro
+[00:05:14.880] de masa y frente a la energía cinética
+[00:05:17.199] de rotación conclusión Cuántos grados de
+[00:05:20.800] libertad tiene esta molécula
+[00:05:23.880] cinco si un medio de
+[00:05:28.639] kt a cada grado de libertad Entonces
+[00:05:33.039] esta molécula va a tener una energía
+[00:05:35.720] cinética media que va como 5 medi de kt
+[00:05:42.319] y no como 3 Med de kt Entonces si va
+[00:05:46.400] como 5 medi de kt quiere decir que la
+[00:05:50.479] capacidad calorífica a volumen constante
+[00:05:54.120] esta era cierta para el
+[00:05:56.520] mono
+[00:05:58.319] atómico la la capacidad
+[00:06:01.720] calorífica a volumen constante para
+[00:06:06.599] la bía atómica va a
+[00:06:11.400] cambiar va a cambiar y va a
+[00:06:14.880] ser Perdón c
+[00:06:20.840] ve para una molécula bi atómica va a ser
+[00:06:24.880] 5 Med de
+[00:06:26.759] r y cuando se toman molécul
+[00:06:31.360] o gases helio 2 hidrógeno 2 nitrógeno 2
+[00:06:36.440] oxígeno
+[00:06:38.319] 2 y se mide la capacidad calorífica el
+[00:06:42.000] acuerdo es extraordinariamente
+[00:06:45.680] bueno Entonces nosotros vamos a tomar
+[00:06:48.319] estos resultados con la confianza que
+[00:06:50.479] vamos bien en nuestra termodinámica por
+[00:06:53.759] un lado hay un aspecto
+[00:06:55.520] fenomenológico cuánto entra Cuánto se va
+[00:07:00.520] Pero por otro lado
+[00:07:02.360] hay una teoría básica
+[00:07:06.240] elemental estadística sobre la capacidad
+[00:07:09.560] que tiene el gas de absorber la energía
+[00:07:13.000] que paulatinamente va dando resultados
+[00:07:15.639] muy
+[00:07:17.759] confiables muy
+[00:07:28.520] bien esto Entonces hasta aquí hemos
+[00:07:32.080] visto las propiedades de los
+[00:07:35.639] gases ideales
+[00:07:38.080] Ah vamos a resumir gas
+[00:07:48.360] ideal tiene una ecuación de
+[00:07:56.560] estado válida para el gas ideal
+[00:07:59.960] y
+[00:08:01.680] tiene
+[00:08:04.960] una calores específicos
+[00:08:09.280] molares iguales a 3 Med de r para un gas
+[00:08:15.039] monoatómico y 5 medi de r para una
+[00:08:19.319] molécula
+[00:08:24.360] diatómica la energía cinética
+[00:08:28.440] media
+[00:08:36.000] para el gas
+[00:08:37.760] monoatómico es 3 Med de
+[00:08:51.519] RT Sí
+[00:08:55.839] dici perdón diferenciamos usamos para
+[00:08:59.880] calor
+[00:09:02.880] específico Eh bueno eh buena pregunta
+[00:09:07.920] este en general el calor específico
+[00:09:10.959] molar es una c
+[00:09:13.160] mayúscula y el calor específico por
+[00:09:16.480] unidad de masa es una c minúscula y yo
+[00:09:20.000] las hago las dos iguales O sea que me
+[00:09:23.880] tienes que oír porque Bueno voy a tratar
+[00:09:26.920] de hacer que esta sea una mayúscula eh
+[00:09:30.959] casi siempre con los gases vamos a usar
+[00:09:33.920] el
+[00:09:35.600] molar O sea la cantidad de calor que hay
+[00:09:39.640] que entregar a un mol de gas el que sea
+[00:09:43.800] para aumentar su temperatura en 1 grado
+[00:09:47.120] el otro es la cantidad de calor que hay
+[00:09:49.360] que entregar a 1 G de gas O de lo que
+[00:09:53.560] sea para aumentar su temperatura a 1 G
+[00:09:56.680] ahora esta expresión ojo
+[00:09:59.880] no es válida para los líquidos ni para
+[00:10:02.240] la materia condensada solo es válida
+[00:10:05.160] para gases ideales monoatómico biat
+[00:10:08.720] cómico que es para lo cual yo tengo mi
+[00:10:12.399] pequeño minúsculo modelito de cómo es
+[00:10:16.839] que
+[00:10:18.640] funcionan las variables termodinámicas
+[00:10:21.920] que son macroscópicas asociadas al
+[00:10:25.200] comportamiento microscópico
+[00:10:27.839] individual muy bien
+[00:10:30.480] bien entonces ahora vamos a ver si uno
+[00:10:35.240] puede generalizar un poco el
+[00:10:42.519] comportamiento de esta forma de materia
+[00:10:46.120] que es el gas
+[00:10:50.160] ideal es
+[00:10:55.040] cierto que el gas ideal lo voy a dibujar
+[00:10:58.480] de cualquier forma para pensar en algo
+[00:11:03.279] general puede
+[00:11:05.639] ingresarle
+[00:11:07.800] energía térmica si quieren llamarla Al
+[00:11:11.040] Calor Recuerden que el calor es energía
+[00:11:14.240] en tránsito y a su vez el gas ideal
+[00:11:18.480] puede realizar
+[00:11:20.920] trabajo cuando aumenta su
+[00:11:26.639] volumen Asimismo el gas ideal puede
+[00:11:33.200] almacenar
+[00:11:35.440] internamente energía que haya
+[00:11:38.680] ingresado esa energía que ingresa y que
+[00:11:42.760] almacena el gas y de la cual ahora ya
+[00:11:46.560] empiezo a tener una idea de Qué es esa
+[00:11:49.800] energía cinética de las moléculas en
+[00:11:52.680] movimiento que depende de la temperatura
+[00:11:55.120] la voy a
+[00:11:58.240] llamar
+[00:12:00.200] u la energía
+[00:12:04.720] interna la energía interna del gas el
+[00:12:09.279] primer principio de la termodinámica
+[00:12:12.760] Establece que la cantidad de calor que
+[00:12:17.120] ingresa al
+[00:12:18.920] sistema se distribuye en
+[00:12:23.120] aumentar la energía interna y realizar
+[00:12:28.160] trabajo
+[00:12:30.720] dicho en otros
+[00:12:32.160] términos lo que
+[00:12:34.360] entra es igual a lo que se queda más lo
+[00:12:39.480] que se
+[00:12:41.040] va sobre un gas puedo incorporar energía
+[00:12:45.399] en forma de
+[00:12:46.680] calor eso dará lugar a un aumento de su
+[00:12:50.680] energía interna que voy a empezar a
+[00:12:53.639] pensar que es energía cinética media de
+[00:12:57.240] las moléculas que componen el gas y
+[00:12:59.959] parte se irá hacia afuera en forma de
+[00:13:03.079] trabajo mecánico lo cual requiere como
+[00:13:05.680] ustedes ya
+[00:13:06.959] saben cambio de
+[00:13:10.160] volumen eso escrito Así es el primer
+[00:13:13.959] principio de la
+[00:13:15.839] termodinámica
+[00:13:18.000] dice en última instancia que la energía
+[00:13:21.519] se conserva lo que
+[00:13:24.720] entra es
+[00:13:26.600] igual a lo que energía del sistema más
+[00:13:32.040] lo que se va en forma de trabajo
+[00:13:34.959] mecánico ahora
+[00:13:37.560] esto siempre entra nunca sale No si
+[00:13:41.800] puede el sistema
+[00:13:45.040] puede
+[00:13:50.680] tener o dar lugar mejor dicho a un
+[00:13:54.480] tránsito de energía
+[00:13:56.880] térmica que aquí
+[00:14:02.560] es
+[00:14:07.240] negativa y el trabajo puede ser
+[00:14:11.480] positivo o
+[00:14:14.199] negativo mi convención va a ser que la
+[00:14:18.600] cantidad de calor es positiva cuando
+[00:14:20.959] ingresa al sistema y negativa cuando
+[00:14:25.320] sale que el trabajo es positivo cuando
+[00:14:29.399] se realiza y negativo cuando ingresa
+[00:14:33.320] sobre el sistema es lo que llama la
+[00:14:35.720] convención egoísta el calor es energía
+[00:14:38.839] cuando viene dámela es positiva el
+[00:14:42.160] trabajo es energía
+[00:14:44.800] conveniente cuando es positivo el
+[00:14:47.480] sistema hizo trabajo cuando hay que
+[00:14:50.120] trabajar sobre el sistema el trabajo se
+[00:14:53.399] lo toma como negativo y cuando el
+[00:14:56.240] sistema eyecta o pierde energía en forma
+[00:15:01.360] de calor ese calor se considera como
+[00:15:05.079] negativo Entonces vamos a ver un poco
+[00:15:08.720] algunos ejemplos de
+[00:15:11.880] evoluciones que me permitan
+[00:15:14.480] calcular ese
+[00:15:17.120] balance
+[00:15:18.839] eh que es en
+[00:15:22.399] realidad el primer
+[00:15:27.959] principio
+[00:15:47.800] vamos a suponer que
+[00:15:49.639] tenemos un gas
+[00:15:52.079] ideal y que
+[00:15:54.560] representamos en un diagrama presión
+[00:15:57.920] volumen
+[00:16:01.160] un
+[00:16:03.680] estado
+[00:16:14.120] inicial que lo voy a llamar
+[00:16:18.720] uno
+[00:16:20.639] y que se evoluciona hasta un estado
+[00:16:25.399] final dos pasando por un estado
+[00:16:30.800] o bien se puede alcanzar el estado
+[00:16:35.519] 2s pasando por el estado intermedio
+[00:16:41.000] 4 y alcanzando el
+[00:16:44.480] estado
+[00:16:47.759] dos y vamos a calcular los trabajos
+[00:16:52.199] realizados supongan que se conocen las
+[00:16:54.639] coordenadas termodinámicas de cada uno
+[00:16:56.720] de los
+[00:16:57.839] vértices presión 1 el volumen 1 la
+[00:17:00.720] presión 3 el volumen 3 la presión 4 el
+[00:17:03.759] volumen 4 o sea se conocen los estados
+[00:17:07.760] de termodinámicos de cada uno de esos
+[00:17:10.360] estados yo paso del Estado un al dos con
+[00:17:14.160] un gas
+[00:17:15.600] ideal Cuál es la primera
+[00:17:18.400] evolución la primera evolución es
+[00:17:20.839] mantener la presión
+[00:17:22.880] constante aumentar el volumen
+[00:17:26.760] paulatinamente manteniendo la presión
+[00:17:30.200] hasta que se llega al estado 3 y luego
+[00:17:33.000] manteniendo constante el volumen
+[00:17:35.960] disminuir la presión obviamente va a
+[00:17:38.720] haber que
+[00:17:40.400] enfriarlo va a haber que enfriarlo hasta
+[00:17:43.080] llegar a este estado final muy bien Voy
+[00:17:46.760] a calcular Cuánto vale el trabajo 1 3 2
+[00:17:53.320] 1 3 2 quiere decir que salgo del Estado
+[00:17:56.120] 1 paso por 3 y llego a dos o sea voy por
+[00:18:00.880] la trayectoria 1 3 2 que tengo indicada
+[00:18:04.280] aquí Cuánto vale el trabajo que hace el
+[00:18:07.120] gas el trabajo que hace el gas va a ser
+[00:18:10.240] la integral de p diferencial B a lo
+[00:18:14.200] largo de la trayectoria que voy a seguir
+[00:18:17.280] evidentemente de 3 a 2 no va a haber
+[00:18:19.679] trabajo porque el volumen no cambia y el
+[00:18:22.200] trabajo mecánico
+[00:18:24.600] requiere el cambio de volumen Recuerden
+[00:18:27.760] que el diferencial de trabajo es p
+[00:18:33.200] diferencial de B si no hay cambio de
+[00:18:36.520] volumen no va a haber trabajo mecánico
+[00:18:38.880] realizado Entonces en este caso el único
+[00:18:42.799] trabajo mecánico es el
+[00:18:48.360] área
+[00:18:50.200] Esta que está en la trayectoria 1 3 la
+[00:18:54.039] presión es constante p sub 1 sale fuera
+[00:18:58.039] y me queda p sub 1 por V sub
+[00:19:04.960] 3 menos V sub 1 Ese es el trabajo
+[00:19:09.320] realizado en la trayectoria
+[00:19:14.760] 132 Cuál es el trabajo realizado en la
+[00:19:18.360] trayectoria
+[00:19:21.039] 142 en la trayectoria 142 en la primera
+[00:19:26.760] evolución el gas trabaja no trabaja
+[00:19:30.520] Porque el volumen es constante lo que
+[00:19:32.840] estoy haciendo es disminuir la presión
+[00:19:36.799] manteniendo constante el volumen tengo
+[00:19:39.280] la tapa del cilindro trancada eh estoy
+[00:19:43.080] disminuyendo la presión del gas
+[00:19:45.679] definitivamente porque lo estoy
+[00:19:47.080] enfriando por aquí pasa un isoterma por
+[00:19:50.559] aquí pasará otra por aquí pasará otra eh
+[00:19:54.480] las isotermas son las curvas presión
+[00:19:56.559] volumen de temperatura con constante
+[00:19:59.799] Entonces esta isoterma está una
+[00:20:02.159] temperatura mayor que esta que está una
+[00:20:04.600] temperatura mayor que esta lo que estoy
+[00:20:06.919] haciendo es enfriando el gas y
+[00:20:10.480] disminuyendo la presión manteniendo
+[00:20:13.360] volumen constante el gas no trabaja ahí
+[00:20:16.240] y aquí lo que estoy haciendo es
+[00:20:18.960] calentando el gas paso de un isoterma
+[00:20:22.120] baja a un isoterma superior estoy
+[00:20:24.960] calentando el gas la presión se mantiene
+[00:20:27.840] constante pero el gas se
+[00:20:30.280] dilata Entonces el trabajo se concentra
+[00:20:33.159] en la parte inferior que es cuando
+[00:20:35.880] cambia su volumen Y cuánto vale bueno
+[00:20:38.640] vale la integral de p diferencial de b y
+[00:20:42.919] la presión se mantiene constante en el
+[00:20:45.120] valor 4 o dos es la misma Y eso es lo
+[00:20:49.320] mismo que p sub
+[00:20:52.799] 4 por V
+[00:20:55.360] sub2 men V sub4
+[00:20:59.760] 4 Okay b sub2 - b
+[00:21:04.039] sub4 es
+[00:21:07.720] esto b4 es igual a
+[00:21:10.559] B1 y b2 es igual a
+[00:21:14.120] B3 quiere decir que B3 - B1 Este cambio
+[00:21:19.679] de volumen es igual a este cambio de
+[00:21:24.640] volumen los cambios de volumen son los
+[00:21:27.039] mismos acá y acá pero las presiones no
+[00:21:31.279] son las mismas la presión 1 Es mayor que
+[00:21:34.080] la presión 4 conclusión conclusión el
+[00:21:38.080] trabajo
+[00:21:39.880] 132 Es mayor que el trabajo
+[00:21:45.240] 142 y sin embargo fui al mismo
+[00:21:50.880] punto
+[00:21:55.600] Ah bueno claro peso uno es mayor que
+[00:21:58.240] peso cu lo ves gráficamente todo este
+[00:22:02.160] [Aplausos]
+[00:22:04.320] trabajo realizado Es mayor que
+[00:22:08.400] este que es el que obtengo en la segunda
+[00:22:13.559] evolución Entonces si voy de uno a dos
+[00:22:17.360] por la trayectoria 3 el sistema trabaja
+[00:22:20.760] más que si voy de uno a dos por la
+[00:22:23.360] trayectoria 4 el estado final es el
+[00:22:26.520] mismo conclusión
+[00:22:29.120] el trabajo depende del
+[00:22:32.000] camino el trabajo termodinámico depende
+[00:22:35.840] del camino o sea el trabajo
+[00:22:38.320] termodinámico no es un diferencial
+[00:22:41.279] Exacto el trabajo termodinámico no es
+[00:22:45.640] una función potencial que solo depende
+[00:22:49.360] de los
+[00:22:50.559] extremos ustedes ya en algún momento se
+[00:22:54.559] encontraron con trabajos que no
+[00:23:00.039] cam quién a ver algún
+[00:23:05.520] ejemplo la fuerza gravitatoria cuando
+[00:23:08.120] trabaja no depende del camino vaya por
+[00:23:11.240] donde vaya si tengo dos puntos fijos si
+[00:23:13.960] voy así o si voy así el trabajo es el
+[00:23:16.720] mismo este este trabajo de termodinámico
+[00:23:20.679] es
+[00:23:21.640] distinto si depende del
+[00:23:24.320] camino no es el mismo con este ejemplo
+[00:23:27.000] ya lo estoy mostrando
+[00:23:28.960] es más el trabajo cerrado No va a ser
+[00:23:33.200] cero si yo
+[00:23:35.559] voy por este camino y
+[00:23:39.279] vuelvo por este camino el trabajo neto
+[00:23:43.480] va a ser el área encerrada y no va a ser
+[00:23:47.360] cero y si voy en el sentido 1 3 2 4 1 el
+[00:23:54.360] trabajo total realizado va a ser
+[00:23:56.799] positivo y si voy en el sentido 1 4 2 3
+[00:24:01.919] 1 el trabajo realizado va a ser negativo
+[00:24:05.640] de modo que el trabajo en la trayectoria
+[00:24:10.559] cerrada es distinto de cero o sea el
+[00:24:14.400] trabajo termodinámico no es
+[00:24:17.679] conservativo muy
+[00:24:19.760] bien con el calor en un proceso
+[00:24:24.080] termodinámico pasa lo
+[00:24:26.640] mismo No solo depende del Estado inicial
+[00:24:30.120] y final depende del Camino al igual que
+[00:24:33.960] el
+[00:24:57.320] trabajo
+[00:25:16.520] consideremos el caso de un sistema
+[00:25:19.080] termodinámico Un gas ideal que
+[00:25:22.360] está en contacto con lo que se llama una
+[00:25:26.000] fuente
+[00:25:27.320] térmica una cosa que asegura que el gas
+[00:25:30.080] está siempre a la misma
+[00:25:32.360] temperatura y que está inicialmente a la
+[00:25:35.399] presión p sub V sub y a temperatura
+[00:25:39.919] constante t si quieren la llamamos t
+[00:25:45.440] sub y el gas se
+[00:25:52.760] expande hasta que ocupa una presión p
+[00:25:55.919] sub 1 V
+[00:25:57.240] sub1
+[00:25:59.679] sub hace lo que se llama una expansión
+[00:26:03.399] Cómo se
+[00:26:04.600] llama
+[00:26:06.159] isotérmica se expande a temperatura
+[00:26:09.240] constante está permanentemente en
+[00:26:11.960] contacto térmico con la Fuente térmica a
+[00:26:15.520] temperatura t sub Entonces
+[00:26:19.120] perdón su
+[00:26:22.440] evolución
+[00:26:25.279] es una disminución de presión y aumento
+[00:26:30.039] de
+[00:26:31.120] volumen a lo largo de la isoterma t
+[00:26:37.679] sub estaba
+[00:26:43.960] aquí y termina
+[00:26:51.279] acá a lo largo de la isoterma t = t sub
+[00:26:55.480] 0 el gas se expande
+[00:27:01.440] el gas se
+[00:27:06.120] expande absorbió una cierta cantidad de
+[00:27:12.039] calor para dar lugar a esta expansión y
+[00:27:16.240] se
+[00:27:17.320] realizó un cierto
+[00:27:21.240] trabajo el trabajo que se realizó aquí
+[00:27:24.120] yo ya lo
+[00:27:25.720] calculé es
+[00:27:29.120] el número de
+[00:27:30.960] moles es un trabajo sobre un isoterma yo
+[00:27:34.159] ya lo calculé en un par de de
+[00:27:36.440] oportunidades el número de moles por r
+[00:27:39.600] sobre t sub 0 por el logaritmo de B1
+[00:27:43.679] sobre
+[00:27:45.080] B el gas se expande realiza un trabajo
+[00:27:49.760] que es el área bajo la
+[00:27:51.960] curva sobre la cual evoluciona que en
+[00:27:54.640] este caso es una
+[00:27:56.399] isoterma ingresa una cantidad de
+[00:28:02.159] calor realiza una cierta cantidad de
+[00:28:05.720] trabajo ahora esta misma
+[00:28:11.039] experiencia yo la puedo repetir
+[00:28:15.559] así Este era el gas
+[00:28:19.760] inicial que estaba confinado
+[00:28:26.240] aquí y ahora
+[00:28:33.159] encierro encierro eso en un recipiente
+[00:28:36.600] que se llama un recipiente
+[00:28:39.120] adiabático o sea un recipiente en el
+[00:28:42.480] cual no
+[00:28:44.960] hay no permite el ingreso de
+[00:28:48.480] calor por ejemplo un recipiente que un
+[00:28:52.159] buen material adiabático es el
+[00:28:55.120] anime el
+[00:28:57.039] asbesto o sea un material donde no hay
+[00:28:59.679] posibilidades de intercambio
+[00:29:07.799] térmico eh Perdón Disculpen Muchas
+[00:29:16.039] gracias porque es
+[00:29:18.880] pdb verdad Entonces es p es en r t sobre
+[00:29:24.720] B la B de abajo va con el logaritmo al
+[00:29:28.440] me queda tien mucha razón
+[00:29:32.159] Disculpa tenía otra pregunta por acá esa
+[00:29:36.200] misma Ok Muchas
+[00:29:38.240] gracias Muy bien Entonces ahora lo que
+[00:29:40.720] vamos a hacer es rodear ese gas que
+[00:29:44.679] estaba con estas variables
+[00:29:47.000] termodinámicas
+[00:29:49.120] iniciales con un material que impide que
+[00:29:52.159] ingrese el calor vamos a cambiar este
+[00:29:56.559] pistón

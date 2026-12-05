@@ -1,0 +1,478 @@
+Transcripción automática o manual de YouTube. Sin revisión editorial.
+Tiempos relativos al video; VTT original conservado.
+
+[00:00:01.400] Pero ojo, porque el trabajo mecánico es
+[00:00:03.480] un cambio de volumen
+[00:00:05.680] que sirve
+[00:00:10.200] para mover algo.
+[00:00:13.160] Acá cambió el volumen y yo eso no lo
+[00:00:15.960] puedo recuperar mecánicamente.
+[00:00:19.920] Fue un trabajo tan desordenado
+[00:00:23.400] que me encuentro con que el gas
+[00:00:26.599] sigue a la misma temperatura, aumentó el
+[00:00:28.760] volumen, disminuyó la presión y yo no
+[00:00:30.759] gané nada.
+[00:00:33.520] Eso se llama una expansión libre.
+[00:00:37.719] Acá hubo trabajo, aquí no hubo trabajo,
+[00:00:41.680] aquí ingresó calor
+[00:00:44.640] que le pasó la fuente térmica.
+[00:00:47.920] Aquí no ingresó calor, puesto que no
+[00:00:50.960] puede ingresar calor. Conclusión, el
+[00:00:54.600] calor
+[00:00:56.359] Q
+[00:01:00.879] también depende de la trayectoria.
+[00:01:19.280] El trabajo depende del camino,
+[00:01:22.680] el calor depende del camino.
+[00:01:27.759] No obstante,
+[00:01:30.560] hay algo que no depende del camino,
+[00:01:34.560] que es esa función u
+[00:01:41.520] energía interna del gas.
+[00:02:11.920] Si la energía interna del gas
+[00:02:15.200] es la medida del estado energético de
+[00:02:19.640] Las moléculas que componen el gas,
+[00:02:23.920] la energía interna del gas solo depende
+[00:02:30.879] para el gas ideal,
+[00:02:38.160] solo depende de t, de la temperatura
+[00:02:42.360] y entonces
+[00:02:46.480] no depende
+[00:02:51.080] del camino.
+[00:03:00.599] La energía interna del gas no depende
+[00:03:03.120] del camino porque es la medida de la
+[00:03:06.040] energía cinética media almacenada por el
+[00:03:09.280] gas. Solo depende de la temperatura para
+[00:03:12.080] el gas ideal y no depende del camino. ¿Y
+[00:03:15.080] cuánto vale?
+[00:03:17.000] Bueno,
+[00:03:18.720] dijimos que la energía interna del gas,
+[00:03:24.519] dijimos que la energía, bueno, vamos a
+[00:03:26.319] demostrar
+[00:04:34.080] Tomamos
+[00:04:36.199] n moles de gas
+[00:04:41.560] a presión P sub0 en un volumen B sub0
+[00:04:47.120] a temperatura T sub0.
+[00:04:51.600] Hacemos una evolución en la cual el
+[00:04:53.720] volumen se mantenga constante.
+[00:05:00.520] Ingresamos
+[00:05:02.479] una cierta cantidad de calor Q,
+[00:05:09.400] volumen constante.
+[00:05:13.320] Ingresa esa masa de calor. ¿Qué va a
+[00:05:16.080] hacer el gas?
+[00:05:17.800] El gas no puede trabajar porque el
+[00:05:20.199] volumen es constante.
+[00:05:22.319] Va a tomar esa energía
+[00:05:25.240] calorífica, se va a calentar. ¿Y qué va
+[00:05:29.120] a hacer? Va a aumentar su energía
+[00:05:30.759] interna. va a aumentar la energía
+[00:05:33.080] cinética media de las moléculas que lo
+[00:05:34.960] componen. De modo que
+[00:05:41.880] el ingreso de calor,
+[00:05:44.520] que es igual al aumento de energía
+[00:05:47.840] interna más el trabajo que realiza el
+[00:05:52.319] gas aquí se reduce a eso
+[00:05:57.479] porque el gas no trabaja, porque está
+[00:05:59.960] confinado a tener volumen constante.
+[00:06:03.160] Pero este calor está entrando en un
+[00:06:05.560] sistema volumen constante. Entonces,
+[00:06:08.560] vale decir que ese calor
+[00:06:12.319] que entra generará en n moles
+[00:06:19.080] de calor específico C sub D un aumento
+[00:06:23.120] de temperatura delta T.
+[00:06:28.440] Este calor está ingresando a volumen
+[00:06:31.280] constante.
+[00:06:33.280] Entonces, el incremento de temperatura
+[00:06:35.720] que resulta es el que corresponde a una
+[00:06:39.240] evolución a volumen constante.
+[00:06:42.599] Ese incremento
+[00:06:44.840] energético en el gas va a ser igual al
+[00:06:49.160] aumento de la energía interna. Quiere
+[00:06:53.160] decir que la función energía interna
+[00:06:57.199] para el gas es el número de moles por el
+[00:07:01.080] calor específico a volumen constante por
+[00:07:04.240] la temperatura absoluta.
+[00:07:08.879] ¿Por qué enseguida? ¿Por qué
+[00:07:14.879] no pongo u a volumen constante? Porque
+[00:07:18.639] acabo de mostrar que u es una función de
+[00:07:21.960] estado.
+[00:07:23.479] No importa por dónde vaya, solo depende
+[00:07:27.360] del estado inicial y el estado final.
+[00:07:30.240] Entonces, su forma en general va a ser
+[00:07:34.080] la de una función que es proporcional a
+[00:07:36.039] la temperatura. O mejor dicho, sus
+[00:07:39.479] cambios
+[00:07:41.680] serán
+[00:07:46.759] donde este se ve, ya veo que me lo van a
+[00:07:49.800] preguntar, es el calor específico molar.
+[00:07:56.159] Número de moles, calor específico molar.
+[00:07:59.720] Alguien me estaba por preguntar algo.
+[00:08:04.159] Esa Q pequeña es igual a la Q grande.
+[00:08:10.520] Lo siento.
+[00:08:15.520] Muy bien.
+[00:08:19.960] Entonces, reescribimos el primer
+[00:08:22.520] principio de la termodinámica.
+[00:08:25.240] Cantidad de calor que ingresa se
+[00:08:28.360] distribuye en incremento de energía
+[00:08:32.320] interna
+[00:08:33.880] más
+[00:08:36.159] trabajo realizado.
+[00:08:40.519] Estas cantidades son siempre positivas,
+[00:08:43.440] ¿no?
+[00:08:45.920] Cuando el calor ingresa es positivo,
+[00:08:49.920] negativo cuando sale. Cuando la energía
+[00:08:53.720] interna aumenta
+[00:08:56.200] es porque aumenta la temperatura.
+[00:08:59.000] El trabajo realizado es positivo
+[00:09:02.600] cuando el sistema lo realiza y negativo
+[00:09:05.800] en el caso contrario.
+[00:09:13.399] Fundamental recordar
+[00:09:16.519] que ni el trabajo
+[00:09:19.880] ni
+[00:09:21.600] el calor son funciones de estado.
+[00:09:27.440] ni esta ni esta, o sea, dependen del
+[00:09:31.600] camino,
+[00:09:33.640] no solo de las variables termodinámicas
+[00:09:36.640] iniciales y finales. La energía interna,
+[00:09:39.440] por otra parte, solo depende de la
+[00:09:42.320] temperatura para el caso del gas ideal.
+[00:09:45.079] es la medida.
+[00:09:47.160] Esta energía interna es la medida de la
+[00:09:50.480] energía cinética media
+[00:09:53.959] almacenada en el gas ideal y que solo
+[00:09:56.079] depende de la temperatura.
+[00:09:59.279] Bueno, entonces vamos a ver ahora
+[00:10:02.160] algunas evoluciones características
+[00:10:05.880] de los gases.
+[00:10:11.300] [Aplausos]
+[00:10:16.120] Bueno, antes que eso, vamos a hacer un
+[00:10:17.560] ejemplo.
+[00:10:38.600] Ajá. Tenemos en un diagrama
+[00:10:41.959] presión volumen
+[00:10:44.800] un estado inicial,
+[00:10:47.480] un estado a, un estado final,
+[00:10:52.800] un estado B.
+[00:10:56.040] Y el sistema evoluciona
+[00:10:58.680] del estado inicial al final
+[00:11:02.000] a través de una trayectoria que pasa por
+[00:11:04.440] A
+[00:11:06.079] través de una trayectoria que pasa por
+[00:11:08.399] B.
+[00:11:10.320] Y dice que
+[00:11:13.160] en la trayectoria IAF
+[00:11:19.279] ingresan
+[00:11:22.200] 50 calorías
+[00:11:27.120] y se realiza un trabajo
+[00:11:31.120] de 20 calorías.
+[00:11:33.959] El trabajo, que es una medida de
+[00:11:36.079] energía, se puede medir en jouuls, como
+[00:11:39.399] es habitual, pero también se puede medir
+[00:11:41.320] en calorías, porque una caloría son 418
+[00:11:44.360] J. La caloría es unidad de energía. Eh,
+[00:11:48.200] entonces puedo expresar el trabajo
+[00:11:51.639] en calorías. Si esto lo multiplico por
+[00:11:53.880] 4,18, me da el trabajo expresado en
+[00:11:56.920] Jules.
+[00:11:58.839] Y dice que cuando se va por la
+[00:12:01.720] trayectoria IBF,
+[00:12:08.440] Q
+[00:12:10.920] es
+[00:12:12.680] 36 calorías.
+[00:12:17.480] Y pregunta entonces, ¿qué trabajo se
+[00:12:20.000] realiza?
+[00:12:22.199] En ese caso,
+[00:12:24.440] bueno,
+[00:12:26.480] eh tengo que tener la hoja cerca porque
+[00:12:28.399] hay más datos.
+[00:12:30.320] Bueno, empecemos a contestar esa
+[00:12:31.880] pregunta. IF,
+[00:12:34.760] ¿qué tipo de evolución es? Es una
+[00:12:36.760] evolución a volumen constante
+[00:12:41.920] de I a A. Y es una evolución a presión
+[00:12:45.440] constante de A F.
+[00:12:48.880] ¿Qué está pasando de I a A? A volumen
+[00:12:52.600] constante está aumentando la presión.
+[00:12:55.560] Luego, recuerden
+[00:12:58.399] que esta ecuación liga o amarra
+[00:13:04.320] todos los estados de equilibrio del gas.
+[00:13:07.800] Vamos a suponer que voy lentamente
+[00:13:11.040] de modo que nunca me aparte de estados
+[00:13:13.600] de equilibrio. Eh, a volumen constante
+[00:13:17.040] aumento la presión, tiene que aumentar
+[00:13:20.160] la temperatura, lógico, por aquí pasa un
+[00:13:23.959] isoterma, por aquí pasará otra, por aquí
+[00:13:27.720] pasará otra. Estoy aumentando la
+[00:13:30.279] temperatura para pasar de I aumentando
+[00:13:34.720] la temperatura para pasar de AF
+[00:13:37.480] necesariamente.
+[00:13:39.199] Aquí lo hago manteniendo constante el
+[00:13:41.360] volumen. Aumenta la presión, aumenta la
+[00:13:44.360] temperatura. Aquí lo voy a hacer
+[00:13:46.680] manteniendo constante la presión.
+[00:13:49.320] Aumenta el volumen, aumenta la
+[00:13:51.000] temperatura. Muy bien. ¿Qué dice el
+[00:13:54.160] primer principio de la evolución? dice
+[00:13:56.959] que el calor que ingresa
+[00:13:59.959] va a generar aumento o disminución de
+[00:14:04.000] energía interna y va a generar
+[00:14:09.199] trabajo mecánico positivo o negativo.
+[00:14:14.079] De IA a F entra una cantidad de calor
+[00:14:17.120] que son 50 calorías
+[00:14:20.720] y se realizan 20 calorías de trabajo.
+[00:14:25.079] Lógico que el trabajo sea positivo, es
+[00:14:27.920] un trabajo de expansión. Esta
+[00:14:32.759] área.
+[00:14:37.720] Ah, entonces, ¿qué quiere decir? Quiere
+[00:14:41.199] decir que está ingresando calor en el
+[00:14:43.600] sistema,
+[00:14:45.240] que el sistema está realizando trabajo
+[00:14:49.680] que está aumentando la temperatura y
+[00:14:52.240] entonces va a aumentar la energía
+[00:14:53.759] interna.
+[00:14:54.959] Quiere decir que de los 50 que entran,
+[00:15:00.560] 20 se recuperan en forma de trabajo.
+[00:15:04.519] Quiere decir que delta U necesariamente
+[00:15:07.600] tiene que ser 30. El aumento de energía
+[00:15:11.040] interna del sistema es 30. ¿Por qué
+[00:15:13.959] aumenta la energía interna? Porque el
+[00:15:15.720] gas se calienta.
+[00:15:18.120] Eh, al pasar de I a F, el gas se
+[00:15:21.320] calienta y la energía interna aumenta en
+[00:15:25.680] 30 calorías.
+[00:15:30.000] Eh, 50 - 20 30. Muy bien. Ahora dice,
+[00:15:36.040] ahora dice,
+[00:15:38.759] vamos a poner acá
+[00:15:42.240] este
+[00:15:46.199] delta u eh if.
+[00:15:54.720] Recuerden que u es función de estado,
+[00:15:57.920] solo depende de estado inicial y final.
+[00:16:00.759] Okay, dice, ahora va por de Ib a F.
+[00:16:04.199] Conviene ver un poco qué es lo que pasa
+[00:16:06.920] ahora. Mantiene constante la presión y
+[00:16:10.199] aumenta el volumen. P constante, el
+[00:16:12.920] volumen aumenta, aumenta la temperatura.
+[00:16:18.000] Entonces hay un aumento de temperatura
+[00:16:22.240] y luego se mantiene constante el
+[00:16:25.480] volumen, aumenta la presión, si vuelve a
+[00:16:28.880] aumentar la temperatura,
+[00:16:31.600] pero en esta rama BF no hay trabajo,
+[00:16:35.600] solo hay trabajo en la rama IB y el
+[00:16:38.839] trabajo realizado es menor
+[00:16:42.639] porque el sistema evoluciona cambiando
+[00:16:46.839] el volumen en la misma cantidad, pero a
+[00:16:48.800] una presión menor.
+[00:16:50.959] Entonces, ¿cuánto vale el trabajo
+[00:16:53.680] realizado en la rama inferior?
+[00:16:57.240] Yo lo podría calcular si me dieran las
+[00:17:00.000] coordenadas de los extremos, porque yo
+[00:17:02.600] sé calcular cuánto vale un trabajo a
+[00:17:05.240] presión constante. Sí, pero no conozco
+[00:17:07.559] estas coordenadas.
+[00:17:09.480] Pero lo que puedo decir es nuevamente de
+[00:17:13.039] I a B a f. El QBF
+[00:17:18.220] [Música]
+[00:17:20.000] tiene que ser igual al aumento de
+[00:17:22.880] energía interna
+[00:17:26.640] más
+[00:17:28.520] el trabajo que se realiza en IBF.
+[00:17:34.960] Ahí tengo un estudiante que estoy
+[00:17:36.320] preguntando que me diga algo, pero no me
+[00:17:38.080] dice nada.
+[00:17:39.320] es uno que me revisa mucho la
+[00:17:40.880] nomenclatura
+[00:17:42.840] y no me dice nada, no me pregunta por
+[00:17:45.000] qué aquí no pongo B. No pongo B porque
+[00:17:48.679] esto es un cambio de energía interna. No
+[00:17:51.919] depende de que pase por B o que pase por
+[00:17:55.240] A, solo depende de I y de F, nada más.
+[00:18:01.120] Entonces, ya lo calculé.
+[00:18:04.159] Bueno, pues entonces estos son 30
+[00:18:06.559] calorías.
+[00:18:09.159] que no voy por el camino anterior, no
+[00:18:11.120] importa,
+[00:18:13.000] no importa el cambio de energía interna
+[00:18:16.559] que es función de estado, solo depende
+[00:18:18.720] del estado inicial y final, no así con
+[00:18:21.559] el calor, no así con el trabajo.
+[00:18:24.679] Entonces, si estas son 30 y estas son
+[00:18:28.039] 36,
+[00:18:30.039] el trabajo que se hace
+[00:18:32.720] en IB,
+[00:18:34.960] esto
+[00:18:36.640] son seis calorías,
+[00:18:40.559] obviamente menos que antes. Antes se
+[00:18:43.520] hacían 20, ahora se obtienen seis. ¿Por
+[00:18:47.360] qué? Bueno, que porque va por otro
+[00:18:48.880] camino. Antes era toda esta área y ahora
+[00:18:52.880] es nada más que esta.
+[00:18:56.720] Bien.
+[00:18:59.480] El problema sigue.
+[00:19:12.760] dice que
+[00:19:15.039] para volver de f
+[00:19:18.559] a través de esta trayectoria
+[00:19:27.440] dice que para volver.
+[00:19:43.360] Eh,
+[00:19:49.280] no, perdón, W
+[00:19:52.440] fi
+[00:19:55.159] a lo largo de la trayectoria curva.
+[00:19:58.520] El trabajo realizado es de
+[00:20:03.080] -13 calorías, o sea, se realiza trabajo
+[00:20:07.200] sobre el sistema.
+[00:20:09.120] Y entonces pregunta, ¿qué cantidad de
+[00:20:12.200] calor
+[00:20:14.799] se intercambia
+[00:20:16.840] de f a i a lo largo de la trayectoria
+[00:20:21.120] curva?
+[00:20:24.720] Bueno,
+[00:20:26.440] en realidad es muy simple. Mi evolución
+[00:20:29.400] ahora es entre f e i.
+[00:20:32.919] El sistema pasa por esta trayectoria de
+[00:20:35.760] la cual no conozco
+[00:20:37.799] su forma analítica
+[00:20:41.679] sobre el sistema. Ahora se va a realizar
+[00:20:44.440] un trabajo así negativo porque se
+[00:20:48.559] recorre en el sentido contrario,
+[00:20:52.320] se recorre de modo que el trabajo
+[00:20:55.799] es negativo, o sea, hay una disminución
+[00:20:58.320] de volumen
+[00:21:00.600] y entonces nuevamente yo puedo escribir
+[00:21:04.039] como para cualquier evolución
+[00:21:07.000] el calor intercambiado de f a I a lo
+[00:21:10.880] largo de la trayectoria curva va a ser
+[00:21:14.200] igual al cambio de energía interna de
+[00:21:19.640] fai más el trabajo realizado de fí a lo
+[00:21:25.520] largo de la trayectoria curva. Para
+[00:21:28.440] estas dos cantidades tengo que
+[00:21:30.240] especificar por dónde voy porque no son
+[00:21:33.320] función de estado, que depende solo de
+[00:21:36.440] los estados inicial y final. Para esta
+[00:21:38.960] no.
+[00:21:40.159] Entonces,
+[00:21:42.039] si voy de f a I,
+[00:21:45.159] como la energía interna de I a F son 30
+[00:21:48.919] calorías, quiere decir que el sistema al
+[00:21:51.520] calentarse
+[00:21:54.559] aumenta su energía interna en 30
+[00:21:57.080] calorías, está en un estado energético
+[00:21:59.799] mayor, al regresar
+[00:22:04.600] pierde esas 30 calorías, puesto que va a
+[00:22:07.679] un estado energético inferior.
+[00:22:10.600] No importa el camino,
+[00:22:13.080] importa que los estados iniciales y
+[00:22:15.400] finales sean el mismo y ajusto el signo,
+[00:22:18.880] teniendo en cuenta que la trayectoria la
+[00:22:21.559] hago de f a i. El sistema pierde energía
+[00:22:28.799] y resulta que se realizan sobre el
+[00:22:32.159] sistema 13.
+[00:22:34.720] Luego tienen que entrar,
+[00:22:38.440] perdón, tienen que salir del sistema 43
+[00:22:42.720] calorías.
+[00:22:45.559] Eso es la cantidad de calor
+[00:22:48.039] intercambiada
+[00:22:50.200] cuando el sistema pasa
+[00:22:53.080] de f a I. O sea, el sistema libera al
+[00:22:58.200] exterior 43 calorías en forma de calor.
+[00:23:02.720] Si esas 43 calorías las tomo, me pueden
+[00:23:07.000] servir para calentar algo con un ingreso
+[00:23:11.440] de 43 calorías. O sea, el sistema libera
+[00:23:15.679] energía térmica.
+[00:23:31.080] Bueno,
+[00:23:34.039] eh
+[00:23:38.200] ahora dice, si u inicial
+[00:23:42.200] es de 10 calorías,
+[00:23:48.120] ¿cuánto vale U final?
+[00:23:50.919] Bueno, si u inicial, si la energía
+[00:23:53.159] interna aquí era 10 y para pasar aquí
+[00:23:59.159] aumenta a 30, quiere decir que U final
+[00:24:02.360] es 40.
+[00:24:17.320] Y ahora dice, si un en B
+[00:24:26.080] es 22
+[00:24:29.720] calorías,
+[00:24:32.200] ¿cuánto vale el calor para ir de I a B?
+[00:24:40.360] ¿Cuánto vale el calor intercambiado para
+[00:24:42.919] ir de I a B? Entiendo que por esa
+[00:24:46.080] trayectoria.
+[00:24:47.760] Bueno,
+[00:24:54.080] bueno, el calor intercambiado para ir de
+[00:24:56.600] I a B será el aumento de energía interna
+[00:25:02.200] para ir de I a B más el trabajo
+[00:25:05.640] realizado para ir de I a B.
+[00:25:08.799] Luego, el calor intercambiado para ir de
+[00:25:11.840] I a B será el cambio de energía interna
+[00:25:16.480] entre I y B.
+[00:25:19.360] Si en I
+[00:25:21.679] 22,
+[00:25:23.679] será 11. No, no, 12.
+[00:25:29.000] 12
+[00:25:31.799] más el trabajo IB.
+[00:25:35.840] Pero el trabajo IB
+[00:25:39.279] ya lo había calculado.
+[00:25:42.360] Es el mismo que el IBF.
+[00:25:45.200] El trabajo IBF es lo mismo que el IB,
+[00:25:48.159] porque de B a F no hay trabajo. Así que
+[00:25:50.880] son 6. 12 + 6, la respuesta es 18.
+[00:26:00.120] Muy bien.
+[00:26:05.240] Bueno,
+[00:26:08.039] vamos a repasar
+[00:26:10.679] brevemente
+[00:26:13.200] qué
+[00:26:18.159] de I
+[00:26:20.279] a B el volumen. No,
+[00:26:24.080] no, no, no. Lo que es constante es la
+[00:26:25.600] presión.
+[00:26:28.559] El volumen no es constante.
+[00:26:35.200] Bueno, entonces vamos a repasar
+[00:26:36.919] brevemente
+[00:26:38.960] el
+[00:26:43.480] las evoluciones
+[00:26:46.159] a las que puede dar lugar un gas
+[00:26:50.200] e el nombre que tienen
+[00:26:53.960] la llamada isocora.
+[00:26:59.440] Es una evolución
+[00:27:01.919] a volumen constante.
+[00:27:11.200] Eh,
+[00:27:13.279] esto es un isocora.
+[00:27:23.080] A ver si tengo acá.
+[00:27:25.520] Okay. Eh, voy a dibujar así
+[00:27:35.159] un flujo de un un familia de isotermas.
+[00:27:41.399] Esta es una isocora,
+[00:27:43.679] una transformación a volumen constante.
+[00:27:47.440] Ah, aumenta o disminuye la presión. La
+[00:27:50.640] puedo recorrer en uno u otro sentido con
+[00:27:54.159] el correspondiente aumento o disminución
+[00:27:56.919] de volumen.
+[00:28:00.279] Esta
+[00:28:02.200] transformación
+[00:28:04.039] es una isobara.
+[00:28:11.559] isobara de bar de presión constante,
+[00:28:14.559] quiere decir que P
+[00:28:16.880] es una constante.
+[00:28:21.640] Una isoterma
+[00:28:27.880] es una evolución en la cual la
+[00:28:30.000] temperatura es constante.
+[00:28:36.120] Por ejemplo,
+[00:28:49.159] esta
+[00:28:51.919] es una evolución
+[00:28:54.799] isotérmica.
+[00:28:57.240] La temperatura se mantiene constante.
+[00:28:59.840] Eh, esta temperatura
+[00:29:02.480] T1 es mayor que esta temperatura T2, que
+[00:29:05.519] es mayor que esta T3, que es mayor que
+[00:29:08.080] esta T4.
+[00:29:10.360] Y habría que ver, hay que ver cómo es
+[00:29:14.080] una evolución adiabática,
+[00:29:17.000] o sea, una adiabática es una en la cual
+[00:29:20.960] no ingresa calor.
+[00:29:35.720] En las adiabáticas, imaginemos una
+[00:29:38.279] expansión adiabática si no ingresa
+[00:29:41.640] calor.
+[00:29:43.760] Vamos a escribir el primer principio
+[00:29:45.440] acá.
+[00:29:47.080] Q =
+[00:29:50.679] delta U más w.
+[00:29:54.000] Si no ingresa calor
+[00:29:56.840] y el sistema se expande, quiere decir
+[00:30:00.080] que realiza trabajo.
+[00:30:02.840] Si realiza trabajo positivo, ¿de dónde
+[00:30:05.880] viene ese trabajo
+[00:30:08.200] de disminución de energía interna?
+[00:30:11.720] como del como Q es cer0, entonces si el
+[00:30:15.399] sistema trabaja
+[00:30:17.679] con un trabajo

@@ -1,0 +1,559 @@
+{
+  "sections": [
+    {
+      "class": 18,
+      "section": 0,
+      "title": "Qué caracteriza a un fluido",
+      "url": "clase-18.html#apartado-1",
+      "source": "conocimiento/clases/clase-18.txt",
+      "text_sha256": "210d04cadbc7498e1f7be849595e419050af0e4a2d78ad3f1591c0861d58fb8b",
+      "figure": "fluido",
+      "complementary_topics": [
+        "fluidos-y-densidad"
+      ],
+      "paragraphs": 3
+    },
+    {
+      "class": 18,
+      "section": 1,
+      "title": "Presión y fuerzas sobre una superficie",
+      "url": "clase-18.html#apartado-2",
+      "source": "conocimiento/clases/clase-18.txt",
+      "text_sha256": "61fb54d083f0898927f05e49c68c78ae9080281b3c48959d8a3698ac7c9ad4ce",
+      "figure": "presion",
+      "complementary_topics": [
+        "presion-y-equilibrio-hidrostatico"
+      ],
+      "paragraphs": 2
+    },
+    {
+      "class": 18,
+      "section": 2,
+      "title": "Deducción de la ecuación hidrostática",
+      "url": "clase-18.html#apartado-3",
+      "source": "conocimiento/clases/clase-18.txt",
+      "text_sha256": "3ef63c0341231f20bfedf3f66570c6d8ed03b71b6b7913936223cf2743a0756c",
+      "figure": "columna",
+      "complementary_topics": [
+        "presion-y-equilibrio-hidrostatico"
+      ],
+      "paragraphs": 4
+    },
+    {
+      "class": 18,
+      "section": 3,
+      "title": "Modelo de atmósfera compresible",
+      "url": "clase-18.html#apartado-4",
+      "source": "conocimiento/clases/clase-18.txt",
+      "text_sha256": "6023749e5c262175cd875fbe43bca88b59de904224ab78a3c1e05dbfb050c1ec",
+      "figure": "atmosfera",
+      "complementary_topics": [
+        "presion-y-equilibrio-hidrostatico"
+      ],
+      "paragraphs": 3
+    },
+    {
+      "class": 18,
+      "section": 4,
+      "title": "Manómetros y líquidos inmiscibles",
+      "url": "clase-18.html#apartado-5",
+      "source": "conocimiento/clases/clase-18.txt",
+      "text_sha256": "191d858daa6509711a39515da93cb7366c9312b44966edca9c0ba0455691fa80",
+      "figure": "capas",
+      "complementary_topics": [
+        "manometros"
+      ],
+      "paragraphs": 3
+    },
+    {
+      "class": 18,
+      "section": 5,
+      "title": "Pascal y Arquímedes",
+      "url": "clase-18.html#apartado-6",
+      "source": "conocimiento/clases/clase-18.txt",
+      "text_sha256": "e250fd6b9a2240d1e1845418b698bed839c56851184618c12e21871039854f76",
+      "figure": "empuje",
+      "complementary_topics": [
+        "pascal-y-prensa-hidraulica",
+        "arquimedes-y-peso-aparente"
+      ],
+      "paragraphs": 5
+    },
+    {
+      "class": 19,
+      "section": 0,
+      "title": "Separar peso, empuje y volumen sumergido",
+      "url": "clase-19.html#apartado-1",
+      "source": "conocimiento/clases/clase-19.txt",
+      "text_sha256": "a5f7b11a979bcb7ff5226a6b8287d266b9d572055df54d4e290fd61f72285981",
+      "figure": "flotacion",
+      "complementary_topics": [
+        "flotacion-y-carga"
+      ],
+      "paragraphs": 3
+    },
+    {
+      "class": 19,
+      "section": 1,
+      "title": "Ejemplo del iceberg",
+      "url": "clase-19.html#apartado-2",
+      "source": "conocimiento/clases/clase-19.txt",
+      "text_sha256": "ddfe573c1f0eb35ffce7820d003fa4bcd1323913b1d5e519252347c8d51d8c6b",
+      "figure": "iceberg",
+      "complementary_topics": [
+        "flotacion-y-carga"
+      ],
+      "paragraphs": 3
+    },
+    {
+      "class": 19,
+      "section": 2,
+      "title": "Un bloque en agua y en aceite",
+      "url": "clase-19.html#apartado-3",
+      "source": "conocimiento/clases/clase-19.txt",
+      "text_sha256": "290d9585d35d4e62252eca903baa71e04595485061bf44883e732143c4d69c16",
+      "figure": "bloque-dos-liquidos",
+      "complementary_topics": [
+        "arquimedes-y-peso-aparente"
+      ],
+      "paragraphs": 3
+    },
+    {
+      "class": 19,
+      "section": 3,
+      "title": "Oscilaciones de una varilla flotante",
+      "url": "clase-19.html#apartado-4",
+      "source": "conocimiento/clases/clase-19.txt",
+      "text_sha256": "f61b419955a1a0148d583d0a237f9d76ca96c287349cf1d338422be849da8a07",
+      "figure": "varilla",
+      "complementary_topics": [
+        "flotacion-y-carga"
+      ],
+      "paragraphs": 4
+    },
+    {
+      "class": 19,
+      "section": 4,
+      "title": "Hielo que se derrite y pregunta de la moneda",
+      "url": "clase-19.html#apartado-5",
+      "source": "conocimiento/clases/clase-19.txt",
+      "text_sha256": "18c363becfcdb0479c18065f3ef4961b045d9ecb85eddfe67067ec69ae2a28fb",
+      "figure": "hielo-moneda",
+      "complementary_topics": [
+        "flotacion-y-carga"
+      ],
+      "paragraphs": 2
+    },
+    {
+      "class": 20,
+      "section": 0,
+      "title": "Descripción macroscópica y medición de temperatura",
+      "url": "clase-20.html#apartado-1",
+      "source": "conocimiento/clases/clase-20.txt",
+      "text_sha256": "f949c9e443dd2d8bfe98f797a14f969a85b26d4c425cb21910dc9fcfa9d9ef90",
+      "figure": "termometro-gas",
+      "complementary_topics": [
+        "temperatura-equilibrio-escalas"
+      ],
+      "paragraphs": 4
+    },
+    {
+      "class": 20,
+      "section": 1,
+      "title": "Corrección de las escalas y límites de la cobertura",
+      "url": "clase-20.html#apartado-2",
+      "source": "conocimiento/clases/clase-20.txt",
+      "text_sha256": "5dcc5ce24809b851a6921ab16d730ccace1ac137c6d8e0f1db7e13918b274ae3",
+      "figure": "conversion",
+      "complementary_topics": [
+        "temperatura-equilibrio-escalas"
+      ],
+      "paragraphs": 4
+    },
+    {
+      "class": 20,
+      "section": 2,
+      "title": "Mol, masa molar y ecuación de estado",
+      "url": "clase-20.html#apartado-3",
+      "source": "conocimiento/clases/clase-20.txt",
+      "text_sha256": "c74fbccac4a10466c72f13c89f841379cce37c00c4560b1dfd4fd8f0f3243959",
+      "figure": "moles",
+      "complementary_topics": [
+        "gas-ideal-mol-avogadro"
+      ],
+      "paragraphs": 3
+    },
+    {
+      "class": 20,
+      "section": 3,
+      "title": "Trabajo durante una expansión isotérmica",
+      "url": "clase-20.html#apartado-4",
+      "source": "conocimiento/clases/clase-20.txt",
+      "text_sha256": "0857c4589f462b6517cf5ae50147375eccf18b77c00dddb6a347b067e8097db3",
+      "figure": "isoterma",
+      "complementary_topics": [
+        "trabajo-pv-trayectoria"
+      ],
+      "paragraphs": 4
+    },
+    {
+      "class": 20,
+      "section": 4,
+      "title": "Deducción microscópica de la presión",
+      "url": "clase-20.html#apartado-5",
+      "source": "conocimiento/clases/clase-20.txt",
+      "text_sha256": "c18886f5489550f25724921ac0c8fc8814daf8679923053f862af5e4249a169a",
+      "figure": "impacto",
+      "complementary_topics": [
+        "modelo-molecular-presion"
+      ],
+      "paragraphs": 4
+    },
+    {
+      "class": 21,
+      "section": 0,
+      "title": "Repaso de dilatación y gas ideal",
+      "url": "clase-21.html#apartado-1",
+      "source": "conocimiento/clases/clase-21.txt",
+      "text_sha256": "fcebdc66daf6101c8598d963558809adda62fccfdcdd1e6c0593ddeb45836238",
+      "figure": "dilatacion",
+      "complementary_topics": [
+        "gas-ideal-mol-avogadro"
+      ],
+      "paragraphs": 3
+    },
+    {
+      "class": 21,
+      "section": 1,
+      "title": "Isotermas, presión y trabajo",
+      "url": "clase-21.html#apartado-2",
+      "source": "conocimiento/clases/clase-21.txt",
+      "text_sha256": "e1a571d7f03e7782e4ad055cbca1d528b9e9cff4030cb0a5eae96a1a05601764",
+      "figure": "piston",
+      "complementary_topics": [
+        "trabajo-pv-trayectoria"
+      ],
+      "paragraphs": 3
+    },
+    {
+      "class": 21,
+      "section": 2,
+      "title": "Interpretación cinética de la temperatura",
+      "url": "clase-21.html#apartado-3",
+      "source": "conocimiento/clases/clase-21.txt",
+      "text_sha256": "526d553407001c1c08f8050cf67e5c7990ff86535282bc386217b005abab4ad6",
+      "figure": "rms",
+      "complementary_topics": [
+        "temperatura-rapidez-rms"
+      ],
+      "paragraphs": 4
+    },
+    {
+      "class": 21,
+      "section": 3,
+      "title": "Calor y equivalente mecánico",
+      "url": "clase-21.html#apartado-4",
+      "source": "conocimiento/clases/clase-21.txt",
+      "text_sha256": "a6cf9f83411475575cb2d71a4ef775a38e971d3e4c2308b3f1634a7be195fd9d",
+      "figure": "joule",
+      "complementary_topics": [
+        "calor-capacidad-equivalente"
+      ],
+      "paragraphs": 4
+    },
+    {
+      "class": 21,
+      "section": 4,
+      "title": "Calor latente y separación de etapas",
+      "url": "clase-21.html#apartado-5",
+      "source": "conocimiento/clases/clase-21.txt",
+      "text_sha256": "f389511de90b1106cfe33c65821cdfb9506068f2f18ff9c93520c671468417aa",
+      "figure": "fase",
+      "complementary_topics": [
+        "calorimetria-cambios-fase"
+      ],
+      "paragraphs": 4
+    },
+    {
+      "class": 22,
+      "section": 0,
+      "title": "Grados de libertad y capacidades molares",
+      "url": "clase-22.html#apartado-1",
+      "source": "conocimiento/clases/clase-22.txt",
+      "text_sha256": "1f1d5c9d8bdfee9bb01513c68635a099e0b5b5b682c7bcc93eebf0c5f90a672a",
+      "figure": "modos",
+      "complementary_topics": [
+        "equiparticion-grados-libertad"
+      ],
+      "paragraphs": 3
+    },
+    {
+      "class": 22,
+      "section": 1,
+      "title": "Primera ley y convención de signos",
+      "url": "clase-22.html#apartado-2",
+      "source": "conocimiento/clases/clase-22.txt",
+      "text_sha256": "fc15449657c6f77b95895bd3f0bff48af17dd530edea35d1b6efac3012e5d054",
+      "figure": "energia",
+      "complementary_topics": [
+        "primera-ley-signos",
+        "capacidades-calorificas"
+      ],
+      "paragraphs": 5
+    },
+    {
+      "class": 22,
+      "section": 2,
+      "title": "Expansión libre frente a isotérmica reversible",
+      "url": "clase-22.html#apartado-3",
+      "source": "conocimiento/clases/clase-22.txt",
+      "text_sha256": "7ae0c7fb48687ceaf54b94ba35c851286c1da0dc4fbf1b302b4bc1249015232d",
+      "figure": "expansion-libre",
+      "complementary_topics": [
+        "procesos-termodinamicos"
+      ],
+      "paragraphs": 3
+    },
+    {
+      "class": 22,
+      "section": 3,
+      "title": "Ejemplo de dos caminos entre I y F",
+      "url": "clase-22.html#apartado-4",
+      "source": "conocimiento/clases/clase-22.txt",
+      "text_sha256": "cd6688a8e9c3d72b01c04218df5738af8bf5f661ab95620cfe68ba3f62474935",
+      "figure": "rutas",
+      "complementary_topics": [
+        "trabajo-pv-trayectoria"
+      ],
+      "paragraphs": 4
+    },
+    {
+      "class": 22,
+      "section": 4,
+      "title": "Procesos y deducción de la adiabática reversible",
+      "url": "clase-22.html#apartado-5",
+      "source": "conocimiento/clases/clase-22.txt",
+      "text_sha256": "6f3a591bc02a9e1635d0111ac351ef1c4ec0e6d8e9d7621ab8af5a005b4bbd89",
+      "figure": "adiabatica",
+      "complementary_topics": [
+        "procesos-termodinamicos",
+        "limites-y-aplicaciones"
+      ],
+      "paragraphs": 4
+    },
+    {
+      "class": 23,
+      "section": 0,
+      "title": "Dirección natural y reversibilidad",
+      "url": "clase-23.html#apartado-1",
+      "source": "conocimiento/clases/clase-23.txt",
+      "text_sha256": "c432c25cdccd0413f40f3dd811ab8b56cb034894f8f415ec02ce60642816206e",
+      "figure": "reversibilidad",
+      "complementary_topics": [
+        "direccion-y-reversibilidad"
+      ],
+      "paragraphs": 3
+    },
+    {
+      "class": 23,
+      "section": 1,
+      "title": "Balance de una máquina térmica y de un refrigerador",
+      "url": "clase-23.html#apartado-2",
+      "source": "conocimiento/clases/clase-23.txt",
+      "text_sha256": "c9f21d099f70343d09bacedb2df0596f5c91eb3a3b4317a99a98cf64db07fc24",
+      "figure": "motor",
+      "complementary_topics": [
+        "enunciados-y-maquinas",
+        "refrigeradores-y-bombas"
+      ],
+      "paragraphs": 4
+    },
+    {
+      "class": 23,
+      "section": 2,
+      "title": "Construcción del ciclo de Carnot",
+      "url": "clase-23.html#apartado-3",
+      "source": "conocimiento/clases/clase-23.txt",
+      "text_sha256": "22be7b3bc5d935b99b9a1a468f7d19536c3bec4e88df1f6f532cc52d95a53d32",
+      "figure": "carnot",
+      "complementary_topics": [
+        "carnot-y-limites"
+      ],
+      "paragraphs": 5
+    },
+    {
+      "class": 23,
+      "section": 3,
+      "title": "Enunciados de Kelvin–Planck y Clausius",
+      "url": "clase-23.html#apartado-4",
+      "source": "conocimiento/clases/clase-23.txt",
+      "text_sha256": "fe9d724d3d84d9f6e352ac12377db1495653efc3e1fe7b18e42419217adcc0d1",
+      "figure": "refrigerador",
+      "complementary_topics": [
+        "enunciados-y-maquinas"
+      ],
+      "paragraphs": 4
+    },
+    {
+      "class": 23,
+      "section": 4,
+      "title": "Rendimiento máximo y temperatura absoluta",
+      "url": "clase-23.html#apartado-5",
+      "source": "conocimiento/clases/clase-23.txt",
+      "text_sha256": "9e1be930b15550cac4beebd2decd26b24433ec75fd2899f0bb917ea686d9b9a2",
+      "figure": "eficiencia",
+      "complementary_topics": [
+        "carnot-y-limites"
+      ],
+      "paragraphs": 3
+    },
+    {
+      "class": 24,
+      "section": 0,
+      "title": "De Carnot a una función de estado",
+      "url": "clase-24.html#apartado-1",
+      "source": "conocimiento/clases/clase-24.txt",
+      "text_sha256": "b16d895b208efa1310e408d7dd94faa6281c775498b62dfd881a4ad3e5405e77",
+      "figure": "entropia",
+      "complementary_topics": [
+        "calcular-entropia"
+      ],
+      "paragraphs": 4
+    },
+    {
+      "class": 24,
+      "section": 1,
+      "title": "Entropía del sistema y entropía total",
+      "url": "clase-24.html#apartado-2",
+      "source": "conocimiento/clases/clase-24.txt",
+      "text_sha256": "0ea0a19a85eae327dd8da1239a151d55f3af96287b1879b8fee284f39809af21",
+      "figure": "entorno",
+      "complementary_topics": [
+        "balances-y-desigualdad"
+      ],
+      "paragraphs": 4
+    },
+    {
+      "class": 24,
+      "section": 2,
+      "title": "Expansión libre de un gas ideal",
+      "url": "clase-24.html#apartado-3",
+      "source": "conocimiento/clases/clase-24.txt",
+      "text_sha256": "1f8f7c46e49bf39efe984ccc9eb908bce4481d686adee8a298ed1de5402de45c",
+      "figure": "expansion-libre",
+      "complementary_topics": [
+        "calcular-entropia"
+      ],
+      "paragraphs": 4
+    },
+    {
+      "class": 24,
+      "section": 3,
+      "title": "La entropía descarta máquinas imposibles",
+      "url": "clase-24.html#apartado-4",
+      "source": "conocimiento/clases/clase-24.txt",
+      "text_sha256": "f11ab0afc5fad3f17221ca868cb2c636c7ea3ecd67356ac9d781f0c1fde84e92",
+      "figure": "motor",
+      "complementary_topics": [
+        "balances-y-desigualdad"
+      ],
+      "paragraphs": 3
+    },
+    {
+      "class": 24,
+      "section": 4,
+      "title": "Fusión reversible y contacto entre cuerpos",
+      "url": "clase-24.html#apartado-5",
+      "source": "conocimiento/clases/clase-24.txt",
+      "text_sha256": "085ddf7740ad70783028250212db8aa83b76d517f6a171b3e3dc401de80591bd",
+      "figure": "calorimetria",
+      "complementary_topics": [
+        "calcular-entropia",
+        "balances-y-desigualdad"
+      ],
+      "paragraphs": 4
+    },
+    {
+      "class": 25,
+      "section": 0,
+      "title": "Cómo resolver un proceso por tramos",
+      "url": "clase-25.html#apartado-1",
+      "source": "conocimiento/clases/clase-25.txt",
+      "text_sha256": "707037d4d17dbcd1a66f465e3e7c148856d25f548e8023869cd77465708784f1",
+      "figure": "caminos-clase25",
+      "complementary_topics": [
+        "procesos-termodinamicos"
+      ],
+      "paragraphs": 2
+    },
+    {
+      "class": 25,
+      "section": 1,
+      "title": "Camino A: expansión isotérmica y calentamiento isócoro",
+      "url": "clase-25.html#apartado-2",
+      "source": "conocimiento/clases/clase-25.txt",
+      "text_sha256": "82b96176d965316669e98138f78727dc17a0593be59cdb1e2c18012a32937252",
+      "figure": "caminos-clase25",
+      "complementary_topics": [
+        "trabajo-pv-trayectoria"
+      ],
+      "paragraphs": 3
+    },
+    {
+      "class": 25,
+      "section": 2,
+      "title": "Camino B: compresión isotérmica y expansión isobárica",
+      "url": "clase-25.html#apartado-3",
+      "source": "conocimiento/clases/clase-25.txt",
+      "text_sha256": "28d7915cefd643b132d89197241ef2556aa20efd5d51131bd086b31403bc1919",
+      "figure": "caminos-clase25",
+      "complementary_topics": [
+        "primera-ley-signos"
+      ],
+      "paragraphs": 4
+    },
+    {
+      "class": 25,
+      "section": 3,
+      "title": "Ejercicio intermedio con enunciado incompleto",
+      "url": "clase-25.html#apartado-4",
+      "source": "conocimiento/clases/clase-25.txt",
+      "text_sha256": "564b47a1f9f0fda32a29a8365dc7e93f709bb7de807c3113c8a742ad977757ff",
+      "figure": "restricciones",
+      "complementary_topics": [
+        "procesos-termodinamicos"
+      ],
+      "paragraphs": 2
+    },
+    {
+      "class": 25,
+      "section": 4,
+      "title": "Dos cámaras separadas por un pistón adiabático",
+      "url": "clase-25.html#apartado-5",
+      "source": "conocimiento/clases/clase-25.txt",
+      "text_sha256": "b4e5e0a3a36842a79ff7e9169f772201868d02ad16f38f5a9c41e7839aeef521",
+      "figure": "dos-camaras",
+      "complementary_topics": [
+        "procesos-termodinamicos"
+      ],
+      "paragraphs": 5
+    },
+    {
+      "class": 25,
+      "section": 5,
+      "title": "Corrección del cálculo de entropía de las cámaras",
+      "url": "clase-25.html#apartado-6",
+      "source": "conocimiento/clases/clase-25.txt",
+      "text_sha256": "1b3d6b1a8126c171cb7a703f5dda0bdce0d544f88e0dc9f91b353191d97641bc",
+      "figure": "dos-camaras",
+      "complementary_topics": [
+        "balances-y-desigualdad"
+      ],
+      "paragraphs": 4
+    }
+  ],
+  "inferred_parts": 3,
+  "classes": 8,
+  "new_figures": 10,
+  "source_priority": "Clases; reconstrucciones identificadas; guía y libros como complemento"
+}

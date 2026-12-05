@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "primary_knowledge": "../../conocimiento/base-conocimiento.json",
+  "readable_classes": "../../conocimiento/clases/",
+  "full_transcripts": "../../conocimiento/transcripciones/",
+  "inferred_bridges": "../../conocimiento/reconstrucciones/",
+  "coverage_and_page_mapping": "../../conocimiento/COBERTURA.md",
+  "editorial_corrections": "../../conocimiento/CORRECCIONES.md",
+  "source_priority": [
+    "Edición conceptual trazable a las clases de Canal USB",
+    "Notas del usuario: pendientes de incorporar",
+    "Sears y Figueroa para contraste físico y material complementario"
+  ],
+  "public_pages_updated_from_this_source": false,
+  "local_pages_built_from_this_source": true,
+  "local_class_pages": "../dist/clase-18.html a ../dist/clase-25.html",
+  "comparison_report": "comparacion-clases.md",
+  "verification_report": "../qa/course-report.json",
+  "usage": "Consultar la cobertura actual en la base estructurada. Los segmentos de transcripción no son fórmulas validadas. El campo reconstructions contiene puentes inferidos, no transcripciones: conservar su identificación e hipótesis al adaptarlos. El ciclo de la clase 25 es un ejemplo condicionado, no el ejercicio original confirmado. Los apartados con review requieren atender la limitación descrita."
+}

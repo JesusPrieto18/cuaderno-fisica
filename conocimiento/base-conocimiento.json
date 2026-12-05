@@ -1,0 +1,933 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-04T01:53:02.811414+00:00",
+  "primary_source": "Clases 18 a 25 de Canal USB; edición conceptual de subtítulos aportados por el usuario",
+  "user_notes_status": "pendientes_de_aportar",
+  "audio_and_board_verified": false,
+  "classes": [
+    {
+      "class_number": 18,
+      "title": "Fluidos, densidad y equilibrio hidrostático",
+      "parts_expected": 5,
+      "parts_available": 5,
+      "missing_video_ids": [],
+      "parts_with_inferred_bridge": 0,
+      "reconstruction_files": [],
+      "knowledge_file": "clases/clase-18.txt",
+      "transcript_file": "transcripciones/clase-18.txt",
+      "editorial_sections": 6,
+      "platform_targets": {
+        "hidrostatica": [
+          "fluidos-y-densidad",
+          "presion-y-equilibrio-hidrostatico",
+          "manometros",
+          "pascal-y-prensa-hidraulica",
+          "arquimedes-y-peso-aparente"
+        ]
+      }
+    },
+    {
+      "class_number": 19,
+      "title": "Arquímedes, flotación y ejemplos",
+      "parts_expected": 5,
+      "parts_available": 5,
+      "missing_video_ids": [],
+      "parts_with_inferred_bridge": 0,
+      "reconstruction_files": [],
+      "knowledge_file": "clases/clase-19.txt",
+      "transcript_file": "transcripciones/clase-19.txt",
+      "editorial_sections": 5,
+      "platform_targets": {
+        "hidrostatica": [
+          "flotacion-y-carga",
+          "arquimedes-y-peso-aparente"
+        ]
+      }
+    },
+    {
+      "class_number": 20,
+      "title": "Temperatura, gas ideal y modelo molecular",
+      "parts_expected": 5,
+      "parts_available": 4,
+      "missing_video_ids": [
+        "oFp7vvhK0tk"
+      ],
+      "parts_with_inferred_bridge": 1,
+      "reconstruction_files": [
+        "reconstrucciones/clase-20-parte-2.txt"
+      ],
+      "knowledge_file": "clases/clase-20.txt",
+      "transcript_file": "transcripciones/clase-20.txt",
+      "editorial_sections": 5,
+      "platform_targets": {
+        "calor": [
+          "temperatura-equilibrio-escalas",
+          "trabajo-pv-trayectoria"
+        ],
+        "cinetica": [
+          "gas-ideal-mol-avogadro",
+          "modelo-molecular-presion",
+          "temperatura-rapidez-rms"
+        ]
+      }
+    },
+    {
+      "class_number": 21,
+      "title": "Temperatura microscópica, calor y cambios de fase",
+      "parts_expected": 5,
+      "parts_available": 4,
+      "missing_video_ids": [
+        "Pom4WCH4LGs"
+      ],
+      "parts_with_inferred_bridge": 1,
+      "reconstruction_files": [
+        "reconstrucciones/clase-21-parte-2.txt"
+      ],
+      "knowledge_file": "clases/clase-21.txt",
+      "transcript_file": "transcripciones/clase-21.txt",
+      "editorial_sections": 5,
+      "platform_targets": {
+        "calor": [
+          "calor-capacidad-equivalente",
+          "calorimetria-cambios-fase"
+        ],
+        "cinetica": [
+          "temperatura-rapidez-rms",
+          "limites-y-aplicaciones"
+        ]
+      }
+    },
+    {
+      "class_number": 22,
+      "title": "Capacidades caloríficas y primera ley",
+      "parts_expected": 5,
+      "parts_available": 5,
+      "missing_video_ids": [],
+      "parts_with_inferred_bridge": 0,
+      "reconstruction_files": [],
+      "knowledge_file": "clases/clase-22.txt",
+      "transcript_file": "transcripciones/clase-22.txt",
+      "editorial_sections": 5,
+      "platform_targets": {
+        "calor": [
+          "primera-ley-signos",
+          "procesos-termodinamicos",
+          "trabajo-pv-trayectoria"
+        ],
+        "cinetica": [
+          "equiparticion-grados-libertad",
+          "capacidades-calorificas"
+        ]
+      }
+    },
+    {
+      "class_number": 23,
+      "title": "Segunda ley, máquinas y ciclo de Carnot",
+      "parts_expected": 5,
+      "parts_available": 5,
+      "missing_video_ids": [],
+      "parts_with_inferred_bridge": 0,
+      "reconstruction_files": [],
+      "knowledge_file": "clases/clase-23.txt",
+      "transcript_file": "transcripciones/clase-23.txt",
+      "editorial_sections": 5,
+      "platform_targets": {
+        "entropia": [
+          "direccion-y-reversibilidad",
+          "enunciados-y-maquinas",
+          "refrigeradores-y-bombas",
+          "carnot-y-limites"
+        ]
+      }
+    },
+    {
+      "class_number": 24,
+      "title": "Entropía y balances entre sistema y entorno",
+      "parts_expected": 4,
+      "parts_available": 4,
+      "missing_video_ids": [],
+      "parts_with_inferred_bridge": 0,
+      "reconstruction_files": [],
+      "knowledge_file": "clases/clase-24.txt",
+      "transcript_file": "transcripciones/clase-24.txt",
+      "editorial_sections": 5,
+      "platform_targets": {
+        "entropia": [
+          "calcular-entropia",
+          "balances-y-desigualdad"
+        ]
+      }
+    },
+    {
+      "class_number": 25,
+      "title": "Problemas integradores de termodinámica",
+      "parts_expected": 4,
+      "parts_available": 3,
+      "missing_video_ids": [
+        "611euyOB_NU"
+      ],
+      "parts_with_inferred_bridge": 1,
+      "reconstruction_files": [
+        "reconstrucciones/clase-25-parte-2.txt"
+      ],
+      "knowledge_file": "clases/clase-25.txt",
+      "transcript_file": "transcripciones/clase-25.txt",
+      "editorial_sections": 6,
+      "platform_targets": {
+        "calor": [
+          "procesos-termodinamicos",
+          "primera-ley-signos"
+        ],
+        "entropia": [
+          "calcular-entropia",
+          "balances-y-desigualdad"
+        ]
+      }
+    }
+  ],
+  "knowledge": {
+    "18": {
+      "title": "Fluidos, densidad y equilibrio hidrostático",
+      "sections": [
+        {
+          "title": "Qué caracteriza a un fluido",
+          "references": [
+            {
+              "video_id": "53pcFWQnq5g",
+              "start": "04:00",
+              "end": "17:00"
+            }
+          ],
+          "text": "Un fluido puede ser líquido o gas. Se deforma de manera continua bajo un esfuerzo cortante sostenido. En reposo, el modelo de fluido simple utilizado aquí no sostiene esfuerzos tangenciales: las fuerzas de contacto son normales a las superficies. Esto no significa que un fluido en movimiento carezca de viscosidad.\n\nLa densidad local relaciona una pequeña masa con el volumen que ocupa: rho = dm/dV. La densidad media es rho_media = m/V. Si la densidad es uniforme, ambas coinciden. En el modelo de medio continuo, el elemento es pequeño respecto del sistema pero contiene muchas moléculas.\n\nLos líquidos se aproximan como incompresibles en los problemas del curso; la densidad de un gas puede variar mucho con presión y temperatura. Como referencia aproximada, rho_agua = 1000 kg/m³ = 1 g/cm³. No se adopta el dato verbal dudoso sobre la densidad del granito: debe consultarse una tabla con condiciones especificadas.",
+          "review": null
+        },
+        {
+          "title": "Presión y fuerzas sobre una superficie",
+          "references": [
+            {
+              "video_id": "53pcFWQnq5g",
+              "start": "18:00",
+              "end": "24:00"
+            }
+          ],
+          "text": "La presión es un escalar: p = dF_normal/dA. Su unidad SI es el pascal, 1 Pa = 1 N/m². La fuerza sí tiene dirección. Sobre una superficie de un cuerpo cuya normal n apunta hacia el fluido, la fuerza ejercida por el fluido es dF = -p n dA.\n\nPara presión uniforme y superficie plana, el módulo de la fuerza normal es F = pA. Si la presión varía a lo largo de la superficie, hay que integrar. La presión atmosférica local no es una constante universal; se usa el valor medido o el dato del problema.",
+          "review": null
+        },
+        {
+          "title": "Deducción de la ecuación hidrostática",
+          "references": [
+            {
+              "video_id": "53pcFWQnq5g",
+              "start": "24:00",
+              "end": "30:04"
+            },
+            {
+              "video_id": "27Y-z3osRhQ",
+              "start": "00:00",
+              "end": "08:00"
+            }
+          ],
+          "text": "Considérese una lámina horizontal de fluido de área A y espesor dh. Elegimos h positivo hacia abajo. El equilibrio vertical exige que la fuerza ascendente en la cara inferior compense la fuerza descendente superior y el peso:\n\n  (p + dp)A - pA = rho g A dh.\n  dp/dh = rho g.\n\nSi rho y g son constantes, integrar desde h = 0 hasta h da p(h) = p(0) + rho g h. Si se usa una coordenada z positiva hacia arriba, la misma ley se escribe dp/dz = -rho g. El cambio de signo corresponde a la elección del eje.\n\nLa presión crece con la profundidad porque el fluido inferior debe sostener el peso situado encima. A igual altura, dos puntos del mismo fluido conectado y en equilibrio tienen la misma presión. Si hay capas de distinta densidad, la integración se hace por tramos; no se usa una sola densidad para todo el recorrido.",
+          "review": null
+        },
+        {
+          "title": "Modelo de atmósfera compresible",
+          "references": [
+            {
+              "video_id": "27Y-z3osRhQ",
+              "start": "15:00",
+              "end": "27:00"
+            }
+          ],
+          "text": "El curso propone como hipótesis rho/rho_0 = p/p_0. Con z positivo hacia arriba y g constante:\n\n  dp/dz = -(rho_0 g/p_0)p.\n  dp/p = -(rho_0 g/p_0) dz.\n  ln(p/p_0) = -(rho_0 g/p_0)z.\n  p(z) = p_0 exp[-rho_0 g z/p_0].\n\nLa disminución exponencial es una consecuencia de ese modelo. No describe automáticamente cualquier atmósfera. Para un gas ideal de composición fija, la proporcionalidad rho ∝ p corresponde a temperatura constante. A alturas pequeñas puede despreciarse la diferencia de presión del gas si es pequeña frente a las presiones relevantes del problema.",
+          "review": null
+        },
+        {
+          "title": "Manómetros y líquidos inmiscibles",
+          "references": [
+            {
+              "video_id": "jVGD8LU9ohA",
+              "start": "00:00",
+              "end": "02:14"
+            },
+            {
+              "video_id": "Xe5jKCR3y5c",
+              "start": "00:00",
+              "end": "11:00"
+            }
+          ],
+          "text": "En un tubo en U se recorre el líquido desde una presión conocida hasta la desconocida. Al bajar una altura h se suma rho g h; al subir se resta. La diferencia de altura se mide verticalmente, aunque el tubo esté inclinado o tenga una forma irregular.\n\nSi el gas empuja hacia abajo el nivel de su rama, p_gas - p_atm = rho g h. Si ocurre la situación contraria, cambia el signo. No conviene memorizar un signo sin dibujar los niveles.\n\nCon dos líquidos inmiscibles abiertos a la misma presión exterior y columnas referidas al mismo nivel de comparación, rho_1 g h_1 = rho_2 g h_2. Por tanto rho_1/rho_2 = h_2/h_1. El líquido más denso necesita una columna más corta para producir la misma diferencia de presión. No deben igualarse presiones de puntos cualesquiera solo porque pertenezcan al mismo dibujo.",
+          "review": null
+        },
+        {
+          "title": "Pascal y Arquímedes",
+          "references": [
+            {
+              "video_id": "Xe5jKCR3y5c",
+              "start": "14:00",
+              "end": "30:17"
+            },
+            {
+              "video_id": "JRl6R56IWN4",
+              "start": "00:00",
+              "end": "02:03"
+            }
+          ],
+          "text": "Pascal: al aumentar la presión aplicada a un líquido confinado, ese incremento se transmite al resto del líquido al restablecerse el equilibrio, bajo la aproximación de incompresibilidad. La propagación física tarda un tiempo; el modelo estático no describe el transitorio.\n\nArquímedes puede deducirse imaginando un volumen de fluido en reposo. Las fuerzas del fluido exterior compensan el peso de ese volumen. Al reemplazarlo por un cuerpo con la misma frontera sumergida, las presiones exteriores producen la misma resultante:\n\n  E = rho_fluido g V_desplazado, dirigida hacia arriba.\n\nPara flotación libre en equilibrio, sin otras fuerzas verticales, E = mg: se equilibra el peso TOTAL del cuerpo, no el peso de su parte sumergida. Si E > mg, la resultante inicial es ascendente; si E < mg, es descendente.\n\nCorrección conceptual: la línea de acción del empuje pasa por el centro del volumen desplazado cuando la densidad del fluido es uniforme. No coincide necesariamente con el centro de masa del cuerpo, incluso si el cuerpo está totalmente sumergido. Si la densidad del fluido varía, debe considerarse el peso de la distribución de fluido desplazada.",
+          "review": null
+        }
+      ]
+    },
+    "19": {
+      "title": "Arquímedes, flotación y ejemplos",
+      "sections": [
+        {
+          "title": "Separar peso, empuje y volumen sumergido",
+          "references": [
+            {
+              "video_id": "6m0lW2qI1bU",
+              "start": "14:00",
+              "end": "30:01"
+            },
+            {
+              "video_id": "uwbC5XCwzho",
+              "start": "00:00",
+              "end": "15:00"
+            }
+          ],
+          "text": "El empuje es el peso del fluido desplazado: E = rho_f g V_s. No es el peso del objeto ni el de su fracción sumergida. El peso del objeto homogéneo es P = rho_c g V_c. La condición de equilibrio libre es E = P.\n\nAl igualar y cancelar g, se obtiene V_s/V_c = rho_c/rho_f. Una fracción sumergida menor que uno requiere una densidad media del cuerpo menor que la del fluido. En cuerpos huecos se usa la masa total dividida entre el volumen exterior que desplaza fluido, siempre que no entre líquido en la cavidad.\n\nPara un prisma de sección constante A, altura H y profundidad sumergida x, V_c = AH y V_s = Ax. Por tanto x = (rho_c/rho_f)H. Las fuerzas adicionales —cables, apoyos o cargas— deben incluirse en el balance antes de utilizar esta relación.",
+          "review": null
+        },
+        {
+          "title": "Ejemplo del iceberg",
+          "references": [
+            {
+              "video_id": "uwbC5XCwzho",
+              "start": "16:00",
+              "end": "23:00"
+            }
+          ],
+          "text": "El ejemplo usa rho_hielo = 0,92 g/cm³ y rho_mar = 1,03 g/cm³. Son datos aproximados del ejercicio, no constantes exactas de todos los hielos y mares.\n\n  V_s/V_total = 0,92/1,03 ≈ 0,893.\n  V_emergido/V_total = 1 - 0,893 ≈ 0,107.\n\nAproximadamente el 89,3 % del volumen está sumergido y el 10,7 % emerge. Esta es una proporción de volúmenes; no implica que el 10,7 % de cualquier altura medida quede fuera del agua en una forma irregular.",
+          "review": null
+        },
+        {
+          "title": "Un bloque en agua y en aceite",
+          "references": [
+            {
+              "video_id": "uwbC5XCwzho",
+              "start": "23:00",
+              "end": "30:06"
+            },
+            {
+              "video_id": "Gill5kVnqBg",
+              "start": "00:00",
+              "end": "00:36"
+            }
+          ],
+          "text": "El mismo bloque flota en agua con 2/3 de su volumen sumergido y en aceite con 0,90. Aplicar el equilibrio por separado:\n\n  rho_bloque = (2/3)rho_agua.\n  rho_bloque = 0,90 rho_aceite.\n  rho_aceite = [(2/3)/0,90]rho_agua ≈ 0,741 rho_agua.\n\nSi se toma rho_agua = 1000 kg/m³, se obtiene rho_bloque ≈ 667 kg/m³ y rho_aceite ≈ 741 kg/m³. Hay más volumen sumergido en el aceite porque es menos denso que el agua.",
+          "review": null
+        },
+        {
+          "title": "Oscilaciones de una varilla flotante",
+          "references": [
+            {
+              "video_id": "8hEYXVX2wKE",
+              "start": "01:00",
+              "end": "23:00"
+            }
+          ],
+          "text": "La varilla tiene sección constante A, longitud total L_0 y densidad rho_c; flota verticalmente en un líquido de densidad rho_f. La longitud sumergida de equilibrio es L = (rho_c/rho_f)L_0.\n\nSi se la hunde una distancia x medida hacia abajo, el empuje aumenta en rho_f g A x. Como el peso y el empuje inicial ya se compensaban:\n\n  m d²x/dt² = -rho_f g A x.\n  d²x/dt² + omega² x = 0.\n  omega = sqrt(rho_f g A/m).\n  Periodo = 2 pi sqrt[m/(rho_f g A)].\n\nEs un modelo de oscilación vertical que desprecia disipación, masa de fluido arrastrada y cambios de orientación. La sección que cruza la superficie debe permanecer constante durante el desplazamiento; no sirve para movimientos que sumergen completamente la varilla o la sacan del líquido. En un líquido real se amortigua el movimiento, como advierte la clase.",
+          "review": null
+        },
+        {
+          "title": "Hielo que se derrite y pregunta de la moneda",
+          "references": [
+            {
+              "video_id": "8hEYXVX2wKE",
+              "start": "23:00",
+              "end": "30:06"
+            },
+            {
+              "video_id": "gw88Xvt4TCU",
+              "start": "00:00",
+              "end": "03:11"
+            }
+          ],
+          "text": "Un hielo de masa m que flota en agua desplaza un volumen V_s = m/rho_agua. Al derretirse produce exactamente esa masa de agua, cuyo volumen es m/rho_agua. Por tanto el nivel no cambia en el modelo que desprecia dilatación y cambios de densidad del agua. No debe extenderse automáticamente a hielo flotando en otro líquido.\n\nLa clase deja planteada la variante con una moneda encima del hielo. Resolución editorial del ejercicio propuesto: si la moneda acaba hundiéndose y rho_moneda > rho_agua, antes contribuía al desplazamiento con m_moneda/rho_agua y después desplaza m_moneda/rho_moneda. El segundo volumen es menor, por lo que baja el nivel. Esto es una deducción añadida, no una respuesta transcrita del profesor.",
+          "review": null
+        }
+      ]
+    },
+    "20": {
+      "title": "Temperatura, gas ideal y modelo molecular",
+      "sections": [
+        {
+          "title": "Descripción macroscópica y medición de temperatura",
+          "references": [
+            {
+              "video_id": "3Kmdc6bGeJU",
+              "start": "08:00",
+              "end": "28:00"
+            }
+          ],
+          "text": "Un sistema macroscópico contiene demasiadas partículas para seguirlas individualmente. La termodinámica describe estados mediante magnitudes como presión, volumen y temperatura. La teoría cinética relaciona esas magnitudes con un modelo de partículas.\n\nLa sensación de frío o calor depende de la experiencia previa del observador y del intercambio de energía con la piel. Para medir se elige una propiedad termométrica reproducible, por ejemplo la longitud de una columna de líquido o la presión de un gas a volumen constante, y se la calibra.\n\nLa clase presenta la calibración histórica del termómetro de gas con el punto triple del agua: T ≈ (273,16 K)(p/p_triple), bajo condiciones de volumen fijo y gas suficientemente diluido. El cociente de presiones es adimensional. Esta es una explicación de una realización termométrica, no la definición actual del kelvin.\n\nActualización editorial verificada con BIPM/NIST: desde 2019 el kelvin se define fijando la constante de Boltzmann. El punto triple conserva su importancia como referencia experimental. No se presenta la definición histórica como vigente.",
+          "review": null
+        },
+        {
+          "title": "Corrección de las escalas y límites de la cobertura",
+          "references": [
+            {
+              "video_id": "3Kmdc6bGeJU",
+              "start": "26:00",
+              "end": "30:12"
+            }
+          ],
+          "text": "En este tramo, los subtítulos confunden el desplazamiento Celsius–kelvin con el valor del punto triple. Para la plataforma se adoptan estas relaciones corregidas entre las lecturas numéricas T_C, T_K y T_F de los termómetros:\n\n  T_K = T_C + 273,15.\n  T_F = (9/5)T_C + 32.\n  T_C = (5/9)(T_F - 32).\n\nLa fusión del agua pura a presión atmosférica se aproxima por 0 °C, equivalente a 273,15 K. El punto triple está aproximadamente a 273,16 K, o 0,01 °C, y tiene otra presión. El kelvin se escribe K, sin signo de grado. Para diferencias, un incremento de 1 K tiene la misma magnitud que uno de 1 °C.\n\nLa parte 2/5 no tiene subtítulos recuperados. El apéndice ofrece una reconstrucción didáctica de equilibrio térmico, dilatación y gas ideal, identificada como inferencia. La dilatación aparece retomada en la clase 21, que sirve como fuente explícita de ese repaso.",
+          "review": null
+        },
+        {
+          "title": "Mol, masa molar y ecuación de estado",
+          "references": [
+            {
+              "video_id": "wuKpEqa1_dg",
+              "start": "00:00",
+              "end": "02:00"
+            },
+            {
+              "video_id": "Jifip8xcG88",
+              "start": "00:00",
+              "end": "04:00"
+            }
+          ],
+          "text": "Conviene separar cuatro cantidades: N es el número de partículas; n, la cantidad de sustancia en moles; m, la masa total; y M, la masa molar. Sus relaciones son N = n N_A y n = m/M. N_A es la constante de Avogadro. Si M se expresa en kg/mol, m debe expresarse en kg.\n\nLa ecuación de estado del gas ideal es pV = nRT = N k_B T, con R = N_A k_B. Aquí T es temperatura absoluta, p es presión absoluta y V es el volumen ocupado por el gas. En unidades SI puede usarse R ≈ 8,314 J/(mol K).\n\nLa masa molecular relativa es adimensional; la masa de una molécula y la masa molar tienen unidades diferentes. Se corrigen expresiones orales como “peso molecular” cuando lo que se utiliza en una división de masas es M.",
+          "review": null
+        },
+        {
+          "title": "Trabajo durante una expansión isotérmica",
+          "references": [
+            {
+              "video_id": "Jifip8xcG88",
+              "start": "04:00",
+              "end": "14:00"
+            }
+          ],
+          "text": "Un pistón de área A que se desplaza dx cambia el volumen en dV = A dx. En el límite cuasiestático con equilibrio mecánico, el trabajo realizado por el gas es delta W = p dV.\n\nPara n constante y temperatura T constante, p = nRT/V. Entonces:\n\n  W = integral de V_i a V_f de (nRT/V)dV\n    = nRT ln(V_f/V_i).\n\nLa expansión da W > 0; la compresión, W < 0. El trabajo es el área con signo bajo la curva en el plano p–V. Esta expresión presupone una evolución para la que la presión del gas representa la presión de frontera. No debe aplicarse a la expansión libre contra vacío, que no realiza trabajo de frontera.",
+          "review": null
+        },
+        {
+          "title": "Deducción microscópica de la presión",
+          "references": [
+            {
+              "video_id": "Jifip8xcG88",
+              "start": "17:00",
+              "end": "30:26"
+            },
+            {
+              "video_id": "ioYC25q2hFY",
+              "start": "00:00",
+              "end": "06:29"
+            }
+          ],
+          "text": "El modelo considera muchas moléculas de masa m_0, volumen propio despreciable, movimiento aleatorio y choques elásticos con las paredes. En equilibrio no hay una dirección espacial preferida.\n\nEn una caja cúbica de lado L, una molécula con componente v_x entrega a una pared un impulso de módulo 2m_0|v_x|. El intervalo entre impactos sucesivos contra esa misma pared es 2L/|v_x|. La fuerza media de esa molécula sobre la pared es m_0 v_x²/L. Dividir entre L² y sumar las N moléculas da:\n\n  p = (m_0/V) suma(v_x²).\n  <v_x²> = <v_y²> = <v_z²> = <v²>/3.\n  p = (N m_0/3V)<v²> = (rho/3)<v²>.\n\nAl comparar pV con N k_B T se obtiene (1/2)m_0<v²> = (3/2)k_B T. La energía cinética media TRASLACIONAL es proporcional a la temperatura absoluta. No se debe confundir <v²> con <v>² ni con la velocidad media vectorial, que puede ser cero aunque la presión no lo sea.",
+          "review": null
+        }
+      ]
+    },
+    "21": {
+      "title": "Temperatura microscópica, calor y cambios de fase",
+      "sections": [
+        {
+          "title": "Repaso de dilatación y gas ideal",
+          "references": [
+            {
+              "video_id": "5ACMDGu_b7k",
+              "start": "03:00",
+              "end": "12:00"
+            }
+          ],
+          "text": "En el intervalo en que el coeficiente lineal alpha puede tomarse constante, una longitud inicial L_0 cambia según Delta L ≈ alpha L_0 Delta T, o L ≈ L_0(1 + alpha Delta T). Es una aproximación para variaciones moderadas, no una regla universal independiente del material o del estado.\n\nPara un gas ideal con cantidad de sustancia fija se usa pV = nRT. Su buen funcionamiento es un modelo experimental aproximado, especialmente cuando la densidad es baja y se está lejos de la condensación. No todos los gases reales cumplen la relación con la misma precisión en cualquier situación.\n\nEl SI exige coherencia: p en Pa, V en m³, n en mol y T en K si se utiliza R en J/(mol K). Usar cm³ sin conversión altera el resultado por un factor de un millón.",
+          "review": null
+        },
+        {
+          "title": "Isotermas, presión y trabajo",
+          "references": [
+            {
+              "video_id": "5ACMDGu_b7k",
+              "start": "12:00",
+              "end": "30:03"
+            }
+          ],
+          "text": "Para T constante, pV = constante y la curva p(V) es una hipérbola. Para el mismo volumen, una isoterma de temperatura mayor tiene presión mayor. El gas puede realizar trabajo al desplazar un pistón, y el signo depende de si se expande o se comprime.\n\nUna expansión isotérmica que realiza trabajo requiere intercambio de energía para mantener la temperatura del gas ideal. El montaje de la clase incluye contacto con una fuente térmica. Aislar por completo el sistema no garantiza una expansión isotérmica.\n\nLa parte 2/5 no tiene subtítulos recuperados. El apéndice enlaza el trabajo con el modelo molecular y añade una comparación isobárica como complemento editorial, sin atribuirla a ese video. Las clases 22 y 25 sí proporcionan referencias recuperadas para procesos isobáricos.",
+          "review": null
+        },
+        {
+          "title": "Interpretación cinética de la temperatura",
+          "references": [
+            {
+              "video_id": "aunTeAHOekg",
+              "start": "00:00",
+              "end": "02:27"
+            },
+            {
+              "video_id": "f0c_x9KP0ng",
+              "start": "00:00",
+              "end": "09:00"
+            }
+          ],
+          "text": "Combinar pV = (N m_0/3)<v²> con pV = N k_B T permite interpretar la temperatura del gas ideal:\n\n  <K_traslacional> = (1/2)m_0<v²> = (3/2)k_B T.\n  K_traslacional,total = (3/2)nRT.\n  v_rms = sqrt(<v²>) = sqrt(3RT/M).\n\nA igual temperatura, moléculas de distinta masa tienen la misma energía cinética media traslacional; las más ligeras tienen mayor rapidez cuadrática media. No todas las moléculas tienen la misma rapidez.\n\nLa igualdad U = (3/2)nRT para la energía interna total corresponde al modelo de gas ideal monoatómico con solo traslación activa. Un gas con rotación o vibración tiene otros modos de almacenamiento de energía. La temperatura no es sinónimo de la energía interna total de cualquier cuerpo.",
+          "review": null
+        },
+        {
+          "title": "Calor y equivalente mecánico",
+          "references": [
+            {
+              "video_id": "f0c_x9KP0ng",
+              "start": "09:00",
+              "end": "20:00"
+            }
+          ],
+          "text": "El calor es transferencia de energía debida a una diferencia de temperatura. No es una sustancia que el cuerpo almacene. El cuerpo posee energía interna y puede cambiarla por calor o por trabajo.\n\nLa experiencia de agitación de Joule relaciona trabajo mecánico con calentamiento. Debe conservarse la distinción: agitar un líquido transfiere energía mediante trabajo, aunque el efecto observable sea un aumento de temperatura.\n\nEl curso usa aproximadamente 1 cal ≈ 4,18 J. Como convención editorial para las conversiones de los ejemplos se toma la caloría termoquímica: 1 cal = 4,184 J. No se mezclan ambas precisiones dentro de una misma cuenta.\n\nPara una masa m, sin cambio de fase y bajo condiciones especificadas, Q = m c Delta T si c es aproximadamente constante. La capacidad calorífica del cuerpo es C = mc; la capacidad calorífica molar C_m satisface Q = n C_m Delta T y C_m = M c. En gases debe indicarse si el proceso mantiene presión o volumen constantes.",
+          "review": null
+        },
+        {
+          "title": "Calor latente y separación de etapas",
+          "references": [
+            {
+              "video_id": "f0c_x9KP0ng",
+              "start": "20:00",
+              "end": "29:00"
+            }
+          ],
+          "text": "Durante una transición de fase de una sustancia pura en equilibrio a presión fija, puede entrar energía sin aumentar la temperatura. Para fundir una masa m se usa Q = m L_f; para vaporizarla, Q = m L_v. En los cambios inversos, el sistema cede esa energía.\n\nDatos aproximados dictados en la clase: L_f del hielo ≈ 79,6 cal/g y L_v del agua ≈ 539 cal/g, en las condiciones correspondientes al cambio de fase. Usando 4,184 J/cal, equivalen a unos 333 J/g y 2255 J/g. La cifra oral “320 J” para la fusión es un redondeo demasiado impreciso y no se reutiliza como dato de cálculo.\n\nSe distingue 273,15 K, aproximación habitual para la fusión del hielo a presión atmosférica, de los 273,16 K del punto triple. No se identifica el punto triple con 0 °C.\n\nPara un problema que combina calentamiento y cambio de fase, separar etapas: calentar dentro de la fase inicial, completar la transición y después calentar la fase final. No debe aplicarse Q = mc Delta T al tramo de transición ni usar L para una variación ordinaria de temperatura.",
+          "review": null
+        }
+      ]
+    },
+    "22": {
+      "title": "Capacidades caloríficas y primera ley",
+      "sections": [
+        {
+          "title": "Grados de libertad y capacidades molares",
+          "references": [
+            {
+              "video_id": "dX8yJO3ySYI",
+              "start": "16:00",
+              "end": "30:10"
+            },
+            {
+              "video_id": "2ZUxWgl1yuU",
+              "start": "00:00",
+              "end": "11:00"
+            }
+          ],
+          "text": "En el régimen clásico, cada grado de libertad cuadrático activo aporta (1/2)k_B T por molécula. Para f grados activos, el modelo da U = (f/2)nRT y C_V,m = (f/2)R.\n\nUn gas ideal monoatómico tiene tres grados traslacionales: U = (3/2)nRT y C_V,m = (3/2)R. Para una molécula diatómica lineal, en el intervalo donde son activas la traslación y dos rotaciones pero no la vibración, f ≈ 5 y C_V,m ≈ (5/2)R. Las capacidades pueden cambiar con la temperatura al activarse otros modos; los valores no se aplican a todo régimen ni a sólidos y líquidos por simple analogía.\n\nC_V,m y C_p,m se expresan en J/(mol K). El calor específico por masa se expresa en J/(kg K). Para evitar la ambigüedad oral entre C y c, aquí los subíndices identifican también la base molar.",
+          "review": null
+        },
+        {
+          "title": "Primera ley y convención de signos",
+          "references": [
+            {
+              "video_id": "2ZUxWgl1yuU",
+              "start": "11:00",
+              "end": "25:00"
+            },
+            {
+              "video_id": "wNxbdohj65M",
+              "start": "00:00",
+              "end": "10:00"
+            }
+          ],
+          "text": "Se adopta la convención de la clase: Q > 0 si entra calor al sistema y W > 0 si el sistema realiza trabajo sobre el entorno. Entonces:\n\n  Q = Delta U + W; equivalentemente, Delta U = Q - W.\n\nU es función de estado: su diferencia depende de los estados inicial y final. Q y W dependen del proceso. No son propiedades almacenadas en un estado. Dos caminos entre los mismos estados tienen el mismo Delta U y pueden tener distintos Q y W.\n\nEn un ciclo, Delta U = 0, por lo que Q_neto = W_neto. El área encerrada en el plano p–V representa el trabajo neto cuando el recorrido corresponde a estados y presiones de frontera bien definidos.\n\nPara un gas ideal, dU = n C_V,m(T)dT. Si C_V,m es constante, Delta U = n C_V,m(T_f-T_i). Escribir U = n C_V,m T presupone además una elección de referencia; la relación físicamente necesaria para los ejercicios es la de diferencias de energía.",
+          "review": null
+        },
+        {
+          "title": "Expansión libre frente a isotérmica reversible",
+          "references": [
+            {
+              "video_id": "2ZUxWgl1yuU",
+              "start": "25:00",
+              "end": "29:59"
+            },
+            {
+              "video_id": "IAvvTAm-IEY",
+              "start": "00:00",
+              "end": "02:49"
+            },
+            {
+              "video_id": "wNxbdohj65M",
+              "start": "00:00",
+              "end": "04:00"
+            }
+          ],
+          "text": "En una expansión libre hacia el vacío dentro de un recipiente aislado, p_exterior = 0 y no se realiza trabajo de frontera: W = 0. Como Q = 0, la primera ley da Delta U = 0. Para un gas ideal, la temperatura final coincide con la inicial.\n\nEso no convierte al proceso en una isoterma reversible. Durante la expansión no tiene por qué existir una presión uniforme del gas ni una sucesión de estados de equilibrio. Solo se comparan los estados inicial y final.\n\nUna expansión isotérmica reversible entre los mismos volúmenes tiene W = nRT ln(V_f/V_i) y Q = W. Ambas pueden conectar los mismos estados del gas ideal, pero intercambian cantidades diferentes de calor y trabajo.",
+          "review": null
+        },
+        {
+          "title": "Ejemplo de dos caminos entre I y F",
+          "references": [
+            {
+              "video_id": "wNxbdohj65M",
+              "start": "10:00",
+              "end": "26:00"
+            }
+          ],
+          "text": "Por el camino I–A–F entran 50 cal y el gas realiza 20 cal de trabajo. Así, U_F-U_I = 30 cal.\n\nPor I–B–F entran 36 cal. Como los extremos son los mismos, W_IBF = 36-30 = 6 cal. Para volver de F a I por la trayectoria curva se da W_FI = -13 cal, de modo que Q_FI = -30-13 = -43 cal: el sistema entrega 43 cal al entorno.\n\nEl ejercicio también da U_I = 10 cal y U_B = 22 cal. Entonces U_F = 40 cal. Como B–F ocurre a volumen constante, todo el trabajo de 6 cal del camino I–B–F corresponde a I–B. Resulta Q_IB = (22-10)+6 = 18 cal y Q_BF = 40-22 = 18 cal.\n\nLa solución se obtiene combinando datos del proceso con diferencias de una función de estado. No hace falta inventar coordenadas numéricas del diagrama que no se hayan suministrado.",
+          "review": null
+        },
+        {
+          "title": "Procesos y deducción de la adiabática reversible",
+          "references": [
+            {
+              "video_id": "wNxbdohj65M",
+              "start": "26:00",
+              "end": "30:20"
+            },
+            {
+              "video_id": "yk9dRsYytGU",
+              "start": "00:00",
+              "end": "12:08"
+            }
+          ],
+          "text": "Isócoro: V constante, W = 0 y Q = Delta U. Isobárico cuasiestático: p constante, W = p(V_f-V_i). Isotérmico para gas ideal: T constante, Delta U = 0. Adiabático: Q = 0; si el gas realiza trabajo, disminuye su energía interna.\n\nPara un gas ideal en una adiabática reversible con capacidades molares constantes:\n\n  0 = n C_V,m dT + p dV.\n  p dV + V dp = nR dT, a partir de pV = nRT.\n  C_V,m V dp + (C_V,m + R)p dV = 0.\n  dp/p = -gamma dV/V, con gamma = (C_V,m + R)/C_V,m.\n  pV^gamma = constante.\n\nTambién TV^(gamma-1) = constante. Con C_p,m - C_V,m = R, gamma = C_p,m/C_V,m. Estas leyes de potencia no se deducen para cualquier proceso adiabático irreversible. En particular, la expansión libre aislada no sigue esa curva.",
+          "review": null
+        }
+      ]
+    },
+    "23": {
+      "title": "Segunda ley, máquinas y ciclo de Carnot",
+      "sections": [
+        {
+          "title": "Dirección natural y reversibilidad",
+          "references": [
+            {
+              "video_id": "L1qtr1WczZs",
+              "start": "02:00",
+              "end": "30:20"
+            },
+            {
+              "video_id": "3uf3pwbxAFo",
+              "start": "00:00",
+              "end": "03:00"
+            }
+          ],
+          "text": "La primera ley impone conservación de energía, pero por sí sola no determina qué procesos ocurren espontáneamente. Dos cuerpos a distinta temperatura intercambian calor hasta acercarse al equilibrio; el proceso inverso no aparece espontáneamente al separarlos.\n\nUn proceso reversible es un límite ideal que permite restituir sistema y entorno sin dejar cambios netos. Evolucionar lentamente y pasar cerca del equilibrio es necesario en los ejemplos mecánicos del curso, pero la lentitud por sí sola no elimina la irreversibilidad. Una expansión libre realizada abriendo muy lentamente una llave sigue siendo irreversible.\n\nEn procesos reales, fricción y diferencias finitas de presión o temperatura pueden generar irreversibilidad. No debe dibujarse una trayectoria de equilibrio del gas durante una expansión libre solo porque sus estados extremos estén en una misma isoterma.",
+          "review": null
+        },
+        {
+          "title": "Balance de una máquina térmica y de un refrigerador",
+          "references": [
+            {
+              "video_id": "3uf3pwbxAFo",
+              "start": "03:00",
+              "end": "18:00"
+            }
+          ],
+          "text": "Para evitar confundir calores con signo y magnitudes positivas, se definen Q_h > 0 como calor recibido de la fuente caliente y Q_c > 0 como magnitud del calor entregado a la fuente fría. En un ciclo motor:\n\n  W_salida = Q_h - Q_c.\n  eta = W_salida/Q_h = 1 - Q_c/Q_h.\n\nEl calor neto hacia el fluido de trabajo es Q_h-Q_c. El rendimiento térmico no es igual al cociente entre cualquier calor y cualquier trabajo.\n\nEn el refrigerador se suministra trabajo W_entrada para retirar Q_c de la fuente fría y entregar Q_h a la caliente: Q_h = Q_c + W_entrada. Como extensión editorial para la página, el coeficiente de operación frigorífico se define COP_R = Q_c/W_entrada; no se confunde con eta y puede ser mayor que uno.",
+          "review": null
+        },
+        {
+          "title": "Construcción del ciclo de Carnot",
+          "references": [
+            {
+              "video_id": "3uf3pwbxAFo",
+              "start": "03:00",
+              "end": "08:00"
+            },
+            {
+              "video_id": "3uf3pwbxAFo",
+              "start": "18:00",
+              "end": "30:10"
+            },
+            {
+              "video_id": "ZfU32AshW60",
+              "start": "00:00",
+              "end": "02:03"
+            }
+          ],
+          "text": "El ciclo motor reversible tiene cuatro tramos: expansión isotérmica a T_h, expansión adiabática hasta T_c, compresión isotérmica a T_c y compresión adiabática hasta recuperar T_h. Se cumple T_h > T_c > 0 y las temperaturas son absolutas.\n\nPara gas ideal, las adiabáticas relacionan los volúmenes de modo que V_B/V_A = V_C/V_D. Las isotermas intercambian:\n\n  Q_h = nRT_h ln(V_B/V_A).\n  Q_c = nRT_c ln(V_C/V_D), como magnitud positiva.\n\nAl dividir, los logaritmos se cancelan: Q_c/Q_h = T_c/T_h. Por tanto eta_Carnot = 1 - T_c/T_h. La razón de temperaturas debe escribirse fría/caliente; una vacilación verbal en la parte 3 no cambia este resultado.\n\nEl motor completo vuelve a su estado inicial. Una sola expansión isotérmica convierte Q en W, pero no constituye por sí sola un ciclo de Carnot ni una máquina cíclica completa.",
+          "review": null
+        },
+        {
+          "title": "Enunciados de Kelvin–Planck y Clausius",
+          "references": [
+            {
+              "video_id": "CP3qkFmcL3M",
+              "start": "00:00",
+              "end": "20:00"
+            }
+          ],
+          "text": "Kelvin–Planck: es imposible un dispositivo que opere cíclicamente y cuyo único resultado sea extraer calor de una sola fuente y convertirlo íntegramente en trabajo.\n\nClausius: es imposible un dispositivo cíclico cuyo único resultado sea transferir calor de una fuente fría a una caliente, sin aporte compensador de trabajo u otro cambio externo.\n\nLas expresiones “cíclicamente” y “único resultado” son esenciales. Una expansión isotérmica de gas ideal con Delta U = 0 no viola Kelvin–Planck porque cambia el estado del gas. Un refrigerador real no viola Clausius porque consume trabajo.\n\nLa equivalencia se demuestra por contradicción: una máquina que violara uno de los enunciados podría acoplarse a una máquina permitida, compensando intercambios intermedios, para construir una máquina que violara el otro. Debe dibujarse el balance del conjunto y comprobar qué intercambios se cancelan.",
+          "review": null
+        },
+        {
+          "title": "Rendimiento máximo y temperatura absoluta",
+          "references": [
+            {
+              "video_id": "CP3qkFmcL3M",
+              "start": "20:00",
+              "end": "30:19"
+            },
+            {
+              "video_id": "-AO8ZteQp_g",
+              "start": "00:00",
+              "end": "12:21"
+            }
+          ],
+          "text": "Todas las máquinas reversibles que operan entre las mismas dos temperaturas tienen el mismo rendimiento. Si una tuviera mayor rendimiento que otra, se podría usar su trabajo para hacer funcionar la otra a la inversa y producir un efecto prohibido por la segunda ley.\n\nUna máquina irreversible que opera entre esas fuentes no puede superar el rendimiento reversible: eta_real <= eta_Carnot. El límite depende de las temperaturas de las fuentes, no del gas particular escogido para demostrarlo.\n\nLa relación Q_c/Q_h = T_c/T_h para intercambios reversibles permite construir una escala termodinámica independiente de la sustancia. El comentario informal de la clase sobre eficiencias típicas de máquinas no sustituye los datos de un dispositivo real: no se incorpora como especificación general.",
+          "review": null
+        }
+      ]
+    },
+    "24": {
+      "title": "Entropía y balances entre sistema y entorno",
+      "sections": [
+        {
+          "title": "De Carnot a una función de estado",
+          "references": [
+            {
+              "video_id": "yqJ4y-KnQms",
+              "start": "10:00",
+              "end": "30:33"
+            }
+          ],
+          "text": "Con calores algebraicos, un ciclo de Carnot reversible cumple Q_h/T_h + Q_frio/T_c = 0, donde Q_frio es negativo para el motor. Al descomponer un ciclo reversible en ciclos diferenciales se obtiene integral_cerrada(delta Q_rev/T) = 0.\n\nEsto permite definir una función de estado S, llamada entropía:\n\n  dS = delta Q_rev/T.\n  S_f-S_i = integral reversible entre i y f de delta Q_rev/T.\n\nT debe ser absoluta. La unidad de S es J/K. delta Q representa energía transferida durante un proceso y no el diferencial de una propiedad llamada calor. El subíndice “rev” impide usar indiscriminadamente el calor real de una evolución irreversible para calcular Delta S.",
+          "review": null
+        },
+        {
+          "title": "Entropía del sistema y entropía total",
+          "references": [
+            {
+              "video_id": "pgnrPdirimI",
+              "start": "03:00",
+              "end": "09:00"
+            }
+          ],
+          "text": "La entropía de un sistema puede aumentar, disminuir o permanecer constante. La condición de la segunda ley se aplica al conjunto aislado formado por sistema y entorno relevante:\n\n  Delta S_total = Delta S_sistema + Delta S_entorno >= 0.\n\nEn un proceso reversible del conjunto, Delta S_total = 0; si hay irreversibilidad, es positiva. En un ciclo del fluido de trabajo, Delta S_fluido = 0 porque retorna al mismo estado, aunque la máquina real genere entropía en el conjunto.\n\nPor tanto “adiabático” no significa automáticamente “isentrópico”, y “el sistema vuelve al estado inicial” no significa “la entropía total no aumenta”. Hay que definir la frontera antes de hacer el balance.",
+          "review": null
+        },
+        {
+          "title": "Expansión libre de un gas ideal",
+          "references": [
+            {
+              "video_id": "pgnrPdirimI",
+              "start": "09:00",
+              "end": "30:06"
+            }
+          ],
+          "text": "En la expansión libre aislada hacia el vacío, Q = 0, W = 0 y Delta U = 0. Para el gas ideal, T_f = T_i. Aunque el calor real sea cero, el cambio de entropía del gas no es cero.\n\nSe calcula mediante otro camino, reversible, que una los mismos estados. Una expansión isotérmica reversible sirve porque S depende de los extremos:\n\n  Delta S_gas = integral de (nRT/V)dV/T\n             = nR ln(V_f/V_i) > 0 para V_f > V_i.\n\nEn la expansión libre aislada, el entorno no intercambia calor y Delta S_total = Delta S_gas. En la expansión isotérmica reversible alternativa, el entorno cede calor y tiene Delta S_entorno = -nR ln(V_f/V_i); el total es cero. No son el mismo proceso, aunque coincidan los estados extremos del gas.",
+          "review": null
+        },
+        {
+          "title": "La entropía descarta máquinas imposibles",
+          "references": [
+            {
+              "video_id": "0FH7cGrWs-s",
+              "start": "00:00",
+              "end": "13:00"
+            }
+          ],
+          "text": "Un refrigerador hipotético que transfiriese una cantidad Q desde T_c hasta T_h sin trabajo produciría Delta S_total = Q/T_h - Q/T_c. Como T_h > T_c, ese cambio es negativo: viola la segunda ley.\n\nUn motor cíclico que transformase íntegramente en trabajo el calor Q extraído de una única fuente a T_h dejaría Delta S_total = -Q/T_h. El fluido vuelve a su estado inicial y no compensa esa disminución. Así se recuperan los enunciados de Clausius y Kelvin–Planck mediante un mismo criterio.\n\nEstos balances no autorizan a asignar una entropía Q/T a un flujo de trabajo mecánico. La entropía que cruza una frontera por transferencia térmica debe asociarse al intercambio de calor y a la temperatura de esa frontera.",
+          "review": null
+        },
+        {
+          "title": "Fusión reversible y contacto entre cuerpos",
+          "references": [
+            {
+              "video_id": "0FH7cGrWs-s",
+              "start": "13:00",
+              "end": "30:25"
+            }
+          ],
+          "text": "Para fundir reversiblemente una masa m de hielo en condiciones de coexistencia de fases a temperatura T_fusion, Delta S_hielo = m L_f/T_fusion. Se usa T en K, no el número cero de la escala Celsius. El entorno que cede ese mismo calor a esa temperatura pierde igual entropía en el límite reversible. Este es un balance de transferencia, no la afirmación de que una mezcla aislada hielo–agua se funda sola sin aporte energético.\n\nPara dos cuerpos sin cambios de fase dentro de un recinto aislado, con capacidades C_1 = m_1 c_1 y C_2 = m_2 c_2 constantes, la conservación de energía da:\n\n  T_final = (C_1 T_1 + C_2 T_2)/(C_1+C_2).\n\nLa parte disponible termina al preparar el cálculo de entropía de la mezcla. Como desarrollo editorial del método explicado antes, Delta S_total = C_1 ln(T_final/T_1) + C_2 ln(T_final/T_2), usando temperaturas absolutas. Para temperaturas iniciales diferentes, este resultado es positivo; es cero cuando ya eran iguales. No se atribuye esta última evaluación a un tramo no recuperado.",
+          "review": null
+        }
+      ]
+    },
+    "25": {
+      "title": "Problemas integradores de termodinámica",
+      "sections": [
+        {
+          "title": "Cómo resolver un proceso por tramos",
+          "references": [
+            {
+              "video_id": "V_hCFD-yr0M",
+              "start": "00:00",
+              "end": "07:00"
+            }
+          ],
+          "text": "El ejemplo parte de n = 1 mol de gas ideal monoatómico en (p_0,V_0,T_0) y termina en (2p_0,2V_0,T_f). La ecuación de estado fija T_f = 4T_0. Antes de integrar, hay que determinar los estados intermedios de cada camino y elegir la convención Q > 0 hacia el gas y W > 0 realizado por él.\n\nLas cantidades de estado Delta U y Delta S deben coincidir entre caminos con los mismos extremos. Q y W se calculan por cada tramo. Se utiliza C_V,m = (3/2)R y C_p,m = (5/2)R para el modelo monoatómico.",
+          "review": null
+        },
+        {
+          "title": "Camino A: expansión isotérmica y calentamiento isócoro",
+          "references": [
+            {
+              "video_id": "V_hCFD-yr0M",
+              "start": "07:00",
+              "end": "17:00"
+            }
+          ],
+          "text": "Primero el volumen pasa de V_0 a 2V_0 a T_0 constante. El estado intermedio es (p_0/2,2V_0,T_0). Después se calienta a volumen constante hasta 4T_0 y presión 2p_0.\n\n  W_A = nRT_0 ln 2.\n  Delta U_A = n C_V,m(4T_0-T_0) = 3n C_V,m T_0.\n  Q_A = nRT_0 ln 2 + 3n C_V,m T_0.\n  Delta S_A = nR ln 2 + n C_V,m ln 4.\n\nPara el gas monoatómico, Delta U_A = (9/2)nRT_0 y Delta S_A = 4nR ln 2. El calor que entra durante el tramo isócoro aumenta U; no realiza trabajo de frontera porque el volumen no cambia.",
+          "review": null
+        },
+        {
+          "title": "Camino B: compresión isotérmica y expansión isobárica",
+          "references": [
+            {
+              "video_id": "V_hCFD-yr0M",
+              "start": "17:00",
+              "end": "30:01"
+            }
+          ],
+          "text": "Primero se comprime a T_0 constante hasta duplicar p_0. El volumen intermedio es V_0/2. Luego se expande a presión constante 2p_0 hasta 2V_0 y 4T_0.\n\n  W_isotermo = -nRT_0 ln 2.\n  W_isobárico = 2p_0(2V_0 - V_0/2) = 3nRT_0.\n  W_B = nRT_0(3 - ln 2).\n  Q_B = -nRT_0 ln 2 + 3n C_p,m T_0.\n  Delta U_B = 3n C_V,m T_0.\n  Delta S_B = -nR ln 2 + n C_p,m ln 4.\n\nComo C_p,m = C_V,m + R y ln 4 = 2 ln 2, Delta S_B = Delta S_A. También coincide Delta U, mientras Q y W difieren. Se corrige la frase aislada del subtítulo que llama a U “función de camino”: el contexto y el balance exigen función de estado.\n\nEstos Delta S corresponden al gas. La entropía total depende además de cómo se realiza el intercambio con el entorno; no puede concluirse su reversibilidad solo con los estados extremos.",
+          "review": null
+        },
+        {
+          "title": "Ejercicio intermedio con enunciado incompleto",
+          "references": [
+            {
+              "video_id": "nf6yO4iNQiM",
+              "start": "00:00",
+              "end": "02:23"
+            }
+          ],
+          "text": "La parte 2/4 no tiene subtítulos recuperados. La parte 3 continúa un ejercicio anterior y menciona el calor de un tramo C–A a volumen constante. Puede conservarse la relación general Q_CA = n C_V,m(T_A-T_C), pero faltan el enunciado completo, los estados y el diagrama para resolver ese ejercicio con fiabilidad.\n\nEl apéndice propone un ciclo compatible con este fragmento, distinguiendo lo observado de las hipótesis añadidas. Esa solución puede usarse como ejemplo editorial condicionado; no como resolución confirmada del ejercicio del profesor. Cotejar el enunciado original con las notas del usuario sigue siendo necesario para atribuirle una solución concreta.",
+          "review": "El ciclo del apéndice es hipotético; falta confirmar el enunciado y el diagrama originales."
+        },
+        {
+          "title": "Dos cámaras separadas por un pistón adiabático",
+          "references": [
+            {
+              "video_id": "HpmMt_jxrYc",
+              "start": "01:00",
+              "end": "22:00"
+            }
+          ],
+          "text": "El problema presenta dos cámaras A y B con n moles de gas cada una, inicialmente a p_0, V_0 y T_0. El volumen total de la caja es fijo, 2V_0. Un pistón adiabático separa las cámaras y se aporta calor a A. El calentamiento desplaza el pistón y comprime B hasta una presión p_f = (27/8)p_0.\n\nPara hacer explícito el modelo se supone pistón sin fricción y evolución suficientemente lenta para mantener equilibrio mecánico; B sufre entonces una compresión adiabática reversible. Si C_V,m y gamma son constantes, definiendo r = p_f/p_0:\n\n  V_Bf = V_0 r^(-1/gamma).\n  T_Bf = T_0 r^((gamma-1)/gamma).\n  V_Af = 2V_0 - V_Bf.\n  T_Af = p_f V_Af/(nR).\n\nEl trabajo recibido por B es W_sobre_B = n C_V,m(T_Bf-T_0). Por la primera ley en A, Q_A = Delta U_A + W_por_A. Como el trabajo que sale de A entra en B, Q_A = n C_V,m[(T_Af-T_0)+(T_Bf-T_0)]. Para el conjunto rígido, el trabajo de la frontera interna se cancela.\n\nNo se fija un valor numérico de gamma que no esté confirmado en el enunciado. El resultado queda en función del parámetro y de los datos recuperados.",
+          "review": null
+        },
+        {
+          "title": "Corrección del cálculo de entropía de las cámaras",
+          "references": [
+            {
+              "video_id": "HpmMt_jxrYc",
+              "start": "21:00",
+              "end": "24:29"
+            }
+          ],
+          "text": "El dictado final de los subtítulos mezcla temperaturas y diferenciales de energía de A y B. Esa expresión no se toma como fórmula validada. Para un gas ideal con C_V,m constante, el cálculo por estados es:\n\n  Delta S_A = n C_V,m ln(T_Af/T_0) + nR ln(V_Af/V_0).\n  Delta S_B = n C_V,m ln(T_Bf/T_0) + nR ln(V_Bf/V_0).\n\nB es adiabática reversible bajo las hipótesis anteriores, de modo que Delta S_B = 0. La entropía de los dos gases cambia en Delta S_A. Esto no incluye automáticamente la entropía de la fuente que aporta calor a A.\n\nNo se pueden sumar dos términos n C_V,m ln(T_f/T_0) omitiendo los cambios de volumen: aquí V_Af V_Bf no tiene por qué ser V_0². Esta es una reconstrucción editorial mediante la identidad de entropía del gas ideal; queda pendiente cotejar lo escrito en la pizarra para saber si el problema está en el reconocimiento de voz o en una simplificación de la exposición.",
+          "review": "Fórmula reconstruida por estados; cotejar pizarra antes de atribuirla literalmente al profesor."
+        }
+      ]
+    }
+  },
+  "reconstructions": [
+    {
+      "class_number": 20,
+      "part": 2,
+      "missing_video_id": "oFp7vvhK0tk",
+      "status": "reconstruccion_inferida_no_transcripcion",
+      "title": "Equilibrio térmico, dilatación y paso al gas ideal",
+      "confidence": "Alta para los temas de enlace; no determinada para el orden, los ejemplos y la extensión del video ausente.",
+      "evidence": [
+        {
+          "video_id": "3Kmdc6bGeJU",
+          "start": "29:31",
+          "end": "30:12",
+          "observation": "La parte 1 introduce explícitamente el equilibrio térmico al terminar."
+        },
+        {
+          "video_id": "wuKpEqa1_dg",
+          "start": "00:00",
+          "end": "02:00",
+          "observation": "La parte 3 comienza con la unidad de masa atómica y llega al número de moles."
+        },
+        {
+          "video_id": "5ACMDGu_b7k",
+          "start": "03:00",
+          "end": "12:00",
+          "observation": "La clase 21 repasa la dilatación lineal y pV = nRT como contenidos anteriores; esto no prueba su ubicación exacta en la parte ausente."
+        }
+      ],
+      "text": "ALCANCE\nEste texto enlaza el final de la parte 1 con el inicio de la parte 3. La selección se apoya también en el repaso de la clase siguiente. El desarrollo matemático y la redacción son editoriales; no reproducen palabras ni tiempos del video ausente.\n\n1. EQUILIBRIO TÉRMICO Y LEY CERO\nSi dos cuerpos pueden intercambiar energía térmica, una diferencia de temperatura favorece un intercambio neto. En equilibrio térmico sus temperaturas coinciden y no hay transferencia neta de calor entre ellos. Igual temperatura no significa igual energía interna: esta también depende de la cantidad y naturaleza de la materia.\n\nLa ley cero establece que, si A y B están por separado en equilibrio térmico con C, A y B están en equilibrio térmico entre sí. Es la base del uso de un termómetro: su lectura, una vez alcanzado el equilibrio y si la medición altera poco el cuerpo, permite asignar una temperatura. Es un principio experimental; no se deduce de una ecuación anterior.\n\n2. DILATACIÓN LINEAL\nAl variar la temperatura, muchas dimensiones materiales cambian. Para un material y unas condiciones mecánicas determinados se define localmente alpha = (1/L)(dL/dT). Si alpha puede considerarse constante, integrar da L = L_0 exp(alpha Delta T). Para |alpha Delta T| mucho menor que 1, exp(x) ≈ 1 + x, y resulta:\n\n  Delta L ≈ alpha L_0 Delta T.\n  L ≈ L_0(1 + alpha Delta T).\n\nAlpha tiene unidades K^(-1); para diferencias de temperatura se puede usar el mismo valor numérico de Delta T en K o en °C. El coeficiente depende del material y del intervalo térmico. La aproximación no describe de forma universal cambios de fase ni materiales con comportamiento anómalo.\n\nComo extensión editorial, en un sólido isotrópico que se dilata libremente las tres longitudes se multiplican por 1 + alpha Delta T. Por ello V/V_0 ≈ (1 + alpha Delta T)^3 ≈ 1 + 3 alpha Delta T, despreciando potencias de segundo y tercer orden. Así beta ≈ 3 alpha. Esta extensión no está confirmada como contenido del tramo perdido.\n\n3. DEL ESTADO MACROSCÓPICO A LAS PARTÍCULAS\nUn gas en equilibrio puede describirse mediante presión absoluta p, volumen V, temperatura absoluta T y cantidad de sustancia n. El modelo de gas ideal relaciona estas variables:\n\n  pV = nRT.\n\nPara una cantidad fija, las regularidades experimentales pV = constante a T fija y V/T = constante a p fija motivan pV/T = constante. La proporcionalidad con n conduce a nR. Esto organiza leyes experimentales dentro de un modelo; no demuestra que todo gas real sea ideal. El modelo suele ser más adecuado a baja densidad y lejos de la condensación.\n\nLa conexión con la parte 3 requiere distinguir masa de una partícula, masa molar y número de partículas. La unidad de masa atómica u es un doceavo de la masa de un átomo libre de carbono-12 en reposo y en su estado fundamental; aproximadamente 1,66 × 10^(-27) kg. No es exactamente la masa del protón. Para masa total m y masa molar M:\n\n  n = m/M; N = n N_A; pV = N k_B T; R = N_A k_B.\n\nN cuenta partículas y n se mide en mol. Si M está en kg/mol, m debe estar en kg. En la ecuación del gas se usa T en K; no se sustituye directamente la lectura Celsius.\n\nLO QUE NO PUEDE RESTITUIRSE\nNo conocemos el orden exacto, los ejemplos numéricos ni los dibujos de esta parte. Estos apartados proporcionan una continuidad conceptual utilizable, sin afirmar que agoten los treinta minutos del video.",
+      "file": "reconstrucciones/clase-20-parte-2.txt"
+    },
+    {
+      "class_number": 21,
+      "part": 2,
+      "missing_video_id": "Pom4WCH4LGs",
+      "status": "reconstruccion_inferida_no_transcripcion",
+      "title": "Trabajo del gas y enlace con la presión molecular",
+      "confidence": "Alta para el enlace entre trabajo isotérmico y presión molecular; menor para incluir un desarrollo isobárico en esta parte concreta.",
+      "evidence": [
+        {
+          "video_id": "5ACMDGu_b7k",
+          "start": "24:13",
+          "end": "30:03",
+          "observation": "La parte 1 plantea trabajo en una expansión isotérmica con pistón y fuente térmica."
+        },
+        {
+          "video_id": "aunTeAHOekg",
+          "start": "00:17",
+          "end": "02:27",
+          "observation": "La parte 3 retoma la presión del modelo molecular y la compara con pV = nRT."
+        },
+        {
+          "video_id": "Jifip8xcG88",
+          "start": "04:00",
+          "end": "14:00",
+          "observation": "La clase 20 ya desarrolla el trabajo isotérmico: respalda el método, no el contenido literal del video ausente."
+        }
+      ],
+      "text": "ALCANCE\nEl inicio y el final del hueco están delimitados por las partes conservadas: trabajo de expansión y modelo cinético. Las deducciones siguientes construyen ese enlace. No se recuperan las intervenciones, ejercicios ni el orden exacto del profesor.\n\n1. TRABAJO DE FRONTERA\nAdoptamos W > 0 para trabajo realizado por el gas. Un pistón de área A se desplaza dx: dV = A dx. Contra una presión exterior resistente p_ext, la fuerza es p_ext A y el trabajo es delta W = p_ext A dx = p_ext dV. Si la evolución es cuasiestática y hay equilibrio mecánico en el límite, se puede usar la presión p del gas:\n\n  W = integral de V_i a V_f de p dV.\n\nLa integral es el área con signo bajo la trayectoria p–V. Expandirse produce trabajo positivo; comprimirse, negativo. Los estados inicial y final no bastan para determinar W: hace falta la trayectoria. En expansión libre contra vacío p_ext = 0 y W = 0, aunque el volumen aumente.\n\n2. EXPANSIÓN ISOTÉRMICA DE UN GAS IDEAL\nCon n y T constantes, p = nRT/V. Sustituir en la integral anterior permite sacar nRT fuera de ella:\n\n  W = nRT integral de V_i a V_f de dV/V\n    = nRT ln(V_f/V_i).\n\nEl cociente dentro del logaritmo es adimensional. La expresión requiere las condiciones mecánicas anteriores. Como la energía interna del gas ideal depende solo de T, Delta U = 0. Usando Delta U = Q - W se obtiene Q = W: durante la expansión isotérmica entra el calor que compensa el trabajo realizado. Esta última conexión con la primera ley es una aclaración editorial; no demuestra que se formulara aquí con esta notación.\n\n3. COMPARACIÓN CON PRESIÓN CONSTANTE\nComo complemento didáctico, si p es constante y puede usarse como presión de frontera:\n\n  W = p(V_f - V_i) = nR(T_f - T_i).\n\nLa segunda igualdad usa el gas ideal con n fijo. En el gráfico p–V el área es un rectángulo. No se aplica la fórmula logarítmica de la isoterma, porque la temperatura ahora puede variar. El tema es compatible con la descripción general de la clase, pero los extremos conservados no prueban que esta deducción estuviera en la parte 2.\n\n4. DE LOS CHOQUES A LA PRESIÓN\nSe consideran N moléculas de masa m_0 en una caja cúbica de lado L: volumen molecular despreciable, choques elásticos y movimiento sin dirección privilegiada. Una molécula con componente v_x entrega a una pared un impulso de módulo 2m_0|v_x|. Entre dos impactos con esa misma pared transcurre 2L/|v_x|. Dividir impulso entre tiempo da una fuerza media m_0 v_x²/L. Al sumar las moléculas y dividir entre el área L²:\n\n  p = (m_0/V) suma(v_x²) = (N m_0/V)<v_x²>.\n\nPor isotropía, las medias de v_x², v_y² y v_z² son iguales. Como v² = v_x² + v_y² + v_z², cada media vale <v²>/3. Con rho = N m_0/V:\n\n  p = (N m_0/3V)<v²> = (rho/3)<v²>.\n\nEsta es la expresión que retoma la parte 3. Compararla con pV = N k_B T conduce a (1/2)m_0<v²> = (3/2)k_B T, desarrollada en la continuación. Se trata de energía cinética media traslacional: no equivale necesariamente a toda la energía interna de una molécula.\n\nLO QUE NO PUEDE RESTITUIRSE\nNo conocemos los datos ni las soluciones de eventuales ejercicios intermedios. Estas demostraciones estándar enlazan los contenidos observados, sin asignarles tiempos dentro de la parte ausente.",
+      "file": "reconstrucciones/clase-21-parte-2.txt"
+    },
+    {
+      "class_number": 25,
+      "part": 2,
+      "missing_video_id": "611euyOB_NU",
+      "status": "reconstruccion_inferida_no_transcripcion",
+      "title": "Cierre del balance por caminos y ciclo térmico hipotético",
+      "confidence": "Alta para completar el balance previo; parcial para el siguiente ejercicio. El ciclo propuesto es una hipótesis compatible, no un enunciado recuperado.",
+      "evidence": [
+        {
+          "video_id": "V_hCFD-yr0M",
+          "start": "24:00",
+          "end": "30:01",
+          "observation": "La parte 1 termina calculando entropía y trabajo del camino con un tramo isobárico."
+        },
+        {
+          "video_id": "nf6yO4iNQiM",
+          "start": "00:00",
+          "end": "01:20",
+          "observation": "La parte 3 menciona C→A a volumen constante y T_C = T_B."
+        },
+        {
+          "video_id": "nf6yO4iNQiM",
+          "start": "01:20",
+          "end": "02:23",
+          "observation": "Se menciona un enlace adiabático hacia B, una expresión reconocida como T_A por 2 elevado a gamma menos 1 y el calor de cada evolución."
+        }
+      ],
+      "text": "ALCANCE\nHay dos tareas distintas: cerrar el problema de caminos iniciado en la parte 1 y explicar un posible ciclo compatible con la continuación de la parte 3. La segunda es más incierta. La igualdad T_C = T_B por sí sola NO demuestra que todo el recorrido B→C fuera isotérmico.\n\n1. CIERRE DEL PROBLEMA ANTERIOR\nEn el problema conservado, el camino B comprime isotérmicamente de V_0 a V_0/2, a T_0, y luego expande a presión 2p_0 hasta 2V_0. Por tanto:\n\n  W_B = -nRT_0 ln 2 + 2p_0(2V_0 - V_0/2)\n      = nRT_0(3 - ln 2).\n  Delta U_B = 3n C_V,m T_0.\n  Q_B = Delta U_B + W_B.\n  Delta S_B = -nR ln 2 + n C_p,m ln 4.\n\nAquí p_0 V_0 = nRT_0 y T_f = 4T_0. Con C_p,m = C_V,m + R, el cambio de entropía coincide con el del otro camino. Para el gas monoatómico del enunciado previo, C_V,m = 3R/2; no se traslada esa suposición automáticamente al ejercicio siguiente. Este cierre se deduce del problema disponible, aunque no sabemos cómo lo explicó el profesor en la parte ausente.\n\n2. LO QUE SUGIERE LA CONTINUACIÓN\nLa parte 3 permite conservar Q_CA = n C_V,m(T_A - T_C) para un tramo a volumen constante, con capacidad molar constante. También menciona T_C = T_B y un enlace adiabático que permite calcular T_B. La lectura automática de T_B parece corresponder a T_A 2^(gamma - 1); sin pizarra no se garantiza el factor ni la escritura exacta.\n\n3. EJEMPLO EDITORIAL CON HIPÓTESIS EXPLÍCITAS\nPara desarrollar una solución coherente suponemos un gas ideal con n fijo, capacidades molares constantes y gamma = C_p,m/C_V,m > 1. Proponemos estos tramos:\n\n  A→B: compresión adiabática reversible desde V_A hasta V_B = V_A/r, r > 1.\n  B→C: expansión isotérmica a T_B hasta V_C = V_A (hipótesis añadida).\n  C→A: enfriamiento isócoro que cierra el ciclo.\n\nEstos son los datos de nuestro ejemplo, no datos recuperados del video. Si la lectura del factor 2 es correcta y el enlace es adiabático reversible, se toma r = 2. No se asignan números de moles, temperaturas, presiones ni un tipo de gas que el fragmento no confirma.\n\n4. ESTADOS Y BALANCES DEL EJEMPLO\nEn la adiabática reversible, delta Q = 0 y n C_V,m dT = -p dV = -nRT dV/V. Integrando resulta T V^(gamma - 1) = constante. Si theta = r^(gamma - 1):\n\n  T_B = T_C = theta T_A; p_B = p_A r^gamma; p_C = theta p_A.\n\nCon Q positivo hacia el gas y W positivo realizado por él:\n\n  A→B: Q_AB = 0; W_AB = n C_V,m(T_A - T_B) < 0;\n       Delta U_AB = n C_V,m(T_B - T_A).\n  B→C: Delta U_BC = 0; Q_BC = W_BC = nRT_B ln r > 0.\n  C→A: W_CA = 0; Q_CA = Delta U_CA = n C_V,m(T_A - T_B) < 0.\n\nEl gas recibe trabajo en la compresión, absorbe calor y realiza trabajo en la expansión isotérmica, y cede calor al enfriarse a volumen constante. Que un cálculo use delta Q no significa que el calor siempre entre: su signo determina la dirección.\n\nAl sumar los tres tramos, Delta U_ciclo = 0 y:\n\n  W_ciclo = Q_neto = nRT_B ln r - n C_V,m(T_B - T_A).\n  eta = W_ciclo/Q_BC\n      = 1 - (1 - 1/theta)/[(gamma - 1) ln r].\n\nPara r > 1 este ejemplo entrega trabajo neto positivo. Como comprobación por estados, Delta S_AB = 0, Delta S_BC = nR ln r y Delta S_CA = n C_V,m ln(T_A/T_B) = -nR ln r: la suma es cero. Esto comprueba el regreso del gas al estado inicial; no establece que el intercambio con un entorno cualquiera sea reversible.\n\nLO QUE PERMANECE DESCONOCIDO\nFaltan el enunciado, el diagrama y los datos reales del segundo problema. La hipótesis de B→C isotérmico es esencial para sus valores de Q y W. El ejemplo se puede usar como material editorial, rotulado como tal; no como solución confirmada del ejercicio original.",
+      "file": "reconstrucciones/clase-25-parte-2.txt"
+    }
+  ],
+  "complementary_references": [
+    {
+      "label": "BIPM: historia y definición del kelvin",
+      "url": "https://www.bipm.org/en/history-si/kelvin",
+      "use": "Distinguir calibración histórica por punto triple y definición actual; no sustituye la clase."
+    },
+    {
+      "label": "NIST: realización del kelvin",
+      "url": "https://www.nist.gov/si-redefinition/kelvin/kelvin-present-realization",
+      "use": "Verificación de la definición mediante la constante de Boltzmann."
+    },
+    {
+      "label": "OpenStax: entropía y expansión libre",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/4-7-entropy-on-a-microscopic-scale",
+      "use": "Contraste de la expansión libre del gas ideal y el aumento de entropía."
+    }
+  ]
+}

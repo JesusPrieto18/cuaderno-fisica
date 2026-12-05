@@ -1,0 +1,197 @@
+{
+  "summary": [
+    {
+      "module": "hidrostatica",
+      "page": "fluidos-y-densidad",
+      "exercises": 10,
+      "formulas": 2,
+      "math": 65,
+      "figures": 1
+    },
+    {
+      "module": "hidrostatica",
+      "page": "presion-y-equilibrio-hidrostatico",
+      "exercises": 10,
+      "formulas": 5,
+      "math": 137,
+      "figures": 1
+    },
+    {
+      "module": "hidrostatica",
+      "page": "manometros",
+      "exercises": 10,
+      "formulas": 4,
+      "math": 99,
+      "figures": 1
+    },
+    {
+      "module": "hidrostatica",
+      "page": "pascal-y-prensa-hidraulica",
+      "exercises": 10,
+      "formulas": 6,
+      "math": 107,
+      "figures": 1
+    },
+    {
+      "module": "hidrostatica",
+      "page": "arquimedes-y-peso-aparente",
+      "exercises": 10,
+      "formulas": 4,
+      "math": 75,
+      "figures": 1
+    },
+    {
+      "module": "hidrostatica",
+      "page": "flotacion-y-carga",
+      "exercises": 10,
+      "formulas": 6,
+      "math": 111,
+      "figures": 1
+    },
+    {
+      "module": "calor",
+      "page": "temperatura-equilibrio-escalas",
+      "exercises": 10,
+      "formulas": 3,
+      "math": 14,
+      "figures": 1
+    },
+    {
+      "module": "calor",
+      "page": "calor-capacidad-equivalente",
+      "exercises": 10,
+      "formulas": 4,
+      "math": 104,
+      "figures": 1
+    },
+    {
+      "module": "calor",
+      "page": "calorimetria-cambios-fase",
+      "exercises": 10,
+      "formulas": 3,
+      "math": 92,
+      "figures": 1
+    },
+    {
+      "module": "calor",
+      "page": "trabajo-pv-trayectoria",
+      "exercises": 10,
+      "formulas": 4,
+      "math": 81,
+      "figures": 1
+    },
+    {
+      "module": "calor",
+      "page": "primera-ley-signos",
+      "exercises": 10,
+      "formulas": 5,
+      "math": 96,
+      "figures": 1
+    },
+    {
+      "module": "calor",
+      "page": "procesos-termodinamicos",
+      "exercises": 11,
+      "formulas": 7,
+      "math": 169,
+      "figures": 1
+    },
+    {
+      "module": "cinetica",
+      "page": "gas-ideal-mol-avogadro",
+      "exercises": 10,
+      "formulas": 7,
+      "math": 135,
+      "figures": 1
+    },
+    {
+      "module": "cinetica",
+      "page": "modelo-molecular-presion",
+      "exercises": 10,
+      "formulas": 7,
+      "math": 105,
+      "figures": 1
+    },
+    {
+      "module": "cinetica",
+      "page": "temperatura-rapidez-rms",
+      "exercises": 10,
+      "formulas": 6,
+      "math": 105,
+      "figures": 1
+    },
+    {
+      "module": "cinetica",
+      "page": "equiparticion-grados-libertad",
+      "exercises": 10,
+      "formulas": 5,
+      "math": 115,
+      "figures": 1
+    },
+    {
+      "module": "cinetica",
+      "page": "capacidades-calorificas",
+      "exercises": 10,
+      "formulas": 8,
+      "math": 177,
+      "figures": 1
+    },
+    {
+      "module": "cinetica",
+      "page": "limites-y-aplicaciones",
+      "exercises": 10,
+      "formulas": 6,
+      "math": 156,
+      "figures": 1
+    },
+    {
+      "module": "entropia",
+      "page": "direccion-y-reversibilidad",
+      "exercises": 10,
+      "formulas": 4,
+      "math": 46,
+      "figures": 1
+    },
+    {
+      "module": "entropia",
+      "page": "enunciados-y-maquinas",
+      "exercises": 10,
+      "formulas": 3,
+      "math": 64,
+      "figures": 1
+    },
+    {
+      "module": "entropia",
+      "page": "refrigeradores-y-bombas",
+      "exercises": 12,
+      "formulas": 4,
+      "math": 76,
+      "figures": 1
+    },
+    {
+      "module": "entropia",
+      "page": "carnot-y-limites",
+      "exercises": 14,
+      "formulas": 5,
+      "math": 139,
+      "figures": 1
+    },
+    {
+      "module": "entropia",
+      "page": "calcular-entropia",
+      "exercises": 12,
+      "formulas": 6,
+      "math": 125,
+      "figures": 1
+    },
+    {
+      "module": "entropia",
+      "page": "balances-y-desigualdad",
+      "exercises": 12,
+      "formulas": 7,
+      "math": 137,
+      "figures": 1
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,1172 @@
+{
+  "updated_at": "2026-12-04T00:29:19.226751+00:00",
+  "playlist": "https://www.youtube.com/playlist?list=PLC11B12C9A476DA41",
+  "start_index": 83,
+  "start_video_id": "53pcFWQnq5g",
+  "with_captions": 35,
+  "total": 38,
+  "classes": [
+    {
+      "class": "Clase 18",
+      "declared_totals": [
+        5
+      ],
+      "missing_parts": [],
+      "positions": [
+        83,
+        84,
+        85,
+        86,
+        87
+      ]
+    },
+    {
+      "class": "Clase 19",
+      "declared_totals": [
+        5
+      ],
+      "missing_parts": [],
+      "positions": [
+        88,
+        89,
+        90,
+        91,
+        92
+      ]
+    },
+    {
+      "class": "Clase 20",
+      "declared_totals": [
+        5
+      ],
+      "missing_parts": [],
+      "positions": [
+        93,
+        94,
+        95,
+        96,
+        97
+      ]
+    },
+    {
+      "class": "Clase 21",
+      "declared_totals": [
+        5
+      ],
+      "missing_parts": [],
+      "positions": [
+        98,
+        99,
+        100,
+        101,
+        102
+      ]
+    },
+    {
+      "class": "Clase 22",
+      "declared_totals": [
+        5
+      ],
+      "missing_parts": [],
+      "positions": [
+        103,
+        104,
+        105,
+        106,
+        107
+      ]
+    },
+    {
+      "class": "Clase 23",
+      "declared_totals": [
+        5
+      ],
+      "missing_parts": [],
+      "positions": [
+        108,
+        109,
+        110,
+        111,
+        112
+      ]
+    },
+    {
+      "class": "Clase 24",
+      "declared_totals": [
+        4
+      ],
+      "missing_parts": [],
+      "positions": [
+        113,
+        114,
+        115,
+        116
+      ]
+    },
+    {
+      "class": "Clase 25",
+      "declared_totals": [
+        4
+      ],
+      "missing_parts": [],
+      "positions": [
+        117,
+        118,
+        119,
+        120
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "position": 83,
+      "id": "53pcFWQnq5g",
+      "title": "Clase # 18 Densidad. Hidrostática. Principio de Pascal. Principio de Arquímedes. 1/5",
+      "url": "https://www.youtube.com/watch?v=53pcFWQnq5g",
+      "class_number": 18,
+      "part": 1,
+      "parts_total": 5,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/53pcFWQnq5g/53pcFWQnq5g.es-orig.vtt",
+          "text": "videos/53pcFWQnq5g/53pcFWQnq5g.es-orig.txt",
+          "segments": 1015,
+          "start": "00:00:01.480",
+          "end": "00:30:04.919"
+        }
+      ],
+      "metadata": "videos/53pcFWQnq5g/Clase # 18 Densidad. Hidrostática. Principio de Pascal. Principio de Arquímedes. 1⧸5 [53pcFWQnq5g].info.json",
+      "duration_seconds": 1803,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 84,
+      "id": "27Y-z3osRhQ",
+      "title": "Clase # 18 Densidad. Hidrostática. Principio de Pascal. Principio de Arquímedes. 2/5",
+      "url": "https://www.youtube.com/watch?v=27Y-z3osRhQ",
+      "class_number": 18,
+      "part": 2,
+      "parts_total": 5,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/27Y-z3osRhQ/Clase # 18 Densidad. Hidrostática. Principio de Pascal. Principio de Arquímedes. 2⧸5 [27Y-z3osRhQ].es-orig.vtt",
+          "text": "videos/27Y-z3osRhQ/Clase # 18 Densidad. Hidrostática. Principio de Pascal. Principio de Arquímedes. 2⧸5 [27Y-z3osRhQ].es-orig.txt",
+          "segments": 987,
+          "start": "00:00:01.440",
+          "end": "00:30:14.480"
+        },
+        {
+          "vtt": "videos/27Y-z3osRhQ/Clase # 18 Densidad. Hidrostática. Principio de Pascal. Principio de Arquímedes. 2⧸5 [27Y-z3osRhQ].es.vtt",
+          "text": "videos/27Y-z3osRhQ/Clase # 18 Densidad. Hidrostática. Principio de Pascal. Principio de Arquímedes. 2⧸5 [27Y-z3osRhQ].es.txt",
+          "segments": 987,
+          "start": "00:00:01.440",
+          "end": "00:30:14.480"
+        }
+      ],
+      "metadata": "videos/27Y-z3osRhQ/Clase # 18 Densidad. Hidrostática. Principio de Pascal. Principio de Arquímedes. 2⧸5 [27Y-z3osRhQ].info.json",
+      "duration_seconds": 1814,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 85,
+      "id": "jVGD8LU9ohA",
+      "title": "Clase # 18 Densidad. Hidrostática. Principio de Pascal. Principio de Arquímedes. 3/5",
+      "url": "https://www.youtube.com/watch?v=jVGD8LU9ohA",
+      "class_number": 18,
+      "part": 3,
+      "parts_total": 5,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/jVGD8LU9ohA/Clase # 18 Densidad. Hidrostática. Principio de Pascal. Principio de Arquímedes. 3⧸5 [jVGD8LU9ohA].es-orig.vtt",
+          "text": "videos/jVGD8LU9ohA/Clase # 18 Densidad. Hidrostática. Principio de Pascal. Principio de Arquímedes. 3⧸5 [jVGD8LU9ohA].es-orig.txt",
+          "segments": 77,
+          "start": "00:00:06.080",
+          "end": "00:02:14.680"
+        },
+        {
+          "vtt": "videos/jVGD8LU9ohA/Clase # 18 Densidad. Hidrostática. Principio de Pascal. Principio de Arquímedes. 3⧸5 [jVGD8LU9ohA].es.vtt",
+          "text": "videos/jVGD8LU9ohA/Clase # 18 Densidad. Hidrostática. Principio de Pascal. Principio de Arquímedes. 3⧸5 [jVGD8LU9ohA].es.txt",
+          "segments": 77,
+          "start": "00:00:06.080",
+          "end": "00:02:14.680"
+        }
+      ],
+      "metadata": "videos/jVGD8LU9ohA/Clase # 18 Densidad. Hidrostática. Principio de Pascal. Principio de Arquímedes. 3⧸5 [jVGD8LU9ohA].info.json",
+      "duration_seconds": 133,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 86,
+      "id": "Xe5jKCR3y5c",
+      "title": "Clase # 18 Densidad. Hidrostática. Principio de Pascal. Principio de Arquímedes. 4/5",
+      "url": "https://www.youtube.com/watch?v=Xe5jKCR3y5c",
+      "class_number": 18,
+      "part": 4,
+      "parts_total": 5,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/Xe5jKCR3y5c/Clase # 18 Densidad. Hidrostática. Principio de Pascal. Principio de Arquímedes. 4⧸5 [Xe5jKCR3y5c].es-orig.vtt",
+          "text": "videos/Xe5jKCR3y5c/Clase # 18 Densidad. Hidrostática. Principio de Pascal. Principio de Arquímedes. 4⧸5 [Xe5jKCR3y5c].es-orig.txt",
+          "segments": 991,
+          "start": "00:00:01.199",
+          "end": "00:30:17.600"
+        },
+        {
+          "vtt": "videos/Xe5jKCR3y5c/Clase # 18 Densidad. Hidrostática. Principio de Pascal. Principio de Arquímedes. 4⧸5 [Xe5jKCR3y5c].es.vtt",
+          "text": "videos/Xe5jKCR3y5c/Clase # 18 Densidad. Hidrostática. Principio de Pascal. Principio de Arquímedes. 4⧸5 [Xe5jKCR3y5c].es.txt",
+          "segments": 991,
+          "start": "00:00:01.199",
+          "end": "00:30:17.600"
+        }
+      ],
+      "metadata": "videos/Xe5jKCR3y5c/Clase # 18 Densidad. Hidrostática. Principio de Pascal. Principio de Arquímedes. 4⧸5 [Xe5jKCR3y5c].info.json",
+      "duration_seconds": 1816,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 87,
+      "id": "JRl6R56IWN4",
+      "title": "Clase # 18 Densidad. Hidrostática. Principio de Pascal. Principio de Arquímedes. 5/5",
+      "url": "https://www.youtube.com/watch?v=JRl6R56IWN4",
+      "class_number": 18,
+      "part": 5,
+      "parts_total": 5,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/JRl6R56IWN4/Clase # 18 Densidad. Hidrostática. Principio de Pascal. Principio de Arquímedes. 5⧸5 [JRl6R56IWN4].es-orig.vtt",
+          "text": "videos/JRl6R56IWN4/Clase # 18 Densidad. Hidrostática. Principio de Pascal. Principio de Arquímedes. 5⧸5 [JRl6R56IWN4].es-orig.txt",
+          "segments": 65,
+          "start": "00:00:05.440",
+          "end": "00:02:03.719"
+        },
+        {
+          "vtt": "videos/JRl6R56IWN4/Clase # 18 Densidad. Hidrostática. Principio de Pascal. Principio de Arquímedes. 5⧸5 [JRl6R56IWN4].es.vtt",
+          "text": "videos/JRl6R56IWN4/Clase # 18 Densidad. Hidrostática. Principio de Pascal. Principio de Arquímedes. 5⧸5 [JRl6R56IWN4].es.txt",
+          "segments": 65,
+          "start": "00:00:05.440",
+          "end": "00:02:03.719"
+        }
+      ],
+      "metadata": "videos/JRl6R56IWN4/Clase # 18 Densidad. Hidrostática. Principio de Pascal. Principio de Arquímedes. 5⧸5 [JRl6R56IWN4].info.json",
+      "duration_seconds": 123,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 88,
+      "id": "6m0lW2qI1bU",
+      "title": "Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 1/5",
+      "url": "https://www.youtube.com/watch?v=6m0lW2qI1bU",
+      "class_number": 19,
+      "part": 1,
+      "parts_total": 5,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/6m0lW2qI1bU/Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 1⧸5 [6m0lW2qI1bU].es-orig.vtt",
+          "text": "videos/6m0lW2qI1bU/Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 1⧸5 [6m0lW2qI1bU].es-orig.txt",
+          "segments": 1003,
+          "start": "00:00:00.480",
+          "end": "00:30:01.919"
+        },
+        {
+          "vtt": "videos/6m0lW2qI1bU/Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 1⧸5 [6m0lW2qI1bU].es.vtt",
+          "text": "videos/6m0lW2qI1bU/Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 1⧸5 [6m0lW2qI1bU].es.txt",
+          "segments": 1003,
+          "start": "00:00:00.480",
+          "end": "00:30:01.919"
+        }
+      ],
+      "metadata": "videos/6m0lW2qI1bU/Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 1⧸5 [6m0lW2qI1bU].info.json",
+      "duration_seconds": 1800,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 89,
+      "id": "uwbC5XCwzho",
+      "title": "Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 2/5",
+      "url": "https://www.youtube.com/watch?v=uwbC5XCwzho",
+      "class_number": 19,
+      "part": 2,
+      "parts_total": 5,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/uwbC5XCwzho/Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 2⧸5 [uwbC5XCwzho].es-orig.vtt",
+          "text": "videos/uwbC5XCwzho/Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 2⧸5 [uwbC5XCwzho].es-orig.txt",
+          "segments": 1027,
+          "start": "00:00:00.700",
+          "end": "00:30:06.510"
+        },
+        {
+          "vtt": "videos/uwbC5XCwzho/Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 2⧸5 [uwbC5XCwzho].es.vtt",
+          "text": "videos/uwbC5XCwzho/Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 2⧸5 [uwbC5XCwzho].es.txt",
+          "segments": 1027,
+          "start": "00:00:00.700",
+          "end": "00:30:06.510"
+        }
+      ],
+      "metadata": "videos/uwbC5XCwzho/Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 2⧸5 [uwbC5XCwzho].info.json",
+      "duration_seconds": 1806,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 90,
+      "id": "Gill5kVnqBg",
+      "title": "Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 3/5",
+      "url": "https://www.youtube.com/watch?v=Gill5kVnqBg",
+      "class_number": 19,
+      "part": 3,
+      "parts_total": 5,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/Gill5kVnqBg/Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 3⧸5 [Gill5kVnqBg].es-orig.vtt",
+          "text": "videos/Gill5kVnqBg/Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 3⧸5 [Gill5kVnqBg].es-orig.txt",
+          "segments": 17,
+          "start": "00:00:00.000",
+          "end": "00:00:36.920"
+        },
+        {
+          "vtt": "videos/Gill5kVnqBg/Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 3⧸5 [Gill5kVnqBg].es.vtt",
+          "text": "videos/Gill5kVnqBg/Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 3⧸5 [Gill5kVnqBg].es.txt",
+          "segments": 17,
+          "start": "00:00:00.000",
+          "end": "00:00:36.920"
+        }
+      ],
+      "metadata": "videos/Gill5kVnqBg/Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 3⧸5 [Gill5kVnqBg].info.json",
+      "duration_seconds": 41,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 91,
+      "id": "8hEYXVX2wKE",
+      "title": "Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 4/5",
+      "url": "https://www.youtube.com/watch?v=8hEYXVX2wKE",
+      "class_number": 19,
+      "part": 4,
+      "parts_total": 5,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/8hEYXVX2wKE/Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 4⧸5 [8hEYXVX2wKE].es-orig.vtt",
+          "text": "videos/8hEYXVX2wKE/Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 4⧸5 [8hEYXVX2wKE].es-orig.txt",
+          "segments": 891,
+          "start": "00:00:25.080",
+          "end": "00:30:06.840"
+        },
+        {
+          "vtt": "videos/8hEYXVX2wKE/Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 4⧸5 [8hEYXVX2wKE].es.vtt",
+          "text": "videos/8hEYXVX2wKE/Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 4⧸5 [8hEYXVX2wKE].es.txt",
+          "segments": 891,
+          "start": "00:00:25.080",
+          "end": "00:30:06.840"
+        }
+      ],
+      "metadata": "videos/8hEYXVX2wKE/Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 4⧸5 [8hEYXVX2wKE].info.json",
+      "duration_seconds": 1805,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 92,
+      "id": "gw88Xvt4TCU",
+      "title": "Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 5/5",
+      "url": "https://www.youtube.com/watch?v=gw88Xvt4TCU",
+      "class_number": 19,
+      "part": 5,
+      "parts_total": 5,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/gw88Xvt4TCU/Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 5⧸5 [gw88Xvt4TCU].es-orig.vtt",
+          "text": "videos/gw88Xvt4TCU/Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 5⧸5 [gw88Xvt4TCU].es-orig.txt",
+          "segments": 127,
+          "start": "00:00:00.000",
+          "end": "00:03:11.920"
+        },
+        {
+          "vtt": "videos/gw88Xvt4TCU/Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 5⧸5 [gw88Xvt4TCU].es.vtt",
+          "text": "videos/gw88Xvt4TCU/Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 5⧸5 [gw88Xvt4TCU].es.txt",
+          "segments": 127,
+          "start": "00:00:00.000",
+          "end": "00:03:11.920"
+        }
+      ],
+      "metadata": "videos/gw88Xvt4TCU/Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 5⧸5 [gw88Xvt4TCU].info.json",
+      "duration_seconds": 193,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 93,
+      "id": "3Kmdc6bGeJU",
+      "title": "Clase # 20 Temperatura. Dilatación. Gases. Teoría Cinética del Gas. Gas Ideal.1/5",
+      "url": "https://www.youtube.com/watch?v=3Kmdc6bGeJU",
+      "class_number": 20,
+      "part": 1,
+      "parts_total": 5,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/3Kmdc6bGeJU/Clase # 20 Temperatura. Dilatación. Gases. Teoría Cinética del Gas. Gas Ideal.1⧸5 [3Kmdc6bGeJU].es-orig.vtt",
+          "text": "videos/3Kmdc6bGeJU/Clase # 20 Temperatura. Dilatación. Gases. Teoría Cinética del Gas. Gas Ideal.1⧸5 [3Kmdc6bGeJU].es-orig.txt",
+          "segments": 1005,
+          "start": "00:00:08.860",
+          "end": "00:30:12.590"
+        },
+        {
+          "vtt": "videos/3Kmdc6bGeJU/Clase # 20 Temperatura. Dilatación. Gases. Teoría Cinética del Gas. Gas Ideal.1⧸5 [3Kmdc6bGeJU].es.vtt",
+          "text": "videos/3Kmdc6bGeJU/Clase # 20 Temperatura. Dilatación. Gases. Teoría Cinética del Gas. Gas Ideal.1⧸5 [3Kmdc6bGeJU].es.txt",
+          "segments": 1005,
+          "start": "00:00:08.860",
+          "end": "00:30:12.590"
+        }
+      ],
+      "metadata": "videos/3Kmdc6bGeJU/Clase # 20 Temperatura. Dilatación. Gases. Teoría Cinética del Gas. Gas Ideal.1⧸5 [3Kmdc6bGeJU].info.json",
+      "duration_seconds": 1812,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 94,
+      "id": "oFp7vvhK0tk",
+      "title": "Clase # 20 Temperatura. Dilatación. Gases. Teoría Cinética del Gas. Gas Ideal. 2/5",
+      "url": "https://www.youtube.com/watch?v=oFp7vvhK0tk",
+      "class_number": 20,
+      "part": 2,
+      "parts_total": 5,
+      "status": "pendiente de descarga",
+      "captions": [],
+      "metadata": "videos/oFp7vvhK0tk/Clase # 20 Temperatura. Dilatación. Gases. Teoría Cinética del Gas. Gas Ideal. 2⧸5 [oFp7vvhK0tk].info.json",
+      "duration_seconds": 1804,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 95,
+      "id": "wuKpEqa1_dg",
+      "title": "Clase # 20 Temperatura. Dilatación. Gases. Teoría Cinética del Gas. Gas Ideal. 3/5",
+      "url": "https://www.youtube.com/watch?v=wuKpEqa1_dg",
+      "class_number": 20,
+      "part": 3,
+      "parts_total": 5,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/wuKpEqa1_dg/Clase # 20 Temperatura. Dilatación. Gases. Teoría Cinética del Gas. Gas Ideal. 3⧸5 [wuKpEqa1_dg].es-orig.vtt",
+          "text": "videos/wuKpEqa1_dg/Clase # 20 Temperatura. Dilatación. Gases. Teoría Cinética del Gas. Gas Ideal. 3⧸5 [wuKpEqa1_dg].es-orig.txt",
+          "segments": 51,
+          "start": "00:00:02.179",
+          "end": "00:02:00.680"
+        },
+        {
+          "vtt": "videos/wuKpEqa1_dg/Clase # 20 Temperatura. Dilatación. Gases. Teoría Cinética del Gas. Gas Ideal. 3⧸5 [wuKpEqa1_dg].es.vtt",
+          "text": "videos/wuKpEqa1_dg/Clase # 20 Temperatura. Dilatación. Gases. Teoría Cinética del Gas. Gas Ideal. 3⧸5 [wuKpEqa1_dg].es.txt",
+          "segments": 51,
+          "start": "00:00:02.179",
+          "end": "00:02:00.680"
+        }
+      ],
+      "metadata": "videos/wuKpEqa1_dg/Clase # 20 Temperatura. Dilatación. Gases. Teoría Cinética del Gas. Gas Ideal. 3⧸5 [wuKpEqa1_dg].info.json",
+      "duration_seconds": 127,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 96,
+      "id": "Jifip8xcG88",
+      "title": "Clase # 20 Temperatura. Dilatación. Gases. Teoría Cinética del Gas. Gas Ideal. 4/5",
+      "url": "https://www.youtube.com/watch?v=Jifip8xcG88",
+      "class_number": 20,
+      "part": 4,
+      "parts_total": 5,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/Jifip8xcG88/Clase # 20 Temperatura. Dilatación. Gases. Teoría Cinética del Gas. Gas Ideal. 4⧸5 [Jifip8xcG88].es-orig.vtt",
+          "text": "videos/Jifip8xcG88/Clase # 20 Temperatura. Dilatación. Gases. Teoría Cinética del Gas. Gas Ideal. 4⧸5 [Jifip8xcG88].es-orig.txt",
+          "segments": 953,
+          "start": "00:00:01.000",
+          "end": "00:30:26.039"
+        },
+        {
+          "vtt": "videos/Jifip8xcG88/Clase # 20 Temperatura. Dilatación. Gases. Teoría Cinética del Gas. Gas Ideal. 4⧸5 [Jifip8xcG88].es.vtt",
+          "text": "videos/Jifip8xcG88/Clase # 20 Temperatura. Dilatación. Gases. Teoría Cinética del Gas. Gas Ideal. 4⧸5 [Jifip8xcG88].es.txt",
+          "segments": 953,
+          "start": "00:00:01.000",
+          "end": "00:30:26.039"
+        }
+      ],
+      "metadata": "videos/Jifip8xcG88/Clase # 20 Temperatura. Dilatación. Gases. Teoría Cinética del Gas. Gas Ideal. 4⧸5 [Jifip8xcG88].info.json",
+      "duration_seconds": 1827,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 97,
+      "id": "ioYC25q2hFY",
+      "title": "Clase # 20 Temperatura. Dilatación. Gases. Teoría Cinética del Gas. Gas Ideal. 5/5",
+      "url": "https://www.youtube.com/watch?v=ioYC25q2hFY",
+      "class_number": 20,
+      "part": 5,
+      "parts_total": 5,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/ioYC25q2hFY/Clase # 20 Temperatura. Dilatación. Gases. Teoría Cinética del Gas. Gas Ideal. 5⧸5 [ioYC25q2hFY].es-orig.vtt",
+          "text": "videos/ioYC25q2hFY/Clase # 20 Temperatura. Dilatación. Gases. Teoría Cinética del Gas. Gas Ideal. 5⧸5 [ioYC25q2hFY].es-orig.txt",
+          "segments": 207,
+          "start": "00:00:00.000",
+          "end": "00:06:29.980"
+        },
+        {
+          "vtt": "videos/ioYC25q2hFY/Clase # 20 Temperatura. Dilatación. Gases. Teoría Cinética del Gas. Gas Ideal. 5⧸5 [ioYC25q2hFY].es.vtt",
+          "text": "videos/ioYC25q2hFY/Clase # 20 Temperatura. Dilatación. Gases. Teoría Cinética del Gas. Gas Ideal. 5⧸5 [ioYC25q2hFY].es.txt",
+          "segments": 207,
+          "start": "00:00:00.000",
+          "end": "00:06:29.980"
+        }
+      ],
+      "metadata": "videos/ioYC25q2hFY/Clase # 20 Temperatura. Dilatación. Gases. Teoría Cinética del Gas. Gas Ideal. 5⧸5 [ioYC25q2hFY].info.json",
+      "duration_seconds": 388,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 98,
+      "id": "5ACMDGu_b7k",
+      "title": "Clase # 21 Temperatura. Sistemas Isotérmicos e Isobáricos. E Cinética Media. Cambios de Fase. 1/5",
+      "url": "https://www.youtube.com/watch?v=5ACMDGu_b7k",
+      "class_number": 21,
+      "part": 1,
+      "parts_total": 5,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/5ACMDGu_b7k/Clase # 21 Temperatura. Sistemas Isotérmicos e Isobáricos. E Cinética Media. Cambios de Fase. 1⧸5 [5ACMDGu_b7k].es-orig.vtt",
+          "text": "videos/5ACMDGu_b7k/Clase # 21 Temperatura. Sistemas Isotérmicos e Isobáricos. E Cinética Media. Cambios de Fase. 1⧸5 [5ACMDGu_b7k].es-orig.txt",
+          "segments": 955,
+          "start": "00:00:00.400",
+          "end": "00:30:03.300"
+        },
+        {
+          "vtt": "videos/5ACMDGu_b7k/Clase # 21 Temperatura. Sistemas Isotérmicos e Isobáricos. E Cinética Media. Cambios de Fase. 1⧸5 [5ACMDGu_b7k].es.vtt",
+          "text": "videos/5ACMDGu_b7k/Clase # 21 Temperatura. Sistemas Isotérmicos e Isobáricos. E Cinética Media. Cambios de Fase. 1⧸5 [5ACMDGu_b7k].es.txt",
+          "segments": 955,
+          "start": "00:00:00.400",
+          "end": "00:30:03.300"
+        }
+      ],
+      "metadata": "videos/5ACMDGu_b7k/Clase # 21 Temperatura. Sistemas Isotérmicos e Isobáricos. E Cinética Media. Cambios de Fase. 1⧸5 [5ACMDGu_b7k].info.json",
+      "duration_seconds": 1803,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 99,
+      "id": "Pom4WCH4LGs",
+      "title": "Clase # 21 Temperatura. Sistemas Isotérmicos e Isobáricos. E Cinética Media. Cambios de Fase. 2/5",
+      "url": "https://www.youtube.com/watch?v=Pom4WCH4LGs",
+      "class_number": 21,
+      "part": 2,
+      "parts_total": 5,
+      "status": "pendiente de descarga",
+      "captions": [],
+      "metadata": "videos/Pom4WCH4LGs/Clase # 21 Temperatura. Sistemas Isotérmicos e Isobáricos. E Cinética Media. Cambios de Fase. 2⧸5 [Pom4WCH4LGs].info.json",
+      "duration_seconds": 1808,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 100,
+      "id": "aunTeAHOekg",
+      "title": "Clase # 21 Temperatura. Sistemas Isotérmicos e Isobáricos. E Cinética Media. Cambios de Fase. 3/5",
+      "url": "https://www.youtube.com/watch?v=aunTeAHOekg",
+      "class_number": 21,
+      "part": 3,
+      "parts_total": 5,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/aunTeAHOekg/Clase # 21 Temperatura. Sistemas Isotérmicos e Isobáricos. E Cinética Media. Cambios de Fase. 3⧸5 [aunTeAHOekg].es-orig.vtt",
+          "text": "videos/aunTeAHOekg/Clase # 21 Temperatura. Sistemas Isotérmicos e Isobáricos. E Cinética Media. Cambios de Fase. 3⧸5 [aunTeAHOekg].es-orig.txt",
+          "segments": 89,
+          "start": "00:00:00.240",
+          "end": "00:02:27.840"
+        },
+        {
+          "vtt": "videos/aunTeAHOekg/Clase # 21 Temperatura. Sistemas Isotérmicos e Isobáricos. E Cinética Media. Cambios de Fase. 3⧸5 [aunTeAHOekg].es.vtt",
+          "text": "videos/aunTeAHOekg/Clase # 21 Temperatura. Sistemas Isotérmicos e Isobáricos. E Cinética Media. Cambios de Fase. 3⧸5 [aunTeAHOekg].es.txt",
+          "segments": 89,
+          "start": "00:00:00.240",
+          "end": "00:02:27.840"
+        }
+      ],
+      "metadata": "videos/aunTeAHOekg/Clase # 21 Temperatura. Sistemas Isotérmicos e Isobáricos. E Cinética Media. Cambios de Fase. 3⧸5 [aunTeAHOekg].info.json",
+      "duration_seconds": 146,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 101,
+      "id": "f0c_x9KP0ng",
+      "title": "Clase # 21 Temperatura. Sistemas Isotérmicos e Isobáricos. E Cinética Media. Cambios de Fase. 4/5",
+      "url": "https://www.youtube.com/watch?v=f0c_x9KP0ng",
+      "class_number": 21,
+      "part": 4,
+      "parts_total": 5,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/f0c_x9KP0ng/Clase # 21 Temperatura. Sistemas Isotérmicos e Isobáricos. E Cinética Media. Cambios de Fase. 4⧸5 [f0c_x9KP0ng].es-orig.vtt",
+          "text": "videos/f0c_x9KP0ng/Clase # 21 Temperatura. Sistemas Isotérmicos e Isobáricos. E Cinética Media. Cambios de Fase. 4⧸5 [f0c_x9KP0ng].es-orig.txt",
+          "segments": 947,
+          "start": "00:00:02.560",
+          "end": "00:30:15.200"
+        },
+        {
+          "vtt": "videos/f0c_x9KP0ng/Clase # 21 Temperatura. Sistemas Isotérmicos e Isobáricos. E Cinética Media. Cambios de Fase. 4⧸5 [f0c_x9KP0ng].es.vtt",
+          "text": "videos/f0c_x9KP0ng/Clase # 21 Temperatura. Sistemas Isotérmicos e Isobáricos. E Cinética Media. Cambios de Fase. 4⧸5 [f0c_x9KP0ng].es.txt",
+          "segments": 947,
+          "start": "00:00:02.560",
+          "end": "00:30:15.200"
+        }
+      ],
+      "metadata": "videos/f0c_x9KP0ng/Clase # 21 Temperatura. Sistemas Isotérmicos e Isobáricos. E Cinética Media. Cambios de Fase. 4⧸5 [f0c_x9KP0ng].info.json",
+      "duration_seconds": 1815,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 102,
+      "id": "R_jrmBTSlK4",
+      "title": "Clase # 21 Temperatura. Sistemas Isotérmicos e Isobáricos. E Cinética Media. Cambios de Fase. 5/5",
+      "url": "https://www.youtube.com/watch?v=R_jrmBTSlK4",
+      "class_number": 21,
+      "part": 5,
+      "parts_total": 5,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/R_jrmBTSlK4/Clase # 21 Temperatura. Sistemas Isotérmicos e Isobáricos. E Cinética Media. Cambios de Fase. 5⧸5 [R_jrmBTSlK4].es-orig.vtt",
+          "text": "videos/R_jrmBTSlK4/Clase # 21 Temperatura. Sistemas Isotérmicos e Isobáricos. E Cinética Media. Cambios de Fase. 5⧸5 [R_jrmBTSlK4].es-orig.txt",
+          "segments": 47,
+          "start": "00:00:03.480",
+          "end": "00:01:37.079"
+        },
+        {
+          "vtt": "videos/R_jrmBTSlK4/Clase # 21 Temperatura. Sistemas Isotérmicos e Isobáricos. E Cinética Media. Cambios de Fase. 5⧸5 [R_jrmBTSlK4].es.vtt",
+          "text": "videos/R_jrmBTSlK4/Clase # 21 Temperatura. Sistemas Isotérmicos e Isobáricos. E Cinética Media. Cambios de Fase. 5⧸5 [R_jrmBTSlK4].es.txt",
+          "segments": 47,
+          "start": "00:00:03.480",
+          "end": "00:01:37.079"
+        }
+      ],
+      "metadata": "videos/R_jrmBTSlK4/Clase # 21 Temperatura. Sistemas Isotérmicos e Isobáricos. E Cinética Media. Cambios de Fase. 5⧸5 [R_jrmBTSlK4].info.json",
+      "duration_seconds": 95,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 103,
+      "id": "dX8yJO3ySYI",
+      "title": "Clase # 22 Medida del Estado Térmico. Gas Ideal. Calor. Primer Principio de la Termodinámica. 1/5",
+      "url": "https://www.youtube.com/watch?v=dX8yJO3ySYI",
+      "class_number": 22,
+      "part": 1,
+      "parts_total": 5,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/dX8yJO3ySYI/Clase # 22 Medida del Estado Térmico. Gas Ideal. Calor. Primer Principio de la Termodinámica. 1⧸5 [dX8yJO3ySYI].es-orig.vtt",
+          "text": "videos/dX8yJO3ySYI/Clase # 22 Medida del Estado Térmico. Gas Ideal. Calor. Primer Principio de la Termodinámica. 1⧸5 [dX8yJO3ySYI].es-orig.txt",
+          "segments": 975,
+          "start": "00:00:00.640",
+          "end": "00:30:10.880"
+        },
+        {
+          "vtt": "videos/dX8yJO3ySYI/Clase # 22 Medida del Estado Térmico. Gas Ideal. Calor. Primer Principio de la Termodinámica. 1⧸5 [dX8yJO3ySYI].es.vtt",
+          "text": "videos/dX8yJO3ySYI/Clase # 22 Medida del Estado Térmico. Gas Ideal. Calor. Primer Principio de la Termodinámica. 1⧸5 [dX8yJO3ySYI].es.txt",
+          "segments": 975,
+          "start": "00:00:00.640",
+          "end": "00:30:10.880"
+        }
+      ],
+      "metadata": "videos/dX8yJO3ySYI/Clase # 22 Medida del Estado Térmico. Gas Ideal. Calor. Primer Principio de la Termodinámica. 1⧸5 [dX8yJO3ySYI].info.json",
+      "duration_seconds": 1810,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 104,
+      "id": "2ZUxWgl1yuU",
+      "title": "Clase # 22 Medida del Estado Térmico. Gas Ideal. Calor. Primer Principio de la Termodinámica. 2/5",
+      "url": "https://www.youtube.com/watch?v=2ZUxWgl1yuU",
+      "class_number": 22,
+      "part": 2,
+      "parts_total": 5,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/2ZUxWgl1yuU/Clase # 22 Medida del Estado Térmico. Gas Ideal. Calor. Primer Principio de la Termodinámica. 2⧸5 [2ZUxWgl1yuU].es-orig.vtt",
+          "text": "videos/2ZUxWgl1yuU/Clase # 22 Medida del Estado Térmico. Gas Ideal. Calor. Primer Principio de la Termodinámica. 2⧸5 [2ZUxWgl1yuU].es-orig.txt",
+          "segments": 997,
+          "start": "00:00:00.760",
+          "end": "00:29:59.559"
+        },
+        {
+          "vtt": "videos/2ZUxWgl1yuU/Clase # 22 Medida del Estado Térmico. Gas Ideal. Calor. Primer Principio de la Termodinámica. 2⧸5 [2ZUxWgl1yuU].es.vtt",
+          "text": "videos/2ZUxWgl1yuU/Clase # 22 Medida del Estado Térmico. Gas Ideal. Calor. Primer Principio de la Termodinámica. 2⧸5 [2ZUxWgl1yuU].es.txt",
+          "segments": 997,
+          "start": "00:00:00.760",
+          "end": "00:29:59.559"
+        }
+      ],
+      "metadata": "videos/2ZUxWgl1yuU/Clase # 22 Medida del Estado Térmico. Gas Ideal. Calor. Primer Principio de la Termodinámica. 2⧸5 [2ZUxWgl1yuU].info.json",
+      "duration_seconds": 1798,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 105,
+      "id": "IAvvTAm-IEY",
+      "title": "Clase # 22 Medida del Estado Térmico. Gas Ideal. Calor. Primer Principio de la Termodinámica. 3/5",
+      "url": "https://www.youtube.com/watch?v=IAvvTAm-IEY",
+      "class_number": 22,
+      "part": 3,
+      "parts_total": 5,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/IAvvTAm-IEY/Clase # 22 Medida del Estado Térmico. Gas Ideal. Calor. Primer Principio de la Termodinámica. 3⧸5 [IAvvTAm-IEY].es-orig.vtt",
+          "text": "videos/IAvvTAm-IEY/Clase # 22 Medida del Estado Térmico. Gas Ideal. Calor. Primer Principio de la Termodinámica. 3⧸5 [IAvvTAm-IEY].es-orig.txt",
+          "segments": 131,
+          "start": "00:00:00.000",
+          "end": "00:02:49.080"
+        },
+        {
+          "vtt": "videos/IAvvTAm-IEY/Clase # 22 Medida del Estado Térmico. Gas Ideal. Calor. Primer Principio de la Termodinámica. 3⧸5 [IAvvTAm-IEY].es.vtt",
+          "text": "videos/IAvvTAm-IEY/Clase # 22 Medida del Estado Térmico. Gas Ideal. Calor. Primer Principio de la Termodinámica. 3⧸5 [IAvvTAm-IEY].es.txt",
+          "segments": 131,
+          "start": "00:00:00.000",
+          "end": "00:02:49.080"
+        }
+      ],
+      "metadata": "videos/IAvvTAm-IEY/Clase # 22 Medida del Estado Térmico. Gas Ideal. Calor. Primer Principio de la Termodinámica. 3⧸5 [IAvvTAm-IEY].info.json",
+      "duration_seconds": 168,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 106,
+      "id": "wNxbdohj65M",
+      "title": "Clase # 22 Medida del Estado Térmico. Gas Ideal. Calor. Primer Principio de la Termodinámica. 4/5",
+      "url": "https://www.youtube.com/watch?v=wNxbdohj65M",
+      "class_number": 22,
+      "part": 4,
+      "parts_total": 5,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/wNxbdohj65M/Clase # 22 Medida del Estado Térmico. Gas Ideal. Calor. Primer Principio de la Termodinámica. 4⧸5 [wNxbdohj65M].es-orig.vtt",
+          "text": "videos/wNxbdohj65M/Clase # 22 Medida del Estado Térmico. Gas Ideal. Calor. Primer Principio de la Termodinámica. 4⧸5 [wNxbdohj65M].es-orig.txt",
+          "segments": 949,
+          "start": "00:00:01.400",
+          "end": "00:30:20.399"
+        },
+        {
+          "vtt": "videos/wNxbdohj65M/Clase # 22 Medida del Estado Térmico. Gas Ideal. Calor. Primer Principio de la Termodinámica. 4⧸5 [wNxbdohj65M].es.vtt",
+          "text": "videos/wNxbdohj65M/Clase # 22 Medida del Estado Térmico. Gas Ideal. Calor. Primer Principio de la Termodinámica. 4⧸5 [wNxbdohj65M].es.txt",
+          "segments": 949,
+          "start": "00:00:01.400",
+          "end": "00:30:20.399"
+        }
+      ],
+      "metadata": "videos/wNxbdohj65M/Clase # 22 Medida del Estado Térmico. Gas Ideal. Calor. Primer Principio de la Termodinámica. 4⧸5 [wNxbdohj65M].info.json",
+      "duration_seconds": 1819,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 107,
+      "id": "yk9dRsYytGU",
+      "title": "Clase # 22 Medida del Estado Térmico. Gas Ideal. Calor. Primer Principio de la Termodinámica. 5/5",
+      "url": "https://www.youtube.com/watch?v=yk9dRsYytGU",
+      "class_number": 22,
+      "part": 5,
+      "parts_total": 5,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/yk9dRsYytGU/Clase # 22 Medida del Estado Térmico. Gas Ideal. Calor. Primer Principio de la Termodinámica. 5⧸5 [yk9dRsYytGU].es-orig.vtt",
+          "text": "videos/yk9dRsYytGU/Clase # 22 Medida del Estado Térmico. Gas Ideal. Calor. Primer Principio de la Termodinámica. 5⧸5 [yk9dRsYytGU].es-orig.txt",
+          "segments": 377,
+          "start": "00:00:00.040",
+          "end": "00:12:08.320"
+        },
+        {
+          "vtt": "videos/yk9dRsYytGU/Clase # 22 Medida del Estado Térmico. Gas Ideal. Calor. Primer Principio de la Termodinámica. 5⧸5 [yk9dRsYytGU].es.vtt",
+          "text": "videos/yk9dRsYytGU/Clase # 22 Medida del Estado Térmico. Gas Ideal. Calor. Primer Principio de la Termodinámica. 5⧸5 [yk9dRsYytGU].es.txt",
+          "segments": 377,
+          "start": "00:00:00.040",
+          "end": "00:12:08.320"
+        }
+      ],
+      "metadata": "videos/yk9dRsYytGU/Clase # 22 Medida del Estado Térmico. Gas Ideal. Calor. Primer Principio de la Termodinámica. 5⧸5 [yk9dRsYytGU].info.json",
+      "duration_seconds": 729,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 108,
+      "id": "L1qtr1WczZs",
+      "title": "Clase # 23 Principios de la Termodinámica. Ciclo de Carnot. Eficiencia. Kelvin y Clausius. 1/5",
+      "url": "https://www.youtube.com/watch?v=L1qtr1WczZs",
+      "class_number": 23,
+      "part": 1,
+      "parts_total": 5,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/L1qtr1WczZs/Clase # 23 Principios de la Termodinámica. Ciclo de Carnot. Eficiencia. Kelvin y Clausius. 1⧸5 [L1qtr1WczZs].es-orig.vtt",
+          "text": "videos/L1qtr1WczZs/Clase # 23 Principios de la Termodinámica. Ciclo de Carnot. Eficiencia. Kelvin y Clausius. 1⧸5 [L1qtr1WczZs].es-orig.txt",
+          "segments": 1125,
+          "start": "00:00:03.080",
+          "end": "00:30:20.000"
+        },
+        {
+          "vtt": "videos/L1qtr1WczZs/Clase # 23 Principios de la Termodinámica. Ciclo de Carnot. Eficiencia. Kelvin y Clausius. 1⧸5 [L1qtr1WczZs].es.vtt",
+          "text": "videos/L1qtr1WczZs/Clase # 23 Principios de la Termodinámica. Ciclo de Carnot. Eficiencia. Kelvin y Clausius. 1⧸5 [L1qtr1WczZs].es.txt",
+          "segments": 1125,
+          "start": "00:00:03.080",
+          "end": "00:30:20.000"
+        }
+      ],
+      "metadata": "videos/L1qtr1WczZs/Clase # 23 Principios de la Termodinámica. Ciclo de Carnot. Eficiencia. Kelvin y Clausius. 1⧸5 [L1qtr1WczZs].info.json",
+      "duration_seconds": 1818,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 109,
+      "id": "3uf3pwbxAFo",
+      "title": "Clase # 23 Principios de la Termodinámica. Ciclo de Carnot. Eficiencia. Kelvin y Clausius. 2/5",
+      "url": "https://www.youtube.com/watch?v=3uf3pwbxAFo",
+      "class_number": 23,
+      "part": 2,
+      "parts_total": 5,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/3uf3pwbxAFo/Clase # 23 Principios de la Termodinámica. Ciclo de Carnot. Eficiencia. Kelvin y Clausius. 2⧸5 [3uf3pwbxAFo].es-orig.vtt",
+          "text": "videos/3uf3pwbxAFo/Clase # 23 Principios de la Termodinámica. Ciclo de Carnot. Eficiencia. Kelvin y Clausius. 2⧸5 [3uf3pwbxAFo].es-orig.txt",
+          "segments": 1011,
+          "start": "00:00:00.799",
+          "end": "00:30:10.559"
+        },
+        {
+          "vtt": "videos/3uf3pwbxAFo/Clase # 23 Principios de la Termodinámica. Ciclo de Carnot. Eficiencia. Kelvin y Clausius. 2⧸5 [3uf3pwbxAFo].es.vtt",
+          "text": "videos/3uf3pwbxAFo/Clase # 23 Principios de la Termodinámica. Ciclo de Carnot. Eficiencia. Kelvin y Clausius. 2⧸5 [3uf3pwbxAFo].es.txt",
+          "segments": 1011,
+          "start": "00:00:00.799",
+          "end": "00:30:10.559"
+        }
+      ],
+      "metadata": "videos/3uf3pwbxAFo/Clase # 23 Principios de la Termodinámica. Ciclo de Carnot. Eficiencia. Kelvin y Clausius. 2⧸5 [3uf3pwbxAFo].info.json",
+      "duration_seconds": 1809,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 110,
+      "id": "ZfU32AshW60",
+      "title": "Clase # 23 Principios de la Termodinámica. Ciclo de Carnot. Eficiencia. Kelvin y Clausius. 3/5",
+      "url": "https://www.youtube.com/watch?v=ZfU32AshW60",
+      "class_number": 23,
+      "part": 3,
+      "parts_total": 5,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/ZfU32AshW60/Clase # 23 Principios de la Termodinámica. Ciclo de Carnot. Eficiencia. Kelvin y Clausius. 3⧸5 [ZfU32AshW60].es-orig.vtt",
+          "text": "videos/ZfU32AshW60/Clase # 23 Principios de la Termodinámica. Ciclo de Carnot. Eficiencia. Kelvin y Clausius. 3⧸5 [ZfU32AshW60].es-orig.txt",
+          "segments": 71,
+          "start": "00:00:01.199",
+          "end": "00:02:03.960"
+        },
+        {
+          "vtt": "videos/ZfU32AshW60/Clase # 23 Principios de la Termodinámica. Ciclo de Carnot. Eficiencia. Kelvin y Clausius. 3⧸5 [ZfU32AshW60].es.vtt",
+          "text": "videos/ZfU32AshW60/Clase # 23 Principios de la Termodinámica. Ciclo de Carnot. Eficiencia. Kelvin y Clausius. 3⧸5 [ZfU32AshW60].es.txt",
+          "segments": 71,
+          "start": "00:00:01.199",
+          "end": "00:02:03.960"
+        }
+      ],
+      "metadata": "videos/ZfU32AshW60/Clase # 23 Principios de la Termodinámica. Ciclo de Carnot. Eficiencia. Kelvin y Clausius. 3⧸5 [ZfU32AshW60].info.json",
+      "duration_seconds": 123,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 111,
+      "id": "CP3qkFmcL3M",
+      "title": "Clase # 23 Principios de la Termodinámica. Ciclo de Carnot. Eficiencia. Kelvin y Clausius. 4/5",
+      "url": "https://www.youtube.com/watch?v=CP3qkFmcL3M",
+      "class_number": 23,
+      "part": 4,
+      "parts_total": 5,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/CP3qkFmcL3M/Clase # 23 Principios de la Termodinámica. Ciclo de Carnot. Eficiencia. Kelvin y Clausius. 4⧸5 [CP3qkFmcL3M].es-orig.vtt",
+          "text": "videos/CP3qkFmcL3M/Clase # 23 Principios de la Termodinámica. Ciclo de Carnot. Eficiencia. Kelvin y Clausius. 4⧸5 [CP3qkFmcL3M].es-orig.txt",
+          "segments": 899,
+          "start": "00:00:00.799",
+          "end": "00:30:19.519"
+        },
+        {
+          "vtt": "videos/CP3qkFmcL3M/Clase # 23 Principios de la Termodinámica. Ciclo de Carnot. Eficiencia. Kelvin y Clausius. 4⧸5 [CP3qkFmcL3M].es.vtt",
+          "text": "videos/CP3qkFmcL3M/Clase # 23 Principios de la Termodinámica. Ciclo de Carnot. Eficiencia. Kelvin y Clausius. 4⧸5 [CP3qkFmcL3M].es.txt",
+          "segments": 899,
+          "start": "00:00:00.799",
+          "end": "00:30:19.519"
+        }
+      ],
+      "metadata": "videos/CP3qkFmcL3M/Clase # 23 Principios de la Termodinámica. Ciclo de Carnot. Eficiencia. Kelvin y Clausius. 4⧸5 [CP3qkFmcL3M].info.json",
+      "duration_seconds": 1818,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 112,
+      "id": "-AO8ZteQp_g",
+      "title": "Clase # 23 Principios de la Termodinámica. Ciclo de Carnot. Eficiencia. Kelvin y Clausius. 5/5",
+      "url": "https://www.youtube.com/watch?v=-AO8ZteQp_g",
+      "class_number": 23,
+      "part": 5,
+      "parts_total": 5,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/-AO8ZteQp_g/Clase # 23 Principios de la Termodinámica. Ciclo de Carnot. Eficiencia. Kelvin y Clausius. 5⧸5 [-AO8ZteQp_g].es-orig.vtt",
+          "text": "videos/-AO8ZteQp_g/Clase # 23 Principios de la Termodinámica. Ciclo de Carnot. Eficiencia. Kelvin y Clausius. 5⧸5 [-AO8ZteQp_g].es-orig.txt",
+          "segments": 473,
+          "start": "00:00:00.310",
+          "end": "00:12:21.630"
+        },
+        {
+          "vtt": "videos/-AO8ZteQp_g/Clase # 23 Principios de la Termodinámica. Ciclo de Carnot. Eficiencia. Kelvin y Clausius. 5⧸5 [-AO8ZteQp_g].es.vtt",
+          "text": "videos/-AO8ZteQp_g/Clase # 23 Principios de la Termodinámica. Ciclo de Carnot. Eficiencia. Kelvin y Clausius. 5⧸5 [-AO8ZteQp_g].es.txt",
+          "segments": 473,
+          "start": "00:00:00.310",
+          "end": "00:12:21.630"
+        }
+      ],
+      "metadata": "videos/-AO8ZteQp_g/Clase # 23 Principios de la Termodinámica. Ciclo de Carnot. Eficiencia. Kelvin y Clausius. 5⧸5 [-AO8ZteQp_g].info.json",
+      "duration_seconds": 745,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 113,
+      "id": "yqJ4y-KnQms",
+      "title": "Clase # 24 1er Principio de la Termodinámica. Kelvin y Clausius. Ciclo de Carnot. Entropía. 1/4",
+      "url": "https://www.youtube.com/watch?v=yqJ4y-KnQms",
+      "class_number": 24,
+      "part": 1,
+      "parts_total": 4,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/yqJ4y-KnQms/Clase # 24 1er Principio de la Termodinámica. Kelvin y Clausius. Ciclo de Carnot. Entropía. 1⧸4 [yqJ4y-KnQms].es-orig.vtt",
+          "text": "videos/yqJ4y-KnQms/Clase # 24 1er Principio de la Termodinámica. Kelvin y Clausius. Ciclo de Carnot. Entropía. 1⧸4 [yqJ4y-KnQms].es-orig.txt",
+          "segments": 1047,
+          "start": "00:00:00.170",
+          "end": "00:30:33.400"
+        },
+        {
+          "vtt": "videos/yqJ4y-KnQms/Clase # 24 1er Principio de la Termodinámica. Kelvin y Clausius. Ciclo de Carnot. Entropía. 1⧸4 [yqJ4y-KnQms].es.vtt",
+          "text": "videos/yqJ4y-KnQms/Clase # 24 1er Principio de la Termodinámica. Kelvin y Clausius. Ciclo de Carnot. Entropía. 1⧸4 [yqJ4y-KnQms].es.txt",
+          "segments": 1047,
+          "start": "00:00:00.170",
+          "end": "00:30:33.400"
+        }
+      ],
+      "metadata": "videos/yqJ4y-KnQms/Clase # 24 1er Principio de la Termodinámica. Kelvin y Clausius. Ciclo de Carnot. Entropía. 1⧸4 [yqJ4y-KnQms].info.json",
+      "duration_seconds": 1832,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 114,
+      "id": "pgnrPdirimI",
+      "title": "Clase # 24 1er Principio de la Termodinámica. Kelvin y Clausius. Ciclo de Carnot. Entropía. 2/4",
+      "url": "https://www.youtube.com/watch?v=pgnrPdirimI",
+      "class_number": 24,
+      "part": 2,
+      "parts_total": 4,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/pgnrPdirimI/Clase # 24 1er Principio de la Termodinámica. Kelvin y Clausius. Ciclo de Carnot. Entropía. 2⧸4 [pgnrPdirimI].es-orig.vtt",
+          "text": "videos/pgnrPdirimI/Clase # 24 1er Principio de la Termodinámica. Kelvin y Clausius. Ciclo de Carnot. Entropía. 2⧸4 [pgnrPdirimI].es-orig.txt",
+          "segments": 1125,
+          "start": "00:00:00.320",
+          "end": "00:30:06.360"
+        },
+        {
+          "vtt": "videos/pgnrPdirimI/Clase # 24 1er Principio de la Termodinámica. Kelvin y Clausius. Ciclo de Carnot. Entropía. 2⧸4 [pgnrPdirimI].es.vtt",
+          "text": "videos/pgnrPdirimI/Clase # 24 1er Principio de la Termodinámica. Kelvin y Clausius. Ciclo de Carnot. Entropía. 2⧸4 [pgnrPdirimI].es.txt",
+          "segments": 1125,
+          "start": "00:00:00.320",
+          "end": "00:30:06.360"
+        }
+      ],
+      "metadata": "videos/pgnrPdirimI/Clase # 24 1er Principio de la Termodinámica. Kelvin y Clausius. Ciclo de Carnot. Entropía. 2⧸4 [pgnrPdirimI].info.json",
+      "duration_seconds": 1805,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 115,
+      "id": "D_J8RJ3tP-Q",
+      "title": "Clase # 24 1er Principio de la Termodinámica. Kelvin y Clausius. Ciclo de Carnot. Entropía. 3/4",
+      "url": "https://www.youtube.com/watch?v=D_J8RJ3tP-Q",
+      "class_number": 24,
+      "part": 3,
+      "parts_total": 4,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/D_J8RJ3tP-Q/Clase # 24 1er Principio de la Termodinámica. Kelvin y Clausius. Ciclo de Carnot. Entropía. 3⧸4 [D_J8RJ3tP-Q].es-orig.vtt",
+          "text": "videos/D_J8RJ3tP-Q/Clase # 24 1er Principio de la Termodinámica. Kelvin y Clausius. Ciclo de Carnot. Entropía. 3⧸4 [D_J8RJ3tP-Q].es-orig.txt",
+          "segments": 25,
+          "start": "00:00:00.000",
+          "end": "00:00:34.680"
+        },
+        {
+          "vtt": "videos/D_J8RJ3tP-Q/Clase # 24 1er Principio de la Termodinámica. Kelvin y Clausius. Ciclo de Carnot. Entropía. 3⧸4 [D_J8RJ3tP-Q].es.vtt",
+          "text": "videos/D_J8RJ3tP-Q/Clase # 24 1er Principio de la Termodinámica. Kelvin y Clausius. Ciclo de Carnot. Entropía. 3⧸4 [D_J8RJ3tP-Q].es.txt",
+          "segments": 25,
+          "start": "00:00:00.000",
+          "end": "00:00:34.680"
+        }
+      ],
+      "metadata": "videos/D_J8RJ3tP-Q/Clase # 24 1er Principio de la Termodinámica. Kelvin y Clausius. Ciclo de Carnot. Entropía. 3⧸4 [D_J8RJ3tP-Q].info.json",
+      "duration_seconds": 40,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 116,
+      "id": "0FH7cGrWs-s",
+      "title": "Clase # 24 1er Principio de la Termodinámica. Kelvin y Clausius. Ciclo de Carnot. Entropía. 4/4",
+      "url": "https://www.youtube.com/watch?v=0FH7cGrWs-s",
+      "class_number": 24,
+      "part": 4,
+      "parts_total": 4,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/0FH7cGrWs-s/Clase # 24 1er Principio de la Termodinámica. Kelvin y Clausius. Ciclo de Carnot. Entropía. 4⧸4 [0FH7cGrWs-s].es-orig.vtt",
+          "text": "videos/0FH7cGrWs-s/Clase # 24 1er Principio de la Termodinámica. Kelvin y Clausius. Ciclo de Carnot. Entropía. 4⧸4 [0FH7cGrWs-s].es-orig.txt",
+          "segments": 995,
+          "start": "00:00:10.559",
+          "end": "00:30:25.120"
+        },
+        {
+          "vtt": "videos/0FH7cGrWs-s/Clase # 24 1er Principio de la Termodinámica. Kelvin y Clausius. Ciclo de Carnot. Entropía. 4⧸4 [0FH7cGrWs-s].es.vtt",
+          "text": "videos/0FH7cGrWs-s/Clase # 24 1er Principio de la Termodinámica. Kelvin y Clausius. Ciclo de Carnot. Entropía. 4⧸4 [0FH7cGrWs-s].es.txt",
+          "segments": 995,
+          "start": "00:00:10.559",
+          "end": "00:30:25.120"
+        }
+      ],
+      "metadata": "videos/0FH7cGrWs-s/Clase # 24 1er Principio de la Termodinámica. Kelvin y Clausius. Ciclo de Carnot. Entropía. 4⧸4 [0FH7cGrWs-s].info.json",
+      "duration_seconds": 1823,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 117,
+      "id": "V_hCFD-yr0M",
+      "title": "Clase # 25 Máquina Térmica. Ejemplos. 1/4",
+      "url": "https://www.youtube.com/watch?v=V_hCFD-yr0M",
+      "class_number": 25,
+      "part": 1,
+      "parts_total": 4,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/V_hCFD-yr0M/Clase # 25 Máquina Térmica. Ejemplos. 1⧸4 [V_hCFD-yr0M].es-orig.vtt",
+          "text": "videos/V_hCFD-yr0M/Clase # 25 Máquina Térmica. Ejemplos. 1⧸4 [V_hCFD-yr0M].es-orig.txt",
+          "segments": 949,
+          "start": "00:00:04.080",
+          "end": "00:30:01.039"
+        },
+        {
+          "vtt": "videos/V_hCFD-yr0M/Clase # 25 Máquina Térmica. Ejemplos. 1⧸4 [V_hCFD-yr0M].es.vtt",
+          "text": "videos/V_hCFD-yr0M/Clase # 25 Máquina Térmica. Ejemplos. 1⧸4 [V_hCFD-yr0M].es.txt",
+          "segments": 949,
+          "start": "00:00:04.080",
+          "end": "00:30:01.039"
+        }
+      ],
+      "metadata": "videos/V_hCFD-yr0M/Clase # 25 Máquina Térmica. Ejemplos. 1⧸4 [V_hCFD-yr0M].info.json",
+      "duration_seconds": 1807,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 118,
+      "id": "611euyOB_NU",
+      "title": "Clase # 25 Máquina Térmica. Ejemplos. 2/4",
+      "url": "https://www.youtube.com/watch?v=611euyOB_NU",
+      "class_number": 25,
+      "part": 2,
+      "parts_total": 4,
+      "status": "pendiente de descarga",
+      "captions": [],
+      "metadata": "videos/611euyOB_NU/Clase # 25 Máquina Térmica. Ejemplos. 2⧸4 [611euyOB_NU].info.json",
+      "duration_seconds": 1797,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 119,
+      "id": "nf6yO4iNQiM",
+      "title": "Clase # 25 Máquina Térmica. Ejemplos. 3/4",
+      "url": "https://www.youtube.com/watch?v=nf6yO4iNQiM",
+      "class_number": 25,
+      "part": 3,
+      "parts_total": 4,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/nf6yO4iNQiM/Clase # 25 Máquina Térmica. Ejemplos. 3⧸4 [nf6yO4iNQiM].es-orig.vtt",
+          "text": "videos/nf6yO4iNQiM/Clase # 25 Máquina Térmica. Ejemplos. 3⧸4 [nf6yO4iNQiM].es-orig.txt",
+          "segments": 71,
+          "start": "00:00:03.360",
+          "end": "00:02:23.239"
+        },
+        {
+          "vtt": "videos/nf6yO4iNQiM/Clase # 25 Máquina Térmica. Ejemplos. 3⧸4 [nf6yO4iNQiM].es.vtt",
+          "text": "videos/nf6yO4iNQiM/Clase # 25 Máquina Térmica. Ejemplos. 3⧸4 [nf6yO4iNQiM].es.txt",
+          "segments": 71,
+          "start": "00:00:03.360",
+          "end": "00:02:23.239"
+        }
+      ],
+      "metadata": "videos/nf6yO4iNQiM/Clase # 25 Máquina Térmica. Ejemplos. 3⧸4 [nf6yO4iNQiM].info.json",
+      "duration_seconds": 143,
+      "channel": "Canal USB"
+    },
+    {
+      "position": 120,
+      "id": "HpmMt_jxrYc",
+      "title": "Clase # 25 Máquina Térmica. Ejemplos. 4/4",
+      "url": "https://www.youtube.com/watch?v=HpmMt_jxrYc",
+      "class_number": 25,
+      "part": 4,
+      "parts_total": 4,
+      "status": "subtítulos verificados",
+      "captions": [
+        {
+          "vtt": "videos/HpmMt_jxrYc/Clase # 25 Máquina Térmica. Ejemplos. 4⧸4 [HpmMt_jxrYc].es-orig.vtt",
+          "text": "videos/HpmMt_jxrYc/Clase # 25 Máquina Térmica. Ejemplos. 4⧸4 [HpmMt_jxrYc].es-orig.txt",
+          "segments": 765,
+          "start": "00:00:06.900",
+          "end": "00:25:39.780"
+        },
+        {
+          "vtt": "videos/HpmMt_jxrYc/Clase # 25 Máquina Térmica. Ejemplos. 4⧸4 [HpmMt_jxrYc].es.vtt",
+          "text": "videos/HpmMt_jxrYc/Clase # 25 Máquina Térmica. Ejemplos. 4⧸4 [HpmMt_jxrYc].es.txt",
+          "segments": 765,
+          "start": "00:00:06.900",
+          "end": "00:25:39.780"
+        }
+      ],
+      "metadata": "videos/HpmMt_jxrYc/Clase # 25 Máquina Térmica. Ejemplos. 4⧸4 [HpmMt_jxrYc].info.json",
+      "duration_seconds": 1545,
+      "channel": "Canal USB"
+    }
+  ]
+}

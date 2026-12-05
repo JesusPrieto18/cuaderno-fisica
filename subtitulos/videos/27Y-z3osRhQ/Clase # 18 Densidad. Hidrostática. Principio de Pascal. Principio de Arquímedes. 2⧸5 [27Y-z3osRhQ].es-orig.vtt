@@ -1,0 +1,3952 @@
+WEBVTT
+Kind: captions
+Language: es
+
+00:00:01.440 --> 00:00:03.950 align:start position:0%
+ 
+Okay<00:00:02.440><c> quiere</c><00:00:02.879><c> decir</c>
+
+00:00:03.950 --> 00:00:03.960 align:start position:0%
+Okay quiere decir
+ 
+
+00:00:03.960 --> 00:00:09.070 align:start position:0%
+Okay quiere decir
+que<00:00:04.960><c> el</c><00:00:05.480><c> diferen</c><00:00:06.480><c> esto</c><00:00:07.319><c> se</c><00:00:07.560><c> va</c><00:00:07.720><c> con</c><00:00:08.160><c> esto</c>
+
+00:00:09.070 --> 00:00:09.080 align:start position:0%
+que el diferen esto se va con esto
+ 
+
+00:00:09.080 --> 00:00:12.629 align:start position:0%
+que el diferen esto se va con esto
+quiere<00:00:09.480><c> decir</c><00:00:09.880><c> que</c><00:00:10.360><c> el</c><00:00:10.719><c> diferencial</c><00:00:11.719><c> o</c><00:00:12.200><c> cambio</c>
+
+00:00:12.629 --> 00:00:12.639 align:start position:0%
+quiere decir que el diferencial o cambio
+ 
+
+00:00:12.639 --> 00:00:16.150 align:start position:0%
+quiere decir que el diferencial o cambio
+de<00:00:12.840><c> diferencial</c><00:00:13.839><c> de</c><00:00:14.320><c> presión</c><00:00:14.839><c> por</c><00:00:15.000><c> el</c><00:00:15.240><c> área</c>
+
+00:00:16.150 --> 00:00:16.160 align:start position:0%
+de diferencial de presión por el área
+ 
+
+00:00:16.160 --> 00:00:18.710 align:start position:0%
+de diferencial de presión por el área
+tiene<00:00:16.480><c> que</c><00:00:16.600><c> ser</c><00:00:16.800><c> igual</c><00:00:17.480><c> a</c><00:00:17.760><c> la</c><00:00:17.960><c> densidad</c><00:00:18.439><c> del</c>
+
+00:00:18.710 --> 00:00:18.720 align:start position:0%
+tiene que ser igual a la densidad del
+ 
+
+00:00:18.720 --> 00:00:23.670 align:start position:0%
+tiene que ser igual a la densidad del
+líquido<00:00:19.600><c> por</c><00:00:20.240><c> G</c><00:00:21.240><c> por</c><00:00:21.480><c> el</c><00:00:22.160><c> área</c>
+
+00:00:23.670 --> 00:00:23.680 align:start position:0%
+líquido por G por el área
+ 
+
+00:00:23.680 --> 00:00:26.910 align:start position:0%
+líquido por G por el área
+por<00:00:24.680><c> el</c><00:00:25.000><c> diferencial</c><00:00:25.640><c> de</c><00:00:25.800><c> la</c><00:00:26.039><c> coordenada</c><00:00:26.760><c> en</c>
+
+00:00:26.910 --> 00:00:26.920 align:start position:0%
+por el diferencial de la coordenada en
+ 
+
+00:00:26.920 --> 00:00:30.509 align:start position:0%
+por el diferencial de la coordenada en
+el<00:00:27.080><c> sentido</c><00:00:27.480><c> de</c><00:00:27.599><c> la</c><00:00:27.960><c> profundidad</c><00:00:28.960><c> el</c><00:00:29.240><c> área</c>
+
+00:00:30.509 --> 00:00:30.519 align:start position:0%
+el sentido de la profundidad el área
+ 
+
+00:00:30.519 --> 00:00:34.670 align:start position:0%
+el sentido de la profundidad el área
+se<00:00:30.679><c> va</c><00:00:30.880><c> con</c><00:00:31.039><c> el</c><00:00:31.279><c> área</c><00:00:32.119><c> y</c><00:00:32.360><c> entonces</c><00:00:33.079><c> queda</c><00:00:33.480><c> que</c>
+
+00:00:34.670 --> 00:00:34.680 align:start position:0%
+se va con el área y entonces queda que
+ 
+
+00:00:34.680 --> 00:00:39.029 align:start position:0%
+se va con el área y entonces queda que
+dp<00:00:35.680><c> a</c>
+
+00:00:39.029 --> 00:00:39.039 align:start position:0%
+ 
+ 
+
+00:00:39.039 --> 00:00:42.190 align:start position:0%
+ 
+dy<00:00:40.039><c> la</c><00:00:40.239><c> derivada</c><00:00:40.800><c> de</c><00:00:40.920><c> la</c><00:00:41.120><c> presión</c><00:00:41.640><c> con</c><00:00:41.800><c> la</c>
+
+00:00:42.190 --> 00:00:42.200 align:start position:0%
+dy la derivada de la presión con la
+ 
+
+00:00:42.200 --> 00:00:46.709 align:start position:0%
+dy la derivada de la presión con la
+profundidad<00:00:43.200><c> dp</c><00:00:43.840><c> a</c><00:00:44.440><c> dy</c><00:00:45.360><c> es</c>
+
+00:00:46.709 --> 00:00:46.719 align:start position:0%
+profundidad dp a dy es
+ 
+
+00:00:46.719 --> 00:00:49.389 align:start position:0%
+profundidad dp a dy es
+igual<00:00:47.719><c> a</c><00:00:48.120><c> la</c>
+
+00:00:49.389 --> 00:00:49.399 align:start position:0%
+igual a la
+ 
+
+00:00:49.399 --> 00:00:53.110 align:start position:0%
+igual a la
+densidad<00:00:50.399><c> por</c>
+
+00:00:53.110 --> 00:00:53.120 align:start position:0%
+ 
+ 
+
+00:00:53.120 --> 00:00:57.150 align:start position:0%
+ 
+G<00:00:54.120><c> donde</c><00:00:54.440><c> la</c><00:00:54.600><c> densidad</c><00:00:55.079><c> es</c><00:00:55.280><c> la</c><00:00:55.399><c> densidad</c><00:00:55.760><c> del</c>
+
+00:00:57.150 --> 00:00:57.160 align:start position:0%
+G donde la densidad es la densidad del
+ 
+
+00:00:57.160 --> 00:01:00.869 align:start position:0%
+G donde la densidad es la densidad del
+líquido<00:00:58.160><c> Eso</c><00:00:58.519><c> quiere</c><00:00:58.800><c> decir</c><00:00:59.120><c> que</c>
+
+00:01:00.869 --> 00:01:00.879 align:start position:0%
+líquido Eso quiere decir que
+ 
+
+00:01:00.879 --> 00:01:03.790 align:start position:0%
+líquido Eso quiere decir que
+necesariamente<00:01:01.879><c> en</c><00:01:02.120><c> un</c><00:01:02.399><c> fluido</c><00:01:03.239><c> la</c><00:01:03.440><c> presión</c>
+
+00:01:03.790 --> 00:01:03.800 align:start position:0%
+necesariamente en un fluido la presión
+ 
+
+00:01:03.800 --> 00:01:07.590 align:start position:0%
+necesariamente en un fluido la presión
+no<00:01:03.960><c> puede</c><00:01:04.239><c> ser</c><00:01:04.880><c> constante</c><00:01:05.880><c> Por</c><00:01:06.119><c> qué</c><00:01:06.640><c> Y</c><00:01:07.159><c> porque</c>
+
+00:01:07.590 --> 00:01:07.600 align:start position:0%
+no puede ser constante Por qué Y porque
+ 
+
+00:01:07.600 --> 00:01:09.990 align:start position:0%
+no puede ser constante Por qué Y porque
+la<00:01:07.960><c> presión</c><00:01:08.360><c> tiene</c><00:01:08.640><c> que</c><00:01:08.799><c> cambiar</c><00:01:09.240><c> con</c><00:01:09.439><c> la</c>
+
+00:01:09.990 --> 00:01:10.000 align:start position:0%
+la presión tiene que cambiar con la
+ 
+
+00:01:10.000 --> 00:01:13.390 align:start position:0%
+la presión tiene que cambiar con la
+profundidad<00:01:11.000><c> de</c><00:01:11.360><c> manera</c><00:01:11.720><c> de</c><00:01:11.920><c> ir</c><00:01:12.400><c> aguantando</c>
+
+00:01:13.390 --> 00:01:13.400 align:start position:0%
+profundidad de manera de ir aguantando
+ 
+
+00:01:13.400 --> 00:01:17.190 align:start position:0%
+profundidad de manera de ir aguantando
+el<00:01:13.640><c> peso</c><00:01:13.880><c> del</c><00:01:14.159><c> líquido</c><00:01:14.520><c> que</c><00:01:14.640><c> está</c>
+
+00:01:17.190 --> 00:01:17.200 align:start position:0%
+ 
+ 
+
+00:01:17.200 --> 00:01:20.830 align:start position:0%
+ 
+arriba<00:01:18.200><c> Esta</c><00:01:18.640><c> cosa</c><00:01:19.640><c> para</c><00:01:19.960><c> estar</c><00:01:20.200><c> en</c>
+
+00:01:20.830 --> 00:01:20.840 align:start position:0%
+arriba Esta cosa para estar en
+ 
+
+00:01:20.840 --> 00:01:23.990 align:start position:0%
+arriba Esta cosa para estar en
+equilibrio<00:01:21.840><c> requiere</c><00:01:22.640><c> que</c><00:01:22.880><c> el</c><00:01:23.079><c> fluido</c><00:01:23.479><c> haga</c>
+
+00:01:23.990 --> 00:01:24.000 align:start position:0%
+equilibrio requiere que el fluido haga
+ 
+
+00:01:24.000 --> 00:01:27.510 align:start position:0%
+equilibrio requiere que el fluido haga
+en<00:01:24.159><c> la</c><00:01:24.280><c> parte</c><00:01:24.960><c> inferior</c><00:01:25.960><c> una</c><00:01:26.280><c> fuerza</c><00:01:27.079><c> que</c><00:01:27.280><c> es</c>
+
+00:01:27.510 --> 00:01:27.520 align:start position:0%
+en la parte inferior una fuerza que es
+ 
+
+00:01:27.520 --> 00:01:30.190 align:start position:0%
+en la parte inferior una fuerza que es
+mayor<00:01:27.960><c> que</c><00:01:28.119><c> la</c><00:01:28.240><c> que</c><00:01:28.360><c> el</c><00:01:28.520><c> fluido</c><00:01:28.960><c> hace</c><00:01:29.920><c> en</c><00:01:30.079><c> la</c>
+
+00:01:30.190 --> 00:01:30.200 align:start position:0%
+mayor que la que el fluido hace en la
+ 
+
+00:01:30.200 --> 00:01:33.670 align:start position:0%
+mayor que la que el fluido hace en la
+parte<00:01:30.560><c> superior</c><00:01:31.439><c> es</c><00:01:31.840><c> igual</c><00:01:32.600><c> a</c><00:01:32.880><c> la</c><00:01:33.040><c> que</c><00:01:33.200><c> hace</c><00:01:33.560><c> en</c>
+
+00:01:33.670 --> 00:01:33.680 align:start position:0%
+parte superior es igual a la que hace en
+ 
+
+00:01:33.680 --> 00:01:35.469 align:start position:0%
+parte superior es igual a la que hace en
+la<00:01:33.840><c> parte</c><00:01:34.159><c> superior</c>
+
+00:01:35.469 --> 00:01:35.479 align:start position:0%
+la parte superior
+ 
+
+00:01:35.479 --> 00:01:38.950 align:start position:0%
+la parte superior
+más<00:01:36.479><c> la</c><00:01:37.000><c> necesaria</c><00:01:38.000><c> para</c><00:01:38.200><c> mantener</c><00:01:38.560><c> en</c>
+
+00:01:38.950 --> 00:01:38.960 align:start position:0%
+más la necesaria para mantener en
+ 
+
+00:01:38.960 --> 00:01:43.069 align:start position:0%
+más la necesaria para mantener en
+equilibrio<00:01:39.960><c> el</c><00:01:40.240><c> peso</c><00:01:40.479><c> de</c><00:01:40.680><c> ese</c>
+
+00:01:43.069 --> 00:01:43.079 align:start position:0%
+ 
+ 
+
+00:01:43.079 --> 00:01:45.830 align:start position:0%
+ 
+fluido
+
+00:01:45.830 --> 00:01:45.840 align:start position:0%
+fluido
+ 
+
+00:01:45.840 --> 00:01:50.030 align:start position:0%
+fluido
+esto<00:01:46.840><c> que</c><00:01:47.240><c> es</c><00:01:47.399><c> muy</c><00:01:47.759><c> general</c><00:01:48.759><c> se</c><00:01:48.960><c> llama</c><00:01:49.719><c> el</c>
+
+00:01:50.030 --> 00:01:50.040 align:start position:0%
+esto que es muy general se llama el
+ 
+
+00:01:50.040 --> 00:01:52.469 align:start position:0%
+esto que es muy general se llama el
+teorema<00:01:50.479><c> fundamental</c><00:01:50.920><c> de</c><00:01:51.159><c> la</c><00:01:51.479><c> hidrostática</c>
+
+00:01:52.469 --> 00:01:52.479 align:start position:0%
+teorema fundamental de la hidrostática
+ 
+
+00:01:52.479 --> 00:01:55.870 align:start position:0%
+teorema fundamental de la hidrostática
+es<00:01:53.399><c> en</c><00:01:53.520><c> realidad</c><00:01:54.200><c> la</c>
+
+00:01:55.870 --> 00:01:55.880 align:start position:0%
+es en realidad la
+ 
+
+00:01:55.880 --> 00:02:00.510 align:start position:0%
+es en realidad la
+aplicación<00:01:56.880><c> de</c><00:01:57.200><c> las</c><00:01:57.479><c> leyes</c><00:01:57.840><c> de</c><00:01:58.000><c> Newton</c><00:01:59.000><c> a</c><00:01:59.320><c> una</c>
+
+00:02:00.510 --> 00:02:00.520 align:start position:0%
+aplicación de las leyes de Newton a una
+ 
+
+00:02:00.520 --> 00:02:03.830 align:start position:0%
+aplicación de las leyes de Newton a una
+a<00:02:00.799><c> una</c><00:02:01.159><c> cápsula</c><00:02:02.159><c> de</c><00:02:02.479><c> fluido</c><00:02:03.240><c> que</c><00:02:03.439><c> está</c><00:02:03.680><c> en</c>
+
+00:02:03.830 --> 00:02:03.840 align:start position:0%
+a una cápsula de fluido que está en
+ 
+
+00:02:03.840 --> 00:02:06.830 align:start position:0%
+a una cápsula de fluido que está en
+equilibrio<00:02:04.759><c> las</c><00:02:05.439><c> fuerza</c><00:02:05.880><c> que</c><00:02:06.000><c> hace</c><00:02:06.360><c> el</c><00:02:06.520><c> resto</c>
+
+00:02:06.830 --> 00:02:06.840 align:start position:0%
+equilibrio las fuerza que hace el resto
+ 
+
+00:02:06.840 --> 00:02:10.630 align:start position:0%
+equilibrio las fuerza que hace el resto
+del<00:02:07.079><c> fluido</c><00:02:07.520><c> sobre</c><00:02:07.960><c> él</c><00:02:08.520><c> tienen</c><00:02:08.879><c> que</c><00:02:09.039><c> ser</c><00:02:09.640><c> tales</c>
+
+00:02:10.630 --> 00:02:10.640 align:start position:0%
+del fluido sobre él tienen que ser tales
+ 
+
+00:02:10.640 --> 00:02:13.470 align:start position:0%
+del fluido sobre él tienen que ser tales
+que<00:02:11.000><c> haya</c><00:02:11.480><c> una</c><00:02:11.680><c> diferencia</c><00:02:12.400><c> de</c><00:02:12.599><c> la</c><00:02:12.760><c> que</c><00:02:12.920><c> hace</c>
+
+00:02:13.470 --> 00:02:13.480 align:start position:0%
+que haya una diferencia de la que hace
+ 
+
+00:02:13.480 --> 00:02:16.710 align:start position:0%
+que haya una diferencia de la que hace
+el<00:02:14.080><c> arriba</c><00:02:14.440><c> con</c><00:02:14.599><c> el</c><00:02:14.959><c> abajo</c><00:02:15.560><c> y</c><00:02:16.000><c> Esa</c><00:02:16.200><c> diferencia</c>
+
+00:02:16.710 --> 00:02:16.720 align:start position:0%
+el arriba con el abajo y Esa diferencia
+ 
+
+00:02:16.720 --> 00:02:20.430 align:start position:0%
+el arriba con el abajo y Esa diferencia
+hacia<00:02:17.120><c> justamente</c><00:02:18.120><c> el</c><00:02:18.400><c> peso</c><00:02:19.160><c> de</c><00:02:19.400><c> esta</c>
+
+00:02:20.430 --> 00:02:20.440 align:start position:0%
+hacia justamente el peso de esta
+ 
+
+00:02:20.440 --> 00:02:24.630 align:start position:0%
+hacia justamente el peso de esta
+cápsula<00:02:21.440><c> Muy</c><00:02:21.720><c> bien</c><00:02:22.720><c> Entonces</c><00:02:23.440><c> eso</c><00:02:23.920><c> que</c><00:02:24.080><c> es</c><00:02:24.280><c> tan</c>
+
+00:02:24.630 --> 00:02:24.640 align:start position:0%
+cápsula Muy bien Entonces eso que es tan
+ 
+
+00:02:24.640 --> 00:02:27.550 align:start position:0%
+cápsula Muy bien Entonces eso que es tan
+simple<00:02:25.200><c> que</c><00:02:25.319><c> se</c><00:02:25.440><c> llama</c><00:02:26.120><c> el</c><00:02:26.360><c> teorema</c><00:02:26.800><c> general</c><00:02:27.239><c> o</c>
+
+00:02:27.550 --> 00:02:27.560 align:start position:0%
+simple que se llama el teorema general o
+ 
+
+00:02:27.560 --> 00:02:30.509 align:start position:0%
+simple que se llama el teorema general o
+Yo<00:02:27.720><c> lo</c><00:02:27.879><c> conocí</c><00:02:28.400><c> así</c><00:02:29.000><c> como</c><00:02:29.239><c> el</c>
+
+00:02:30.509 --> 00:02:30.519 align:start position:0%
+Yo lo conocí así como el
+ 
+
+00:02:30.519 --> 00:02:32.949 align:start position:0%
+Yo lo conocí así como el
+no<00:02:30.640><c> es</c><00:02:30.720><c> un</c><00:02:30.840><c> principio</c><00:02:31.239><c> es</c><00:02:31.360><c> un</c><00:02:31.480><c> teorema</c><00:02:32.319><c> ni</c><00:02:32.560><c> siqu</c>
+
+00:02:32.949 --> 00:02:32.959 align:start position:0%
+no es un principio es un teorema ni siqu
+ 
+
+00:02:32.959 --> 00:02:38.030 align:start position:0%
+no es un principio es un teorema ni siqu
+Bueno<00:02:33.800><c> no</c><00:02:33.959><c> sé</c><00:02:34.519><c> es</c><00:02:34.920><c> es</c><00:02:35.680><c> si</c><00:02:36.160><c> llamarlo</c><00:02:36.720><c> teorema</c><00:02:37.319><c> es</c>
+
+00:02:38.030 --> 00:02:38.040 align:start position:0%
+Bueno no sé es es si llamarlo teorema es
+ 
+
+00:02:38.040 --> 00:02:40.149 align:start position:0%
+Bueno no sé es es si llamarlo teorema es
+la<00:02:38.200><c> aplicación</c><00:02:39.000><c> de</c><00:02:39.239><c> una</c><00:02:39.519><c> condición</c><00:02:39.959><c> de</c>
+
+00:02:40.149 --> 00:02:40.159 align:start position:0%
+la aplicación de una condición de
+ 
+
+00:02:40.159 --> 00:02:42.309 align:start position:0%
+la aplicación de una condición de
+equilibrio<00:02:41.159><c> a</c>
+
+00:02:42.309 --> 00:02:42.319 align:start position:0%
+equilibrio a
+ 
+
+00:02:42.319 --> 00:02:45.390 align:start position:0%
+equilibrio a
+una<00:02:43.319><c> cápsula</c><00:02:44.080><c> elemental</c><00:02:44.560><c> de</c>
+
+00:02:45.390 --> 00:02:45.400 align:start position:0%
+una cápsula elemental de
+ 
+
+00:02:45.400 --> 00:02:48.550 align:start position:0%
+una cápsula elemental de
+fluido<00:02:46.400><c> Entonces</c><00:02:47.040><c> ahora</c><00:02:47.360><c> lo</c><00:02:47.519><c> vamos</c><00:02:47.800><c> a</c><00:02:48.040><c> hacer</c>
+
+00:02:48.550 --> 00:02:48.560 align:start position:0%
+fluido Entonces ahora lo vamos a hacer
+ 
+
+00:02:48.560 --> 00:02:49.750 align:start position:0%
+fluido Entonces ahora lo vamos a hacer
+lo<00:02:48.760><c> vamos</c><00:02:48.959><c> a</c>
+
+00:02:49.750 --> 00:02:49.760 align:start position:0%
+lo vamos a
+ 
+
+00:02:49.760 --> 00:02:52.070 align:start position:0%
+lo vamos a
+generalizar<00:02:50.760><c> para</c><00:02:51.080><c> dos</c><00:02:51.400><c> casos</c><00:02:51.800><c> bien</c>
+
+00:02:52.070 --> 00:02:52.080 align:start position:0%
+generalizar para dos casos bien
+ 
+
+00:02:52.080 --> 00:02:56.309 align:start position:0%
+generalizar para dos casos bien
+distintos<00:02:52.959><c> fluido</c><00:02:53.519><c> líquido</c><00:02:54.280><c> y</c><00:02:54.640><c> fluido</c>
+
+00:02:56.309 --> 00:02:56.319 align:start position:0%
+distintos fluido líquido y fluido
+ 
+
+00:02:56.319 --> 00:02:58.830 align:start position:0%
+distintos fluido líquido y fluido
+gaseoso
+
+00:02:58.830 --> 00:02:58.840 align:start position:0%
+gaseoso
+ 
+
+00:02:58.840 --> 00:03:16.589 align:start position:0%
+gaseoso
+entonces<00:02:59.840><c> Qué</c><00:03:00.080><c> pasa</c><00:03:00.400><c> en</c><00:03:00.519><c> el</c><00:03:00.640><c> caso</c><00:03:00.800><c> de</c><00:03:01.120><c> fluido</c>
+
+00:03:16.589 --> 00:03:16.599 align:start position:0%
+ 
+ 
+
+00:03:16.599 --> 00:03:19.789 align:start position:0%
+ 
+líquido<00:03:17.599><c> los</c><00:03:17.879><c> fluidos</c><00:03:18.400><c> líquidos</c><00:03:18.920><c> Se</c>
+
+00:03:19.789 --> 00:03:19.799 align:start position:0%
+líquido los fluidos líquidos Se
+ 
+
+00:03:19.799 --> 00:03:23.910 align:start position:0%
+líquido los fluidos líquidos Se
+caracterizan<00:03:20.799><c> porque</c><00:03:21.239><c> su</c><00:03:21.879><c> densidad</c><00:03:22.879><c> es</c>
+
+00:03:23.910 --> 00:03:23.920 align:start position:0%
+caracterizan porque su densidad es
+ 
+
+00:03:23.920 --> 00:03:25.430 align:start position:0%
+caracterizan porque su densidad es
+prácticamente
+
+00:03:25.430 --> 00:03:25.440 align:start position:0%
+prácticamente
+ 
+
+00:03:25.440 --> 00:03:27.550 align:start position:0%
+prácticamente
+constante<00:03:26.440><c> recuerden</c>
+
+00:03:27.550 --> 00:03:27.560 align:start position:0%
+constante recuerden
+ 
+
+00:03:27.560 --> 00:03:32.190 align:start position:0%
+constante recuerden
+eso<00:03:28.560><c> es</c><00:03:28.840><c> muy</c><00:03:29.000><c> difícil</c><00:03:30.000><c> imprimir</c><00:03:31.000><c> un</c><00:03:31.280><c> líquido</c>
+
+00:03:32.190 --> 00:03:32.200 align:start position:0%
+eso es muy difícil imprimir un líquido
+ 
+
+00:03:32.200 --> 00:03:35.789 align:start position:0%
+eso es muy difícil imprimir un líquido
+Entonces<00:03:32.799><c> el</c><00:03:33.040><c> fluido</c>
+
+00:03:35.789 --> 00:03:35.799 align:start position:0%
+ 
+ 
+
+00:03:35.799 --> 00:03:37.630 align:start position:0%
+ 
+líquido
+
+00:03:37.630 --> 00:03:37.640 align:start position:0%
+líquido
+ 
+
+00:03:37.640 --> 00:03:39.910 align:start position:0%
+líquido
+Delta<00:03:38.640><c> es</c><00:03:39.040><c> una</c>
+
+00:03:39.910 --> 00:03:39.920 align:start position:0%
+Delta es una
+ 
+
+00:03:39.920 --> 00:03:42.670 align:start position:0%
+Delta es una
+constante<00:03:40.920><c> para</c><00:03:41.159><c> el</c><00:03:41.280><c> caso</c><00:03:41.480><c> del</c><00:03:41.720><c> agua</c><00:03:42.000><c> 1</c><00:03:42.360><c> gramo</c>
+
+00:03:42.670 --> 00:03:42.680 align:start position:0%
+constante para el caso del agua 1 gramo
+ 
+
+00:03:42.680 --> 00:03:45.949 align:start position:0%
+constante para el caso del agua 1 gramo
+por<00:03:42.840><c> cím</c><00:03:43.439><c> cbico</c><00:03:43.959><c> para</c><00:03:44.120><c> el</c><00:03:44.200><c> caso</c><00:03:44.400><c> del</c><00:03:44.799><c> aceite</c><00:03:45.799><c> un</c>
+
+00:03:45.949 --> 00:03:45.959 align:start position:0%
+por cím cbico para el caso del aceite un
+ 
+
+00:03:45.959 --> 00:03:47.030 align:start position:0%
+por cím cbico para el caso del aceite un
+poco
+
+00:03:47.030 --> 00:03:47.040 align:start position:0%
+poco
+ 
+
+00:03:47.040 --> 00:03:50.030 align:start position:0%
+poco
+menos<00:03:48.040><c> etcétera</c><00:03:48.680><c> etcétera</c><00:03:49.319><c> el</c><00:03:49.560><c> alcohol</c>
+
+00:03:50.030 --> 00:03:50.040 align:start position:0%
+menos etcétera etcétera el alcohol
+ 
+
+00:03:50.040 --> 00:03:53.910 align:start position:0%
+menos etcétera etcétera el alcohol
+también<00:03:50.439><c> un</c><00:03:50.599><c> poco</c><00:03:51.040><c> menos</c><00:03:52.040><c> Entonces</c><00:03:52.760><c> si</c><00:03:53.239><c> esto</c>
+
+00:03:53.910 --> 00:03:53.920 align:start position:0%
+también un poco menos Entonces si esto
+ 
+
+00:03:53.920 --> 00:03:57.229 align:start position:0%
+también un poco menos Entonces si esto
+es<00:03:54.079><c> una</c><00:03:54.599><c> constante</c><00:03:55.599><c> yo</c><00:03:55.799><c> puedo</c><00:03:56.159><c> integrar</c><00:03:56.760><c> esta</c>
+
+00:03:57.229 --> 00:03:57.239 align:start position:0%
+es una constante yo puedo integrar esta
+ 
+
+00:03:57.239 --> 00:04:00.229 align:start position:0%
+es una constante yo puedo integrar esta
+ecuación<00:03:58.239><c> entonces</c><00:03:58.720><c> dp</c>
+
+00:04:00.229 --> 00:04:00.239 align:start position:0%
+ecuación entonces dp
+ 
+
+00:04:00.239 --> 00:04:01.589 align:start position:0%
+ecuación entonces dp
+a
+
+00:04:01.589 --> 00:04:01.599 align:start position:0%
+a
+ 
+
+00:04:01.599 --> 00:04:07.429 align:start position:0%
+a
+dy<00:04:03.040><c> ig</c><00:04:04.040><c> Delta</c><00:04:05.079><c> G</c><00:04:06.079><c> yo</c><00:04:06.239><c> la</c><00:04:06.439><c> puedo</c><00:04:06.760><c> integrar</c><00:04:07.280><c> yo</c>
+
+00:04:07.429 --> 00:04:07.439 align:start position:0%
+dy ig Delta G yo la puedo integrar yo
+ 
+
+00:04:07.439 --> 00:04:10.550 align:start position:0%
+dy ig Delta G yo la puedo integrar yo
+puedo<00:04:07.840><c> decir</c><00:04:08.040><c> que</c><00:04:08.640><c> dp</c>
+
+00:04:10.550 --> 00:04:10.560 align:start position:0%
+puedo decir que dp
+ 
+
+00:04:10.560 --> 00:04:16.270 align:start position:0%
+puedo decir que dp
+es<00:04:11.560><c> delta</c><00:04:12.480><c> G</c><00:04:13.480><c> por</c><00:04:13.760><c> diferencial</c><00:04:14.360><c> de</c><00:04:14.799><c> y</c><00:04:15.760><c> y</c><00:04:16.079><c> yo</c>
+
+00:04:16.270 --> 00:04:16.280 align:start position:0%
+es delta G por diferencial de y y yo
+ 
+
+00:04:16.280 --> 00:04:18.830 align:start position:0%
+es delta G por diferencial de y y yo
+integro
+
+00:04:18.830 --> 00:04:18.840 align:start position:0%
+integro
+ 
+
+00:04:18.840 --> 00:04:22.310 align:start position:0%
+integro
+aquí<00:04:19.840><c> desde</c>
+
+00:04:22.310 --> 00:04:22.320 align:start position:0%
+aquí desde
+ 
+
+00:04:22.320 --> 00:04:23.950 align:start position:0%
+aquí desde
+cer
+
+00:04:23.950 --> 00:04:23.960 align:start position:0%
+cer
+ 
+
+00:04:23.960 --> 00:04:28.710 align:start position:0%
+cer
+hasta
+
+00:04:28.710 --> 00:04:28.720 align:start position:0%
+ 
+ 
+
+00:04:28.720 --> 00:04:32.029 align:start position:0%
+ 
+y<00:04:29.680><c> Y</c><00:04:29.800><c> esa</c><00:04:30.000><c> integral</c><00:04:30.400><c> es</c><00:04:30.560><c> muy</c>
+
+00:04:32.029 --> 00:04:32.039 align:start position:0%
+y Y esa integral es muy
+ 
+
+00:04:32.039 --> 00:04:35.350 align:start position:0%
+y Y esa integral es muy
+fácil<00:04:33.039><c> porque</c><00:04:33.520><c> la</c><00:04:33.759><c> integral</c><00:04:34.360><c> del</c><00:04:34.680><c> diferencial</c>
+
+00:04:35.350 --> 00:04:35.360 align:start position:0%
+fácil porque la integral del diferencial
+ 
+
+00:04:35.360 --> 00:04:41.710 align:start position:0%
+fácil porque la integral del diferencial
+de<00:04:35.840><c> presión</c><00:04:36.840><c> será</c><00:04:37.759><c> la</c><00:04:38.039><c> presión</c><00:04:38.600><c> en</c><00:04:39.160><c> y</c><00:04:40.320><c> menos</c><00:04:41.320><c> la</c>
+
+00:04:41.710 --> 00:04:41.720 align:start position:0%
+de presión será la presión en y menos la
+ 
+
+00:04:41.720 --> 00:04:45.390 align:start position:0%
+de presión será la presión en y menos la
+presión<00:04:42.560><c> en</c><00:04:43.080><c> cer</c><00:04:44.000><c> que</c><00:04:44.320><c> en</c><00:04:44.479><c> este</c><00:04:44.759><c> caso</c><00:04:45.039><c> yo</c><00:04:45.240><c> lo</c>
+
+00:04:45.390 --> 00:04:45.400 align:start position:0%
+presión en cer que en este caso yo lo
+ 
+
+00:04:45.400 --> 00:04:47.990 align:start position:0%
+presión en cer que en este caso yo lo
+estoy
+
+00:04:47.990 --> 00:04:48.000 align:start position:0%
+ 
+ 
+
+00:04:48.000 --> 00:04:51.310 align:start position:0%
+ 
+tomando<00:04:49.000><c> como</c><00:04:49.360><c> la</c><00:04:49.560><c> superficie</c><00:04:50.199><c> libre</c><00:04:50.520><c> del</c>
+
+00:04:51.310 --> 00:04:51.320 align:start position:0%
+tomando como la superficie libre del
+ 
+
+00:04:51.320 --> 00:04:55.870 align:start position:0%
+tomando como la superficie libre del
+líquido<00:04:52.320><c> igual</c><00:04:52.880><c> como</c><00:04:53.080><c> esto</c><00:04:53.280><c> es</c><00:04:53.440><c> una</c>
+
+00:04:55.870 --> 00:04:55.880 align:start position:0%
+líquido igual como esto es una
+ 
+
+00:04:55.880 --> 00:05:00.870 align:start position:0%
+líquido igual como esto es una
+constante<00:04:56.880><c> a</c><00:04:57.360><c> la</c><00:04:57.479><c> densidad</c><00:04:58.000><c> del</c><00:04:58.639><c> líquido</c><00:04:59.880><c> G</c>
+
+00:05:00.870 --> 00:05:00.880 align:start position:0%
+constante a la densidad del líquido G
+ 
+
+00:05:00.880 --> 00:05:02.629 align:start position:0%
+constante a la densidad del líquido G
+por<00:05:01.160><c> el</c>
+
+00:05:02.629 --> 00:05:02.639 align:start position:0%
+por el
+ 
+
+00:05:02.639 --> 00:05:04.430 align:start position:0%
+por el
+diferencial
+
+00:05:04.430 --> 00:05:04.440 align:start position:0%
+diferencial
+ 
+
+00:05:04.440 --> 00:05:08.189 align:start position:0%
+diferencial
+y<00:05:05.440><c> quiere</c><00:05:05.880><c> decir</c><00:05:06.280><c> que</c><00:05:06.440><c> la</c><00:05:06.880><c> presión</c><00:05:07.880><c> en</c>
+
+00:05:08.189 --> 00:05:08.199 align:start position:0%
+y quiere decir que la presión en
+ 
+
+00:05:08.199 --> 00:05:12.510 align:start position:0%
+y quiere decir que la presión en
+cualquier<00:05:08.840><c> parte</c><00:05:09.759><c> del</c><00:05:10.199><c> líquido</c><00:05:11.199><c> que</c><00:05:11.479><c> está</c><00:05:12.240><c> a</c>
+
+00:05:12.510 --> 00:05:12.520 align:start position:0%
+cualquier parte del líquido que está a
+ 
+
+00:05:12.520 --> 00:05:15.230 align:start position:0%
+cualquier parte del líquido que está a
+una<00:05:12.759><c> distancia</c><00:05:13.479><c> y</c><00:05:13.840><c> por</c><00:05:14.039><c> debajo</c><00:05:14.800><c> de</c><00:05:15.000><c> la</c>
+
+00:05:15.230 --> 00:05:15.240 align:start position:0%
+una distancia y por debajo de la
+ 
+
+00:05:15.240 --> 00:05:18.510 align:start position:0%
+una distancia y por debajo de la
+superficie<00:05:16.240><c> es</c><00:05:17.039><c> la</c><00:05:17.320><c> presión</c><00:05:17.759><c> en</c><00:05:18.039><c> la</c>
+
+00:05:18.510 --> 00:05:18.520 align:start position:0%
+superficie es la presión en la
+ 
+
+00:05:18.520 --> 00:05:25.749 align:start position:0%
+superficie es la presión en la
+superficie<00:05:19.520><c> más</c><00:05:20.120><c> Delta</c><00:05:21.000><c> por</c><00:05:21.319><c> G</c><00:05:22.080><c> *</c>
+
+00:05:25.749 --> 00:05:25.759 align:start position:0%
+ 
+ 
+
+00:05:25.759 --> 00:05:29.790 align:start position:0%
+ 
+y<00:05:26.759><c> forma</c><00:05:27.280><c> estándar</c><00:05:27.840><c> o</c><00:05:28.080><c> escolar</c><00:05:28.639><c> Si</c><00:05:28.800><c> se</c><00:05:28.960><c> quiere</c>
+
+00:05:29.790 --> 00:05:29.800 align:start position:0%
+y forma estándar o escolar Si se quiere
+ 
+
+00:05:29.800 --> 00:05:31.950 align:start position:0%
+y forma estándar o escolar Si se quiere
+de<00:05:30.120><c> el</c><00:05:30.319><c> teorema</c><00:05:30.759><c> fundamental</c><00:05:31.199><c> de</c><00:05:31.479><c> la</c>
+
+00:05:31.950 --> 00:05:31.960 align:start position:0%
+de el teorema fundamental de la
+ 
+
+00:05:31.960 --> 00:05:34.550 align:start position:0%
+de el teorema fundamental de la
+hidrostática<00:05:32.960><c> para</c><00:05:33.199><c> el</c><00:05:33.360><c> caso</c><00:05:33.600><c> de</c><00:05:33.840><c> un</c>
+
+00:05:34.550 --> 00:05:34.560 align:start position:0%
+hidrostática para el caso de un
+ 
+
+00:05:34.560 --> 00:05:36.790 align:start position:0%
+hidrostática para el caso de un
+líquido<00:05:35.560><c> no</c>
+
+00:05:36.790 --> 00:05:36.800 align:start position:0%
+líquido no
+ 
+
+00:05:36.800 --> 00:05:40.870 align:start position:0%
+líquido no
+compresible<00:05:37.800><c> Y</c><00:05:38.240><c> obviamente</c><00:05:39.400><c> ojo</c><00:05:40.400><c> para</c><00:05:40.680><c> el</c>
+
+00:05:40.870 --> 00:05:40.880 align:start position:0%
+compresible Y obviamente ojo para el
+ 
+
+00:05:40.880 --> 00:05:45.790 align:start position:0%
+compresible Y obviamente ojo para el
+caso<00:05:41.360><c> de</c><00:05:41.919><c> un</c><00:05:42.639><c> líquido</c><00:05:43.240><c> donde</c><00:05:43.600><c> la</c><00:05:43.919><c> densidad</c><00:05:44.919><c> sea</c>
+
+00:05:45.790 --> 00:05:45.800 align:start position:0%
+caso de un líquido donde la densidad sea
+ 
+
+00:05:45.800 --> 00:05:48.230 align:start position:0%
+caso de un líquido donde la densidad sea
+constante<00:05:46.800><c> si</c><00:05:47.039><c> yo</c><00:05:47.160><c> tengo</c><00:05:47.400><c> dos</c><00:05:47.680><c> láminas</c><00:05:48.080><c> de</c>
+
+00:05:48.230 --> 00:05:48.240 align:start position:0%
+constante si yo tengo dos láminas de
+ 
+
+00:05:48.240 --> 00:05:50.469 align:start position:0%
+constante si yo tengo dos láminas de
+líquido<00:05:48.680><c> uno</c><00:05:48.880><c> de</c><00:05:49.039><c> una</c><00:05:49.199><c> densidad</c><00:05:49.600><c> por</c><00:05:49.720><c> arriba</c>
+
+00:05:50.469 --> 00:05:50.479 align:start position:0%
+líquido uno de una densidad por arriba
+ 
+
+00:05:50.479 --> 00:05:52.749 align:start position:0%
+líquido uno de una densidad por arriba
+otro<00:05:50.800><c> de</c><00:05:51.000><c> otra</c><00:05:51.240><c> densidad</c><00:05:51.680><c> por</c><00:05:51.840><c> abajo</c><00:05:52.240><c> no</c><00:05:52.400><c> puedo</c>
+
+00:05:52.749 --> 00:05:52.759 align:start position:0%
+otro de otra densidad por abajo no puedo
+ 
+
+00:05:52.759 --> 00:05:55.670 align:start position:0%
+otro de otra densidad por abajo no puedo
+decir<00:05:53.080><c> esto</c><00:05:53.919><c> porque</c><00:05:54.199><c> la</c><00:05:54.360><c> densidad</c><00:05:55.080><c> no</c><00:05:55.240><c> hubiera</c>
+
+00:05:55.670 --> 00:05:55.680 align:start position:0%
+decir esto porque la densidad no hubiera
+ 
+
+00:05:55.680 --> 00:05:58.270 align:start position:0%
+decir esto porque la densidad no hubiera
+sido<00:05:56.240><c> constante</c><00:05:57.240><c> en</c><00:05:57.440><c> el</c><00:05:57.600><c> intervalo</c><00:05:58.120><c> de</c>
+
+00:05:58.270 --> 00:05:58.280 align:start position:0%
+sido constante en el intervalo de
+ 
+
+00:05:58.280 --> 00:05:59.950 align:start position:0%
+sido constante en el intervalo de
+integración<00:05:58.840><c> ya</c><00:05:59.039><c> vamos</c><00:05:59.199><c> a</c><00:05:59.280><c> hacer</c><00:05:59.680><c> algún</c>
+
+00:05:59.950 --> 00:05:59.960 align:start position:0%
+integración ya vamos a hacer algún
+ 
+
+00:05:59.960 --> 00:06:02.189 align:start position:0%
+integración ya vamos a hacer algún
+ejemplo<00:06:00.520><c> donde</c><00:06:01.000><c> voy</c><00:06:01.199><c> a</c><00:06:01.319><c> poner</c><00:06:01.560><c> dos</c><00:06:01.800><c> líquidos</c>
+
+00:06:02.189 --> 00:06:02.199 align:start position:0%
+ejemplo donde voy a poner dos líquidos
+ 
+
+00:06:02.199 --> 00:06:05.909 align:start position:0%
+ejemplo donde voy a poner dos líquidos
+no<00:06:02.479><c> misibles</c><00:06:02.960><c> uno</c><00:06:03.720><c> arriba</c><00:06:04.080><c> de</c><00:06:04.400><c> otro</c><00:06:05.400><c> entonces</c>
+
+00:06:05.909 --> 00:06:05.919 align:start position:0%
+no misibles uno arriba de otro entonces
+ 
+
+00:06:05.919 --> 00:06:09.710 align:start position:0%
+no misibles uno arriba de otro entonces
+un<00:06:06.199><c> segundo</c><00:06:06.479><c> Ah</c><00:06:07.199><c> bueno</c>
+
+00:06:09.710 --> 00:06:09.720 align:start position:0%
+ 
+ 
+
+00:06:09.720 --> 00:06:11.710 align:start position:0%
+ 
+sí
+
+00:06:11.710 --> 00:06:11.720 align:start position:0%
+sí
+ 
+
+00:06:11.720 --> 00:06:15.629 align:start position:0%
+sí
+qué
+
+00:06:15.629 --> 00:06:15.639 align:start position:0%
+ 
+ 
+
+00:06:15.639 --> 00:06:19.670 align:start position:0%
+ 
+Qué<00:06:16.639><c> el</c><00:06:16.880><c> peso</c><00:06:17.160><c> del</c><00:06:17.440><c> volumen</c><00:06:18.240><c> considerado</c><00:06:19.240><c> es</c>
+
+00:06:19.670 --> 00:06:19.680 align:start position:0%
+Qué el peso del volumen considerado es
+ 
+
+00:06:19.680 --> 00:06:24.230 align:start position:0%
+Qué el peso del volumen considerado es
+la<00:06:19.919><c> densidad</c><00:06:20.599><c> por</c><00:06:21.000><c> g</c><00:06:21.880><c> o</c><00:06:22.160><c> sea</c><00:06:23.120><c> la</c><00:06:23.599><c> masa</c><00:06:23.919><c> por</c>
+
+00:06:24.230 --> 00:06:24.240 align:start position:0%
+la densidad por g o sea la masa por
+ 
+
+00:06:24.240 --> 00:06:27.870 align:start position:0%
+la densidad por g o sea la masa por
+unidad<00:06:24.599><c> de</c><00:06:24.800><c> volumen</c><00:06:25.400><c> por</c><00:06:26.240><c> G</c>
+
+00:06:27.870 --> 00:06:27.880 align:start position:0%
+unidad de volumen por G
+ 
+
+00:06:27.880 --> 00:06:32.110 align:start position:0%
+unidad de volumen por G
+verdad<00:06:28.880><c> multiplicado</c><00:06:29.680><c> por</c><00:06:29.800><c> el</c>
+
+00:06:32.110 --> 00:06:32.120 align:start position:0%
+ 
+ 
+
+00:06:32.120 --> 00:06:33.710 align:start position:0%
+ 
+volumen
+
+00:06:33.710 --> 00:06:33.720 align:start position:0%
+volumen
+ 
+
+00:06:33.720 --> 00:06:41.070 align:start position:0%
+volumen
+dp<00:06:34.720><c> a</c><00:06:35.960><c> db</c><00:06:36.960><c> el</c><00:06:37.280><c> peso</c><00:06:37.840><c> por</c><00:06:38.080><c> unidad</c><00:06:38.560><c> de</c><00:06:39.039><c> volumen</c><00:06:40.080><c> es</c>
+
+00:06:41.070 --> 00:06:41.080 align:start position:0%
+dp a db el peso por unidad de volumen es
+ 
+
+00:06:41.080 --> 00:06:44.189 align:start position:0%
+dp a db el peso por unidad de volumen es
+la<00:06:41.360><c> densidad</c><00:06:42.160><c> que</c><00:06:42.319><c> es</c><00:06:42.520><c> la</c><00:06:42.720><c> masa</c><00:06:43.400><c> por</c><00:06:43.720><c> unidad</c><00:06:44.080><c> de</c>
+
+00:06:44.189 --> 00:06:44.199 align:start position:0%
+la densidad que es la masa por unidad de
+ 
+
+00:06:44.199 --> 00:06:46.749 align:start position:0%
+la densidad que es la masa por unidad de
+volumen<00:06:44.560><c> por</c>
+
+00:06:46.749 --> 00:06:46.759 align:start position:0%
+volumen por
+ 
+
+00:06:46.759 --> 00:06:51.430 align:start position:0%
+volumen por
+G<00:06:47.759><c> luego</c><00:06:48.280><c> entonces</c><00:06:49.039><c> el</c><00:06:49.360><c> peso</c><00:06:50.120><c> de</c><00:06:50.400><c> ese</c><00:06:50.680><c> volumen</c>
+
+00:06:51.430 --> 00:06:51.440 align:start position:0%
+G luego entonces el peso de ese volumen
+ 
+
+00:06:51.440 --> 00:06:54.390 align:start position:0%
+G luego entonces el peso de ese volumen
+diferencial<00:06:52.440><c> será</c><00:06:52.960><c> el</c><00:06:53.199><c> peso</c><00:06:53.639><c> por</c><00:06:53.880><c> unidad</c><00:06:54.280><c> de</c>
+
+00:06:54.390 --> 00:06:54.400 align:start position:0%
+diferencial será el peso por unidad de
+ 
+
+00:06:54.400 --> 00:06:56.670 align:start position:0%
+diferencial será el peso por unidad de
+volumen<00:06:55.400><c> porque</c><00:06:55.639><c> esta</c><00:06:55.919><c> es</c><00:06:56.039><c> la</c><00:06:56.160><c> masa</c><00:06:56.360><c> por</c>
+
+00:06:56.670 --> 00:06:56.680 align:start position:0%
+volumen porque esta es la masa por
+ 
+
+00:06:56.680 --> 00:06:59.629 align:start position:0%
+volumen porque esta es la masa por
+unidad<00:06:57.000><c> de</c><00:06:57.120><c> volumen</c><00:06:57.879><c> por</c><00:06:58.120><c> el</c><00:06:58.280><c> volumen</c><00:06:59.000><c> pero</c>
+
+00:06:59.629 --> 00:06:59.639 align:start position:0%
+unidad de volumen por el volumen pero
+ 
+
+00:06:59.639 --> 00:07:02.749 align:start position:0%
+unidad de volumen por el volumen pero
+volumen<00:07:00.039><c> de</c><00:07:00.199><c> esta</c><00:07:00.479><c> pastilla</c><00:07:00.919><c> de</c><00:07:01.400><c> líquido</c><00:07:02.400><c> es</c>
+
+00:07:02.749 --> 00:07:02.759 align:start position:0%
+volumen de esta pastilla de líquido es
+ 
+
+00:07:02.759 --> 00:07:05.469 align:start position:0%
+volumen de esta pastilla de líquido es
+el<00:07:03.160><c> área</c><00:07:04.160><c> por</c><00:07:04.440><c> el</c>
+
+00:07:05.469 --> 00:07:05.479 align:start position:0%
+el área por el
+ 
+
+00:07:05.479 --> 00:07:11.110 align:start position:0%
+el área por el
+espesor<00:07:06.479><c> sí</c><00:07:06.960><c> esto</c>
+
+00:07:11.110 --> 00:07:11.120 align:start position:0%
+ 
+ 
+
+00:07:11.120 --> 00:07:13.589 align:start position:0%
+ 
+es<00:07:12.120><c> el</c><00:07:12.360><c> volumen</c>
+
+00:07:13.589 --> 00:07:13.599 align:start position:0%
+es el volumen
+ 
+
+00:07:13.599 --> 00:07:17.309 align:start position:0%
+es el volumen
+diferencial<00:07:14.599><c> que</c><00:07:14.840><c> tiene</c><00:07:15.080><c> mi</c><00:07:15.400><c> pastilla</c><00:07:15.879><c> de</c>
+
+00:07:17.309 --> 00:07:17.319 align:start position:0%
+diferencial que tiene mi pastilla de
+ 
+
+00:07:17.319 --> 00:07:22.869 align:start position:0%
+diferencial que tiene mi pastilla de
+líquido<00:07:18.720><c> okay</c><00:07:20.120><c> Entonces</c><00:07:21.120><c> eso</c><00:07:21.520><c> qué</c><00:07:21.840><c> dice</c><00:07:22.160><c> acá</c>
+
+00:07:22.869 --> 00:07:22.879 align:start position:0%
+líquido okay Entonces eso qué dice acá
+ 
+
+00:07:22.879 --> 00:07:27.270 align:start position:0%
+líquido okay Entonces eso qué dice acá
+bueno<00:07:23.800><c> Y</c><00:07:23.919><c> eso</c><00:07:24.440><c> dice</c><00:07:25.440><c> que</c><00:07:25.720><c> si</c><00:07:25.919><c> yo</c><00:07:26.160><c> represento</c><00:07:26.960><c> la</c>
+
+00:07:27.270 --> 00:07:27.280 align:start position:0%
+bueno Y eso dice que si yo represento la
+ 
+
+00:07:27.280 --> 00:07:31.189 align:start position:0%
+bueno Y eso dice que si yo represento la
+presión<00:07:28.280><c> en</c><00:07:28.680><c> función</c><00:07:29.879><c> de</c><00:07:30.080><c> la</c>
+
+00:07:31.189 --> 00:07:31.199 align:start position:0%
+presión en función de la
+ 
+
+00:07:31.199 --> 00:07:34.390 align:start position:0%
+presión en función de la
+profundidad<00:07:32.199><c> me</c><00:07:32.440><c> queda</c><00:07:32.800><c> una</c><00:07:33.039><c> cosa</c>
+
+00:07:34.390 --> 00:07:34.400 align:start position:0%
+profundidad me queda una cosa
+ 
+
+00:07:34.400 --> 00:07:38.670 align:start position:0%
+profundidad me queda una cosa
+lineal<00:07:35.599><c> Ah</c><00:07:36.599><c> la</c><00:07:36.840><c> presión</c><00:07:37.840><c> en</c><00:07:38.039><c> función</c><00:07:38.400><c> de</c><00:07:38.560><c> la</c>
+
+00:07:38.670 --> 00:07:38.680 align:start position:0%
+lineal Ah la presión en función de la
+ 
+
+00:07:38.680 --> 00:07:40.950 align:start position:0%
+lineal Ah la presión en función de la
+profundidad<00:07:39.520><c> es</c><00:07:40.039><c> la</c><00:07:40.160><c> presión</c><00:07:40.520><c> en</c><00:07:40.759><c> la</c>
+
+00:07:40.950 --> 00:07:40.960 align:start position:0%
+profundidad es la presión en la
+ 
+
+00:07:40.960 --> 00:07:43.749 align:start position:0%
+profundidad es la presión en la
+superficie
+
+00:07:43.749 --> 00:07:43.759 align:start position:0%
+superficie
+ 
+
+00:07:43.759 --> 00:07:47.629 align:start position:0%
+superficie
+más<00:07:44.759><c> Este</c><00:07:45.159><c> término</c><00:07:45.800><c> lineal</c><00:07:46.759><c> que</c><00:07:47.159><c> crece</c>
+
+00:07:47.629 --> 00:07:47.639 align:start position:0%
+más Este término lineal que crece
+ 
+
+00:07:47.639 --> 00:07:50.149 align:start position:0%
+más Este término lineal que crece
+linealmente<00:07:48.280><c> con</c><00:07:49.080><c> la</c><00:07:49.280><c> densidad</c><00:07:49.759><c> y</c><00:07:49.879><c> con</c><00:07:50.000><c> la</c>
+
+00:07:50.149 --> 00:07:50.159 align:start position:0%
+linealmente con la densidad y con la
+ 
+
+00:07:50.159 --> 00:07:51.469 align:start position:0%
+linealmente con la densidad y con la
+aceleración<00:07:50.680><c> de</c><00:07:50.840><c> la</c>
+
+00:07:51.469 --> 00:07:51.479 align:start position:0%
+aceleración de la
+ 
+
+00:07:51.479 --> 00:07:54.629 align:start position:0%
+aceleración de la
+gravedad<00:07:52.479><c> O</c><00:07:52.759><c> sea</c><00:07:52.960><c> la</c><00:07:53.159><c> presión</c><00:07:53.919><c> aumenta</c>
+
+00:07:54.629 --> 00:07:54.639 align:start position:0%
+gravedad O sea la presión aumenta
+ 
+
+00:07:54.639 --> 00:07:57.029 align:start position:0%
+gravedad O sea la presión aumenta
+linealmente<00:07:55.360><c> con</c><00:07:56.240><c> la</c>
+
+00:07:57.029 --> 00:07:57.039 align:start position:0%
+linealmente con la
+ 
+
+00:07:57.039 --> 00:08:00.230 align:start position:0%
+linealmente con la
+superficie<00:07:58.039><c> Sí</c><00:07:58.400><c> eso</c><00:07:58.599><c> es</c><00:07:58.759><c> lo</c><00:07:58.840><c> que</c><00:07:58.960><c> hace</c>
+
+00:08:00.230 --> 00:08:00.240 align:start position:0%
+superficie Sí eso es lo que hace
+ 
+
+00:08:00.240 --> 00:08:03.589 align:start position:0%
+superficie Sí eso es lo que hace
+que<00:08:00.400><c> uno</c><00:08:00.720><c> se</c><00:08:00.919><c> sienta</c><00:08:01.599><c> bien</c><00:08:02.599><c> cuando</c><00:08:02.960><c> está</c><00:08:03.440><c> en</c>
+
+00:08:03.589 --> 00:08:03.599 align:start position:0%
+que uno se sienta bien cuando está en
+ 
+
+00:08:03.599 --> 00:08:07.550 align:start position:0%
+que uno se sienta bien cuando está en
+una<00:08:03.919><c> piscina</c><00:08:04.680><c> 50</c><00:08:05.240><c> cm</c><00:08:05.840><c> bajo</c><00:08:06.039><c> el</c><00:08:06.159><c> agua</c><00:08:07.000><c> pero</c><00:08:07.240><c> si</c>
+
+00:08:07.550 --> 00:08:07.560 align:start position:0%
+una piscina 50 cm bajo el agua pero si
+ 
+
+00:08:07.560 --> 00:08:10.830 align:start position:0%
+una piscina 50 cm bajo el agua pero si
+uno<00:08:07.759><c> se</c><00:08:07.919><c> mete</c><00:08:08.280><c> un</c><00:08:08.360><c> poco</c><00:08:08.599><c> más</c><00:08:08.879><c> ya</c><00:08:09.120><c> a</c><00:08:09.280><c> 3</c><00:08:09.639><c> m</c><00:08:10.120><c> a</c><00:08:10.680><c> uno</c>
+
+00:08:10.830 --> 00:08:10.840 align:start position:0%
+uno se mete un poco más ya a 3 m a uno
+ 
+
+00:08:10.840 --> 00:08:13.469 align:start position:0%
+uno se mete un poco más ya a 3 m a uno
+le<00:08:11.000><c> empieza</c><00:08:11.319><c> a</c><00:08:11.440><c> molestar</c><00:08:11.840><c> en</c><00:08:12.039><c> los</c><00:08:12.240><c> oídos</c><00:08:13.080><c> No</c><00:08:13.319><c> es</c>
+
+00:08:13.469 --> 00:08:13.479 align:start position:0%
+le empieza a molestar en los oídos No es
+ 
+
+00:08:13.479 --> 00:08:15.469 align:start position:0%
+le empieza a molestar en los oídos No es
+cierto<00:08:13.840><c> los</c><00:08:14.000><c> oídos</c><00:08:14.400><c> tienen</c><00:08:14.759><c> sensores</c><00:08:15.159><c> de</c>
+
+00:08:15.469 --> 00:08:15.479 align:start position:0%
+cierto los oídos tienen sensores de
+ 
+
+00:08:15.479 --> 00:08:19.070 align:start position:0%
+cierto los oídos tienen sensores de
+presión<00:08:16.400><c> muy</c><00:08:16.919><c> susceptibles</c><00:08:17.919><c> entonces</c><00:08:18.879><c> la</c>
+
+00:08:19.070 --> 00:08:19.080 align:start position:0%
+presión muy susceptibles entonces la
+ 
+
+00:08:19.080 --> 00:08:20.830 align:start position:0%
+presión muy susceptibles entonces la
+presión<00:08:19.400><c> del</c><00:08:19.720><c> líquido</c><00:08:20.039><c> a</c><00:08:20.159><c> 3</c><00:08:20.440><c> Met</c><00:08:20.759><c> de</c>
+
+00:08:20.830 --> 00:08:20.840 align:start position:0%
+presión del líquido a 3 Met de
+ 
+
+00:08:20.840 --> 00:08:22.790 align:start position:0%
+presión del líquido a 3 Met de
+profundidad<00:08:21.560><c> es</c><00:08:21.840><c> mucho</c><00:08:22.199><c> mayor</c><00:08:22.599><c> que</c><00:08:22.680><c> la</c>
+
+00:08:22.790 --> 00:08:22.800 align:start position:0%
+profundidad es mucho mayor que la
+ 
+
+00:08:22.800 --> 00:08:25.029 align:start position:0%
+profundidad es mucho mayor que la
+presión<00:08:23.080><c> de</c><00:08:23.240><c> la</c><00:08:23.400><c> superficie</c><00:08:24.080><c> y</c><00:08:24.400><c> ya</c><00:08:24.599><c> empieza</c><00:08:24.960><c> a</c>
+
+00:08:25.029 --> 00:08:25.039 align:start position:0%
+presión de la superficie y ya empieza a
+ 
+
+00:08:25.039 --> 00:08:26.189 align:start position:0%
+presión de la superficie y ya empieza a
+molestar<00:08:25.360><c> en</c><00:08:25.520><c> los</c>
+
+00:08:26.189 --> 00:08:26.199 align:start position:0%
+molestar en los
+ 
+
+00:08:26.199 --> 00:08:31.589 align:start position:0%
+molestar en los
+oídos<00:08:27.440><c> Okay</c><00:08:28.440><c> ahora</c>
+
+00:08:31.589 --> 00:08:31.599 align:start position:0%
+ 
+ 
+
+00:08:31.599 --> 00:08:33.509 align:start position:0%
+ 
+esto<00:08:31.879><c> es</c><00:08:32.080><c> una</c><00:08:32.279><c> forma</c><00:08:32.599><c> de</c><00:08:32.800><c> escribirlo</c>
+
+00:08:33.509 --> 00:08:33.519 align:start position:0%
+esto es una forma de escribirlo
+ 
+
+00:08:33.519 --> 00:08:37.829 align:start position:0%
+esto es una forma de escribirlo
+evidentemente<00:08:34.599><c> en</c>
+
+00:08:37.829 --> 00:08:37.839 align:start position:0%
+ 
+ 
+
+00:08:37.839 --> 00:08:41.430 align:start position:0%
+ 
+general<00:08:38.839><c> entre</c><00:08:39.279><c> dos</c><00:08:39.560><c> puntos</c>
+
+00:08:41.430 --> 00:08:41.440 align:start position:0%
+general entre dos puntos
+ 
+
+00:08:41.440 --> 00:08:48.030 align:start position:0%
+general entre dos puntos
+cualesquiera<00:08:42.440><c> tendré</c><00:08:43.200><c> que</c><00:08:43.399><c> la</c><00:08:43.839><c> presión</c><00:08:44.839><c> en</c><00:08:45.160><c> el</c>
+
+00:08:48.030 --> 00:08:48.040 align:start position:0%
+ 
+ 
+
+00:08:48.040 --> 00:08:51.470 align:start position:0%
+ 
+punto<00:08:49.040><c> de</c><00:08:49.440><c> profundidad</c><00:08:50.240><c> y</c>
+
+00:08:51.470 --> 00:08:51.480 align:start position:0%
+punto de profundidad y
+ 
+
+00:08:51.480 --> 00:08:55.550 align:start position:0%
+punto de profundidad y
+sub2<00:08:52.480><c> será</c><00:08:52.839><c> igual</c><00:08:53.839><c> a</c><00:08:54.200><c> la</c><00:08:54.399><c> presión</c><00:08:54.880><c> en</c><00:08:55.040><c> un</c><00:08:55.240><c> punto</c>
+
+00:08:55.550 --> 00:08:55.560 align:start position:0%
+sub2 será igual a la presión en un punto
+ 
+
+00:08:55.560 --> 00:08:58.430 align:start position:0%
+sub2 será igual a la presión en un punto
+de<00:08:55.720><c> profundidad</c><00:08:56.440><c> y</c><00:08:56.760><c> sub</c>
+
+00:08:58.430 --> 00:08:58.440 align:start position:0%
+de profundidad y sub
+ 
+
+00:08:58.440 --> 00:09:09.670 align:start position:0%
+de profundidad y sub
+1
+
+00:09:09.670 --> 00:09:09.680 align:start position:0%
+ 
+ 
+
+00:09:09.680 --> 00:09:15.870 align:start position:0%
+ 
+más<00:09:10.680><c> la</c><00:09:10.959><c> densidad</c><00:09:11.560><c> por</c><00:09:11.920><c> G</c><00:09:12.800><c> por</c><00:09:13.360><c> y</c><00:09:13.680><c> sub2</c><00:09:14.560><c> men</c><00:09:15.560><c> y</c>
+
+00:09:15.870 --> 00:09:15.880 align:start position:0%
+más la densidad por G por y sub2 men y
+ 
+
+00:09:15.880 --> 00:09:19.069 align:start position:0%
+más la densidad por G por y sub2 men y
+sub<00:09:16.079><c> 1</c><00:09:16.480><c> esto</c><00:09:16.680><c> es</c><00:09:16.839><c> exactamente</c><00:09:17.600><c> lo</c>
+
+00:09:19.069 --> 00:09:19.079 align:start position:0%
+sub 1 esto es exactamente lo
+ 
+
+00:09:19.079 --> 00:09:21.910 align:start position:0%
+sub 1 esto es exactamente lo
+mismo<00:09:20.079><c> esto</c><00:09:20.360><c> es</c><00:09:20.560><c> exactamente</c><00:09:21.279><c> lo</c><00:09:21.440><c> mismo</c><00:09:21.760><c> que</c>
+
+00:09:21.910 --> 00:09:21.920 align:start position:0%
+mismo esto es exactamente lo mismo que
+ 
+
+00:09:21.920 --> 00:09:26.389 align:start position:0%
+mismo esto es exactamente lo mismo que
+antes<00:09:22.360><c> pero</c><00:09:22.800><c> acá</c><00:09:23.800><c> ese</c><00:09:24.399><c> resultado</c><00:09:25.079><c> proviene</c><00:09:25.959><c> de</c>
+
+00:09:26.389 --> 00:09:26.399 align:start position:0%
+antes pero acá ese resultado proviene de
+ 
+
+00:09:26.399 --> 00:09:29.470 align:start position:0%
+antes pero acá ese resultado proviene de
+integrar<00:09:27.399><c> entre</c><00:09:27.800><c> la</c><00:09:27.959><c> profundidad</c><00:09:28.600><c> y</c><00:09:28.880><c> sub</c><00:09:29.079><c> 1</c><00:09:29.399><c> y</c>
+
+00:09:29.470 --> 00:09:29.480 align:start position:0%
+integrar entre la profundidad y sub 1 y
+ 
+
+00:09:29.480 --> 00:09:33.150 align:start position:0%
+integrar entre la profundidad y sub 1 y
+la<00:09:29.600><c> y</c><00:09:29.760><c> sub2</c><00:09:30.600><c> eh</c><00:09:31.519><c> En</c><00:09:31.720><c> lugar</c><00:09:32.000><c> de</c><00:09:32.120><c> hacerlo</c><00:09:32.519><c> entre</c><00:09:32.880><c> 0</c>
+
+00:09:33.150 --> 00:09:33.160 align:start position:0%
+la y sub2 eh En lugar de hacerlo entre 0
+ 
+
+00:09:33.160 --> 00:09:36.870 align:start position:0%
+la y sub2 eh En lugar de hacerlo entre 0
+y<00:09:33.360><c> y</c><00:09:33.959><c> entre</c><00:09:34.399><c> y</c><00:09:34.680><c> sub</c><00:09:34.880><c> 1</c><00:09:35.040><c> y</c><00:09:35.160><c> y</c><00:09:35.360><c> sub2</c><00:09:36.200><c> quiere</c><00:09:36.519><c> decir</c>
+
+00:09:36.870 --> 00:09:36.880 align:start position:0%
+y y entre y sub 1 y y sub2 quiere decir
+ 
+
+00:09:36.880 --> 00:09:39.870 align:start position:0%
+y y entre y sub 1 y y sub2 quiere decir
+que<00:09:37.560><c> la</c><00:09:37.800><c> diferencia</c><00:09:38.640><c> de</c>
+
+00:09:39.870 --> 00:09:39.880 align:start position:0%
+que la diferencia de
+ 
+
+00:09:39.880 --> 00:09:42.829 align:start position:0%
+que la diferencia de
+presiones<00:09:40.880><c> es</c><00:09:41.480><c> proporcional</c><00:09:42.480><c> a</c><00:09:42.640><c> la</c>
+
+00:09:42.829 --> 00:09:42.839 align:start position:0%
+presiones es proporcional a la
+ 
+
+00:09:42.839 --> 00:09:45.389 align:start position:0%
+presiones es proporcional a la
+diferencia<00:09:43.640><c> de</c>
+
+00:09:45.389 --> 00:09:45.399 align:start position:0%
+diferencia de
+ 
+
+00:09:45.399 --> 00:09:47.710 align:start position:0%
+diferencia de
+alturas<00:09:46.399><c> y</c><00:09:46.800><c> la</c><00:09:47.000><c> constante</c><00:09:47.519><c> de</c>
+
+00:09:47.710 --> 00:09:47.720 align:start position:0%
+alturas y la constante de
+ 
+
+00:09:47.720 --> 00:09:50.870 align:start position:0%
+alturas y la constante de
+proporcionalidad<00:09:48.680><c> es</c><00:09:48.959><c> la</c><00:09:49.320><c> densidad</c><00:09:50.320><c> por</c><00:09:50.640><c> la</c>
+
+00:09:50.870 --> 00:09:50.880 align:start position:0%
+proporcionalidad es la densidad por la
+ 
+
+00:09:50.880 --> 00:09:53.069 align:start position:0%
+proporcionalidad es la densidad por la
+aceleración<00:09:51.440><c> de</c><00:09:51.560><c> la</c>
+
+00:09:53.069 --> 00:09:53.079 align:start position:0%
+aceleración de la
+ 
+
+00:09:53.079 --> 00:09:56.030 align:start position:0%
+aceleración de la
+gravedad<00:09:54.079><c> Cuándo</c><00:09:54.399><c> es</c><00:09:54.560><c> válido</c><00:09:55.120><c> eso</c><00:09:55.640><c> cuando</c>
+
+00:09:56.030 --> 00:09:56.040 align:start position:0%
+gravedad Cuándo es válido eso cuando
+ 
+
+00:09:56.040 --> 00:09:58.670 align:start position:0%
+gravedad Cuándo es válido eso cuando
+tengo<00:09:56.560><c> un</c><00:09:56.800><c> fluido</c><00:09:57.399><c> en</c><00:09:57.560><c> el</c><00:09:57.720><c> cual</c><00:09:57.959><c> la</c><00:09:58.160><c> densidad</c>
+
+00:09:58.670 --> 00:09:58.680 align:start position:0%
+tengo un fluido en el cual la densidad
+ 
+
+00:09:58.680 --> 00:10:00.949 align:start position:0%
+tengo un fluido en el cual la densidad
+es
+
+00:10:00.949 --> 00:10:00.959 align:start position:0%
+es
+ 
+
+00:10:00.959 --> 00:10:04.150 align:start position:0%
+es
+Y<00:10:01.160><c> entonces</c><00:10:01.680><c> salió</c><00:10:02.120><c> fuera</c><00:10:02.399><c> de</c><00:10:02.519><c> la</c><00:10:03.160><c> integral</c>
+
+00:10:04.150 --> 00:10:04.160 align:start position:0%
+Y entonces salió fuera de la integral
+ 
+
+00:10:04.160 --> 00:10:06.910 align:start position:0%
+Y entonces salió fuera de la integral
+vamos<00:10:04.440><c> a</c><00:10:04.600><c> hacerlo</c><00:10:05.000><c> ahora</c><00:10:05.320><c> para</c><00:10:05.519><c> un</c><00:10:05.720><c> fluido</c><00:10:06.680><c> tal</c>
+
+00:10:06.910 --> 00:10:06.920 align:start position:0%
+vamos a hacerlo ahora para un fluido tal
+ 
+
+00:10:06.920 --> 00:10:28.310 align:start position:0%
+vamos a hacerlo ahora para un fluido tal
+que<00:10:07.040><c> la</c><00:10:07.360><c> densidad</c><00:10:08.040><c> no</c><00:10:08.240><c> es</c>
+
+00:10:28.310 --> 00:10:28.320 align:start position:0%
+ 
+ 
+
+00:10:28.320 --> 00:10:30.990 align:start position:0%
+ 
+constante
+
+00:10:30.990 --> 00:10:31.000 align:start position:0%
+constante
+ 
+
+00:10:31.000 --> 00:10:43.629 align:start position:0%
+constante
+vamos<00:10:31.240><c> a</c><00:10:31.440><c> hacerlo</c><00:10:31.839><c> ahora</c><00:10:32.200><c> para</c><00:10:32.440><c> el</c><00:10:32.600><c> caso</c><00:10:32.839><c> de</c><00:10:33.079><c> un</c>
+
+00:10:43.629 --> 00:10:43.639 align:start position:0%
+ 
+ 
+
+00:10:43.639 --> 00:10:55.590 align:start position:0%
+ 
+fluido<00:10:44.720><c> gaseoso</c><00:10:45.720><c> o</c><00:10:46.519><c> sea</c>
+
+00:10:55.590 --> 00:10:55.600 align:start position:0%
+ 
+ 
+
+00:10:55.600 --> 00:10:58.230 align:start position:0%
+ 
+comprimible<00:10:56.600><c> por</c><00:10:56.800><c> ejemplo</c><00:10:57.279><c> la</c>
+
+00:10:58.230 --> 00:10:58.240 align:start position:0%
+comprimible por ejemplo la
+ 
+
+00:10:58.240 --> 00:11:12.550 align:start position:0%
+comprimible por ejemplo la
+atmósfera
+
+00:11:12.550 --> 00:11:12.560 align:start position:0%
+ 
+ 
+
+00:11:12.560 --> 00:11:15.550 align:start position:0%
+ 
+o<00:11:12.880><c> sea</c><00:11:13.240><c> ahora</c><00:11:13.560><c> lo</c><00:11:13.680><c> que</c><00:11:13.800><c> vamos</c><00:11:14.000><c> a</c><00:11:14.279><c> hacer</c><00:11:15.279><c> es</c>
+
+00:11:15.550 --> 00:11:15.560 align:start position:0%
+o sea ahora lo que vamos a hacer es
+ 
+
+00:11:15.560 --> 00:11:20.870 align:start position:0%
+o sea ahora lo que vamos a hacer es
+calcular<00:11:16.519><c> Cuánto</c><00:11:17.079><c> vale</c><00:11:17.480><c> la</c><00:11:18.079><c> presión</c><00:11:19.079><c> en</c>
+
+00:11:20.870 --> 00:11:20.880 align:start position:0%
+calcular Cuánto vale la presión en
+ 
+
+00:11:20.880 --> 00:11:28.230 align:start position:0%
+calcular Cuánto vale la presión en
+función<00:11:21.880><c> de</c><00:11:22.200><c> la</c>
+
+00:11:28.230 --> 00:11:28.240 align:start position:0%
+ 
+ 
+
+00:11:28.240 --> 00:11:32.030 align:start position:0%
+ 
+altura<00:11:29.560><c> para</c><00:11:29.680><c> el</c><00:11:29.800><c> caso</c><00:11:30.000><c> de</c><00:11:30.160><c> la</c>
+
+00:11:32.030 --> 00:11:32.040 align:start position:0%
+altura para el caso de la
+ 
+
+00:11:32.040 --> 00:11:34.990 align:start position:0%
+altura para el caso de la
+atmósfera<00:11:33.040><c> Este</c><00:11:33.360><c> es</c><00:11:33.519><c> el</c>
+
+00:11:34.990 --> 00:11:35.000 align:start position:0%
+atmósfera Este es el
+ 
+
+00:11:35.000 --> 00:11:38.790 align:start position:0%
+atmósfera Este es el
+piso<00:11:36.000><c> y</c><00:11:36.360><c> por</c><00:11:36.560><c> arriba</c>
+
+00:11:38.790 --> 00:11:38.800 align:start position:0%
+piso y por arriba
+ 
+
+00:11:38.800 --> 00:11:41.269 align:start position:0%
+piso y por arriba
+tengo<00:11:39.800><c> toda</c><00:11:40.200><c> la</c><00:11:40.360><c> masa</c>
+
+00:11:41.269 --> 00:11:41.279 align:start position:0%
+tengo toda la masa
+ 
+
+00:11:41.279 --> 00:11:43.470 align:start position:0%
+tengo toda la masa
+atmosférica<00:11:42.279><c> ustedes</c><00:11:42.680><c> se</c><00:11:42.839><c> dan</c><00:11:43.079><c> cuenta</c><00:11:43.360><c> que</c>
+
+00:11:43.470 --> 00:11:43.480 align:start position:0%
+atmosférica ustedes se dan cuenta que
+ 
+
+00:11:43.480 --> 00:11:45.550 align:start position:0%
+atmosférica ustedes se dan cuenta que
+toda<00:11:43.839><c> esa</c><00:11:44.000><c> masa</c><00:11:44.279><c> atmosférica</c><00:11:44.880><c> que</c><00:11:45.040><c> es</c><00:11:45.360><c> una</c>
+
+00:11:45.550 --> 00:11:45.560 align:start position:0%
+toda esa masa atmosférica que es una
+ 
+
+00:11:45.560 --> 00:11:47.190 align:start position:0%
+toda esa masa atmosférica que es una
+masa<00:11:45.760><c> de</c>
+
+00:11:47.190 --> 00:11:47.200 align:start position:0%
+masa de
+ 
+
+00:11:47.200 --> 00:11:50.949 align:start position:0%
+masa de
+fluido<00:11:48.200><c> está</c><00:11:48.760><c> soportando</c><00:11:49.760><c> cada</c><00:11:50.120><c> lámina</c><00:11:50.600><c> de</c>
+
+00:11:50.949 --> 00:11:50.959 align:start position:0%
+fluido está soportando cada lámina de
+ 
+
+00:11:50.959 --> 00:11:53.550 align:start position:0%
+fluido está soportando cada lámina de
+fluido<00:11:51.959><c> el</c><00:11:52.240><c> peso</c><00:11:52.480><c> de</c><00:11:52.680><c> todo</c><00:11:52.920><c> el</c><00:11:53.040><c> fluido</c><00:11:53.480><c> que</c>
+
+00:11:53.550 --> 00:11:53.560 align:start position:0%
+fluido el peso de todo el fluido que
+ 
+
+00:11:53.560 --> 00:11:55.590 align:start position:0%
+fluido el peso de todo el fluido que
+está
+
+00:11:55.590 --> 00:11:55.600 align:start position:0%
+está
+ 
+
+00:11:55.600 --> 00:12:00.949 align:start position:0%
+está
+arriba<00:11:56.600><c> como</c><00:11:56.880><c> el</c><00:11:57.160><c> fluido</c><00:11:57.760><c> atmósfera</c><00:11:58.720><c> es</c>
+
+00:12:00.949 --> 00:12:00.959 align:start position:0%
+arriba como el fluido atmósfera es
+ 
+
+00:12:00.959 --> 00:12:04.590 align:start position:0%
+arriba como el fluido atmósfera es
+compresible<00:12:01.959><c> abajo</c><00:12:02.959><c> está</c><00:12:03.600><c> comprimido</c>
+
+00:12:04.590 --> 00:12:04.600 align:start position:0%
+compresible abajo está comprimido
+ 
+
+00:12:04.600 --> 00:12:08.190 align:start position:0%
+compresible abajo está comprimido
+respecto<00:12:05.120><c> de</c><00:12:05.800><c> las</c><00:12:06.079><c> capas</c><00:12:06.560><c> Superiores</c><00:12:07.560><c> de</c><00:12:07.839><c> modo</c>
+
+00:12:08.190 --> 00:12:08.200 align:start position:0%
+respecto de las capas Superiores de modo
+ 
+
+00:12:08.200 --> 00:12:21.550 align:start position:0%
+respecto de las capas Superiores de modo
+que<00:12:08.959><c> si</c><00:12:09.240><c> bien</c><00:12:10.240><c> Esto</c><00:12:10.600><c> es</c>
+
+00:12:21.550 --> 00:12:21.560 align:start position:0%
+ 
+ 
+
+00:12:21.560 --> 00:12:25.389 align:start position:0%
+ 
+cierto<00:12:22.560><c> hay</c><00:12:22.880><c> que</c><00:12:23.199><c> tener</c><00:12:23.480><c> en</c><00:12:23.600><c> cuenta</c><00:12:24.000><c> que</c><00:12:24.399><c> ahora</c>
+
+00:12:25.389 --> 00:12:25.399 align:start position:0%
+cierto hay que tener en cuenta que ahora
+ 
+
+00:12:25.399 --> 00:12:26.949 align:start position:0%
+cierto hay que tener en cuenta que ahora
+este
+
+00:12:26.949 --> 00:12:26.959 align:start position:0%
+este
+ 
+
+00:12:26.959 --> 00:12:32.670 align:start position:0%
+este
+Delta<00:12:27.959><c> no</c><00:12:28.199><c> es</c><00:12:28.519><c> constante</c>
+
+00:12:32.670 --> 00:12:32.680 align:start position:0%
+ 
+ 
+
+00:12:32.680 --> 00:12:35.949 align:start position:0%
+ 
+la<00:12:32.920><c> densidad</c><00:12:33.800><c> no</c><00:12:34.040><c> es</c><00:12:34.320><c> la</c><00:12:34.519><c> misma</c><00:12:35.440><c> en</c><00:12:35.760><c> las</c>
+
+00:12:35.949 --> 00:12:35.959 align:start position:0%
+la densidad no es la misma en las
+ 
+
+00:12:35.959 --> 00:12:39.230 align:start position:0%
+la densidad no es la misma en las
+distintas<00:12:36.519><c> láminas</c><00:12:37.279><c> atmosféricas</c><00:12:38.279><c> porque</c>
+
+00:12:39.230 --> 00:12:39.240 align:start position:0%
+distintas láminas atmosféricas porque
+ 
+
+00:12:39.240 --> 00:12:41.990 align:start position:0%
+distintas láminas atmosféricas porque
+estoy<00:12:40.240><c> con</c><00:12:40.480><c> un</c><00:12:40.760><c> fluido</c>
+
+00:12:41.990 --> 00:12:42.000 align:start position:0%
+estoy con un fluido
+ 
+
+00:12:42.000 --> 00:12:44.590 align:start position:0%
+estoy con un fluido
+compresible<00:12:43.000><c> como</c><00:12:43.320><c> es</c><00:12:43.519><c> la</c><00:12:43.720><c> mezcla</c><00:12:44.079><c> de</c><00:12:44.399><c> la</c>
+
+00:12:44.590 --> 00:12:44.600 align:start position:0%
+compresible como es la mezcla de la
+ 
+
+00:12:44.600 --> 00:12:47.030 align:start position:0%
+compresible como es la mezcla de la
+atmósfera<00:12:45.320><c> que</c>
+
+00:12:47.030 --> 00:12:47.040 align:start position:0%
+atmósfera que
+ 
+
+00:12:47.040 --> 00:12:50.710 align:start position:0%
+atmósfera que
+son<00:12:48.040><c> má</c><00:12:48.399><c> la</c><00:12:48.480><c> atmósfera</c><00:12:49.040><c> tiene</c><00:12:49.639><c> más</c><00:12:49.920><c> o</c><00:12:50.040><c> menos</c>
+
+00:12:50.710 --> 00:12:50.720 align:start position:0%
+son má la atmósfera tiene más o menos
+ 
+
+00:12:50.720 --> 00:12:55.470 align:start position:0%
+son má la atmósfera tiene más o menos
+grosso<00:12:51.040><c> modo</c><00:12:51.639><c> 70</c><00:12:52.279><c> por</c><00:12:52.680><c> de</c><00:12:52.839><c> nitrógeno</c><00:12:53.680><c> y</c><00:12:54.320><c> 30%</c><00:12:55.320><c> de</c>
+
+00:12:55.470 --> 00:12:55.480 align:start position:0%
+grosso modo 70 por de nitrógeno y 30% de
+ 
+
+00:12:55.480 --> 00:12:59.269 align:start position:0%
+grosso modo 70 por de nitrógeno y 30% de
+oxígeno<00:12:56.279><c> es</c><00:12:56.600><c> una</c><00:12:56.760><c> mezcla</c><00:12:57.160><c> de</c><00:12:57.279><c> dos</c><00:12:57.560><c> gases</c><00:12:58.560><c> bueno</c>
+
+00:12:59.269 --> 00:12:59.279 align:start position:0%
+oxígeno es una mezcla de dos gases bueno
+ 
+
+00:12:59.279 --> 00:13:01.030 align:start position:0%
+oxígeno es una mezcla de dos gases bueno
+son<00:12:59.399><c> gases</c><00:12:59.760><c> compresibles</c><00:13:00.360><c> de</c><00:13:00.600><c> modo</c><00:13:00.839><c> que</c><00:13:00.959><c> no</c>
+
+00:13:01.030 --> 00:13:01.040 align:start position:0%
+son gases compresibles de modo que no
+ 
+
+00:13:01.040 --> 00:13:04.150 align:start position:0%
+son gases compresibles de modo que no
+puedo<00:13:01.680><c> suponer</c><00:13:02.199><c> que</c><00:13:02.320><c> la</c><00:13:02.639><c> densidad</c><00:13:03.639><c> sea</c>
+
+00:13:04.150 --> 00:13:04.160 align:start position:0%
+puedo suponer que la densidad sea
+ 
+
+00:13:04.160 --> 00:13:08.590 align:start position:0%
+puedo suponer que la densidad sea
+constante<00:13:05.160><c> Por</c><00:13:05.399><c> otra</c><00:13:05.760><c> parte</c><00:13:06.480><c> si</c><00:13:06.839><c> quiero</c>
+
+00:13:08.590 --> 00:13:08.600 align:start position:0%
+constante Por otra parte si quiero
+ 
+
+00:13:08.600 --> 00:13:12.949 align:start position:0%
+constante Por otra parte si quiero
+tomar<00:13:09.600><c> la</c><00:13:10.000><c> coordenada</c><00:13:11.160><c> altura</c><00:13:12.160><c> positiva</c>
+
+00:13:12.949 --> 00:13:12.959 align:start position:0%
+tomar la coordenada altura positiva
+ 
+
+00:13:12.959 --> 00:13:16.350 align:start position:0%
+tomar la coordenada altura positiva
+hacia<00:13:13.320><c> arriba</c><00:13:14.040><c> tengo</c><00:13:14.560><c> que</c><00:13:14.680><c> tener</c><00:13:15.160><c> en</c><00:13:15.360><c> cuenta</c>
+
+00:13:16.350 --> 00:13:16.360 align:start position:0%
+hacia arriba tengo que tener en cuenta
+ 
+
+00:13:16.360 --> 00:13:18.509 align:start position:0%
+hacia arriba tengo que tener en cuenta
+que<00:13:16.680><c> esto</c><00:13:17.000><c> fue</c><00:13:17.279><c> demostrado</c><00:13:17.959><c> con</c><00:13:18.120><c> la</c>
+
+00:13:18.509 --> 00:13:18.519 align:start position:0%
+que esto fue demostrado con la
+ 
+
+00:13:18.519 --> 00:13:21.910 align:start position:0%
+que esto fue demostrado con la
+coordenada<00:13:19.519><c> positiva</c><00:13:20.240><c> hacia</c><00:13:20.600><c> abajo</c><00:13:21.480><c> quiere</c>
+
+00:13:21.910 --> 00:13:21.920 align:start position:0%
+coordenada positiva hacia abajo quiere
+ 
+
+00:13:21.920 --> 00:13:25.230 align:start position:0%
+coordenada positiva hacia abajo quiere
+decir<00:13:22.320><c> que</c><00:13:22.480><c> en</c><00:13:22.680><c> este</c><00:13:23.160><c> caso</c><00:13:24.120><c> tengo</c><00:13:24.519><c> que</c><00:13:24.680><c> poner</c>
+
+00:13:25.230 --> 00:13:25.240 align:start position:0%
+decir que en este caso tengo que poner
+ 
+
+00:13:25.240 --> 00:13:30.350 align:start position:0%
+decir que en este caso tengo que poner
+un<00:13:25.560><c> signo</c><00:13:26.320><c> menos</c><00:13:27.320><c> aquí</c><00:13:28.320><c> con</c><00:13:28.600><c> lo</c><00:13:28.760><c> cual</c><00:13:29.519><c> estoy</c>
+
+00:13:30.350 --> 00:13:30.360 align:start position:0%
+un signo menos aquí con lo cual estoy
+ 
+
+00:13:30.360 --> 00:13:33.629 align:start position:0%
+un signo menos aquí con lo cual estoy
+diciendo<00:13:31.360><c> que</c><00:13:31.519><c> al</c><00:13:31.760><c> invertir</c><00:13:32.440><c> esa</c>
+
+00:13:33.629 --> 00:13:33.639 align:start position:0%
+diciendo que al invertir esa
+ 
+
+00:13:33.639 --> 00:13:36.990 align:start position:0%
+diciendo que al invertir esa
+coordenada<00:13:34.639><c> la</c><00:13:35.120><c> presión</c>
+
+00:13:36.990 --> 00:13:37.000 align:start position:0%
+coordenada la presión
+ 
+
+00:13:37.000 --> 00:13:40.790 align:start position:0%
+coordenada la presión
+disminuye<00:13:38.000><c> con</c><00:13:38.240><c> la</c><00:13:38.480><c> altura</c><00:13:39.480><c> para</c><00:13:39.839><c> este</c><00:13:40.160><c> caso</c>
+
+00:13:40.790 --> 00:13:40.800 align:start position:0%
+disminuye con la altura para este caso
+ 
+
+00:13:40.800 --> 00:13:43.790 align:start position:0%
+disminuye con la altura para este caso
+en<00:13:41.040><c> el</c><00:13:41.120><c> cual</c><00:13:41.320><c> he</c><00:13:41.720><c> invertido</c><00:13:42.440><c> coordenada</c><00:13:43.440><c> si</c><00:13:43.680><c> no</c>
+
+00:13:43.790 --> 00:13:43.800 align:start position:0%
+en el cual he invertido coordenada si no
+ 
+
+00:13:43.800 --> 00:13:45.949 align:start position:0%
+en el cual he invertido coordenada si no
+les<00:13:44.040><c> gusta</c><00:13:44.399><c> así</c><00:13:45.160><c> puedo</c><00:13:45.480><c> hacer</c><00:13:45.680><c> una</c>
+
+00:13:45.949 --> 00:13:45.959 align:start position:0%
+les gusta así puedo hacer una
+ 
+
+00:13:45.959 --> 00:13:58.030 align:start position:0%
+les gusta así puedo hacer una
+triquiñuela
+
+00:13:58.030 --> 00:13:58.040 align:start position:0%
+ 
+ 
+
+00:13:58.040 --> 00:14:02.790 align:start position:0%
+ 
+matemática
+
+00:14:02.790 --> 00:14:02.800 align:start position:0%
+ 
+ 
+
+00:14:02.800 --> 00:14:06.110 align:start position:0%
+ 
+Ah<00:14:03.800><c> donde</c><00:14:04.279><c> Z</c><00:14:04.680><c> es</c><00:14:04.800><c> la</c><00:14:04.920><c> coordenada</c><00:14:05.560><c> vertical</c>
+
+00:14:06.110 --> 00:14:06.120 align:start position:0%
+Ah donde Z es la coordenada vertical
+ 
+
+00:14:06.120 --> 00:14:11.629 align:start position:0%
+Ah donde Z es la coordenada vertical
+hacia<00:14:06.720><c> arriba</c><00:14:07.720><c> pero</c><00:14:08.000><c> como</c><00:14:08.560><c> Z</c><00:14:09.199><c> es</c><00:14:09.440><c> igual</c><00:14:09.959><c> a</c><00:14:10.279><c> -</c><00:14:10.839><c> y</c>
+
+00:14:11.629 --> 00:14:11.639 align:start position:0%
+hacia arriba pero como Z es igual a - y
+ 
+
+00:14:11.639 --> 00:14:20.030 align:start position:0%
+hacia arriba pero como Z es igual a - y
+d<00:14:12.519><c> Z</c><00:14:13.519><c> es</c><00:14:13.759><c> igual</c><00:14:14.160><c> a</c><00:14:14.480><c> -</c><00:14:15.120><c> diferencial</c><00:14:15.759><c> de</c><00:14:16.240><c> Y</c>
+
+00:14:20.030 --> 00:14:20.040 align:start position:0%
+ 
+ 
+
+00:14:20.040 --> 00:14:24.470 align:start position:0%
+ 
+entonces<00:14:21.040><c> dp</c><00:14:21.959><c> a</c><00:14:22.160><c> d</c><00:14:22.320><c> y</c><00:14:22.519><c> me</c><00:14:22.600><c> había</c><00:14:22.839><c> dado</c><00:14:23.480><c> Esto</c>
+
+00:14:24.470 --> 00:14:24.480 align:start position:0%
+entonces dp a d y me había dado Esto
+ 
+
+00:14:24.480 --> 00:14:29.670 align:start position:0%
+entonces dp a d y me había dado Esto
+entonces<00:14:25.399><c> si</c><00:14:25.800><c> Z</c><00:14:26.279><c> es</c><00:14:26.680><c> -</c><00:14:27.320><c> Y</c><00:14:28.320><c> entonces</c><00:14:29.360><c> resulta</c>
+
+00:14:29.670 --> 00:14:29.680 align:start position:0%
+entonces si Z es - Y entonces resulta
+ 
+
+00:14:29.680 --> 00:14:32.749 align:start position:0%
+entonces si Z es - Y entonces resulta
+que<00:14:29.920><c> dp</c><00:14:30.600><c> a</c><00:14:31.160><c> dy</c><00:14:31.720><c> es</c><00:14:31.880><c> como</c><00:14:32.000><c> si</c><00:14:32.120><c> fuera</c><00:14:32.399><c> un</c><00:14:32.480><c> cambio</c>
+
+00:14:32.749 --> 00:14:32.759 align:start position:0%
+que dp a dy es como si fuera un cambio
+ 
+
+00:14:32.759 --> 00:14:36.069 align:start position:0%
+que dp a dy es como si fuera un cambio
+de<00:14:32.880><c> variables</c><00:14:33.680><c> de</c><00:14:33.880><c> hecho</c><00:14:34.160><c> lo</c><00:14:34.279><c> es</c><00:14:34.800><c> es</c><00:14:35.120><c> igual</c><00:14:35.440><c> a</c>
+
+00:14:36.069 --> 00:14:36.079 align:start position:0%
+de variables de hecho lo es es igual a
+ 
+
+00:14:36.079 --> 00:14:38.550 align:start position:0%
+de variables de hecho lo es es igual a
+dp<00:14:37.079><c> a-</c><00:14:37.759><c> d</c>
+
+00:14:38.550 --> 00:14:38.560 align:start position:0%
+dp a- d
+ 
+
+00:14:38.560 --> 00:14:43.350 align:start position:0%
+dp a- d
+Z<00:14:39.560><c> que</c><00:14:39.839><c> es</c><00:14:40.000><c> igual</c><00:14:40.440><c> a</c><00:14:40.839><c> Delta</c><00:14:41.519><c> G</c><00:14:42.519><c> lo</c><00:14:42.720><c> cual</c><00:14:43.040><c> quiere</c>
+
+00:14:43.350 --> 00:14:43.360 align:start position:0%
+Z que es igual a Delta G lo cual quiere
+ 
+
+00:14:43.360 --> 00:14:47.790 align:start position:0%
+Z que es igual a Delta G lo cual quiere
+decir<00:14:43.800><c> que</c><00:14:44.000><c> en</c><00:14:44.199><c> este</c><00:14:44.480><c> caso</c><00:14:45.480><c> dp</c><00:14:46.399><c> a</c>
+
+00:14:47.790 --> 00:14:47.800 align:start position:0%
+decir que en este caso dp a
+ 
+
+00:14:47.800 --> 00:14:52.509 align:start position:0%
+decir que en este caso dp a
+dz<00:14:48.800><c> este</c><00:14:49.199><c> menos</c><00:14:49.600><c> pasa</c><00:14:49.839><c> para</c><00:14:50.040><c> acá</c><00:14:50.480><c> es</c><00:14:50.720><c> igual</c><00:14:51.399><c> a</c>
+
+00:14:52.509 --> 00:14:52.519 align:start position:0%
+dz este menos pasa para acá es igual a
+ 
+
+00:14:52.519 --> 00:14:55.509 align:start position:0%
+dz este menos pasa para acá es igual a
+menos<00:14:53.800><c> Delta</c>
+
+00:14:55.509 --> 00:14:55.519 align:start position:0%
+menos Delta
+ 
+
+00:14:55.519 --> 00:14:57.990 align:start position:0%
+menos Delta
+G<00:14:56.519><c> Exactamente</c><00:14:57.199><c> lo</c><00:14:57.279><c> mismo</c><00:14:57.639><c> lo</c><00:14:57.720><c> que</c><00:14:57.800><c> estoy</c>
+
+00:14:57.990 --> 00:14:58.000 align:start position:0%
+G Exactamente lo mismo lo que estoy
+ 
+
+00:14:58.000 --> 00:15:01.550 align:start position:0%
+G Exactamente lo mismo lo que estoy
+diciendo<00:14:58.480><c> que</c><00:14:58.560><c> ahora</c><00:14:59.079><c> estoy</c><00:14:59.320><c> viendo</c><00:14:59.800><c> con</c><00:15:00.079><c> una</c>
+
+00:15:01.550 --> 00:15:01.560 align:start position:0%
+diciendo que ahora estoy viendo con una
+ 
+
+00:15:01.560 --> 00:15:04.430 align:start position:0%
+diciendo que ahora estoy viendo con una
+coordenada<00:15:02.560><c> que</c><00:15:02.759><c> es</c>
+
+00:15:04.430 --> 00:15:04.440 align:start position:0%
+coordenada que es
+ 
+
+00:15:04.440 --> 00:15:07.670 align:start position:0%
+coordenada que es
+positiva<00:15:05.440><c> opuesta</c><00:15:06.440><c> a</c><00:15:06.920><c> la</c><00:15:07.120><c> coordenada</c>
+
+00:15:07.670 --> 00:15:07.680 align:start position:0%
+positiva opuesta a la coordenada
+ 
+
+00:15:07.680 --> 00:15:09.749 align:start position:0%
+positiva opuesta a la coordenada
+anterior<00:15:08.079><c> que</c><00:15:08.320><c> fue</c><00:15:08.560><c> la</c><00:15:08.680><c> que</c><00:15:08.800><c> yo</c><00:15:08.959><c> usé</c><00:15:09.519><c> para</c>
+
+00:15:09.749 --> 00:15:09.759 align:start position:0%
+anterior que fue la que yo usé para
+ 
+
+00:15:09.759 --> 00:15:11.389 align:start position:0%
+anterior que fue la que yo usé para
+demostrar<00:15:10.240><c> este</c>
+
+00:15:11.389 --> 00:15:11.399 align:start position:0%
+demostrar este
+ 
+
+00:15:11.399 --> 00:15:13.350 align:start position:0%
+demostrar este
+teorema<00:15:12.399><c> Muy</c>
+
+00:15:13.350 --> 00:15:13.360 align:start position:0%
+teorema Muy
+ 
+
+00:15:13.360 --> 00:15:17.150 align:start position:0%
+teorema Muy
+bien<00:15:14.360><c> Entonces</c><00:15:15.199><c> ahora</c><00:15:16.199><c> cómo</c><00:15:16.519><c> voy</c><00:15:16.720><c> a</c><00:15:16.839><c> hacer</c>
+
+00:15:17.150 --> 00:15:17.160 align:start position:0%
+bien Entonces ahora cómo voy a hacer
+ 
+
+00:15:17.160 --> 00:15:20.910 align:start position:0%
+bien Entonces ahora cómo voy a hacer
+Bueno<00:15:17.480><c> yo</c><00:15:17.639><c> no</c><00:15:17.800><c> puedo</c><00:15:18.399><c> progresar</c><00:15:19.399><c> ahora</c><00:15:20.160><c> si</c><00:15:20.720><c> no</c>
+
+00:15:20.910 --> 00:15:20.920 align:start position:0%
+Bueno yo no puedo progresar ahora si no
+ 
+
+00:15:20.920 --> 00:15:27.949 align:start position:0%
+Bueno yo no puedo progresar ahora si no
+sé<00:15:21.240><c> cómo</c><00:15:21.519><c> cambia</c><00:15:22.000><c> esto</c><00:15:22.160><c> con</c>
+
+00:15:27.949 --> 00:15:27.959 align:start position:0%
+ 
+ 
+
+00:15:27.959 --> 00:15:30.110 align:start position:0%
+ 
+z
+
+00:15:30.110 --> 00:15:30.120 align:start position:0%
+z
+ 
+
+00:15:30.120 --> 00:15:34.710 align:start position:0%
+z
+Entonces<00:15:31.120><c> el</c><00:15:31.399><c> problema</c><00:15:32.319><c> dice</c><00:15:33.319><c> suponga</c><00:15:33.920><c> que</c><00:15:34.040><c> la</c>
+
+00:15:34.710 --> 00:15:34.720 align:start position:0%
+Entonces el problema dice suponga que la
+ 
+
+00:15:34.720 --> 00:15:48.590 align:start position:0%
+Entonces el problema dice suponga que la
+densidad<00:15:35.720><c> es</c><00:15:36.199><c> proporcional</c><00:15:37.079><c> a</c><00:15:37.399><c> la</c>
+
+00:15:48.590 --> 00:15:48.600 align:start position:0%
+ 
+ 
+
+00:15:48.600 --> 00:15:52.550 align:start position:0%
+ 
+altura<00:15:49.600><c> esto</c><00:15:50.000><c> quiere</c><00:15:50.240><c> decir</c><00:15:51.040><c> proporcional</c><00:15:52.040><c> o</c>
+
+00:15:52.550 --> 00:15:52.560 align:start position:0%
+altura esto quiere decir proporcional o
+ 
+
+00:15:52.560 --> 00:15:54.550 align:start position:0%
+altura esto quiere decir proporcional o
+sea<00:15:53.079><c> cuando</c>
+
+00:15:54.550 --> 00:15:54.560 align:start position:0%
+sea cuando
+ 
+
+00:15:54.560 --> 00:15:57.910 align:start position:0%
+sea cuando
+aumenta
+
+00:15:57.910 --> 00:15:57.920 align:start position:0%
+ 
+ 
+
+00:15:57.920 --> 00:16:00.269 align:start position:0%
+ 
+este<00:15:58.959><c> eh</c>
+
+00:16:00.269 --> 00:16:00.279 align:start position:0%
+este eh
+ 
+
+00:16:00.279 --> 00:16:14.870 align:start position:0%
+este eh
+Perdón<00:16:01.279><c> perdón</c><00:16:01.600><c> que</c><00:16:01.759><c> es</c><00:16:01.959><c> inversamente</c>
+
+00:16:14.870 --> 00:16:14.880 align:start position:0%
+ 
+ 
+
+00:16:14.880 --> 00:16:17.710 align:start position:0%
+ 
+proporcional<00:16:15.880><c> O</c><00:16:16.079><c> sea</c><00:16:16.360><c> que</c><00:16:16.600><c> cuando</c><00:16:17.040><c> aumenta</c><00:16:17.560><c> la</c>
+
+00:16:17.710 --> 00:16:17.720 align:start position:0%
+proporcional O sea que cuando aumenta la
+ 
+
+00:16:17.720 --> 00:16:20.670 align:start position:0%
+proporcional O sea que cuando aumenta la
+altura<00:16:18.120><c> disminuye</c><00:16:18.639><c> la</c><00:16:18.759><c> densidad</c><00:16:19.680><c> haga</c><00:16:20.440><c> ese</c>
+
+00:16:20.670 --> 00:16:20.680 align:start position:0%
+altura disminuye la densidad haga ese
+ 
+
+00:16:20.680 --> 00:16:22.990 align:start position:0%
+altura disminuye la densidad haga ese
+modelo<00:16:21.120><c> suponga</c><00:16:21.600><c> que</c><00:16:21.680><c> son</c><00:16:22.000><c> variables</c>
+
+00:16:22.990 --> 00:16:23.000 align:start position:0%
+modelo suponga que son variables
+ 
+
+00:16:23.000 --> 00:16:25.829 align:start position:0%
+modelo suponga que son variables
+inversamente<00:16:24.199><c> proporcionales</c><00:16:25.199><c> Eso</c><00:16:25.560><c> quiere</c>
+
+00:16:25.829 --> 00:16:25.839 align:start position:0%
+inversamente proporcionales Eso quiere
+ 
+
+00:16:25.839 --> 00:16:29.629 align:start position:0%
+inversamente proporcionales Eso quiere
+decir<00:16:26.560><c> que</c><00:16:27.560><c> es</c><00:16:27.920><c> lo</c><00:16:28.040><c> mismo</c><00:16:28.279><c> que</c><00:16:28.440><c> decir</c><00:16:29.279><c> la</c>
+
+00:16:29.629 --> 00:16:29.639 align:start position:0%
+decir que es lo mismo que decir la
+ 
+
+00:16:29.639 --> 00:16:35.269 align:start position:0%
+decir que es lo mismo que decir la
+densidad<00:16:30.639><c> es</c><00:16:31.519><c> a</c><00:16:31.920><c> la</c><00:16:32.120><c> densidad</c><00:16:32.880><c> cuando</c><00:16:33.319><c> Z</c><00:16:33.759><c> es</c>
+
+00:16:35.269 --> 00:16:35.279 align:start position:0%
+densidad es a la densidad cuando Z es
+ 
+
+00:16:35.279 --> 00:16:37.470 align:start position:0%
+densidad es a la densidad cuando Z es
+0
+
+00:16:37.470 --> 00:16:37.480 align:start position:0%
+0
+ 
+
+00:16:37.480 --> 00:16:40.910 align:start position:0%
+0
+como<00:16:38.480><c> no</c><00:16:38.680><c> perdón</c><00:16:39.639><c> perdón</c><00:16:40.040><c> perdón</c><00:16:40.319><c> vamos</c><00:16:40.560><c> a</c>
+
+00:16:40.910 --> 00:16:40.920 align:start position:0%
+como no perdón perdón perdón vamos a
+ 
+
+00:16:40.920 --> 00:16:42.110 align:start position:0%
+como no perdón perdón perdón vamos a
+Disculpen
+
+00:16:42.110 --> 00:16:42.120 align:start position:0%
+Disculpen
+ 
+
+00:16:42.120 --> 00:16:45.749 align:start position:0%
+Disculpen
+no<00:16:43.120><c> vamos</c><00:16:43.440><c> a</c><00:16:43.560><c> suponer</c><00:16:44.120><c> que</c><00:16:44.360><c> la</c><00:16:44.880><c> densidad</c><00:16:45.519><c> con</c>
+
+00:16:45.749 --> 00:16:45.759 align:start position:0%
+no vamos a suponer que la densidad con
+ 
+
+00:16:45.759 --> 00:16:47.550 align:start position:0%
+no vamos a suponer que la densidad con
+la
+
+00:16:47.550 --> 00:16:47.560 align:start position:0%
+la
+ 
+
+00:16:47.560 --> 00:16:52.990 align:start position:0%
+la
+presión<00:16:48.560><c> este</c><00:16:49.279><c> tiene</c><00:16:49.720><c> esa</c><00:16:50.480><c> relación</c>
+
+00:16:52.990 --> 00:16:53.000 align:start position:0%
+presión este tiene esa relación
+ 
+
+00:16:53.000 --> 00:16:56.110 align:start position:0%
+presión este tiene esa relación
+Perdón<00:16:54.000><c> vamos</c><00:16:54.440><c> a</c><00:16:54.680><c> poner</c><00:16:54.959><c> que</c><00:16:55.079><c> la</c>
+
+00:16:56.110 --> 00:16:56.120 align:start position:0%
+Perdón vamos a poner que la
+ 
+
+00:16:56.120 --> 00:16:57.829 align:start position:0%
+Perdón vamos a poner que la
+densidad
+
+00:16:57.829 --> 00:16:57.839 align:start position:0%
+densidad
+ 
+
+00:16:57.839 --> 00:17:00.230 align:start position:0%
+densidad
+aumenta
+
+00:17:00.230 --> 00:17:00.240 align:start position:0%
+aumenta
+ 
+
+00:17:00.240 --> 00:17:02.069 align:start position:0%
+aumenta
+con<00:17:00.440><c> la</c><00:17:00.639><c> presión</c><00:17:01.079><c> exactamente</c><00:17:01.720><c> vamos</c><00:17:01.959><c> a</c>
+
+00:17:02.069 --> 00:17:02.079 align:start position:0%
+con la presión exactamente vamos a
+ 
+
+00:17:02.079 --> 00:17:04.949 align:start position:0%
+con la presión exactamente vamos a
+suponer<00:17:02.440><c> que</c><00:17:02.600><c> la</c><00:17:02.800><c> densidad</c><00:17:03.800><c> es</c>
+
+00:17:04.949 --> 00:17:04.959 align:start position:0%
+suponer que la densidad es
+ 
+
+00:17:04.959 --> 00:17:08.270 align:start position:0%
+suponer que la densidad es
+proporcional<00:17:05.959><c> a</c><00:17:06.240><c> la</c><00:17:06.640><c> presión</c><00:17:07.640><c> quiere</c><00:17:08.000><c> decir</c>
+
+00:17:08.270 --> 00:17:08.280 align:start position:0%
+proporcional a la presión quiere decir
+ 
+
+00:17:08.280 --> 00:17:12.029 align:start position:0%
+proporcional a la presión quiere decir
+que<00:17:08.439><c> la</c><00:17:08.600><c> densidad</c><00:17:09.360><c> es</c><00:17:09.760><c> a</c><00:17:10.199><c> la</c><00:17:10.400><c> densidad</c><00:17:10.839><c> en</c><00:17:11.199><c> Z</c><00:17:11.559><c> =</c>
+
+00:17:12.029 --> 00:17:12.039 align:start position:0%
+que la densidad es a la densidad en Z =
+ 
+
+00:17:12.039 --> 00:17:17.949 align:start position:0%
+que la densidad es a la densidad en Z =
+0<00:17:13.039><c> como</c><00:17:13.480><c> la</c><00:17:13.720><c> presión</c><00:17:14.360><c> es</c><00:17:15.120><c> a</c><00:17:15.520><c> la</c><00:17:15.679><c> presión</c><00:17:16.400><c> en</c><00:17:16.919><c> Z</c><00:17:17.319><c> =</c>
+
+00:17:17.949 --> 00:17:17.959 align:start position:0%
+0 como la presión es a la presión en Z =
+ 
+
+00:17:17.959 --> 00:17:22.150 align:start position:0%
+0 como la presión es a la presión en Z =
+0<00:17:18.959><c> la</c><00:17:19.199><c> densidad</c><00:17:19.919><c> aumenta</c><00:17:20.480><c> con</c><00:17:20.640><c> la</c><00:17:20.799><c> presión</c><00:17:21.679><c> y</c>
+
+00:17:22.150 --> 00:17:22.160 align:start position:0%
+0 la densidad aumenta con la presión y
+ 
+
+00:17:22.160 --> 00:17:25.029 align:start position:0%
+0 la densidad aumenta con la presión y
+aumenta<00:17:22.559><c> linealmente</c><00:17:23.199><c> es</c><00:17:23.559><c> una</c><00:17:23.760><c> primera</c>
+
+00:17:25.029 --> 00:17:25.039 align:start position:0%
+aumenta linealmente es una primera
+ 
+
+00:17:25.039 --> 00:17:27.230 align:start position:0%
+aumenta linealmente es una primera
+aproximación<00:17:26.039><c> quiere</c><00:17:26.400><c> decir</c><00:17:26.640><c> que</c><00:17:26.760><c> Cuanto</c><00:17:27.079><c> más</c>
+
+00:17:27.230 --> 00:17:27.240 align:start position:0%
+aproximación quiere decir que Cuanto más
+ 
+
+00:17:27.240 --> 00:17:30.510 align:start position:0%
+aproximación quiere decir que Cuanto más
+grande<00:17:27.600><c> es</c><00:17:27.760><c> la</c><00:17:27.919><c> presión</c><00:17:28.280><c> en</c><00:17:28.439><c> la</c>
+
+00:17:30.510 --> 00:17:30.520 align:start position:0%
+grande es la presión en la
+ 
+
+00:17:30.520 --> 00:17:33.110 align:start position:0%
+grande es la presión en la
+inferiores<00:17:31.520><c> más</c><00:17:31.720><c> grande</c><00:17:32.120><c> es</c><00:17:32.240><c> la</c><00:17:32.400><c> densidad</c>
+
+00:17:33.110 --> 00:17:33.120 align:start position:0%
+inferiores más grande es la densidad
+ 
+
+00:17:33.120 --> 00:17:34.870 align:start position:0%
+inferiores más grande es la densidad
+puesto
+
+00:17:34.870 --> 00:17:34.880 align:start position:0%
+puesto
+ 
+
+00:17:34.880 --> 00:17:38.430 align:start position:0%
+puesto
+que<00:17:35.880><c> el</c><00:17:36.080><c> gas</c><00:17:36.400><c> está</c><00:17:37.000><c> comprimido</c><00:17:38.000><c> muy</c><00:17:38.240><c> bien</c>
+
+00:17:38.430 --> 00:17:38.440 align:start position:0%
+que el gas está comprimido muy bien
+ 
+
+00:17:38.440 --> 00:17:41.590 align:start position:0%
+que el gas está comprimido muy bien
+suponga<00:17:39.039><c> Esto</c><00:17:39.200><c> para</c><00:17:39.400><c> hacer</c><00:17:39.760><c> el</c><00:17:40.320><c> modelo</c><00:17:41.320><c> la</c>
+
+00:17:41.590 --> 00:17:41.600 align:start position:0%
+suponga Esto para hacer el modelo la
+ 
+
+00:17:41.600 --> 00:17:43.510 align:start position:0%
+suponga Esto para hacer el modelo la
+densidad<00:17:42.000><c> esa</c><00:17:42.760><c> la</c><00:17:42.880><c> densidad</c><00:17:43.280><c> en</c><00:17:43.400><c> la</c>
+
+00:17:43.510 --> 00:17:43.520 align:start position:0%
+densidad esa la densidad en la
+ 
+
+00:17:43.520 --> 00:17:45.870 align:start position:0%
+densidad esa la densidad en la
+superficie<00:17:44.400><c> como</c><00:17:44.880><c> la</c><00:17:45.000><c> presión</c><00:17:45.440><c> es</c><00:17:45.640><c> a</c><00:17:45.760><c> la</c>
+
+00:17:45.870 --> 00:17:45.880 align:start position:0%
+superficie como la presión es a la
+ 
+
+00:17:45.880 --> 00:17:47.750 align:start position:0%
+superficie como la presión es a la
+presión<00:17:46.520><c> en</c><00:17:46.799><c> la</c>
+
+00:17:47.750 --> 00:17:47.760 align:start position:0%
+presión en la
+ 
+
+00:17:47.760 --> 00:17:50.830 align:start position:0%
+presión en la
+superficie<00:17:48.760><c> Bueno</c><00:17:49.160><c> entonces</c><00:17:49.559><c> qué</c><00:17:49.840><c> tenemos</c>
+
+00:17:50.830 --> 00:17:50.840 align:start position:0%
+superficie Bueno entonces qué tenemos
+ 
+
+00:17:50.840 --> 00:17:54.909 align:start position:0%
+superficie Bueno entonces qué tenemos
+tenemos<00:17:51.160><c> que</c><00:17:51.880><c> dp</c><00:17:52.880><c> a</c>
+
+00:17:54.909 --> 00:17:54.919 align:start position:0%
+tenemos que dp a
+ 
+
+00:17:54.919 --> 00:18:00.909 align:start position:0%
+tenemos que dp a
+Z<00:17:55.919><c> es</c><00:17:56.360><c> igual</c><00:17:57.360><c> a</c><00:17:57.880><c> menos</c><00:17:59.200><c> Delta</c>
+
+00:18:00.909 --> 00:18:00.919 align:start position:0%
+Z es igual a menos Delta
+ 
+
+00:18:00.919 --> 00:18:05.950 align:start position:0%
+Z es igual a menos Delta
+G<00:18:01.919><c> esto</c><00:18:02.240><c> lo</c><00:18:02.360><c> puedo</c><00:18:02.720><c> escribir</c>
+
+00:18:05.950 --> 00:18:05.960 align:start position:0%
+ 
+ 
+
+00:18:05.960 --> 00:18:10.710 align:start position:0%
+ 
+así<00:18:07.120><c> dp</c><00:18:08.120><c> a</c><00:18:09.120><c> d</c>
+
+00:18:10.710 --> 00:18:10.720 align:start position:0%
+así dp a d
+ 
+
+00:18:10.720 --> 00:18:12.789 align:start position:0%
+así dp a d
+Z<00:18:11.720><c> como</c>
+
+00:18:12.789 --> 00:18:12.799 align:start position:0%
+Z como
+ 
+
+00:18:12.799 --> 00:18:16.470 align:start position:0%
+Z como
+menos<00:18:13.799><c> la</c><00:18:14.120><c> densidad</c><00:18:14.960><c> la</c><00:18:15.159><c> puedo</c><00:18:15.480><c> escribir</c><00:18:16.080><c> como</c>
+
+00:18:16.470 --> 00:18:16.480 align:start position:0%
+menos la densidad la puedo escribir como
+ 
+
+00:18:16.480 --> 00:18:20.190 align:start position:0%
+menos la densidad la puedo escribir como
+Delta<00:18:17.400><c> 0</c><00:18:18.400><c> sobre</c><00:18:18.840><c> p</c><00:18:19.159><c> sub</c>
+
+00:18:20.190 --> 00:18:20.200 align:start position:0%
+Delta 0 sobre p sub
+ 
+
+00:18:20.200 --> 00:18:24.950 align:start position:0%
+Delta 0 sobre p sub
+0<00:18:21.200><c> esto</c><00:18:21.480><c> lo</c><00:18:21.600><c> paso</c><00:18:21.840><c> para</c><00:18:22.039><c> acá</c><00:18:23.039><c> por</c><00:18:23.320><c> la</c><00:18:23.960><c> presión</c>
+
+00:18:24.950 --> 00:18:24.960 align:start position:0%
+0 esto lo paso para acá por la presión
+ 
+
+00:18:24.960 --> 00:18:27.750 align:start position:0%
+0 esto lo paso para acá por la presión
+por
+
+00:18:27.750 --> 00:18:27.760 align:start position:0%
+ 
+ 
+
+00:18:27.760 --> 00:18:31.630 align:start position:0%
+ 
+G<00:18:28.799><c> esta</c><00:18:29.000><c> densidad</c><00:18:29.919><c> es</c><00:18:30.440><c> la</c><00:18:30.679><c> densidad</c><00:18:31.240><c> en</c><00:18:31.440><c> la</c>
+
+00:18:31.630 --> 00:18:31.640 align:start position:0%
+G esta densidad es la densidad en la
+ 
+
+00:18:31.640 --> 00:18:35.789 align:start position:0%
+G esta densidad es la densidad en la
+superficie<00:18:32.640><c> por</c><00:18:33.039><c> p</c><00:18:33.360><c> sobre</c><00:18:33.799><c> p</c><00:18:34.080><c> sub</c><00:18:34.400><c> 0</c>
+
+00:18:35.789 --> 00:18:35.799 align:start position:0%
+superficie por p sobre p sub 0
+ 
+
+00:18:35.799 --> 00:18:40.710 align:start position:0%
+superficie por p sobre p sub 0
+H<00:18:36.799><c> por</c><00:18:37.080><c> G</c><00:18:38.240><c> Okay</c><00:18:39.240><c> entonces</c><00:18:39.760><c> ahora</c><00:18:40.159><c> ya</c><00:18:40.320><c> me</c><00:18:40.440><c> doy</c>
+
+00:18:40.710 --> 00:18:40.720 align:start position:0%
+H por G Okay entonces ahora ya me doy
+ 
+
+00:18:40.720 --> 00:18:42.789 align:start position:0%
+H por G Okay entonces ahora ya me doy
+cuenta<00:18:40.919><c> qué</c><00:18:41.120><c> es</c><00:18:41.200><c> lo</c><00:18:41.280><c> que</c><00:18:41.360><c> va</c><00:18:41.520><c> a</c><00:18:41.600><c> ocurrir</c><00:18:42.480><c> esta</c>
+
+00:18:42.789 --> 00:18:42.799 align:start position:0%
+cuenta qué es lo que va a ocurrir esta
+ 
+
+00:18:42.799 --> 00:18:45.669 align:start position:0%
+cuenta qué es lo que va a ocurrir esta
+presión<00:18:43.159><c> la</c><00:18:43.360><c> traigo</c><00:18:43.760><c> para</c><00:18:43.919><c> acá</c><00:18:44.799><c> y</c><00:18:45.080><c> me</c><00:18:45.240><c> queda</c>
+
+00:18:45.669 --> 00:18:45.679 align:start position:0%
+presión la traigo para acá y me queda
+ 
+
+00:18:45.679 --> 00:18:47.909 align:start position:0%
+presión la traigo para acá y me queda
+que<00:18:46.080><c> dp</c><00:18:46.679><c> es</c>
+
+00:18:47.909 --> 00:18:47.919 align:start position:0%
+que dp es
+ 
+
+00:18:47.919 --> 00:18:52.950 align:start position:0%
+que dp es
+ap<00:18:48.919><c> para</c><00:18:49.280><c> este</c><00:18:49.760><c> caso</c><00:18:50.760><c> como</c>
+
+00:18:52.950 --> 00:18:52.960 align:start position:0%
+ap para este caso como
+ 
+
+00:18:52.960 --> 00:18:57.669 align:start position:0%
+ap para este caso como
+menos<00:18:53.960><c> Delta</c><00:18:54.559><c> 0</c><00:18:55.559><c> sobre</c><00:18:56.000><c> p</c><00:18:56.320><c> sub</c><00:18:56.600><c> 0</c><00:18:57.159><c> que</c><00:18:57.480><c> son</c>
+
+00:18:57.669 --> 00:18:57.679 align:start position:0%
+menos Delta 0 sobre p sub 0 que son
+ 
+
+00:18:57.679 --> 00:18:59.830 align:start position:0%
+menos Delta 0 sobre p sub 0 que son
+datos<00:18:57.960><c> del</c><00:18:58.200><c> problema</c><00:18:59.000><c> esto</c><00:18:59.240><c> es</c><00:18:59.360><c> la</c><00:18:59.480><c> densidad</c>
+
+00:18:59.830 --> 00:18:59.840 align:start position:0%
+datos del problema esto es la densidad
+ 
+
+00:18:59.840 --> 00:19:02.110 align:start position:0%
+datos del problema esto es la densidad
+del<00:19:00.039><c> aire</c><00:19:00.320><c> en</c><00:19:00.440><c> la</c><00:19:00.559><c> superficie</c><00:19:01.559><c> esto</c><00:19:01.840><c> es</c><00:19:02.000><c> la</c>
+
+00:19:02.110 --> 00:19:02.120 align:start position:0%
+del aire en la superficie esto es la
+ 
+
+00:19:02.120 --> 00:19:05.950 align:start position:0%
+del aire en la superficie esto es la
+presión<00:19:02.720><c> atmosférica</c><00:19:03.720><c> en</c><00:19:03.960><c> la</c><00:19:04.400><c> superficie</c><00:19:05.400><c> por</c>
+
+00:19:05.950 --> 00:19:05.960 align:start position:0%
+presión atmosférica en la superficie por
+ 
+
+00:19:05.960 --> 00:19:07.070 align:start position:0%
+presión atmosférica en la superficie por
+la
+
+00:19:07.070 --> 00:19:07.080 align:start position:0%
+la
+ 
+
+00:19:07.080 --> 00:19:10.190 align:start position:0%
+la
+variable<00:19:08.080><c> por</c>
+
+00:19:10.190 --> 00:19:10.200 align:start position:0%
+variable por
+ 
+
+00:19:10.200 --> 00:19:13.750 align:start position:0%
+variable por
+G<00:19:11.200><c> diferencial</c>
+
+00:19:13.750 --> 00:19:13.760 align:start position:0%
+G diferencial
+ 
+
+00:19:13.760 --> 00:19:17.190 align:start position:0%
+G diferencial
+Z<00:19:14.760><c> muy</c><00:19:14.919><c> bien</c><00:19:15.039><c> Esto</c><00:19:15.280><c> es</c><00:19:15.440><c> una</c><00:19:15.600><c> forma</c><00:19:15.960><c> muy</c>
+
+00:19:17.190 --> 00:19:17.200 align:start position:0%
+Z muy bien Esto es una forma muy
+ 
+
+00:19:17.200 --> 00:19:19.669 align:start position:0%
+Z muy bien Esto es una forma muy
+estándar<00:19:18.200><c> en</c><00:19:18.559><c> física</c><00:19:18.960><c> en</c><00:19:19.159><c> química</c><00:19:19.520><c> en</c>
+
+00:19:19.669 --> 00:19:19.679 align:start position:0%
+estándar en física en química en
+ 
+
+00:19:19.679 --> 00:19:21.789 align:start position:0%
+estándar en física en química en
+biología<00:19:20.320><c> cosas</c><00:19:20.679><c> que</c>
+
+00:19:21.789 --> 00:19:21.799 align:start position:0%
+biología cosas que
+ 
+
+00:19:21.799 --> 00:19:26.110 align:start position:0%
+biología cosas que
+cambian<00:19:22.799><c> cosas</c><00:19:23.240><c> que</c>
+
+00:19:26.110 --> 00:19:26.120 align:start position:0%
+ 
+ 
+
+00:19:26.120 --> 00:19:29.669 align:start position:0%
+ 
+cambian<00:19:27.120><c> proporcionalmente</c><00:19:27.960><c> a</c><00:19:28.400><c> ella</c>
+
+00:19:29.669 --> 00:19:29.679 align:start position:0%
+cambian proporcionalmente a ella
+ 
+
+00:19:29.679 --> 00:19:33.390 align:start position:0%
+cambian proporcionalmente a ella
+la<00:19:30.280><c> derivada</c><00:19:31.280><c> es</c><00:19:31.720><c> proporcional</c><00:19:32.679><c> al</c><00:19:32.919><c> valor</c><00:19:33.240><c> de</c>
+
+00:19:33.390 --> 00:19:33.400 align:start position:0%
+la derivada es proporcional al valor de
+ 
+
+00:19:33.400 --> 00:19:34.149 align:start position:0%
+la derivada es proporcional al valor de
+la
+
+00:19:34.149 --> 00:19:34.159 align:start position:0%
+la
+ 
+
+00:19:34.159 --> 00:19:37.390 align:start position:0%
+la
+función<00:19:35.159><c> es</c><00:19:35.400><c> una</c><00:19:35.559><c> cosa</c><00:19:35.799><c> muy</c><00:19:36.039><c> muy</c><00:19:36.240><c> común</c><00:19:36.919><c> y</c><00:19:37.200><c> es</c>
+
+00:19:37.390 --> 00:19:37.400 align:start position:0%
+función es una cosa muy muy común y es
+ 
+
+00:19:37.400 --> 00:19:40.669 align:start position:0%
+función es una cosa muy muy común y es
+fácil<00:19:37.760><c> de</c><00:19:38.280><c> integrar</c><00:19:39.280><c> Porque</c><00:19:39.640><c> si</c><00:19:39.880><c> yo</c><00:19:40.039><c> integro</c>
+
+00:19:40.669 --> 00:19:40.679 align:start position:0%
+fácil de integrar Porque si yo integro
+ 
+
+00:19:40.679 --> 00:19:41.750 align:start position:0%
+fácil de integrar Porque si yo integro
+ambos
+
+00:19:41.750 --> 00:19:41.760 align:start position:0%
+ambos
+ 
+
+00:19:41.760 --> 00:19:44.909 align:start position:0%
+ambos
+miembros<00:19:42.760><c> entre</c><00:19:43.480><c> la</c>
+
+00:19:44.909 --> 00:19:44.919 align:start position:0%
+miembros entre la
+ 
+
+00:19:44.919 --> 00:19:49.470 align:start position:0%
+miembros entre la
+presión<00:19:45.919><c> de</c><00:19:46.200><c> la</c><00:19:46.440><c> superficie</c><00:19:47.440><c> y</c><00:19:47.720><c> la</c><00:19:48.080><c> presión</c><00:19:49.080><c> a</c>
+
+00:19:49.470 --> 00:19:49.480 align:start position:0%
+presión de la superficie y la presión a
+ 
+
+00:19:49.480 --> 00:19:53.950 align:start position:0%
+presión de la superficie y la presión a
+la<00:19:49.600><c> altura</c><00:19:50.320><c> Z</c><00:19:51.320><c> de</c><00:19:52.120><c> p</c><00:19:52.720><c> sobre</c>
+
+00:19:53.950 --> 00:19:53.960 align:start position:0%
+la altura Z de p sobre
+ 
+
+00:19:53.960 --> 00:19:59.390 align:start position:0%
+la altura Z de p sobre
+p<00:19:54.960><c> esto</c><00:19:55.280><c> es</c><00:19:55.440><c> igual</c><00:19:56.200><c> a</c><00:19:56.480><c> la</c><00:19:56.679><c> integral</c><00:19:57.360><c> de</c><00:19:57.679><c> menos</c>
+
+00:19:59.390 --> 00:19:59.400 align:start position:0%
+p esto es igual a la integral de menos
+ 
+
+00:19:59.400 --> 00:20:07.909 align:start position:0%
+p esto es igual a la integral de menos
+Delta<00:20:00.039><c> 0</c><00:20:01.039><c> sobre</c><00:20:01.640><c> p</c><00:20:02.039><c> sub</c><00:20:02.840><c> 0</c><00:20:04.320><c> G</c><00:20:05.360><c> diferencial</c><00:20:06.520><c> Z</c>
+
+00:20:07.909 --> 00:20:07.919 align:start position:0%
+Delta 0 sobre p sub 0 G diferencial Z
+ 
+
+00:20:07.919 --> 00:20:13.669 align:start position:0%
+Delta 0 sobre p sub 0 G diferencial Z
+entre<00:20:09.000><c> z0</c><00:20:10.000><c> que</c><00:20:10.159><c> lo</c><00:20:10.280><c> voy</c><00:20:10.440><c> a</c><00:20:10.559><c> tomar</c><00:20:11.240><c> como</c>
+
+00:20:13.669 --> 00:20:13.679 align:start position:0%
+entre z0 que lo voy a tomar como
+ 
+
+00:20:13.679 --> 00:20:17.870 align:start position:0%
+entre z0 que lo voy a tomar como
+0<00:20:14.679><c> y</c>
+
+00:20:17.870 --> 00:20:17.880 align:start position:0%
+ 
+ 
+
+00:20:17.880 --> 00:20:21.789 align:start position:0%
+ 
+z<00:20:18.880><c> esta</c><00:20:19.520><c> integral</c><00:20:20.520><c> ustedes</c><00:20:21.000><c> la</c>
+
+00:20:21.789 --> 00:20:21.799 align:start position:0%
+z esta integral ustedes la
+ 
+
+00:20:21.799 --> 00:20:23.549 align:start position:0%
+z esta integral ustedes la
+conocen
+
+00:20:23.549 --> 00:20:23.559 align:start position:0%
+conocen
+ 
+
+00:20:23.559 --> 00:20:27.630 align:start position:0%
+conocen
+verdad<00:20:24.559><c> cuánto</c>
+
+00:20:27.630 --> 00:20:27.640 align:start position:0%
+ 
+ 
+
+00:20:27.640 --> 00:20:29.470 align:start position:0%
+ 
+vale
+
+00:20:29.470 --> 00:20:29.480 align:start position:0%
+vale
+ 
+
+00:20:29.480 --> 00:20:32.710 align:start position:0%
+vale
+eh<00:20:30.480><c> cuánto</c><00:20:30.840><c> vale</c><00:20:31.039><c> esa</c>
+
+00:20:32.710 --> 00:20:32.720 align:start position:0%
+eh cuánto vale esa
+ 
+
+00:20:32.720 --> 00:20:34.830 align:start position:0%
+eh cuánto vale esa
+integral
+
+00:20:34.830 --> 00:20:34.840 align:start position:0%
+integral
+ 
+
+00:20:34.840 --> 00:20:39.029 align:start position:0%
+integral
+Ah<00:20:35.840><c> es</c><00:20:36.280><c> la</c><00:20:36.440><c> integral</c><00:20:36.880><c> del</c><00:20:37.039><c> logaritmo</c><00:20:37.960><c> de</c><00:20:38.760><c> X</c>
+
+00:20:39.029 --> 00:20:39.039 align:start position:0%
+Ah es la integral del logaritmo de X
+ 
+
+00:20:39.039 --> 00:20:42.310 align:start position:0%
+Ah es la integral del logaritmo de X
+sobre<00:20:39.280><c> x</c><00:20:39.559><c> de</c><00:20:39.760><c> y</c><00:20:39.960><c> sobre</c><00:20:40.240><c> y</c><00:20:40.480><c> de</c><00:20:40.679><c> Z</c><00:20:40.960><c> sobre</c><00:20:41.320><c> Z</c><00:20:41.880><c> es</c><00:20:42.200><c> la</c>
+
+00:20:42.310 --> 00:20:42.320 align:start position:0%
+sobre x de y sobre y de Z sobre Z es la
+ 
+
+00:20:42.320 --> 00:20:44.590 align:start position:0%
+sobre x de y sobre y de Z sobre Z es la
+integral<00:20:42.679><c> del</c><00:20:42.880><c> logaritmo</c><00:20:43.360><c> es</c><00:20:43.520><c> el</c><00:20:43.600><c> logaritmo</c>
+
+00:20:44.590 --> 00:20:44.600 align:start position:0%
+integral del logaritmo es el logaritmo
+ 
+
+00:20:44.600 --> 00:20:50.029 align:start position:0%
+integral del logaritmo es el logaritmo
+neperiano<00:20:45.600><c> el</c><00:20:46.200><c> logaritmo</c><00:20:46.919><c> de</c>
+
+00:20:50.029 --> 00:20:50.039 align:start position:0%
+ 
+ 
+
+00:20:50.039 --> 00:20:52.830 align:start position:0%
+ 
+p<00:20:51.039><c> menos</c><00:20:51.640><c> el</c>
+
+00:20:52.830 --> 00:20:52.840 align:start position:0%
+p menos el
+ 
+
+00:20:52.840 --> 00:20:56.029 align:start position:0%
+p menos el
+logaritmo<00:20:53.840><c> de</c><00:20:54.159><c> p</c><00:20:54.480><c> sub</c><00:20:54.799><c> 0</c><00:20:55.200><c> porque</c><00:20:55.360><c> la</c><00:20:55.600><c> integral</c>
+
+00:20:56.029 --> 00:20:56.039 align:start position:0%
+logaritmo de p sub 0 porque la integral
+ 
+
+00:20:56.039 --> 00:20:59.909 align:start position:0%
+logaritmo de p sub 0 porque la integral
+es<00:20:56.159><c> el</c><00:20:56.280><c> logaritmo</c><00:20:57.080><c> entre</c><00:20:57.440><c> p</c><00:20:57.720><c> sub</c><00:20:58.280><c> y</c><00:20:58.720><c> p</c><00:20:59.640><c> tiene</c>
+
+00:20:59.909 --> 00:20:59.919 align:start position:0%
+es el logaritmo entre p sub y p tiene
+ 
+
+00:20:59.919 --> 00:21:03.470 align:start position:0%
+es el logaritmo entre p sub y p tiene
+que<00:21:00.039><c> ser</c><00:21:00.200><c> igual</c><00:21:00.480><c> a</c><00:21:01.039><c> qué</c><00:21:02.039><c> esto</c><00:21:02.799><c> este</c><00:21:03.039><c> integral</c>
+
+00:21:03.470 --> 00:21:03.480 align:start position:0%
+que ser igual a qué esto este integral
+ 
+
+00:21:03.480 --> 00:21:06.990 align:start position:0%
+que ser igual a qué esto este integral
+es<00:21:03.600><c> muy</c><00:21:03.760><c> fácil</c><00:21:04.039><c> porque</c><00:21:04.400><c> Delta</c><00:21:04.799><c> 0</c><00:21:05.080><c> p</c><00:21:05.320><c> sub</c><00:21:06.000><c> y</c><00:21:06.360><c> g</c>
+
+00:21:06.990 --> 00:21:07.000 align:start position:0%
+es muy fácil porque Delta 0 p sub y g
+ 
+
+00:21:07.000 --> 00:21:09.830 align:start position:0%
+es muy fácil porque Delta 0 p sub y g
+son<00:21:07.280><c> constantes</c><00:21:08.039><c> esto</c><00:21:08.240><c> Sale</c><00:21:08.520><c> para</c><00:21:08.760><c> fuera</c><00:21:09.360><c> y</c><00:21:09.640><c> me</c>
+
+00:21:09.830 --> 00:21:09.840 align:start position:0%
+son constantes esto Sale para fuera y me
+ 
+
+00:21:09.840 --> 00:21:13.029 align:start position:0%
+son constantes esto Sale para fuera y me
+queda<00:21:10.159><c> os</c><00:21:10.720><c> Delta</c><00:21:11.240><c> 0</c>
+
+00:21:13.029 --> 00:21:13.039 align:start position:0%
+queda os Delta 0
+ 
+
+00:21:13.039 --> 00:21:19.390 align:start position:0%
+queda os Delta 0
+G<00:21:14.039><c> sobre</c><00:21:14.600><c> p</c><00:21:14.880><c> sub</c><00:21:15.679><c> 0</c><00:21:16.679><c> por</c><00:21:17.120><c> Z</c><00:21:17.520><c> -</c><00:21:17.919><c> 0</c><00:21:18.200><c> que</c><00:21:18.360><c> es</c>
+
+00:21:19.390 --> 00:21:19.400 align:start position:0%
+G sobre p sub 0 por Z - 0 que es
+ 
+
+00:21:19.400 --> 00:21:22.549 align:start position:0%
+G sobre p sub 0 por Z - 0 que es
+Z<00:21:20.400><c> muy</c>
+
+00:21:22.549 --> 00:21:22.559 align:start position:0%
+Z muy
+ 
+
+00:21:22.559 --> 00:21:24.789 align:start position:0%
+Z muy
+bien<00:21:23.559><c> vuelvo</c><00:21:23.919><c> para</c>
+
+00:21:24.789 --> 00:21:24.799 align:start position:0%
+bien vuelvo para
+ 
+
+00:21:24.799 --> 00:21:27.789 align:start position:0%
+bien vuelvo para
+acá<00:21:25.799><c> es</c><00:21:26.279><c> decir</c><00:21:26.480><c> en</c><00:21:26.600><c> realidad</c><00:21:27.000><c> no</c><00:21:27.120><c> vuelvo</c><00:21:27.480><c> sigo</c>
+
+00:21:27.789 --> 00:21:27.799 align:start position:0%
+acá es decir en realidad no vuelvo sigo
+ 
+
+00:21:27.799 --> 00:21:31.310 align:start position:0%
+acá es decir en realidad no vuelvo sigo
+pero
+
+00:21:31.310 --> 00:21:31.320 align:start position:0%
+ 
+ 
+
+00:21:31.320 --> 00:21:34.549 align:start position:0%
+ 
+sigo<00:21:32.320><c> Entonces</c><00:21:33.120><c> ustedes</c><00:21:33.600><c> saben</c><00:21:33.960><c> que</c><00:21:34.240><c> una</c><00:21:34.440><c> de</c>
+
+00:21:34.549 --> 00:21:34.559 align:start position:0%
+sigo Entonces ustedes saben que una de
+ 
+
+00:21:34.559 --> 00:21:36.149 align:start position:0%
+sigo Entonces ustedes saben que una de
+las<00:21:34.720><c> propiedades</c><00:21:35.320><c> básicas</c><00:21:35.679><c> de</c><00:21:35.760><c> los</c>
+
+00:21:36.149 --> 00:21:36.159 align:start position:0%
+las propiedades básicas de los
+ 
+
+00:21:36.159 --> 00:21:38.710 align:start position:0%
+las propiedades básicas de los
+logaritmos<00:21:37.159><c> dicen</c><00:21:37.559><c> que</c><00:21:37.919><c> la</c><00:21:38.080><c> diferencia</c><00:21:38.520><c> de</c>
+
+00:21:38.710 --> 00:21:38.720 align:start position:0%
+logaritmos dicen que la diferencia de
+ 
+
+00:21:38.720 --> 00:21:41.510 align:start position:0%
+logaritmos dicen que la diferencia de
+logaritmo<00:21:39.240><c> es</c><00:21:39.320><c> el</c><00:21:39.400><c> logaritmo</c><00:21:39.880><c> del</c><00:21:40.520><c> cociente</c>
+
+00:21:41.510 --> 00:21:41.520 align:start position:0%
+logaritmo es el logaritmo del cociente
+ 
+
+00:21:41.520 --> 00:21:43.549 align:start position:0%
+logaritmo es el logaritmo del cociente
+quiere<00:21:41.880><c> decir</c><00:21:42.120><c> que</c><00:21:42.240><c> ahí</c><00:21:42.520><c> lo</c><00:21:42.600><c> que</c><00:21:42.720><c> me</c>
+
+00:21:43.549 --> 00:21:43.559 align:start position:0%
+quiere decir que ahí lo que me
+ 
+
+00:21:43.559 --> 00:21:45.710 align:start position:0%
+quiere decir que ahí lo que me
+quedó<00:21:44.559><c> es</c><00:21:44.760><c> que</c><00:21:44.880><c> el</c>
+
+00:21:45.710 --> 00:21:45.720 align:start position:0%
+quedó es que el
+ 
+
+00:21:45.720 --> 00:21:49.710 align:start position:0%
+quedó es que el
+logaritmo<00:21:46.720><c> de</c><00:21:47.200><c> p</c><00:21:47.640><c> sobre</c><00:21:48.080><c> p</c><00:21:48.400><c> sub</c>
+
+00:21:49.710 --> 00:21:49.720 align:start position:0%
+logaritmo de p sobre p sub
+ 
+
+00:21:49.720 --> 00:21:55.269 align:start position:0%
+logaritmo de p sobre p sub
+0<00:21:50.720><c> es</c><00:21:51.039><c> igual</c><00:21:51.520><c> a</c>
+
+00:21:55.269 --> 00:21:55.279 align:start position:0%
+ 
+ 
+
+00:21:55.279 --> 00:21:59.669 align:start position:0%
+ 
+menos<00:21:56.279><c> la</c><00:21:56.559><c> densidad</c><00:21:57.240><c> en</c><00:21:57.400><c> la</c><00:21:57.600><c> superficie</c><00:21:58.799><c> por</c>
+
+00:21:59.669 --> 00:21:59.679 align:start position:0%
+menos la densidad en la superficie por
+ 
+
+00:21:59.679 --> 00:22:01.909 align:start position:0%
+menos la densidad en la superficie por
+G
+
+00:22:01.909 --> 00:22:01.919 align:start position:0%
+G
+ 
+
+00:22:01.919 --> 00:22:04.710 align:start position:0%
+G
+sobre<00:22:02.919><c> la</c><00:22:03.240><c> presión</c><00:22:03.760><c> en</c><00:22:04.039><c> la</c>
+
+00:22:04.710 --> 00:22:04.720 align:start position:0%
+sobre la presión en la
+ 
+
+00:22:04.720 --> 00:22:08.750 align:start position:0%
+sobre la presión en la
+superficie<00:22:05.720><c> por</c><00:22:06.559><c> Z</c><00:22:07.240><c> la</c>
+
+00:22:08.750 --> 00:22:08.760 align:start position:0%
+superficie por Z la
+ 
+
+00:22:08.760 --> 00:22:11.549 align:start position:0%
+superficie por Z la
+altura<00:22:09.760><c> Okay</c><00:22:10.200><c> entonces</c><00:22:10.760><c> cómo</c><00:22:11.000><c> hago</c><00:22:11.320><c> para</c>
+
+00:22:11.549 --> 00:22:11.559 align:start position:0%
+altura Okay entonces cómo hago para
+ 
+
+00:22:11.559 --> 00:22:13.549 align:start position:0%
+altura Okay entonces cómo hago para
+invertir<00:22:12.120><c> un</c>
+
+00:22:13.549 --> 00:22:13.559 align:start position:0%
+invertir un
+ 
+
+00:22:13.559 --> 00:22:15.950 align:start position:0%
+invertir un
+logaritmo<00:22:14.559><c> el</c><00:22:14.679><c> logaritmo</c><00:22:15.240><c> de</c><00:22:15.400><c> un</c><00:22:15.520><c> argumento</c>
+
+00:22:15.950 --> 00:22:15.960 align:start position:0%
+logaritmo el logaritmo de un argumento
+ 
+
+00:22:15.960 --> 00:22:18.230 align:start position:0%
+logaritmo el logaritmo de un argumento
+es<00:22:16.159><c> igual</c><00:22:16.480><c> a</c><00:22:16.600><c> una</c><00:22:16.840><c> cierta</c><00:22:17.240><c> cosa</c><00:22:17.640><c> Cuánto</c><00:22:17.960><c> vale</c>
+
+00:22:18.230 --> 00:22:18.240 align:start position:0%
+es igual a una cierta cosa Cuánto vale
+ 
+
+00:22:18.240 --> 00:22:21.750 align:start position:0%
+es igual a una cierta cosa Cuánto vale
+el<00:22:18.400><c> argumento</c><00:22:19.360><c> Cuál</c><00:22:19.679><c> es</c><00:22:19.840><c> la</c><00:22:19.960><c> función</c>
+
+00:22:21.750 --> 00:22:21.760 align:start position:0%
+el argumento Cuál es la función
+ 
+
+00:22:21.760 --> 00:22:27.510 align:start position:0%
+el argumento Cuál es la función
+inversa<00:22:23.200><c> la</c><00:22:24.200><c> la</c><00:22:24.400><c> exponencial</c><00:22:25.159><c> con</c><00:22:25.320><c> qué</c>
+
+00:22:27.510 --> 00:22:27.520 align:start position:0%
+inversa la la exponencial con qué
+ 
+
+00:22:27.520 --> 00:22:31.510 align:start position:0%
+inversa la la exponencial con qué
+base<00:22:29.000><c> e</c><00:22:30.000><c> porque</c><00:22:30.279><c> estoy</c><00:22:30.480><c> con</c><00:22:30.640><c> el</c><00:22:30.720><c> logaritmo</c>
+
+00:22:31.510 --> 00:22:31.520 align:start position:0%
+base e porque estoy con el logaritmo
+ 
+
+00:22:31.520 --> 00:22:34.430 align:start position:0%
+base e porque estoy con el logaritmo
+neperiano<00:22:32.520><c> verdad</c><00:22:33.000><c> Entonces</c><00:22:33.799><c> esto</c><00:22:34.000><c> lo</c><00:22:34.120><c> puedo</c>
+
+00:22:34.430 --> 00:22:34.440 align:start position:0%
+neperiano verdad Entonces esto lo puedo
+ 
+
+00:22:34.440 --> 00:22:38.750 align:start position:0%
+neperiano verdad Entonces esto lo puedo
+invertir<00:22:34.840><c> y</c><00:22:35.080><c> decir</c><00:22:35.320><c> que</c><00:22:35.559><c> p</c><00:22:36.480><c> sobre</c><00:22:36.799><c> p</c><00:22:37.080><c> sub</c><00:22:37.400><c> 0</c><00:22:37.840><c> es</c>
+
+00:22:38.750 --> 00:22:38.760 align:start position:0%
+invertir y decir que p sobre p sub 0 es
+ 
+
+00:22:38.760 --> 00:22:45.789 align:start position:0%
+invertir y decir que p sobre p sub 0 es
+e<00:22:39.760><c> la</c><00:22:39.960><c> base</c><00:22:40.360><c> neperiana</c><00:22:41.120><c> e</c><00:22:42.559><c> 2</c><00:22:43.559><c> 0</c><00:22:43.960><c> y</c><00:22:44.080><c> pico</c><00:22:44.960><c> a</c><00:22:45.480><c> la</c>
+
+00:22:45.789 --> 00:22:45.799 align:start position:0%
+e la base neperiana e 2 0 y pico a la
+ 
+
+00:22:45.799 --> 00:22:48.510 align:start position:0%
+e la base neperiana e 2 0 y pico a la
+menos<00:22:46.760><c> Delta</c>
+
+00:22:48.510 --> 00:22:48.520 align:start position:0%
+menos Delta
+ 
+
+00:22:48.520 --> 00:22:51.190 align:start position:0%
+menos Delta
+0
+
+00:22:51.190 --> 00:22:51.200 align:start position:0%
+0
+ 
+
+00:22:51.200 --> 00:22:55.350 align:start position:0%
+0
+G<00:22:52.200><c> sobre</c><00:22:52.760><c> p</c><00:22:53.360><c> sub</c>
+
+00:22:55.350 --> 00:22:55.360 align:start position:0%
+G sobre p sub
+ 
+
+00:22:55.360 --> 00:22:57.430 align:start position:0%
+G sobre p sub
+Z<00:22:56.360><c> O</c><00:22:56.679><c> sea</c>
+
+00:22:57.430 --> 00:22:57.440 align:start position:0%
+Z O sea
+ 
+
+00:22:57.440 --> 00:23:00.669 align:start position:0%
+Z O sea
+que
+
+00:23:00.669 --> 00:23:00.679 align:start position:0%
+ 
+ 
+
+00:23:00.679 --> 00:23:06.830 align:start position:0%
+ 
+p<00:23:01.679><c> es</c><00:23:01.960><c> igual</c><00:23:02.600><c> a</c><00:23:03.000><c> p</c><00:23:03.320><c> sub</c><00:23:03.640><c> 0</c><00:23:04.640><c> por</c><00:23:04.840><c> e</c><00:23:05.480><c> a</c><00:23:05.679><c> la</c>
+
+00:23:06.830 --> 00:23:06.840 align:start position:0%
+p es igual a p sub 0 por e a la
+ 
+
+00:23:06.840 --> 00:23:09.750 align:start position:0%
+p es igual a p sub 0 por e a la
+menos<00:23:07.840><c> Delta</c><00:23:08.440><c> 0</c>
+
+00:23:09.750 --> 00:23:09.760 align:start position:0%
+menos Delta 0
+ 
+
+00:23:09.760 --> 00:23:12.710 align:start position:0%
+menos Delta 0
+sobre<00:23:10.760><c> p</c><00:23:11.200><c> sub</c><00:23:11.559><c> 0</c>
+
+00:23:12.710 --> 00:23:12.720 align:start position:0%
+sobre p sub 0
+ 
+
+00:23:12.720 --> 00:23:17.590 align:start position:0%
+sobre p sub 0
+G
+
+00:23:17.590 --> 00:23:17.600 align:start position:0%
+ 
+ 
+
+00:23:17.600 --> 00:23:22.830 align:start position:0%
+ 
+Z<00:23:18.600><c> Y</c><00:23:18.919><c> ese</c><00:23:19.200><c> es</c><00:23:19.320><c> el</c>
+
+00:23:22.830 --> 00:23:22.840 align:start position:0%
+ 
+ 
+
+00:23:22.840 --> 00:23:26.029 align:start position:0%
+ 
+resultado<00:23:23.840><c> esto</c><00:23:24.120><c> que</c><00:23:24.320><c> he</c><00:23:24.480><c> hecho</c><00:23:24.799><c> yo</c>
+
+00:23:26.029 --> 00:23:26.039 align:start position:0%
+resultado esto que he hecho yo
+ 
+
+00:23:26.039 --> 00:23:29.669 align:start position:0%
+resultado esto que he hecho yo
+acá<00:23:27.039><c> se</c><00:23:27.440><c> llama</c><00:23:28.559><c> hacer</c><00:23:28.880><c> un</c>
+
+00:23:29.669 --> 00:23:29.679 align:start position:0%
+acá se llama hacer un
+ 
+
+00:23:29.679 --> 00:23:32.510 align:start position:0%
+acá se llama hacer un
+modelo<00:23:30.679><c> y</c><00:23:31.000><c> es</c>
+
+00:23:32.510 --> 00:23:32.520 align:start position:0%
+modelo y es
+ 
+
+00:23:32.520 --> 00:23:34.909 align:start position:0%
+modelo y es
+importantísimo<00:23:33.520><c> pero</c>
+
+00:23:34.909 --> 00:23:34.919 align:start position:0%
+importantísimo pero
+ 
+
+00:23:34.919 --> 00:23:37.110 align:start position:0%
+importantísimo pero
+importantísimo<00:23:35.919><c> para</c><00:23:36.600><c> cualquier</c>
+
+00:23:37.110 --> 00:23:37.120 align:start position:0%
+importantísimo para cualquier
+ 
+
+00:23:37.120 --> 00:23:41.549 align:start position:0%
+importantísimo para cualquier
+profesional<00:23:37.919><c> hacer</c><00:23:38.480><c> un</c><00:23:38.799><c> modelo</c>
+
+00:23:41.549 --> 00:23:41.559 align:start position:0%
+profesional hacer un modelo
+ 
+
+00:23:41.559 --> 00:23:46.549 align:start position:0%
+profesional hacer un modelo
+Imagine<00:23:42.720><c> Imagine</c><00:23:43.720><c> una</c><00:23:44.080><c> situación</c>
+
+00:23:46.549 --> 00:23:46.559 align:start position:0%
+Imagine Imagine una situación
+ 
+
+00:23:46.559 --> 00:23:49.510 align:start position:0%
+Imagine Imagine una situación
+plausible<00:23:47.559><c> o</c><00:23:48.240><c> digamos</c>
+
+00:23:49.510 --> 00:23:49.520 align:start position:0%
+plausible o digamos
+ 
+
+00:23:49.520 --> 00:23:52.630 align:start position:0%
+plausible o digamos
+razonable<00:23:50.520><c> y</c><00:23:50.960><c> haga</c><00:23:51.360><c> un</c><00:23:51.559><c> modelo</c><00:23:51.919><c> eso</c><00:23:52.279><c> es</c><00:23:52.480><c> lo</c><00:23:52.559><c> que</c>
+
+00:23:52.630 --> 00:23:52.640 align:start position:0%
+razonable y haga un modelo eso es lo que
+ 
+
+00:23:52.640 --> 00:23:56.149 align:start position:0%
+razonable y haga un modelo eso es lo que
+hacen<00:23:52.880><c> los</c><00:23:53.159><c> economistas</c><00:23:54.159><c> todos</c><00:23:54.520><c> los</c><00:23:55.159><c> días</c>
+
+00:23:56.149 --> 00:23:56.159 align:start position:0%
+hacen los economistas todos los días
+ 
+
+00:23:56.159 --> 00:23:58.710 align:start position:0%
+hacen los economistas todos los días
+imaginan<00:23:57.000><c> que</c><00:23:57.200><c> con</c><00:23:57.360><c> la</c><00:23:57.559><c> progresión</c><00:23:58.159><c> de</c><00:23:58.440><c> de</c><00:23:58.559><c> los</c>
+
+00:23:58.710 --> 00:23:58.720 align:start position:0%
+imaginan que con la progresión de de los
+ 
+
+00:23:58.720 --> 00:24:00.350 align:start position:0%
+imaginan que con la progresión de de los
+precios<00:23:59.039><c> de</c><00:23:59.240><c> petróleo</c><00:23:59.799><c> que</c><00:24:00.000><c> con</c><00:24:00.159><c> la</c>
+
+00:24:00.350 --> 00:24:00.360 align:start position:0%
+precios de petróleo que con la
+ 
+
+00:24:00.360 --> 00:24:02.789 align:start position:0%
+precios de petróleo que con la
+progresión<00:24:01.080><c> del</c><00:24:01.360><c> gasto</c><00:24:02.120><c> que</c><00:24:02.400><c> con</c><00:24:02.600><c> la</c>
+
+00:24:02.789 --> 00:24:02.799 align:start position:0%
+progresión del gasto que con la
+ 
+
+00:24:02.799 --> 00:24:04.830 align:start position:0%
+progresión del gasto que con la
+progresión<00:24:03.360><c> de</c><00:24:03.600><c> la</c><00:24:03.760><c> Bueno</c><00:24:04.039><c> del</c><00:24:04.200><c> ahorra</c><00:24:04.600><c> mucho</c>
+
+00:24:04.830 --> 00:24:04.840 align:start position:0%
+progresión de la Bueno del ahorra mucho
+ 
+
+00:24:04.840 --> 00:24:08.870 align:start position:0%
+progresión de la Bueno del ahorra mucho
+No<00:24:05.039><c> pero</c><00:24:05.360><c> etcétera</c><00:24:06.240><c> etcétera</c><00:24:07.240><c> el</c><00:24:07.600><c> consumo</c><00:24:08.600><c> el</c>
+
+00:24:08.870 --> 00:24:08.880 align:start position:0%
+No pero etcétera etcétera el consumo el
+ 
+
+00:24:08.880 --> 00:24:12.029 align:start position:0%
+No pero etcétera etcétera el consumo el
+crecimiento<00:24:09.600><c> económico</c><00:24:10.400><c> va</c><00:24:10.559><c> a</c><00:24:10.760><c> ser</c><00:24:10.960><c> de</c><00:24:11.480><c> eso</c><00:24:11.880><c> en</c>
+
+00:24:12.029 --> 00:24:12.039 align:start position:0%
+crecimiento económico va a ser de eso en
+ 
+
+00:24:12.039 --> 00:24:14.710 align:start position:0%
+crecimiento económico va a ser de eso en
+el<00:24:12.120><c> caso</c><00:24:12.279><c> de</c><00:24:12.440><c> la</c><00:24:12.520><c> economía</c><00:24:13.279><c> la</c><00:24:13.720><c> física</c>
+
+00:24:14.710 --> 00:24:14.720 align:start position:0%
+el caso de la economía la física
+ 
+
+00:24:14.720 --> 00:24:16.549 align:start position:0%
+el caso de la economía la física
+permanentemente<00:24:15.480><c> se</c><00:24:15.840><c> están</c><00:24:16.120><c> haciendo</c>
+
+00:24:16.549 --> 00:24:16.559 align:start position:0%
+permanentemente se están haciendo
+ 
+
+00:24:16.559 --> 00:24:21.510 align:start position:0%
+permanentemente se están haciendo
+modelos<00:24:17.080><c> acá</c><00:24:17.400><c> el</c><00:24:17.520><c> modelo</c><00:24:18.039><c> fue</c><00:24:19.039><c> Imagine</c><00:24:19.799><c> que</c><00:24:20.600><c> la</c>
+
+00:24:21.510 --> 00:24:21.520 align:start position:0%
+modelos acá el modelo fue Imagine que la
+ 
+
+00:24:21.520 --> 00:24:26.070 align:start position:0%
+modelos acá el modelo fue Imagine que la
+densidad<00:24:22.520><c> es</c><00:24:23.640><c> proporcional</c><00:24:24.640><c> a</c><00:24:24.960><c> la</c>
+
+00:24:26.070 --> 00:24:26.080 align:start position:0%
+densidad es proporcional a la
+ 
+
+00:24:26.080 --> 00:24:29.510 align:start position:0%
+densidad es proporcional a la
+presión<00:24:27.080><c> es</c><00:24:27.399><c> verdad</c><00:24:27.840><c> eso</c>
+
+00:24:29.510 --> 00:24:29.520 align:start position:0%
+presión es verdad eso
+ 
+
+00:24:29.520 --> 00:24:32.430 align:start position:0%
+presión es verdad eso
+Bueno<00:24:30.520><c> a</c><00:24:30.799><c> lo</c><00:24:30.919><c> mejor</c><00:24:31.159><c> es</c><00:24:31.440><c> proporcional</c><00:24:32.080><c> a</c><00:24:32.240><c> la</c>
+
+00:24:32.430 --> 00:24:32.440 align:start position:0%
+Bueno a lo mejor es proporcional a la
+ 
+
+00:24:32.440 --> 00:24:35.149 align:start position:0%
+Bueno a lo mejor es proporcional a la
+presión<00:24:33.039><c> y</c><00:24:33.279><c> todavía</c><00:24:33.880><c> hay</c><00:24:34.159><c> un</c><00:24:34.360><c> término</c><00:24:34.880><c> que</c><00:24:35.000><c> va</c>
+
+00:24:35.149 --> 00:24:35.159 align:start position:0%
+presión y todavía hay un término que va
+ 
+
+00:24:35.159 --> 00:24:38.470 align:start position:0%
+presión y todavía hay un término que va
+con<00:24:35.320><c> el</c><00:24:35.559><c> cubo</c><00:24:35.840><c> de</c><00:24:36.000><c> la</c><00:24:36.200><c> presión</c><00:24:37.200><c> depende</c><00:24:38.200><c> pero</c>
+
+00:24:38.470 --> 00:24:38.480 align:start position:0%
+con el cubo de la presión depende pero
+ 
+
+00:24:38.480 --> 00:24:41.710 align:start position:0%
+con el cubo de la presión depende pero
+si<00:24:38.600><c> en</c><00:24:38.840><c> primera</c><00:24:39.559><c> aproximación</c><00:24:40.559><c> se</c><00:24:40.799><c> puede</c>
+
+00:24:41.710 --> 00:24:41.720 align:start position:0%
+si en primera aproximación se puede
+ 
+
+00:24:41.720 --> 00:24:45.590 align:start position:0%
+si en primera aproximación se puede
+considerar<00:24:42.720><c> lineal</c><00:24:43.640><c> entonces</c><00:24:44.640><c> resulta</c><00:24:45.360><c> que</c>
+
+00:24:45.590 --> 00:24:45.600 align:start position:0%
+considerar lineal entonces resulta que
+ 
+
+00:24:45.600 --> 00:24:48.710 align:start position:0%
+considerar lineal entonces resulta que
+la<00:24:45.799><c> presión</c><00:24:46.559><c> es</c><00:24:46.960><c> exponencial</c><00:24:47.600><c> con</c><00:24:47.799><c> la</c>
+
+00:24:48.710 --> 00:24:48.720 align:start position:0%
+la presión es exponencial con la
+ 
+
+00:24:48.720 --> 00:24:52.110 align:start position:0%
+la presión es exponencial con la
+altura<00:24:49.720><c> quiere</c><00:24:50.120><c> decir</c><00:24:50.440><c> que</c><00:24:50.559><c> si</c><00:24:50.760><c> yo</c><00:24:51.120><c> represento</c>
+
+00:24:52.110 --> 00:24:52.120 align:start position:0%
+altura quiere decir que si yo represento
+ 
+
+00:24:52.120 --> 00:24:55.310 align:start position:0%
+altura quiere decir que si yo represento
+la<00:24:52.760><c> presión</c><00:24:53.760><c> en</c><00:24:54.080><c> función</c><00:24:54.480><c> de</c><00:24:54.679><c> la</c><00:24:54.840><c> altura</c><00:24:55.200><c> que</c>
+
+00:24:55.310 --> 00:24:55.320 align:start position:0%
+la presión en función de la altura que
+ 
+
+00:24:55.320 --> 00:24:58.669 align:start position:0%
+la presión en función de la altura que
+acá<00:24:55.520><c> la</c><00:24:55.720><c> llamamos</c><00:24:56.159><c> Z</c><00:24:57.120><c> porque</c><00:24:57.399><c> era</c><00:24:57.679><c> positiva</c><00:24:58.440><c> I</c>
+
+00:24:58.669 --> 00:24:58.679 align:start position:0%
+acá la llamamos Z porque era positiva I
+ 
+
+00:24:58.679 --> 00:25:03.549 align:start position:0%
+acá la llamamos Z porque era positiva I
+para<00:24:58.840><c> arriba</c><00:24:59.840><c> cuando</c><00:25:00.279><c> Z</c><00:25:00.679><c> es</c><00:25:00.919><c> 0</c><00:25:01.440><c> e</c><00:25:02.039><c> a</c><00:25:02.159><c> la</c><00:25:02.360><c> 0</c><00:25:02.679><c> es</c><00:25:02.840><c> 1</c>
+
+00:25:03.549 --> 00:25:03.559 align:start position:0%
+para arriba cuando Z es 0 e a la 0 es 1
+ 
+
+00:25:03.559 --> 00:25:07.310 align:start position:0%
+para arriba cuando Z es 0 e a la 0 es 1
+tengo<00:25:03.880><c> la</c><00:25:04.039><c> presión</c><00:25:04.399><c> p</c><00:25:04.720><c> sub</c><00:25:05.039><c> 0</c><00:25:05.880><c> Y</c><00:25:06.200><c> eso</c><00:25:06.520><c> es</c><00:25:06.640><c> una</c><00:25:07.039><c> es</c>
+
+00:25:07.310 --> 00:25:07.320 align:start position:0%
+tengo la presión p sub 0 Y eso es una es
+ 
+
+00:25:07.320 --> 00:25:09.549 align:start position:0%
+tengo la presión p sub 0 Y eso es una es
+una
+
+00:25:09.549 --> 00:25:09.559 align:start position:0%
+una
+ 
+
+00:25:09.559 --> 00:25:13.830 align:start position:0%
+una
+Perdón<00:25:10.559><c> eso</c><00:25:10.880><c> es</c><00:25:11.039><c> una</c><00:25:11.480><c> función</c><00:25:12.480><c> este</c><00:25:13.240><c> buena</c><00:25:13.640><c> es</c>
+
+00:25:13.830 --> 00:25:13.840 align:start position:0%
+Perdón eso es una función este buena es
+ 
+
+00:25:13.840 --> 00:25:16.389 align:start position:0%
+Perdón eso es una función este buena es
+una<00:25:14.039><c> función</c><00:25:14.880><c> continua</c><00:25:15.080><c> una</c><00:25:15.360><c> exponencial</c>
+
+00:25:16.389 --> 00:25:16.399 align:start position:0%
+una función continua una exponencial
+ 
+
+00:25:16.399 --> 00:25:21.710 align:start position:0%
+una función continua una exponencial
+decreciente<00:25:17.399><c> es</c><00:25:17.600><c> una</c><00:25:17.840><c> cosa</c>
+
+00:25:21.710 --> 00:25:21.720 align:start position:0%
+ 
+ 
+
+00:25:21.720 --> 00:25:24.510 align:start position:0%
+ 
+así<00:25:22.720><c> una</c><00:25:23.240><c> exponencial</c>
+
+00:25:24.510 --> 00:25:24.520 align:start position:0%
+así una exponencial
+ 
+
+00:25:24.520 --> 00:25:27.310 align:start position:0%
+así una exponencial
+decreciente<00:25:25.520><c> a</c><00:25:25.760><c> partir</c><00:25:26.200><c> del</c>
+
+00:25:27.310 --> 00:25:27.320 align:start position:0%
+decreciente a partir del
+ 
+
+00:25:27.320 --> 00:25:30.510 align:start position:0%
+decreciente a partir del
+valor<00:25:28.559><c> p</c><00:25:28.880><c> sub</c>
+
+00:25:30.510 --> 00:25:30.520 align:start position:0%
+valor p sub
+ 
+
+00:25:30.520 --> 00:25:33.350 align:start position:0%
+valor p sub
+0<00:25:31.520><c> con</c><00:25:31.799><c> una</c><00:25:32.080><c> cosa</c><00:25:32.360><c> que</c><00:25:32.520><c> luego</c><00:25:32.799><c> ustedes</c><00:25:33.080><c> van</c><00:25:33.240><c> a</c>
+
+00:25:33.350 --> 00:25:33.360 align:start position:0%
+0 con una cosa que luego ustedes van a
+ 
+
+00:25:33.360 --> 00:25:39.909 align:start position:0%
+0 con una cosa que luego ustedes van a
+estudiar<00:25:33.799><c> mucho</c><00:25:34.120><c> con</c><00:25:34.279><c> una</c><00:25:34.600><c> constante</c><00:25:35.520><c> de</c>
+
+00:25:39.909 --> 00:25:39.919 align:start position:0%
+ 
+ 
+
+00:25:39.919 --> 00:25:41.950 align:start position:0%
+ 
+decrecimiento
+
+00:25:41.950 --> 00:25:41.960 align:start position:0%
+decrecimiento
+ 
+
+00:25:41.960 --> 00:25:45.230 align:start position:0%
+decrecimiento
+dada
+
+00:25:45.230 --> 00:25:45.240 align:start position:0%
+ 
+ 
+
+00:25:45.240 --> 00:25:48.909 align:start position:0%
+ 
+por<00:25:46.240><c> el</c><00:25:46.600><c> coeficiente</c><00:25:47.279><c> de</c><00:25:47.440><c> la</c><00:25:47.640><c> variable</c><00:25:48.480><c> en</c><00:25:48.720><c> el</c>
+
+00:25:48.909 --> 00:25:48.919 align:start position:0%
+por el coeficiente de la variable en el
+ 
+
+00:25:48.919 --> 00:25:51.669 align:start position:0%
+por el coeficiente de la variable en el
+término<00:25:49.559><c> exponencial</c><00:25:50.559><c> quiere</c><00:25:50.919><c> decir</c><00:25:51.240><c> que</c><00:25:51.480><c> mi</c>
+
+00:25:51.669 --> 00:25:51.679 align:start position:0%
+término exponencial quiere decir que mi
+ 
+
+00:25:51.679 --> 00:25:55.590 align:start position:0%
+término exponencial quiere decir que mi
+modelo<00:25:52.279><c> dice</c><00:25:53.200><c> que</c><00:25:53.480><c> si</c><00:25:53.799><c> la</c><00:25:54.039><c> densidad</c><00:25:54.679><c> del</c>
+
+00:25:55.590 --> 00:25:55.600 align:start position:0%
+modelo dice que si la densidad del
+ 
+
+00:25:55.600 --> 00:25:59.310 align:start position:0%
+modelo dice que si la densidad del
+aire<00:25:56.600><c> va</c><00:25:57.159><c> con</c><00:25:57.399><c> la</c><00:25:57.640><c> presión</c><00:25:58.440><c> es</c><00:25:58.559><c> lineal</c><00:25:59.039><c> con</c><00:25:59.200><c> la</c>
+
+00:25:59.310 --> 00:25:59.320 align:start position:0%
+aire va con la presión es lineal con la
+ 
+
+00:25:59.320 --> 00:26:02.669 align:start position:0%
+aire va con la presión es lineal con la
+presión<00:25:59.640><c> Ah</c><00:26:00.520><c> o</c><00:26:00.760><c> sea</c><00:26:00.960><c> la</c><00:26:01.080><c> densidad</c><00:26:01.520><c> del</c><00:26:01.799><c> aire</c><00:26:02.360><c> Es</c>
+
+00:26:02.669 --> 00:26:02.679 align:start position:0%
+presión Ah o sea la densidad del aire Es
+ 
+
+00:26:02.679 --> 00:26:04.789 align:start position:0%
+presión Ah o sea la densidad del aire Es
+proporcional<00:26:03.360><c> a</c><00:26:03.559><c> la</c><00:26:03.679><c> presión</c><00:26:04.399><c> y</c><00:26:04.600><c> el</c>
+
+00:26:04.789 --> 00:26:04.799 align:start position:0%
+proporcional a la presión y el
+ 
+
+00:26:04.799 --> 00:26:07.110 align:start position:0%
+proporcional a la presión y el
+coeficiente<00:26:05.399><c> de</c><00:26:05.640><c> proporcionalidad</c><00:26:06.640><c> es</c><00:26:07.000><c> la</c>
+
+00:26:07.110 --> 00:26:07.120 align:start position:0%
+coeficiente de proporcionalidad es la
+ 
+
+00:26:07.120 --> 00:26:09.470 align:start position:0%
+coeficiente de proporcionalidad es la
+densidad<00:26:07.679><c> en</c><00:26:07.880><c> la</c><00:26:08.000><c> superficie</c><00:26:09.000><c> sobre</c><00:26:09.360><c> la</c>
+
+00:26:09.470 --> 00:26:09.480 align:start position:0%
+densidad en la superficie sobre la
+ 
+
+00:26:09.480 --> 00:26:11.950 align:start position:0%
+densidad en la superficie sobre la
+presión<00:26:09.799><c> en</c><00:26:10.039><c> la</c><00:26:10.159><c> superficie</c><00:26:11.159><c> entonces</c><00:26:11.679><c> tengo</c>
+
+00:26:11.950 --> 00:26:11.960 align:start position:0%
+presión en la superficie entonces tengo
+ 
+
+00:26:11.960 --> 00:26:15.230 align:start position:0%
+presión en la superficie entonces tengo
+que<00:26:12.120><c> esperar</c><00:26:12.880><c> que</c><00:26:13.080><c> la</c><00:26:13.240><c> presión</c><00:26:13.919><c> atmosférica</c>
+
+00:26:15.230 --> 00:26:15.240 align:start position:0%
+que esperar que la presión atmosférica
+ 
+
+00:26:15.240 --> 00:26:18.830 align:start position:0%
+que esperar que la presión atmosférica
+disminuya<00:26:16.240><c> exponencialmente</c><00:26:17.240><c> con</c><00:26:18.080><c> la</c>
+
+00:26:18.830 --> 00:26:18.840 align:start position:0%
+disminuya exponencialmente con la
+ 
+
+00:26:18.840 --> 00:26:21.549 align:start position:0%
+disminuya exponencialmente con la
+altura<00:26:19.840><c> una</c><00:26:20.159><c> disminución</c><00:26:20.799><c> exponencial</c><00:26:21.399><c> es</c>
+
+00:26:21.549 --> 00:26:21.559 align:start position:0%
+altura una disminución exponencial es
+ 
+
+00:26:21.559 --> 00:26:24.990 align:start position:0%
+altura una disminución exponencial es
+una<00:26:21.720><c> disminución</c><00:26:22.279><c> importante</c><00:26:22.919><c> eh</c><00:26:23.919><c> No</c><00:26:24.120><c> es</c>
+
+00:26:24.990 --> 00:26:25.000 align:start position:0%
+una disminución importante eh No es
+ 
+
+00:26:25.000 --> 00:26:28.870 align:start position:0%
+una disminución importante eh No es
+simplemente<00:26:26.000><c> un</c><00:26:26.360><c> aumento</c><00:26:27.360><c> lineal</c>
+
+00:26:28.870 --> 00:26:28.880 align:start position:0%
+simplemente un aumento lineal
+ 
+
+00:26:28.880 --> 00:26:32.310 align:start position:0%
+simplemente un aumento lineal
+como<00:26:29.120><c> es</c><00:26:29.360><c> en</c><00:26:29.520><c> el</c><00:26:29.720><c> caso</c><00:26:30.440><c> de</c><00:26:30.679><c> los</c><00:26:31.120><c> líquidos</c><00:26:32.120><c> que</c>
+
+00:26:32.310 --> 00:26:32.320 align:start position:0%
+como es en el caso de los líquidos que
+ 
+
+00:26:32.320 --> 00:26:34.870 align:start position:0%
+como es en el caso de los líquidos que
+son<00:26:32.520><c> incompresibles</c><00:26:33.399><c> qui</c><00:26:34.320><c> decir</c><00:26:34.559><c> que</c><00:26:34.720><c> la</c>
+
+00:26:34.870 --> 00:26:34.880 align:start position:0%
+son incompresibles qui decir que la
+ 
+
+00:26:34.880 --> 00:26:36.510 align:start position:0%
+son incompresibles qui decir que la
+presión<00:26:35.440><c> con</c><00:26:35.600><c> la</c>
+
+00:26:36.510 --> 00:26:36.520 align:start position:0%
+presión con la
+ 
+
+00:26:36.520 --> 00:26:39.990 align:start position:0%
+presión con la
+profundidad<00:26:37.520><c> aumenta</c><00:26:38.120><c> linealmente</c>
+
+00:26:39.990 --> 00:26:40.000 align:start position:0%
+profundidad aumenta linealmente
+ 
+
+00:26:40.000 --> 00:26:41.909 align:start position:0%
+profundidad aumenta linealmente
+lo
+
+00:26:41.909 --> 00:26:41.919 align:start position:0%
+lo
+ 
+
+00:26:41.919 --> 00:26:44.950 align:start position:0%
+lo
+borré<00:26:42.919><c> No</c><00:26:43.480><c> acá</c>
+
+00:26:44.950 --> 00:26:44.960 align:start position:0%
+borré No acá
+ 
+
+00:26:44.960 --> 00:26:48.950 align:start position:0%
+borré No acá
+está<00:26:45.960><c> la</c><00:26:46.200><c> presión</c><00:26:46.799><c> con</c><00:26:47.039><c> la</c><00:26:47.279><c> profundidad</c><00:26:48.279><c> este</c>
+
+00:26:48.950 --> 00:26:48.960 align:start position:0%
+está la presión con la profundidad este
+ 
+
+00:26:48.960 --> 00:26:52.750 align:start position:0%
+está la presión con la profundidad este
+i2<00:26:49.399><c> -</c><00:26:49.720><c> i1</c><00:26:50.559><c> es</c><00:26:51.320><c> H</c><00:26:51.919><c> la</c>
+
+00:26:52.750 --> 00:26:52.760 align:start position:0%
+i2 - i1 es H la
+ 
+
+00:26:52.760 --> 00:26:54.990 align:start position:0%
+i2 - i1 es H la
+profundidad<00:26:53.760><c> la</c><00:26:54.039><c> presión</c><00:26:54.600><c> con</c><00:26:54.799><c> la</c>
+
+00:26:54.990 --> 00:26:55.000 align:start position:0%
+profundidad la presión con la
+ 
+
+00:26:55.000 --> 00:26:58.269 align:start position:0%
+profundidad la presión con la
+profundidad<00:26:55.880><c> aumenta</c><00:26:56.600><c> linealmente</c><00:26:57.279><c> porque</c>
+
+00:26:58.269 --> 00:26:58.279 align:start position:0%
+profundidad aumenta linealmente porque
+ 
+
+00:26:58.279 --> 00:26:59.190 align:start position:0%
+profundidad aumenta linealmente porque
+esto<00:26:58.480><c> es</c>
+
+00:26:59.190 --> 00:26:59.200 align:start position:0%
+esto es
+ 
+
+00:26:59.200 --> 00:27:01.310 align:start position:0%
+esto es
+constante<00:27:00.200><c> mientras</c>
+
+00:27:01.310 --> 00:27:01.320 align:start position:0%
+constante mientras
+ 
+
+00:27:01.320 --> 00:27:03.669 align:start position:0%
+constante mientras
+que<00:27:02.320><c> en</c><00:27:02.559><c> el</c><00:27:02.720><c> caso</c>
+
+00:27:03.669 --> 00:27:03.679 align:start position:0%
+que en el caso
+ 
+
+00:27:03.679 --> 00:27:05.710 align:start position:0%
+que en el caso
+atmosférico<00:27:04.679><c> fuertemente</c>
+
+00:27:05.710 --> 00:27:05.720 align:start position:0%
+atmosférico fuertemente
+ 
+
+00:27:05.720 --> 00:27:09.310 align:start position:0%
+atmosférico fuertemente
+compresible<00:27:06.720><c> la</c><00:27:07.200><c> presión</c><00:27:08.200><c> disminuye</c><00:27:09.000><c> con</c><00:27:09.159><c> la</c>
+
+00:27:09.310 --> 00:27:09.320 align:start position:0%
+compresible la presión disminuye con la
+ 
+
+00:27:09.320 --> 00:27:14.750 align:start position:0%
+compresible la presión disminuye con la
+altura<00:27:10.279><c> exponencialmente</c>
+
+00:27:14.750 --> 00:27:14.760 align:start position:0%
+ 
+ 
+
+00:27:14.760 --> 00:27:17.269 align:start position:0%
+ 
+bien<00:27:15.760><c> eso</c>
+
+00:27:17.269 --> 00:27:17.279 align:start position:0%
+bien eso
+ 
+
+00:27:17.279 --> 00:27:20.630 align:start position:0%
+bien eso
+Entonces<00:27:18.320><c> la</c><00:27:19.320><c> primera</c>
+
+00:27:20.630 --> 00:27:20.640 align:start position:0%
+Entonces la primera
+ 
+
+00:27:20.640 --> 00:27:22.750 align:start position:0%
+Entonces la primera
+aproximación
+
+00:27:22.750 --> 00:27:22.760 align:start position:0%
+aproximación
+ 
+
+00:27:22.760 --> 00:27:24.430 align:start position:0%
+aproximación
+[Aplausos]
+
+00:27:24.430 --> 00:27:24.440 align:start position:0%
+[Aplausos]
+ 
+
+00:27:24.440 --> 00:27:27.149 align:start position:0%
+[Aplausos]
+al<00:27:25.440><c> teorema</c><00:27:25.960><c> fundamental</c><00:27:26.440><c> de</c><00:27:26.679><c> la</c>
+
+00:27:27.149 --> 00:27:27.159 align:start position:0%
+al teorema fundamental de la
+ 
+
+00:27:27.159 --> 00:27:33.750 align:start position:0%
+al teorema fundamental de la
+hidrostática
+
+00:27:33.750 --> 00:27:33.760 align:start position:0%
+ 
+ 
+
+00:27:33.760 --> 00:27:47.590 align:start position:0%
+ 
+esto
+
+00:27:47.590 --> 00:27:47.600 align:start position:0%
+ 
+ 
+
+00:27:47.600 --> 00:27:54.549 align:start position:0%
+ 
+que<00:27:48.600><c> este</c><00:27:49.000><c> comportamiento</c><00:27:49.799><c> de</c><00:27:50.039><c> la</c>
+
+00:27:54.549 --> 00:27:54.559 align:start position:0%
+ 
+ 
+
+00:27:54.559 --> 00:28:00.750 align:start position:0%
+ 
+presión<00:27:55.559><c> lineal</c><00:27:56.240><c> en</c><00:27:56.360><c> el</c><00:27:56.519><c> caso</c><00:27:56.720><c> de</c><00:27:56.919><c> los</c><00:27:57.120><c> fluidos</c>
+
+00:28:00.750 --> 00:28:00.760 align:start position:0%
+ 
+ 
+
+00:28:00.760 --> 00:28:03.509 align:start position:0%
+ 
+líquidos<00:28:01.919><c> aproximadamente</c>
+
+00:28:03.509 --> 00:28:03.519 align:start position:0%
+líquidos aproximadamente
+ 
+
+00:28:03.519 --> 00:28:07.870 align:start position:0%
+líquidos aproximadamente
+exponencial<00:28:04.519><c> en</c><00:28:04.760><c> el</c><00:28:04.919><c> caso</c><00:28:05.159><c> de</c><00:28:05.399><c> mi</c><00:28:05.600><c> modelo</c>
+
+00:28:07.870 --> 00:28:07.880 align:start position:0%
+exponencial en el caso de mi modelo
+ 
+
+00:28:07.880 --> 00:28:09.509 align:start position:0%
+exponencial en el caso de mi modelo
+gaseoso
+
+00:28:09.509 --> 00:28:09.519 align:start position:0%
+gaseoso
+ 
+
+00:28:09.519 --> 00:28:13.630 align:start position:0%
+gaseoso
+vale<00:28:10.519><c> esto</c><00:28:10.880><c> que</c><00:28:11.159><c> p</c><00:28:11.960><c> en</c>
+
+00:28:13.630 --> 00:28:13.640 align:start position:0%
+vale esto que p en
+ 
+
+00:28:13.640 --> 00:28:20.509 align:start position:0%
+vale esto que p en
+i2<00:28:14.640><c> es</c><00:28:15.039><c> igual</c><00:28:16.039><c> a</c><00:28:16.640><c> p</c><00:28:17.200><c> en</c><00:28:18.080><c> i1</c>
+
+00:28:20.509 --> 00:28:20.519 align:start position:0%
+i2 es igual a p en i1
+ 
+
+00:28:20.519 --> 00:28:27.110 align:start position:0%
+i2 es igual a p en i1
+más<00:28:21.519><c> Delta</c><00:28:22.440><c> G</c><00:28:23.399><c> por</c><00:28:24.080><c> i2</c><00:28:25.080><c> men</c>
+
+00:28:27.110 --> 00:28:27.120 align:start position:0%
+más Delta G por i2 men
+ 
+
+00:28:27.120 --> 00:28:46.269 align:start position:0%
+más Delta G por i2 men
+i1
+
+00:28:46.269 --> 00:28:46.279 align:start position:0%
+ 
+ 
+
+00:28:46.279 --> 00:28:49.750 align:start position:0%
+ 
+y<00:28:47.279><c> esto</c><00:28:47.679><c> que</c><00:28:47.919><c> la</c><00:28:48.080><c> diferencia</c><00:28:48.640><c> de</c><00:28:48.960><c> presiones</c><00:28:49.559><c> en</c>
+
+00:28:49.750 --> 00:28:49.760 align:start position:0%
+y esto que la diferencia de presiones en
+ 
+
+00:28:49.760 --> 00:28:53.549 align:start position:0%
+y esto que la diferencia de presiones en
+dos<00:28:50.039><c> puntos</c><00:28:50.840><c> sea</c><00:28:52.159><c> proporcional</c><00:28:53.159><c> a</c><00:28:53.399><c> la</c>
+
+00:28:53.549 --> 00:28:53.559 align:start position:0%
+dos puntos sea proporcional a la
+ 
+
+00:28:53.559 --> 00:28:57.029 align:start position:0%
+dos puntos sea proporcional a la
+diferencia<00:28:54.120><c> de</c><00:28:54.279><c> altura</c><00:28:54.760><c> de</c><00:28:54.919><c> esos</c><00:28:55.159><c> dos</c>
+
+00:28:57.029 --> 00:28:57.039 align:start position:0%
+diferencia de altura de esos dos
+ 
+
+00:28:57.039 --> 00:29:01.710 align:start position:0%
+diferencia de altura de esos dos
+puntos<00:28:58.120><c> vale</c><00:28:58.399><c> para</c><00:28:58.559><c> cualquier</c><00:28:58.960><c> forma</c><00:28:59.240><c> del</c>
+
+00:29:01.710 --> 00:29:01.720 align:start position:0%
+ 
+ 
+
+00:29:01.720 --> 00:29:04.269 align:start position:0%
+ 
+recipiente<00:29:02.720><c> por</c><00:29:02.919><c> ejemplo</c>
+
+00:29:04.269 --> 00:29:04.279 align:start position:0%
+recipiente por ejemplo
+ 
+
+00:29:04.279 --> 00:29:14.710 align:start position:0%
+recipiente por ejemplo
+vale<00:29:05.279><c> si</c><00:29:05.559><c> el</c><00:29:05.720><c> recipiente</c><00:29:06.480><c> tiene</c><00:29:06.799><c> esta</c>
+
+00:29:14.710 --> 00:29:14.720 align:start position:0%
+ 
+ 
+
+00:29:14.720 --> 00:29:25.310 align:start position:0%
+ 
+forma<00:29:15.720><c> O</c><00:29:16.080><c> sea</c><00:29:16.320><c> si</c><00:29:16.519><c> yo</c><00:29:16.640><c> lo</c><00:29:16.799><c> lleno</c><00:29:17.080><c> de</c>
+
+00:29:25.310 --> 00:29:25.320 align:start position:0%
+ 
+ 
+
+00:29:25.320 --> 00:29:29.750 align:start position:0%
+ 
+líquido<00:29:26.320><c> la</c><00:29:26.640><c> presión</c><00:29:27.360><c> en</c><00:29:27.600><c> este</c>
+
+00:29:29.750 --> 00:29:29.760 align:start position:0%
+líquido la presión en este
+ 
+
+00:29:29.760 --> 00:29:33.590 align:start position:0%
+líquido la presión en este
+punto<00:29:30.799><c> necesariamente</c><00:29:31.799><c> tiene</c><00:29:32.120><c> que</c><00:29:32.240><c> ser</c><00:29:32.600><c> igual</c>
+
+00:29:33.590 --> 00:29:33.600 align:start position:0%
+punto necesariamente tiene que ser igual
+ 
+
+00:29:33.600 --> 00:29:35.350 align:start position:0%
+punto necesariamente tiene que ser igual
+a<00:29:33.840><c> la</c><00:29:34.000><c> presión</c><00:29:34.360><c> en</c><00:29:34.559><c> este</c><00:29:34.679><c> punto</c><00:29:34.880><c> porque</c><00:29:35.159><c> están</c>
+
+00:29:35.350 --> 00:29:35.360 align:start position:0%
+a la presión en este punto porque están
+ 
+
+00:29:35.360 --> 00:29:36.630 align:start position:0%
+a la presión en este punto porque están
+a<00:29:35.440><c> la</c><00:29:35.519><c> misma</c>
+
+00:29:36.630 --> 00:29:36.640 align:start position:0%
+a la misma
+ 
+
+00:29:36.640 --> 00:29:39.149 align:start position:0%
+a la misma
+altura<00:29:37.640><c> el</c><00:29:37.919><c> hecho</c><00:29:38.159><c> de</c><00:29:38.279><c> que</c><00:29:38.360><c> en</c><00:29:38.519><c> el</c><00:29:38.640><c> medio</c><00:29:38.960><c> no</c>
+
+00:29:39.149 --> 00:29:39.159 align:start position:0%
+altura el hecho de que en el medio no
+ 
+
+00:29:39.159 --> 00:29:42.070 align:start position:0%
+altura el hecho de que en el medio no
+haya<00:29:39.559><c> líquido</c><00:29:40.120><c> acá</c><00:29:41.039><c> no</c><00:29:41.240><c> quiere</c><00:29:41.519><c> decir</c><00:29:41.799><c> nada</c>
+
+00:29:42.070 --> 00:29:42.080 align:start position:0%
+haya líquido acá no quiere decir nada
+ 
+
+00:29:42.080 --> 00:29:44.470 align:start position:0%
+haya líquido acá no quiere decir nada
+porque<00:29:42.320><c> el</c><00:29:42.480><c> líquido</c><00:29:42.919><c> se</c><00:29:43.120><c> entera</c><00:29:44.120><c> de</c><00:29:44.320><c> la</c>
+
+00:29:44.470 --> 00:29:44.480 align:start position:0%
+porque el líquido se entera de la
+ 
+
+00:29:44.480 --> 00:29:47.669 align:start position:0%
+porque el líquido se entera de la
+presencia<00:29:45.039><c> del</c><00:29:45.360><c> otro</c><00:29:46.159><c> por</c><00:29:46.440><c> este</c><00:29:46.720><c> vaso</c>
+
+00:29:47.669 --> 00:29:47.679 align:start position:0%
+presencia del otro por este vaso
+ 
+
+00:29:47.679 --> 00:29:51.110 align:start position:0%
+presencia del otro por este vaso
+comunicante<00:29:48.679><c> verdad</c><00:29:49.279><c> Y</c><00:29:49.559><c> entonces</c><00:29:50.039><c> ahí</c><00:29:50.360><c> tiene</c>
+
+00:29:51.110 --> 00:29:51.120 align:start position:0%
+comunicante verdad Y entonces ahí tiene
+ 
+
+00:29:51.120 --> 00:29:57.029 align:start position:0%
+comunicante verdad Y entonces ahí tiene
+uno<00:29:52.120><c> la</c><00:29:52.360><c> base</c><00:29:53.200><c> de</c><00:29:53.600><c> un</c><00:29:53.840><c> sistema</c><00:29:54.440><c> para</c><00:29:54.679><c> medir</c><00:29:55.679><c> una</c>
+
+00:29:57.029 --> 00:29:57.039 align:start position:0%
+uno la base de un sistema para medir una
+ 
+
+00:29:57.039 --> 00:29:59.230 align:start position:0%
+uno la base de un sistema para medir una
+presión
+
+00:29:59.230 --> 00:29:59.240 align:start position:0%
+presión
+ 
+
+00:29:59.240 --> 00:30:00.909 align:start position:0%
+presión
+si<00:29:59.480><c> aquí</c><00:29:59.720><c> tengo</c><00:30:00.000><c> un</c>
+
+00:30:00.909 --> 00:30:00.919 align:start position:0%
+si aquí tengo un
+ 
+
+00:30:00.919 --> 00:30:03.950 align:start position:0%
+si aquí tengo un
+reservorio<00:30:01.919><c> del</c><00:30:02.279><c> cual</c><00:30:02.640><c> quiero</c><00:30:02.919><c> medir</c><00:30:03.320><c> la</c>
+
+00:30:03.950 --> 00:30:03.960 align:start position:0%
+reservorio del cual quiero medir la
+ 
+
+00:30:03.960 --> 00:30:07.470 align:start position:0%
+reservorio del cual quiero medir la
+presión<00:30:04.960><c> basta</c><00:30:05.360><c> Por</c>
+
+00:30:07.470 --> 00:30:07.480 align:start position:0%
+presión basta Por
+ 
+
+00:30:07.480 --> 00:30:10.750 align:start position:0%
+presión basta Por
+conectarlo<00:30:08.480><c> con</c><00:30:08.760><c> un</c><00:30:09.039><c> tubo</c><00:30:09.279><c> en</c>
+
+00:30:10.750 --> 00:30:10.760 align:start position:0%
+conectarlo con un tubo en
+ 
+
+00:30:10.760 --> 00:30:14.480 align:start position:0%
+conectarlo con un tubo en
+U<00:30:11.760><c> suficientemente</c>
+

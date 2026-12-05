@@ -1,0 +1,453 @@
+Transcripción automática o manual de YouTube. Sin revisión editorial.
+Tiempos relativos al video; VTT original conservado.
+
+[00:00:00.799] el enunciado de Kelvin o lord Kelvin
+[00:00:03.760] porque er un
+[00:00:05.520] lord
+[00:00:09.120] británico
+[00:00:13.559] este alguien más no me acuerdo
+[00:00:16.440] Normalmente se lo conoce como el
+[00:00:18.920] enunciado de Kelvin
+[00:00:40.280] el enunciado de Kelvin dice así vamos a
+[00:00:45.399] escribirlo con mayúscula fue un gran
+[00:00:49.280] físico dice es imposible construir una
+[00:00:54.520] máquina
+[00:00:55.840] térmica cuyo único efecto sea
+[00:01:00.719] transformar el calor integramente en
+[00:01:21.720] trabajo tal
+[00:01:23.600] que transforme el trabajo
+[00:01:27.520] íntegramente perdón el calor
+[00:01:30.240] íntegramente en trabajo no es posible
+[00:01:33.280] construir una máquina térmica que tenga
+[00:01:35.920] un rendimiento de
+[00:01:38.280] 100% dice
+[00:01:41.560] Kelvin o sea lo que dice Kelvin es que
+[00:01:45.960] cualquier máquina térmica que funcione
+[00:01:49.439] entre dos
+[00:01:54.640] temperaturas
+[00:01:56.640] necesariamente va a tomar una cantidad
+[00:01:59.960] de
+[00:02:01.360] calor que va a convertir parcialmente en
+[00:02:05.520] trabajo y va a ceder una cantidad de
+[00:02:10.879] calor a la fuente que está a una
+[00:02:13.360] temperatura menor tal como hace una
+[00:02:16.000] máquina de
+[00:02:17.440] carn él
+[00:02:20.120] dice Esto es lo
+[00:02:28.840] cierto Obviamente el trabajo realizado
+[00:02:32.080] tiene que ser la diferencia entre el
+[00:02:33.760] calor que entra y el calor que se
+[00:02:38.640] va o
+[00:02:40.680] sea lo que sale de la máquina que es W +
+[00:02:44.159] q sub2 tiene que ser igual a lo que
+[00:02:46.400] entra por qué primer principio de la
+[00:02:49.760] termodinámica Por qué no aquí Aquí no
+[00:02:52.319] hay energías
+[00:02:54.800] internas porque las máquinas son
+[00:02:57.319] cíclicas y al terminar el ciclo
+[00:03:00.599] el gas retoma el gas O la sustancia que
+[00:03:04.400] trabaja retoma las variables
+[00:03:06.640] termodinámicas originales y entonces no
+[00:03:09.159] hay variación de energía interna es lo
+[00:03:12.120] que entró lo que hizo y lo que salió si
+[00:03:15.799] quieren lo pueden ver así q sub
+[00:03:19.239] 1 se distribuye en trabajo más calor
+[00:03:24.519] ingresado o eyectado a la Fuente fría
+[00:03:27.519] entonces Kelvin dice que de lo que es
+[00:03:30.360] posible y dice que
+[00:03:45.439] esto dice que esto
+[00:03:48.519] no es imposible construir una máquina
+[00:03:52.159] térmica entendiendo por como máquina el
+[00:03:56.280] proceso cíclico que toma calor de una
+[00:03:58.640] fuente y lo convierte
+[00:04:00.239] íntegramente en trabajo el primer
+[00:04:03.560] principio no lo niega no lo objeta
+[00:04:07.239] siempre que no haya pérdida energética
+[00:04:10.799] entonces Kelvin dice esto
+[00:04:13.360] no ese es un enunciado de los dos que
+[00:04:19.000] forman el segundo principio de la
+[00:04:27.800] termodinámica y hay otro
+[00:04:31.000] que es el enunciado de
+[00:04:34.080] clausius hay otro nombre más que no me
+[00:04:46.320] acuerdo
+[00:04:48.800] Kelvin sí Bueno ahora en este momento no
+[00:04:51.560] me
+[00:04:53.160] acuerdo Creo que es
+[00:04:55.680] clausius wolman no me acuerdo hay otro
+[00:04:59.759] Qué dice es
+[00:05:08.000] imposible una
+[00:05:14.680] máquina cuyo único
+[00:05:26.720] efecto es extraer
+[00:05:35.600] calor de una fuente
+[00:05:47.919] fría y
+[00:05:55.120] transferirlo a una
+[00:06:02.000] más
+[00:06:06.080] caliente o sea clausius dice es
+[00:06:10.880] imposible el refrigerador ideal toma
+[00:06:14.120] calor de la Fuente fría y lo transfiere
+[00:06:16.319] a una más caliente quiere decir que
+[00:06:19.800] clausius está diciendo que
+[00:06:25.080] esto no
+[00:06:45.599] no dice clausius eso no se
+[00:06:48.639] puede no puede ser que yo extraiga a
+[00:06:53.479] través de una máquina una cierta
+[00:06:55.639] cantidad de calor de una fuente fría y
+[00:06:58.400] la transfiere Integra
+[00:07:00.199] a una fuente más caliente lo que sí es
+[00:07:03.400] posible es esto que la
+[00:07:09.280] máquina con la incorporación de trabajo
+[00:07:13.280] mecánico
+[00:07:14.800] extraiga una cantidad de calor q sub2 de
+[00:07:19.440] la Fuente fría a temperatura T2 y
+[00:07:23.039] entregue una cantidad de calor q sub1 a
+[00:07:26.680] una fuente caliente y esa q sub 1 será
+[00:07:30.360] igual a q sub2 +
+[00:07:35.720] W Eso sí es posible entregando trabajo
+[00:07:39.720] mecánico puedo hacer funcionar un
+[00:07:42.160] refrigerador que saque una cantidad de
+[00:07:45.440] calor de la Fuente fría y transfiera una
+[00:07:50.440] cantidad de calor mayor a una fuente
+[00:07:53.080] caliente Esto es lo posible Según
+[00:07:57.000] clausius esto es el ejemplo del segundo
+[00:08:00.879] principio de la termodinámica que
+[00:08:02.919] aparece como una negación no es posible
+[00:08:06.520] una máquina que transfiera calor de una
+[00:08:10.159] fuente
+[00:08:11.080] fría a una fuente más caliente o sea
+[00:08:14.919] enfriando una cosa fría y calentando una
+[00:08:19.280] cosa más caliente sin ningún otro efecto
+[00:08:22.280] no se
+[00:08:23.319] puede Kelvin dice no es posible
+[00:08:27.080] transformar el calor íntegramente en
+[00:08:29.680] trabajo esto estaría buenísimo porque
+[00:08:32.640] porque es una máquina con una eficiencia
+[00:08:34.440] igual a uno
+[00:08:36.640] esta muy
+[00:08:38.640] bien fíjense que el enunciado de
+[00:08:43.399] Kelvin no dice que el calor no se pueda
+[00:08:47.480] transformar en trabajo con los
+[00:08:50.360] enunciados con el segundo principio de
+[00:08:52.240] la termodinámica hay toda una serie de
+[00:08:55.560] paradojas este y las cosas deben quedar
+[00:08:59.000] claras
+[00:09:00.200] porque en realidad el calor se puede
+[00:09:02.800] transformar íntegramente en
+[00:09:05.279] trabajo Sí sí El ejemplo más sencillo es
+[00:09:14.720] este en una evolución a t ig constante a
+[00:09:19.320] lo largo de un
+[00:09:21.000] isoterma si yo me consigo un gas ideal
+[00:09:24.959] todo el calor que entra se transforma en
+[00:09:28.519] trabajo
+[00:09:32.040] íntegramente y si es reversible puedo ir
+[00:09:34.839] y puedo
+[00:09:35.800] volver lo que dice es que es imposible
+[00:09:39.480] una máquina térmica es imposible una
+[00:09:43.800] máquina térmica las máquinas son
+[00:09:47.240] procesos
+[00:09:49.120] cíclicos o sea tengan en cuenta eso no
+[00:09:52.200] sea cosa que por ahí les caig una
+[00:09:53.959] pregunta capciosa no se puede
+[00:09:57.680] cíclicamente convertir c únicamente en
+[00:10:02.519] trabajo o sea cuando dice máquina dice
+[00:10:05.519] un proceso cíclico que inicia en una
+[00:10:09.079] situación y termina en la misma muy
+[00:10:13.640] bien estos dos enunciados en realidad
+[00:10:19.560] Son son uno solo y la manera de
+[00:10:25.040] demostrarlo es
+[00:10:26.959] que si se niao niega otro es una
+[00:10:32.880] forma
+[00:10:35.399] lógica si a implica B no a implica no
+[00:10:39.440] b y eso se demuestra
+[00:10:49.480] así Eso se demuestra
+[00:10:52.120] así se niega uno y entonces resulta que
+[00:10:56.519] se termina negando el otro
+[00:10:59.800] vamos a hacer lo
+[00:11:02.600] siguiente Déjenme
+[00:11:11.399] ver son
+[00:11:16.720] equivalentes
+[00:11:18.360] empecemos no Kelvin
+[00:11:30.079] implica no
+[00:11:37.360] clausius Ah no
+[00:11:41.279] Kelvin Bueno vamos a suponer que
+[00:11:47.399] tengo dos focos a temperatura
+[00:11:52.320] t1 y
+[00:11:54.839] temperatura
+[00:11:57.040] T2 y que entre hago funcionar una
+[00:12:01.320] máquina que no
+[00:12:04.440] cumple con el segundo principio de la
+[00:12:07.320] termodinámica enunciado a la manera
+[00:12:10.399] clausius quiere decir una máquina tal
+[00:12:14.560] que toma una cantidad de calor q sub
+[00:12:19.480] 1 y la convierte íntegramente en trabajo
+[00:12:30.399] niega el principio de Kelvin niega la
+[00:12:33.920] posibilidad de máquinas con eficiencia
+[00:12:37.160] 100% toda la energía térmica que tomo la
+[00:12:40.560] hago trabajo en forma cíclica muy bien
+[00:12:44.279] pero entonces ahora yo con esa energía
+[00:12:48.160] mecánica voy a hacer funcionar una
+[00:12:51.360] máquina
+[00:12:57.360] frigorífica que Tom ese
+[00:13:00.720] trabajo
+[00:13:06.880] h y la justo tal que toma ese trabajo
+[00:13:12.560] toma de aquí a de la Fuente fría q
+[00:13:17.440] sub2 y entonces yo la ajusto a que el
+[00:13:21.160] trabajo
+[00:13:22.320] mecánico sea el que genera la máquina
+[00:13:26.040] anterior entonces aquí está entrando
+[00:13:30.880] W está tomando q sub2 y el primer
+[00:13:35.000] principio de la termodinámica dice que
+[00:13:39.680] aquí tiene que ingresar q sub 1 más q
+[00:13:47.320] sub2 lo que le entra a la máquina en
+[00:13:50.279] función de energía térmica y trabajo
+[00:13:53.800] mecánico el primer principio dice que
+[00:13:57.199] eso que ingresa genéticamente tiene que
+[00:14:00.600] ser igual a lo que
+[00:14:02.680] sale muy bien pero entonces el resultado
+[00:14:06.040] de esto Cuál
+[00:14:07.839] es el resultado de esto es que a la
+[00:14:10.639] Fuente
+[00:14:12.920] caliente le está ingresando q sub2 q
+[00:14:17.959] sub1 sale q sub1 entra está ingresando q
+[00:14:22.279] sub2 y de la Fuente fría está saliendo q
+[00:14:25.959] sub2 quiere decir que el conjunto
+[00:14:29.600] el conjunto está funcionando como una
+[00:14:32.519] única
+[00:14:33.759] máquina Esas dos que saca q
+[00:14:38.920] sub2 y transfiere q
+[00:14:44.079] sub2 a una temperatura
+[00:14:46.920] mayor sin necesidad de realizar
+[00:14:50.120] trabajo y eso es lo que
+[00:14:54.079] contradice el segundo principio de
+[00:14:56.600] clausius no es posible extraer calor de
+[00:15:01.120] una fuente a una temperatura y
+[00:15:03.160] transferirlo íntegramente sin ningún
+[00:15:06.160] aporte externo a una temperatura mayor
+[00:15:09.240] si existe esta máquina me construyo otra
+[00:15:13.440] que niega el principio de clausius
+[00:15:17.880] conclusión no son independientes si
+[00:15:20.600] niego Kelvin niego el principio de
+[00:15:24.519] clausius vamos ahora a verlo al revés
+[00:15:33.560] no
+[00:15:38.639] clausius no
+[00:15:46.519] Kelvin
+[00:15:48.959] Bueno
+[00:15:50.639] entonces okay No clus qué quiere decir
+[00:15:54.279] eso quiere decir que yo puedo disponer
+[00:15:57.319] de una máquina
+[00:15:59.880] orfica tal
+[00:16:01.959] que funcionando entre t sub 1 y T
+[00:16:09.839] sub2 T
+[00:16:13.160] sub2 menor que t sub 1
+[00:16:17.360] Ah t sub
+[00:16:20.319] 1 existe Entonces si no clausius existe
+[00:16:25.360] una máquina que
+[00:16:27.040] tome q sub2
+[00:16:30.600] y lo
+[00:16:31.759] transfiera
+[00:16:33.959] a una fuente más
+[00:16:37.079] caliente o sea esta máquina niega el
+[00:16:40.600] segundo principio de la
+[00:16:42.319] termodinámica en su
+[00:16:45.120] forma clausius muy bien pero
+[00:16:50.079] entonces yo puedo entre estos dos
+[00:16:53.440] focos considerar una
+[00:16:56.360] máquina tal que toma
+[00:17:00.040] de aquí una cantidad de Calor hace una
+[00:17:04.839] cierta cantidad de
+[00:17:18.079] trabajo toma una cantidad de calor q sub
+[00:17:21.360] un realiza una cantidad de trabajo y
+[00:17:26.120] devuelve una cantidad de calor
+[00:17:29.760] q
+[00:17:31.880] sub2 muy bien entonces ya lo tenemos
+[00:17:36.039] cuánto vale según Kelvin el trabajo
+[00:17:39.240] realizado el trabajo realizado es q sub
+[00:17:43.360] 1 men q
+[00:17:46.960] sub2 muy bien pero entonces si yo miro
+[00:17:50.039] esto en conjunto en realidad yo lo que
+[00:17:52.559] tengo es una
+[00:17:55.679] máquina tal que a la temperatura t1 toma
+[00:18:01.440] una cantidad de calor q sub 1 realiza
+[00:18:07.120] trabajo el conjunto
+[00:18:09.480] eh todo
+[00:18:12.760] esto funciona como una única máquina la
+[00:18:15.760] voy a dibujar como un cuadrado que lo
+[00:18:18.440] que
+[00:18:19.360] hace es
+[00:18:23.520] tomar q sub 1 men q sub2
+[00:18:33.159] realiza
+[00:18:41.200] trabajo y a la Fuente
+[00:18:44.720] fría le devuelve lo que le quitó o
+[00:18:50.640] sea está transfiriendo íntegramente una
+[00:18:54.760] cantidad de calor en trabajo con una
+[00:18:59.120] eficiencia igual a uno y eso dice que
+[00:19:02.320] dice no eso es la muestra de que tengo
+[00:19:05.520] una máquina que contradice el principio
+[00:19:07.760] de
+[00:19:08.559] Kelvin Entonces si niego
+[00:19:11.520] clausius Me puedo construir una máquina
+[00:19:14.400] que contradice la generalidad de las
+[00:19:17.799] máquinas de Kelvin si niego Kelvin niego
+[00:19:20.640] el principio de clausius conclusión son
+[00:19:24.039] absolutamente
+[00:19:26.000] equivalentes no es posible con convertir
+[00:19:30.840] íntegramente en forma cíclica el calor
+[00:19:33.559] en trabajo no es posible transferir
+[00:19:37.080] calor sin más efecto de una fuente fría
+[00:19:40.640] una fuente caliente sin entregar
+[00:19:44.000] trabajo primero y segundo principio de
+[00:19:47.120] la
+[00:19:48.120] termodinámica más
+[00:19:50.200] aún más aún se puede
+[00:19:55.280] mostrar que todas las máquinas
+[00:19:57.720] reversibles
+[00:20:00.919] tien la misma
+[00:20:04.440] eficiencia cosa que voy a hacer ahora
+[00:20:31.080] H
+[00:21:03.039] todas las máquinas reversibles que
+[00:21:05.039] funcionan entre las mismas Fuentes
+[00:21:08.039] tienen la misma
+[00:21:13.559] eficiencia eh las fuentes de
+[00:21:16.880] funcionamiento de las máquinas
+[00:21:18.919] reversibles son estos
+[00:21:21.559] reservorios de energía térmica que como
+[00:21:24.640] les dije uno puede extraer calor
+[00:21:28.640] sin disminuirle la temperatura o sea sin
+[00:21:31.640] cambiar sus condiciones termodinámicas
+[00:21:34.760] en la vida
+[00:21:38.120] práctica eso es o un
+[00:21:42.039] recipiente con un contenido que tiene
+[00:21:44.840] mucha
+[00:21:46.039] masa un lago un océano o un sistema más
+[00:21:52.640] moderno más complejo como la
+[00:21:56.360] electricidad de Caracas
+[00:21:59.799] yo enchufo una cosa ahí y saco toda la
+[00:22:03.880] energía térmica que quiera Ah enchufo
+[00:22:07.400] ahí una resistencia piensen en esas
+[00:22:10.000] cositas para calentar
+[00:22:11.720] agua enchufo una resistencia y de ahí
+[00:22:15.000] sale todo el calor que yo quiera y la
+[00:22:17.960] electricidad de Caracas No quiebra
+[00:22:19.960] supongamos o no se
+[00:22:23.360] funde quiere decir que son
+[00:22:26.400] suministros permanentes de energía
+[00:22:29.440] térmica sin que cambien sus condiciones
+[00:22:32.039] termodinámicas
+[00:22:34.919] verdad Muy
+[00:22:45.240] bien un gran depósito de
+[00:22:48.240] gasolina es una fuente térmica porque le
+[00:22:52.080] puedo sacar todo el calor que quiera
+[00:22:55.000] hasta que se acabe Ah supongamos que
+[00:22:58.480] tengo un depósito de una cantidad
+[00:23:00.440] ilimitada de gasolina qué calor le saco
+[00:23:04.200] bueno el rendimiento calórico de la
+[00:23:06.080] ignición que es propio de la sustancia
+[00:23:09.279] saldrá cuando quemo un litro de gasolina
+[00:23:12.360] tendrá un un un coeficiente de
+[00:23:15.760] conversión propio del del combustible
+[00:23:18.480] que no sé cuál es y Mientras pueda
+[00:23:21.240] seguir quemando gasolina yo voy a seguir
+[00:23:23.799] obteniendo calor de esa de esa
+[00:23:27.320] combustión de ese combustible y ninguna
+[00:23:31.480] variable termodinámica va a
+[00:23:34.000] cambiar Muy bien Entonces vamos a
+[00:23:37.640] suponer que tenemos
+[00:23:44.159] entre dos Fuentes térmicas
+[00:23:48.600] insisto sistemas que pueden aportar
+[00:23:51.600] energía en forma de calor sin cambiar
+[00:23:54.440] sus variables
+[00:23:56.000] termodinámicas tal que entre t1 y
+[00:24:01.360] T2
+[00:24:04.200] eh funcionan
+[00:24:07.520] así una
+[00:24:22.760] tiene y la otra
+[00:24:37.919] dos máquinas
+[00:24:40.679] térmicas la máquina uno la máquina la un
+[00:24:44.559] y la
+[00:24:46.399] primada que funcionan entre esas dos
+[00:24:50.399] Fuentes
+[00:24:52.080] térmicas y ambas son
+[00:24:55.600] reversibles entonces voy a suponer que a
+[00:25:00.159] una
+[00:25:02.640] obviamente W prima es igual a q prima 1
+[00:25:08.360] men q prima 2 esto es propio de la
+[00:25:12.399] máquina térmica
+[00:25:17.039] verdad de la máquina térmica primada y
+[00:25:21.640] la otra W es q sub1 men q sub2
+[00:25:29.320] convierte en trabajo mecánico el calor
+[00:25:32.120] que ingresa menos el que voy a perder
+[00:25:34.840] Lamentablemente porque no consigo
+[00:25:37.440] máquinas que funcionen con eficiencia de
+[00:25:40.840] 100% muy bien entonces yo voy a suponer
+[00:25:44.520] que la máquina e tiene mayor rendimiento
+[00:25:47.720] que la máquina e
+[00:25:52.080] prima o sea voy a demostrar por el
+[00:25:54.840] absurdo si la máquina e tiene más
+[00:25:58.640] rendimiento que la máquina e prima como
+[00:26:01.600] las máquinas son
+[00:26:03.679] reversibles yo puedo
+[00:26:07.360] construir el siguiente
+[00:26:12.360] conjunto puedo construir un conjunto que
+[00:26:15.200] trabaje
+[00:26:18.360] así tomo q sub
+[00:26:23.320] 1 hago trabajar a esta máquina genero
+[00:26:28.919] db libera q sub2 esto siempre a la
+[00:26:33.679] temperatura t1 esto a la temperatura T2
+[00:26:36.799] y con
+[00:26:40.360] este con este trabajo alimento la
+[00:26:44.159] segunda
+[00:26:45.279] máquina
+[00:26:47.120] pero invirtiendo su funcionamiento y
+[00:26:50.919] haciendo que funcione como una máquina
+[00:26:54.240] frigorífica o
+[00:26:56.480] sea esta máquina toma q prima
+[00:27:02.600] sub2 q prima sub
+[00:27:05.240] 1 y este trabajo ingresa en la máquina
+[00:27:10.559] do y voy a suponer que e Es mayor que e
+[00:27:14.120] prima pero cuánto vale e la eficiencia
+[00:27:17.279] de la primera máquina la eficiencia de
+[00:27:19.919] la primera máquina vale
+[00:27:21.880] W sobre q sub 1 o lo que es lo
+[00:27:27.159] mismo q sub
+[00:27:29.600] 1 - q
+[00:27:32.320] sub2
+[00:27:34.440] sobre q sub1 Esa es la eficiencia de la
+[00:27:38.360] primera máquina el trabajo que hace
+[00:27:40.720] sobre la energía que le meto Y cuánto
+[00:27:44.159] vale la eficiencia de la segunda máquina
+[00:27:47.039] bueno era la máquina primada era la q
+[00:27:49.600] prima 1 men q prima 2 sobre q prima
+[00:27:56.440] 1 esta er la segunda
+[00:27:59.480] máquina q prima 1 men q prima 2 el
+[00:28:03.000] trabajo que hace sobre lo que toma Bueno
+[00:28:05.720] yo voy a suponer que esto es más grande
+[00:28:07.760] que
+[00:28:09.399] esto Entonces si esto es más grande que
+[00:28:16.159] esto
+[00:28:18.720] como por otra parte estoy
+[00:28:22.440] alimentándolo que w
+[00:28:28.519] es igual
+[00:28:30.440] a q sub 1 men q
+[00:28:36.279] sub2 y W es igual a q prima 1 - q prima
+[00:28:43.200] 2 tal como la estoy haciendo
+[00:28:46.240] funcionar entonces q1 - q sub2 es igual
+[00:28:50.960] a q prima 1 men q prima 2 porque el
+[00:28:53.440] trabajo que sale de una se lo estoy
+[00:28:55.600] metiendo a la
+[00:28:57.039] otra entonces si yo digo que q1 -
+[00:29:01.880] q2 sobre q sub 1 Es mayor
+[00:29:07.360] que q prima 1 men q prima 2 sobre q
+[00:29:13.120] prima
+[00:29:15.159] 1 Yo supongo que esta eficiencia es más
+[00:29:19.000] grande que esta como q sub 1 men q sub2
+[00:29:24.000] W es igual a q prima 1 q
+[00:29:32.720] como
+[00:29:34.159] esto es igual a esto entonces q prima 1
+[00:29:39.039] tiene que ser mayor que q sub
+[00:29:48.200] 1
+[00:29:52.120] Ajá muy
+[00:29:54.480] bien y qué
+[00:29:57.039] más puedo decir de
+[00:30:03.360] allí Esta es una primera
+[00:30:06.159] conclusión vamos a igualar estas
+[00:30:09.799] dos el trabajo que sale de una alimenta
+[00:30:12.760] a otra quiere decir que q sub 1 - q sub2

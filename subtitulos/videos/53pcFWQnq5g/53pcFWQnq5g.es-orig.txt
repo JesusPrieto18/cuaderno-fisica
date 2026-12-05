@@ -1,0 +1,511 @@
+Transcripción automática o manual de YouTube. Sin revisión editorial.
+Tiempos relativos al video; VTT original conservado.
+
+[00:00:01.480] que el parcial se ha postergado para el
+[00:00:04.040] día
+[00:00:05.520] miércoles mismo es una decisión de la
+[00:00:09.080] coordinación que consideró
+[00:00:13.839] que que la versión del parcial no había
+[00:00:18.359] sido celosamente custodiada por decir
+[00:00:22.400] así
+[00:00:24.400] entonces con los mismos contenidos
+[00:00:28.960] igual ninguna de contenido se pasa para
+[00:00:32.960] el miércoles el miércoles próximo mismo
+[00:00:35.960] lugar misma hora Ahora bien
+[00:00:40.039] como los los este el programa de la
+[00:00:44.320] asignatura nos pisa los
+[00:00:47.879] talones a mí Y por consiguiente a
+[00:00:51.399] ustedes yo voy necesariamente tengo que
+[00:00:54.800] pasar al nuevo tema o sea no no no voy a
+[00:00:58.320] esperar este
+[00:01:01.440] a que se de El parcial O sea que voy a
+[00:01:04.080] continuar con el cronograma haciendo un
+[00:01:06.320] cambio
+[00:01:07.840] importante de tema
+[00:01:12.759] dime ustedes saben cómo es el el caso no
+[00:01:18.439] es decir el que quiere hacer paro está
+[00:01:21.759] en libertad de hacerlo
+[00:01:26.079] este yo por la relación contractual
+[00:01:30.040] tengo con la universidad no puedo porque
+[00:01:33.360] yo tengo con la universidad un contrato
+[00:01:36.159] firmado con fecha fija
+[00:01:38.799] independientemente de mi posición
+[00:01:41.040] respecto del par de modo que entiendo
+[00:01:44.520] que una situación así habría que
+[00:01:47.920] canalizarla a través
+[00:01:50.200] de como una solicitud particular a
+[00:01:53.560] través de del decanato de estudios
+[00:01:58.079] generales como si hubieras metido la
+[00:02:00.880] pata y hubieras tenido una dificultad
+[00:02:04.360] para venir a dar examen Supongo
+[00:02:09.319] Supongo no no no no te sé
+[00:02:12.920] contestar más allá de lo que digo no el
+[00:02:17.160] hecho de que tú presentes una solicitud
+[00:02:19.920] de examen extra como si hubieras estado
+[00:02:23.959] enfermo diciendo que te asociaste
+[00:02:28.840] a
+[00:02:30.959] organizado por la la federación de
+[00:02:34.200] profesores y y el movimiento
+[00:02:39.040] estudiantil entiendo que
+[00:02:41.720] sería
+[00:02:44.239] considerado no
+[00:02:48.360] okay
+[00:02:53.120] Bueno bien ustedes recuerdan que cuando
+[00:02:56.480] yo empecé este
+[00:02:58.840] curso
+[00:03:00.400] les
+[00:03:01.239] dije
+[00:03:05.200] que la diferencia fundamental que íbamos
+[00:03:08.640] a encontrar respecto de física
+[00:03:11.480] 111 era en el número de partículas en
+[00:03:16.959] los cuales nos concentramos para ver su
+[00:03:19.920] evolución ustedes ya deben estar en en
+[00:03:23.760] familiarizados con el hecho que lo que
+[00:03:27.200] nos importa es la
+[00:03:30.280] de un sistema
+[00:03:32.560] físico Con el caso muy particular de
+[00:03:37.280] estática en el cual el sistema es rígido
+[00:03:41.000] y la particularidad de esta asignatura
+[00:03:43.879] es que considera sistemas físicos donde
+[00:03:47.920] hay más de una partícula y eventualmente
+[00:03:51.400] muchas ya cuando empezamos a trabajar
+[00:03:54.400] con la dinámica del cuerpo rígido los
+[00:03:57.439] cuerpos rígidos están formados por
+[00:03:59.239] muchas
+[00:04:01.560] partículas y adquieren una
+[00:04:04.280] simplificación particular por el hecho
+[00:04:06.879] que la distancia relativa entre ellas no
+[00:04:09.480] cambia ahora vamos a superar
+[00:04:13.040] Esa esa
+[00:04:15.199] situación para pasar a analizar otro
+[00:04:18.919] estado de la
+[00:04:24.639] materia que son los
+[00:04:28.720] fluidos
+[00:04:35.000] los fluidos
+[00:04:37.280] implican los
+[00:04:42.320] líquidos y los
+[00:04:51.400] gases en el caso de los
+[00:04:54.080] fluidos la vieja
+[00:04:58.639] relación que la distancia relativa entre
+[00:05:01.479] las partículas no cambia no es cierta en
+[00:05:05.800] el caso de los fluidos las agrupaciones
+[00:05:08.720] elementales de materia sean átomos o
+[00:05:12.400] moléculas tienen movimientos que hacen
+[00:05:15.080] que las distancias relativas s
+[00:05:19.240] cambien los
+[00:05:21.840] fluidos de una manera
+[00:05:28.639] este tautológica Se podría
+[00:05:32.160] decir
+[00:05:33.720] fluyen lo cual no significa no aporta
+[00:05:38.120] nada a la definición de qu es un fluido
+[00:05:42.680] el primer principio de lógica dice que
+[00:05:45.000] uno no puede definir con la palabra
+[00:05:47.120] definida no obstante lo hago para que
+[00:05:50.400] vayan
+[00:05:51.560] mentalizando sobre el comportamiento de
+[00:05:54.199] estos agregados de
+[00:05:57.880] materia que en realidad la palabra
+[00:06:03.160] fluir quiere
+[00:06:05.120] decir que no soportan esfuerzos de
+[00:06:10.560] corte Eso quiere decir lo
+[00:06:13.880] siguiente si yo tengo un
+[00:06:18.400] sólido yo lo puedo
+[00:06:20.880] soportar
+[00:06:23.560] así con una
+[00:06:28.560] mordaza
+[00:06:30.280] supónganse que esto es un pedazo de
+[00:06:31.960] metal de
+[00:06:33.080] madera y lo tengo soportado con una
+[00:06:36.680] mordaza si yo hago una fuerza en este
+[00:06:42.319] sentido El sólido
+[00:06:45.120] soporta el esfuerzo de
+[00:06:48.000] corte de modo que salvo que sea tan
+[00:06:51.479] grande esta fuerza como para que desarme
+[00:06:55.840] el sistema el sólido es capaz de
+[00:06:58.840] soportar algo que se llama el esfuerzo
+[00:07:02.039] de
+[00:07:03.639] corte pongamos ahora un
+[00:07:08.800] ejemplo intermedio supongamos que este
+[00:07:12.960] sólido no lo es tanto sino que es una
+[00:07:16.280] torta de chocolate que
+[00:07:19.479] acá Tiene
+[00:07:25.160] crema la crema como todos ustedes saben
+[00:07:28.120] es una pasta dulzona pero pasta si yo
+[00:07:32.680] hago una
+[00:07:34.080] fuerza voy a desarmar el pedazo de torta
+[00:07:38.759] de chocolate Porque la suponiendo que la
+[00:07:42.639] masa de chocolate sea capaz de soportar
+[00:07:46.479] el esfuerzo de corte la crema no va a
+[00:07:49.240] poder soportarlo Y entonces se me va a
+[00:07:52.159] despachurrar la torta de chocolate de la
+[00:07:54.800] misma manera que si tuviera dos pedazos
+[00:07:57.159] de pizza uno arriba de otro eso no va a
+[00:08:00.680] soportar un esfuerzo de corte digo esto
+[00:08:03.840] para dar una idea
+[00:08:05.479] intuitiva con los líquidos pasa igual si
+[00:08:10.159] yo tomo este
+[00:08:12.680] borrador buo tengo uno
+[00:08:16.159] solo y esta cartuchera y los
+[00:08:20.120] apilo si yo lo inclino un poco no pasa
+[00:08:23.280] nada porque esto está
+[00:08:26.199] formando mediante la acción de la fuerza
+[00:08:28.840] de fricción
+[00:08:30.360] un único sólido que es capaz de soportar
+[00:08:33.440] esfuerzos de corte con un cierto límite
+[00:08:36.719] que es que el que impone la fuerza de
+[00:08:38.399] fricción pero con los líquidos no es así
+[00:08:41.320] y con los gases tampoco no pueden
+[00:08:44.159] soportar esfuerzos de corte entonces si
+[00:08:47.519] yo quiero poner una lámina de papel
+[00:08:50.519] sobre una lámina de papel Bueno pues no
+[00:08:53.240] pasa nada y puedo poner otra lámina de
+[00:08:55.959] papel y puedo poner otra con los fluidos
+[00:08:58.880] no se puede porque las
+[00:09:02.079] láminas al no poder soportar esfuerzos
+[00:09:05.360] de
+[00:09:06.399] corte hacen así y se
+[00:09:10.079] derraman entonces para que el fluido no
+[00:09:13.399] derrame queé
+[00:09:18.760] Necesito el
+[00:09:20.560] envase o el
+[00:09:22.880] recipiente la única manera que yo puedo
+[00:09:25.279] apilar agua sobre agua o Pepsi sobre
+[00:09:28.720] Pepsi es meterla en un envase que es el
+[00:09:32.240] que va a aportar los esfuerzos para
+[00:09:36.160] permitir ese apilamiento de láminas de
+[00:09:40.720] líquido así son los fluidos y como tal
+[00:09:45.040] deben ser así deben ser estudiados
+[00:09:50.279] entonces otra de las particularidades de
+[00:09:53.040] los fluidos como les decía masa
+[00:09:58.320] distribuida y para
+[00:10:01.040] caracterizarlos se
+[00:10:03.200] utiliza el concepto de
+[00:10:15.000] densidad si en este
+[00:10:19.800] recipiente con una
+[00:10:23.079] tapa tengo un
+[00:10:26.120] fluido líquido o gaseoso y considero un
+[00:10:31.399] pequeño elemento de
+[00:10:41.040] volumen voy a definir la
+[00:10:44.639] densidad como el
+[00:10:47.279] cociente de la
+[00:10:51.720] masa
+[00:10:53.399] relativa al volumen que ocupa en el
+[00:10:58.240] fluido
+[00:11:00.440] ustedes me pueden decir un momento esto
+[00:11:03.399] Qué es la derivada de la masa respecto
+[00:11:05.360] al volumen no no porque la masa no es
+[00:11:09.360] una función del volumen lo que estoy
+[00:11:12.000] haciendo es recurriendo al concepto
+[00:11:14.440] intuitivo de pequeñas
+[00:11:18.639] asociaciones de materia en pequeños
+[00:11:22.440] volúmenes por eso lo llamo db volúmenes
+[00:11:25.920] muy pequeños que
+[00:11:28.240] almacenarán masas adecuadamente pequeñas
+[00:11:32.000] y ese cociente es la densidad ustedes
+[00:11:36.079] pueden decir pero por qué complico las
+[00:11:38.120] cosas por qué no defino la densidad como
+[00:11:41.560] la masa del fluido dividido el volumen
+[00:11:45.440] Ah No yo no la puedo definir así porque
+[00:11:49.079] eso no es la densidad eso es la densidad
+[00:11:52.519] media porque puede ser que en un recinto
+[00:11:56.320] suficientemente
+[00:11:58.240] grande una cantidad de masa ocupe un
+[00:12:03.320] volumen y en otra parte la misma
+[00:12:06.320] cantidad de masa ocupe un volumen
+[00:12:09.440] menor cuándo ocurre eso y cuando tengo
+[00:12:12.440] un gas comprimido Ah yo puedo tener una
+[00:12:16.399] cierta cantidad de masa de gas ocupando
+[00:12:19.279] un volumen y la misma masa de gas
+[00:12:23.240] comprimido ocupando un volumen menor la
+[00:12:26.160] masa es la misma pero la densidad no
+[00:12:29.959] Entonces eso nos lleva a
+[00:12:33.079] que la diferencia fundamental entre los
+[00:12:37.360] líquidos y los gases es que estos son
+[00:12:43.199] prácticamente
+[00:12:44.920] incompresibles no
+[00:12:47.839] incomprensibles Ah que no es lo mismo
+[00:12:51.440] Estos son prácticamente incompresibles y
+[00:12:55.199] Estos son altamente compresibles
+[00:12:59.320] decir que a un gas se lo puede comprimir
+[00:13:02.560] que es lo mismo que decir compactar a
+[00:13:05.959] una cierta masa de gas y se tiene una
+[00:13:08.880] densidad mucho mayor que cuando el gas
+[00:13:12.040] está más diluido entonces la
+[00:13:15.040] densidad se define como la masa al
+[00:13:20.560] volumen en espacios y cantidades
+[00:13:24.639] reducidas porque la densidad puede ser
+[00:13:27.839] una función de punto o sea para los
+[00:13:33.480] fluidos Perdón para los gases todos son
+[00:13:37.680] fluidos para los
+[00:13:41.480] gases la densidad puede ser una función
+[00:13:46.279] de estado de dónde
+[00:13:48.920] estoy ciertas regiones de un fluido
+[00:13:52.279] tienen una densidad mayor o menor por
+[00:13:55.320] ejemplo en lo alto de una montaña la
+[00:13:59.320] densidad del aire es menor que en la
+[00:14:03.399] parte baja porque el aire está menos
+[00:14:05.639] comprimido en la parte superior que en
+[00:14:08.160] la parte inferior entonces en los gases
+[00:14:11.160] la densidad es variable mientras que en
+[00:14:14.320] los
+[00:14:16.399] fluidos la densidad es
+[00:14:21.519] prácticamente
+[00:14:26.199] constante O sea hay que hacer enorme
+[00:14:29.839] esfuerzos para
+[00:14:32.920] lograr que 1 cm de agua o que mejor
+[00:14:37.880] dicho que un gramo de agua ocupe un
+[00:14:43.199] volumen menor que un cím cúbico el agua
+[00:14:47.399] la mayor parte de los líquidos la mayor
+[00:14:49.920] parte son incompresibles Ah entonces es
+[00:14:53.959] una diferencia fundamental entre
+[00:14:56.040] líquidos y gases y la densidad es la
+[00:14:59.519] relación de masa a
+[00:15:02.240] volumen no no les traje una una tabla
+[00:15:07.480] pero la densidad del agua que es muy
+[00:15:11.120] alta es
+[00:15:14.000] de
+[00:15:15.920] eh 1 gramo por cím
+[00:15:20.000] cbico o sea 1 kil por litro no es
+[00:15:24.920] casualidad que sea uno cuando se eligió
+[00:15:28.199] la unidad
+[00:15:29.480] de masa se la eligió precisamente para
+[00:15:33.040] que 1 mro cúbico de agua pesara una
+[00:15:35.199] tonelada Ah Es muy muy pesada todos los
+[00:15:39.800] que alguna vez Tuvieron oportunidad de
+[00:15:42.199] querer mover una pileta para niños se
+[00:15:44.959] dieron cuenta eh de esas cosas que ponen
+[00:15:47.000] en la playa lo pesada que es el agua
+[00:15:49.440] tiene una densidad de 1 G por centímetro
+[00:15:52.639] cúbico o lo que es lo mismo una tonelada
+[00:15:56.040] por metro cúbico 1000 kg por met
+[00:16:00.279] el aire por otra parte tiene una
+[00:16:03.240] densidad variable
+[00:16:06.440] pero este a ver Déjenme Buscar un dato a
+[00:16:12.600] presión
+[00:16:25.560] atmosférica no lo tengo acá es del orden
+[00:16:28.120] de veces menor aproximadamente No no lo
+[00:16:31.639] tengo acá pero está en cualquier libro
+[00:16:41.120] Ah no no no lo tengo acá Este la
+[00:16:45.600] densidad del granito es más o menos 6 o
+[00:16:49.040] 7 kog por centímetro
+[00:16:54.759] este se s es el orden
+[00:16:57.839] de es el orden de se o s Bueno yo les
+[00:17:01.279] voy a traer una tabla de de densidades
+[00:17:04.839] este estándar está en cualquier libro de
+[00:17:06.640] física la que recuerdo es la del agua 1
+[00:17:09.079] gramo por centímetro cúbico y la del
+[00:17:11.480] aire que es varias veces menor
+[00:17:16.559] Okay Eh lo que vamos a hacer es
+[00:17:21.199] eh estudiar o analizar un caso muy
+[00:17:26.799] particular de eh mecánica de fluidos que
+[00:17:31.520] es el caso en el cual los fluidos están
+[00:17:34.679] en
+[00:17:44.799] equilibrio eso se
+[00:17:49.080] llama la
+[00:17:57.840] hidrostática y lo vamos a hacer con las
+[00:18:01.799] leyes de Newton y las ecuaciones
+[00:18:04.960] particulares de fuerza que tienen esta
+[00:18:07.880] nueva agregación de la materia que se
+[00:18:10.360] llaman los
+[00:18:12.360] fluidos como los fluidos no pueden
+[00:18:15.840] soportar esfuerzos de
+[00:18:19.159] corte o sea esfuerzos tangenciales no
+[00:18:22.520] hay posibilidades de que soporten esos
+[00:18:25.799] esfuerzos pero sí que
+[00:18:29.400] Perdón
+[00:18:32.559] hidrostática en
+[00:18:34.919] equilibrio eh fluidos en equilibrio
+[00:18:38.159] hidrostática Entonces si considero una
+[00:18:40.799] masa de
+[00:18:41.840] fluido en
+[00:18:44.320] equilibrio como no pueden soportar
+[00:18:48.440] esfuerzos tangenciales no pueden
+[00:18:51.039] soportar esfuerzos de corte si pueden
+[00:18:54.679] soportar esfuerzos
+[00:18:57.720] normales se
+[00:19:00.320] define la
+[00:19:02.400] presión
+[00:19:07.240] como la fuerza por unidad de
+[00:19:12.720] área si esto
+[00:19:14.960] es una superficie límite de un líquido
+[00:19:21.919] defino un elemento de área
+[00:19:26.400] diferencial Siempre se lo Define
+[00:19:28.960] vectorialmente d
+[00:19:32.280] s el elemento de área d s tiene por
+[00:19:37.159] módulo el área considerada supónganse dx
+[00:19:41.799] por
+[00:19:43.039] dy y una dirección
+[00:19:47.320] asociada que es la dirección de la
+[00:19:50.760] normal a la
+[00:19:54.240] superficie con el sentido de la regla de
+[00:19:57.240] la mano derecha al recorrer la
+[00:19:59.520] superficie en el sentido positivo o sea
+[00:20:03.480] en el sentido contrario a las agujas del
+[00:20:06.080] reloj quiere decir que esta superficie
+[00:20:09.280] tiene ese
+[00:20:12.919] sentido dado
+[00:20:15.280] por un vector normal
+[00:20:20.400] a de modo
+[00:20:22.840] que el diferencial de fuerza que puede
+[00:20:27.640] soportar una lámina de líquido se
+[00:20:30.280] escribe como p d
+[00:20:33.440] s esta magnitud
+[00:20:36.840] p
+[00:20:38.600] presión cuyas unidades serán Newton por
+[00:20:42.280] metro
+[00:20:43.640] cuadrado es un
+[00:20:47.120] escalar la presión es el módulo de la
+[00:20:51.320] fuerza aplicada en un fluido por unidad
+[00:20:54.600] de
+[00:20:57.600] superficie mu bien
+[00:21:00.440] entonces las unidades de
+[00:21:06.640] presión en el sistema
+[00:21:10.840] mks son unidades de
+[00:21:15.080] fuerza sobre unidades de
+[00:21:20.360] área eso es
+[00:21:27.520] Newton
+[00:21:29.320] por metro cuadrado y a eso se lo conoce
+[00:21:32.679] con el nombre de
+[00:21:36.120] Pascal un Pascal es un Newton por metro
+[00:21:39.600] cuadrado
+[00:21:44.279] e
+[00:21:56.559] este como dato
+[00:22:00.240] la presión
+[00:22:03.200] atmosférica es
+[00:22:05.960] de 1 coma y algo creo que es creo que
+[00:22:10.120] ahora me fijo
+[00:22:11.720] 1,02 por 10 a la
+[00:22:14.960] 5
+[00:22:18.400] pascales creo que es
+[00:22:24.760] 1,02 bueno 1,01 Más o menos
+[00:22:34.159] medida de la presión qué es
+[00:22:37.520] esto Esto es la
+[00:22:40.320] medida de la fuerza que ejerce toda la
+[00:22:44.720] masa atmosférica que nos rodea por
+[00:22:47.840] unidad de
+[00:22:49.559] área o
+[00:22:52.360] sea
+[00:22:54.039] 1,02 por 10 a la 5 newon por metro cuad
+[00:22:59.320] es muy importante a pesar de que nos
+[00:23:02.279] movemos en un fluido eh altamente
+[00:23:06.200] compresible Como es el
+[00:23:08.320] aire muy
+[00:23:10.640] bien entonces hay una diferencia
+[00:23:14.520] importante de
+[00:23:16.120] comportamiento en el seno de un fluido
+[00:23:19.400] líquido con el seno de un fluido gaseoso
+[00:23:22.120] que lo vamos a ver
+[00:23:25.320] rápidamente Entonces tenemos definido
+[00:23:28.520] dos parámetros la densidad que es la
+[00:23:32.120] masa por unidad de volumen y la presión
+[00:23:35.279] que es la fuerza por unidad de área
+[00:23:38.799] Entonces ahora vamos a analizar los
+[00:23:41.799] fluidos en
+[00:23:47.440] equilibrio
+[00:23:52.760] primero en el caso de un
+[00:23:57.440] líquido
+[00:24:03.080] fluidos en equilibrio quiere decir que
+[00:24:05.720] son fluidos donde no hay corrientes
+[00:24:08.480] dentro de ellos son son fluidos
+[00:24:11.400] estáticos cada elemento de
+[00:24:14.120] masa la su es tal que la suma de las
+[00:24:17.240] fuerzas aplicadas es cero está cada
+[00:24:20.080] elemento de masa está en equilibrio eh
+[00:24:23.240] eso es estática de fluidos o
+[00:24:25.880] hidroestática
+[00:24:29.279] bien Vamos a suponer ahora que tenemos
+[00:24:32.600] un fluido primero encerrado en un
+[00:24:41.360] recipiente y vamos a considerar un
+[00:24:44.480] pequeño elemento de
+[00:24:48.960] masa
+[00:24:50.799] s un pequeño elemento de masa que
+[00:24:57.320] tiene
+[00:25:00.000] diferencial de y y un área
+[00:25:04.080] a supongan que si lo miro de
+[00:25:09.120] lado Este es mi pequeño elemento de
+[00:25:14.399] masa tiene un área a y tiene un
+[00:25:19.520] espesor diferencial de y como si fuera
+[00:25:23.360] una pequeña pastilla de
+[00:25:25.559] líquido entonces Si eso está en reposo
+[00:25:29.760] quiere decir que la suma de las fuerzas
+[00:25:31.559] aplicadas tiene que ser
+[00:25:33.840] cero quiere decir que el líquido que lo
+[00:25:38.440] rodea a ese elemento de
+[00:25:42.559] líquido lo tiene que estar afectando de
+[00:25:46.399] manera que esté en equilibrio de lo
+[00:25:50.279] contrario si no fuera así este elemento
+[00:25:53.039] de líquido se me iría al fondo por su
+[00:25:55.760] propio peso cosa que no ocurre
+[00:25:58.840] el líquido por hipótesis está en estado
+[00:26:01.919] de
+[00:26:02.679] equilibrio Entonces eso quiere decir que
+[00:26:06.559] la suma de las fuerzas aplicadas tiene
+[00:26:09.440] que ser cero si está en equilibrio
+[00:26:12.520] entonces para un sistema en
+[00:26:15.880] equilibrio la suma de las fuerzas
+[00:26:19.559] aplicadas tiene que ser
+[00:26:23.399] cero okay Y quién hace fuerzas ahí
+[00:26:28.960] y el líquido hace fuerza sobre el mismo
+[00:26:33.360] líquido y el recipiente hace fuerzas
+[00:26:36.799] sobre el líquido el líquido también
+[00:26:38.559] empuja al recipiente pero está que el
+[00:26:41.360] líquido está queriendo
+[00:26:43.760] derramarse y el recipiente no lo
+[00:26:47.039] deja el recipiente es el que lo mantiene
+[00:26:50.080] así con esta forma si estas paredes se
+[00:26:53.320] abrieran el líquido de Rama verdad Muy
+[00:26:56.520] bien entonces Qué fuerzas tengo
+[00:26:59.240] aplicadas sobre este este elemento de
+[00:27:03.480] volumen de líquido vamos a suponer que
+[00:27:06.080] mi eje de coordenadas es
+[00:27:10.320] así yo tengo aplicadas
+[00:27:14.200] aquí una fuerza en el sentido
+[00:27:20.480] normal que es
+[00:27:23.080] igual a la presión por el área de de
+[00:27:28.320] este
+[00:27:29.520] elemento y no tengo por qué pensar que
+[00:27:32.320] esa fuerza cambia en el sentido
+[00:27:35.279] horizontal puesto que el sistema está en
+[00:27:39.080] equilibrio pero
+[00:27:43.919] aquí esa fuerza no puede ser igual
+[00:27:47.519] porque tiene que soportar el peso de
+[00:27:49.480] este líquido quiere decir que esto que
+[00:27:53.679] es p + diferencial de p
+[00:27:58.840] por el
+[00:28:00.320] área tiene que equilibrar el peso de esa
+[00:28:04.080] pastilla de líquido imaginaria que yo me
+[00:28:07.279] he construido en ese volumen Si eso está
+[00:28:10.320] en equilibrio el líquido hace fuerza
+[00:28:13.559] sobre el mismo líquido de modo que la
+[00:28:16.720] fuerza que hace arriba no puede ser
+[00:28:19.799] igual a la fuerza que hace abajo puesto
+[00:28:22.320] que de lo
+[00:28:24.039] contrario esto no estaría
+[00:28:27.120] equilibrado decir que p más diferencial
+[00:28:32.200] de
+[00:28:33.360] p por el
+[00:28:37.760] área esta fuerza tiene que equilibrar la
+[00:28:41.880] fuerza
+[00:28:43.120] superior o si ustedes quieren
+[00:28:47.200] menos
+[00:28:48.880] p por
+[00:28:53.799] a tiene que ser igual al peso del
+[00:28:57.440] elemento de volumen Y cuánto vale el
+[00:29:00.440] peso del elemento de
+[00:29:06.679] volumen entonces p +
+[00:29:10.880] dp por
+[00:29:12.720] a
+[00:29:14.679] men p por a tiene que ser igual al peso
+[00:29:19.200] del elemento de volumen Cuánto pesa eso
+[00:29:22.640] bueno eso pesa su
+[00:29:26.240] densidad que es la má unidad de volumen
+[00:29:29.799] por
+[00:29:31.919] G por el volumen de ese elemento de
+[00:29:35.080] volumen que es
+[00:29:38.480] a por diferencial
+[00:29:41.919] y cuánto vale Este volumen que tengo acá
+[00:29:45.440] es el área
+[00:29:47.919] por su espesor a por diferencial y es el
+[00:29:57.039] volumen
+[00:29:59.559] de masa que estoy
+[00:30:01.919] considerando

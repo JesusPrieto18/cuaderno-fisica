@@ -1,0 +1,1384 @@
+{
+  "id": "entropia",
+  "title": "Segunda ley y entropía",
+  "intro": "Unidad 8 de FS-1112: de la dirección de los procesos a los límites de las máquinas y los balances de entropía. Seis páginas con conceptos desde cero, hipótesis explícitas, ejercicios originales resueltos y autoevaluación. Se usan unidades SI, temperaturas absolutas y referencias comprobadas al capítulo 20 de Sears y contraste con las secciones disponibles del capítulo 5 de Figueroa; los valores materiales aproximados se distinguen de definiciones exactas y convenciones de signos.",
+  "pages": [
+    {
+      "id": "direccion-y-reversibilidad",
+      "title": "1. Dirección de los procesos y reversibilidad",
+      "html": "<p>La energía se conserva tanto cuando un cuerpo caliente se enfría como en el proceso inverso imaginado. Sin embargo, no observamos que dos cuerpos inicialmente a la misma temperatura produzcan espontáneamente uno caliente y otro frío. La segunda ley permite distinguir entre un balance energético correcto y un proceso físicamente realizable.</p>\n<h2>Antes de calcular: sistema, entorno y estado</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Define qué incluyes en el sistema y qué queda fuera. La conservación de energía es necesaria, pero no decide por sí sola qué proceso ocurre.</p><figure class=\"concept-figure\"><img alt=\"El calor que entra aporta energía; el trabajo que realiza el sistema la extrae. Las flechas representan transferencias, no energía almacenada.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/energia.svg\" width=\"600\"/><figcaption>Diagrama propio. El calor que entra aporta energía; el trabajo que realiza el sistema la extrae. Las flechas representan transferencias, no energía almacenada.</figcaption></figure></div>\n<ul class=\"symbol-list\"><li>El sistema es la porción de materia o región que elegimos estudiar</li><li>el entorno es el resto que interactúa con él. La frontera puede permitir transferencia de calor, trabajo o masa. Un sistema <strong>cerrado</strong> no intercambia materia, pero puede intercambiar energía. Un sistema <strong>aislado</strong> no intercambia ni materia ni energía. Estas palabras no son equivalentes. Un bloque que se enfría sobre una mesa puede ser cerrado sin estar aislado.</li></ul>\n<ul class=\"symbol-list\"><li>Un estado de equilibrio tiene propiedades macroscópicas definidas y estables. Un proceso une estados</li><li>un ciclo devuelve todas las propiedades de la sustancia de trabajo a sus valores iniciales. El calor es energía en tránsito por diferencia de temperatura</li><li>el trabajo es otro modo de transferencia de energía. Ninguno es una sustancia almacenada dentro del cuerpo.</li></ul>\n<div class=\"equation\" data-tex=\"\\Delta U=Q-W,\\qquad \\Delta U=U_f-U_i\">ΔU = Q − W;   ΔU = U<sub>f</sub> − U<sub>i</sub>.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"U\">U</span> es energía interna, <span data-tex=\"Q\">Q</span> es calor neto recibido y <span data-tex=\"W\">W</span> es trabajo neto realizado por el sistema, todos en julios (<span data-tex=\"\\mathrm{J}\">J</span>). La letra griega <span data-tex=\"\\Delta \">Δ</span>, «delta», indica valor final menos valor inicial</li><li>los subíndices i y <span data-tex=\"f\">f</span> indican esos estados. Adoptamos por convención <span data-tex=\"Q\">Q</span> positivo al entrar y <span data-tex=\"W\">W</span> positivo al salir como trabajo. Esta forma de la primera ley supone despreciables los cambios de energía cinética y potencial macroscópicas.</li></ul>\n<h2>Qué significa deshacer un proceso</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Para deshacer un proceso reversible deben restaurarse tanto el sistema como el entorno. Hacerlo despacio no elimina la fricción.</p><figure class=\"concept-figure\"><img alt=\"Reversibilidad exige que sistema y entorno puedan volver a sus estados iniciales sin efecto neto. Un ciclo del sistema, por sí solo, no lo demuestra.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/reversibilidad.svg\" width=\"600\"/><figcaption>Diagrama propio. Reversibilidad exige que sistema y entorno puedan volver a sus estados iniciales sin efecto neto. Un ciclo del sistema, por sí solo, no lo demuestra.</figcaption></figure></div>\n<p>Un proceso reversible es una idealización que permite devolver <em>simultáneamente el sistema y el entorno</em> a sus estados iniciales sin dejar ningún cambio neto. No basta con que el sistema vuelva a su estado: un refrigerador puede devolver a su temperatura inicial una bebida calentada, pero consume energía y modifica el entorno.</p>\n<ul class=\"symbol-list\"><li>Para aproximar la reversibilidad se necesitan estados muy próximos al equilibrio, diferencias infinitesimales de temperatura durante el intercambio térmico y de presión durante el movimiento de un pistón, y ausencia de fricción, viscosidad u otras disipaciones. «Cuasiestático» significa que el sistema recorre estados casi de equilibrio</li><li>no garantiza reversibilidad. Un pistón que se mueve muy despacio con rozamiento sigue disipando energía.</li></ul>\n<table><caption>Cómo identificar la irreversibilidad</caption><thead><tr><th scope=\"col\">Proceso</th><th scope=\"col\">Origen de la irreversibilidad</th><th scope=\"col\">Qué exigiría una aproximación reversible</th></tr></thead><tbody><tr><th scope=\"row\">Calor entre cuerpos a distintas temperaturas</th><td>Diferencia finita de temperatura</td><td>Una sucesión de contactos con diferencias cada vez menores</td></tr><tr><th scope=\"row\">Expansión de gas hacia el vacío</th><td>Expansión sin oposición y fuera del equilibrio</td><td>Un pistón con presión externa casi igual a la del gas</td></tr><tr><th scope=\"row\">Frenado por fricción</th><td>Conversión disipativa del movimiento organizado</td><td>Recuperación ideal del trabajo mediante una interacción no disipativa</td></tr><tr><th scope=\"row\">Mezcla por difusión</th><td>Gradientes de composición</td><td>Separación controlada mediante dispositivos apropiados y trabajo</td></tr></tbody></table>\n<ul class=\"symbol-list\"><li>Adiabático significa que no cruza calor por la frontera. No significa temperatura constante, ni ausencia de trabajo, ni reversibilidad. Isotérmico significa temperatura constante</li><li>tampoco implica reversibilidad.</li></ul>\n<h2>Primer diagnóstico numérico</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Un balance de energía puede calcular la temperatura final. Para comprobar el sentido posible del proceso hay que añadir la segunda ley.</p><figure class=\"concept-figure\"><img alt=\"Con capacidades constantes y sin transición de fase, el calor ganado por un cuerpo compensa el cedido por el otro. El recipiente también cuenta si su capacidad es apreciable.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/calorimetria.svg\" width=\"600\"/><figcaption>Diagrama propio. Con capacidades constantes y sin transición de fase, el calor ganado por un cuerpo compensa el cedido por el otro. El recipiente también cuenta si su capacidad es apreciable.</figcaption></figure></div>\n<section class=\"derivation\" id=\"fundamento\"><h2>Cómo se obtienen las fórmulas, paso a paso</h2><div class=\"concept-intro\"><p class=\"concept-summary\">La primera ley conserva energía. La segunda ley añade una restricción experimental sobre el sentido de los procesos; la reversibilidad exige restaurar también el entorno.</p><figure class=\"concept-figure\"><img alt=\"Con capacidades constantes y sin transición de fase, el calor ganado por un cuerpo compensa el cedido por el otro. El recipiente también cuenta si su capacidad es apreciable.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/calorimetria.svg\" width=\"600\"/><figcaption>Diagrama propio. Con capacidades constantes y sin transición de fase, el calor ganado por un cuerpo compensa el cedido por el otro. El recipiente también cuenta si su capacidad es apreciable.</figcaption></figure></div><ol><li><p>Para dos cuerpos aislados del exterior, sin trabajo y con capacidades constantes positivas, suma los cambios de energía.</p><div class=\"equation\" data-tex=\"C_A(T_f-T_{A,i})+C_B(T_f-T_{B,i})=0\">C_A(T_f-T_{A,i})+C_B(T_f-T_{B,i})=0</div></li><li><p>Agrupa los términos de temperatura final y despeja.</p><div class=\"equation\" data-tex=\"(C_A+C_B)T_f=C_AT_{A,i}+C_BT_{B,i}\\quad\\Longrightarrow\\quad T_f=\\frac{C_AT_{A,i}+C_BT_{B,i}}{C_A+C_B}\">(C_A+C_B)T_f=C_AT_{A,i}+C_BT_{B,i}\\quad\\Longrightarrow\\quad T_f=\\frac{C_AT_{A,i}+C_BT_{B,i}}{C_A+C_B}</div></li><li><p>El balance energético da un candidato. Comprueba además la entropía del conjunto, calculada por caminos reversibles auxiliares.</p><div class=\"equation\" data-tex=\"\\Delta S_{\\mathrm{total}}=C_A\\ln\\frac{T_f}{T_{A,i}}+C_B\\ln\\frac{T_f}{T_{B,i}}\\geq0\">\\Delta S_{\\mathrm{total}}=C_A\\ln\\frac{T_f}{T_{A,i}}+C_B\\ln\\frac{T_f}{T_{B,i}}\\geq0</div></li></ol><p class=\"derivation-source\">Desarrollo propio a partir de las definiciones y los principios citados en esta lección. Las condiciones indicadas son parte de cada resultado.</p></section><section class=\"exercise\"><h3>Ejercicio original: dos bloques en una caja aislada</h3><p>Dos bloques sólidos, de capacidades caloríficas constantes <span data-tex=\"C_{A} = 600 \\mathrm{J}/\\mathrm{K}\">C<sub>A</sub> = 600 J/K</span> y <span data-tex=\"C_{B} = 900 \\mathrm{J}/\\mathrm{K}\">C<sub>B</sub> = 900 J/K</span>, están inicialmente a <span data-tex=\"360 \\mathrm{K}\">360 K</span> y <span data-tex=\"280 \\mathrm{K}\">280 K</span>. Se ponen en contacto dentro de una caja rígida y aislada. Se desprecia la capacidad calorífica de la caja, no hay cambio de fase ni trabajo apreciable de expansión. Calcula la temperatura final y el calor intercambiado. ¿La evolución inversa queda prohibida por la primera ley?</p>\n<div class=\"solution\"><h3>Solución paso a paso</h3><ol><li><strong>Elegir el sistema.</strong> Los dos bloques juntos están aislados: su energía total no cambia. Para cada sólido usamos el modelo <span data-tex=\"\\Delta U = C(T_{f} - T_{i})\">ΔU = C(T<sub>f</sub> − T<sub>i</sub>)</span>, donde <span data-tex=\"C\">C</span> es la capacidad calorífica del bloque en <span data-tex=\"\\mathrm{J}/\\mathrm{K}\">J/K</span> y <span data-tex=\"T\">T</span> es temperatura absoluta en kelvin (<span data-tex=\"\\mathrm{K}\">K</span>). <span data-tex=\"C\">C</span> es una propiedad aproximada del material y de su masa, no una constante universal.</li><li><strong>Escribir conservación de energía.</strong><div class=\"equation\" data-tex=\"C_A(T_f-T_{A,i})+C_B(T_f-T_{B,i})=0\">C<sub>A</sub>(T<sub>f</sub> − T<sub>A,i</sub>) + C<sub>B</sub>(T<sub>f</sub> − T<sub>B,i</sub>) = 0.</div><ul class=\"symbol-list\"><li>Los subíndices A y B identifican los bloques</li><li>cada producto es una energía en <span data-tex=\"\\mathrm{J}\">J</span>. La temperatura final común resulta del equilibrio térmico.</li></ul></li><li><strong>Despejar.</strong> <span data-tex=\"T_{f} = (600 \\times  360 + 900 \\times  280)/(600 + 900) \\mathrm{K}\">T<sub>f</sub> = (600 × 360 + 900 × 280)/(600 + 900) K</span> = <strong><span data-tex=\"312 \\mathrm{K}\">312 K</span></strong>. Está entre las temperaturas iniciales, como exige la transferencia de calor sin trabajo.</li><li><strong>Calcular los intercambios.</strong> <span data-tex=\"Q_{A} = 600(312 - 360) \\mathrm{J}\">Q<sub>A</sub> = 600(312 − 360) J</span> = −<span data-tex=\"28 800 \\mathrm{J}\">28 800 J</span>; <span data-tex=\"Q_{B} = 900(312 - 280) \\mathrm{J}\">Q<sub>B</sub> = 900(312 − 280) J</span> = +<span data-tex=\"28 800 \\mathrm{J}\">28 800 J</span>. Lo que pierde uno lo gana el otro.</li><li><strong>Interpretar.</strong> La evolución inversa también sumaría cero en el balance de energía. La primera ley no la excluye; la segunda sí impide que ocurra espontáneamente en esta caja aislada. Más adelante cuantificaremos el criterio mediante la entropía.</li></ol></div></section>\n<details><summary>Autoevaluación: ¿volver al mismo estado demuestra reversibilidad?</summary><p>No. Una máquina real completa ciclos y vuelve a su estado inicial, pero deja trabajo entregado y cambios en las fuentes térmicas. Hay que considerar todo el entorno y la posibilidad de invertir el proceso sin huella neta. Tampoco basta con hacerlo lentamente si existe fricción.</p></details>\n<p class=\"note\">Referencia comprobada: Sears, Zemansky, Young y Freedman, <cite>Física universitaria</cite>, vol. I, capítulo 20, sección 20.1, pp. impresas 673–675. El programa FS-1112, apartado 8 de contenidos, unidad 8, incluye procesos reversibles e irreversibles, Carnot, segunda ley y entropía.</p>\n<ul class=\"symbol-list\"><li>Contraste bibliográfico: Douglas Figueroa, <cite>Fluidos y termodinámica</cite>, Física para Ciencias e Ingeniería, vol. 4, 3.ª edición (2008), capítulo 5, apartados «Irreversibilidad» y «Procesos reversibles e irreversibles», pp. impresas 266–267 (PDF 137, mitades izquierda y derecha). Se contrastaron la transferencia térmica con diferencias infinitesimales y la sucesión de estados de equilibrio. La condición adicional de ausencia de disipación se mantiene explícita en este módulo: la lentitud por sí sola no garantiza reversibilidad. Lectura de las secciones en la caché OCR</li><li>correspondencia de páginas impresas y PDF cotejada con <cite>figueroa-fuentes.md</cite>. Las páginas PDF se cuentan desde 1.</li></ul><h2>De la forma diferencial al equilibrio térmico</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Integra los cambios de energía de ambos cuerpos y exige que sumen cero. Si sus capacidades son constantes, aparece la media ponderada.</p><figure class=\"concept-figure\"><img alt=\"Con capacidades constantes y sin transición de fase, el calor ganado por un cuerpo compensa el cedido por el otro. El recipiente también cuenta si su capacidad es apreciable.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/calorimetria.svg\" width=\"600\"/><figcaption>Diagrama propio. Con capacidades constantes y sin transición de fase, el calor ganado por un cuerpo compensa el cedido por el otro. El recipiente también cuenta si su capacidad es apreciable.</figcaption></figure></div><ul class=\"symbol-list\"><li>La energía interna tiene diferencial exacta</li><li>calor y trabajo son transferencias dependientes de la trayectoria. Para el sistema cerrado sin cambios de movimiento global:</li></ul><div class=\"equation\" data-tex=\"\\mathrm dU=\\delta Q-\\delta W,\\qquad U_f-U_i=\\int_i^f\\delta Q-\\int_i^f\\delta W\">dU = δQ − δW; U final − U inicial = integral del calor menos integral del trabajo.</div><p>En cada bloque rígido, sin transición de fase, usamos <span data-tex=\"\\mathrm dU = C(T) \\mathrm dT\">dU = C(T) dT</span>. Integrar primero y luego suponer capacidades constantes da el balance del ejercicio. Despejar su única temperatura final proporciona:</p><div class=\"equation\" data-tex=\"T_f=\\frac{C_AT_{A,i}+C_BT_{B,i}}{C_A+C_B}\">T final = (C A T A inicial + C B T B inicial)/(C A + C B).</div><ul class=\"symbol-list\"><li>Los pesos son positivos y suman uno: el resultado queda entre las temperaturas iniciales. El balance energético permite ambas direcciones</li><li>la generación de entropía seleccionará la espontánea.</li></ul><h2>Símbolos y unidades de esta página</h2><ul class=\"symbol-list\"><li><span data-tex=\"U\">U</span> — Energía interna; unidad: <span data-tex=\"\\mathrm{J}\">J</span>.</li><li><span data-tex=\"Q\">Q</span> — Calor recibido con signo; unidad: <span data-tex=\"\\mathrm{J}\">J</span>.</li><li><span data-tex=\"W\">W</span> — Trabajo realizado por el sistema; unidad: <span data-tex=\"\\mathrm{J}\">J</span>.</li><li>C_A — Capacidad calorífica del bloque A; unidad: <span data-tex=\"\\mathrm{J\\,K^{-1}}\">\\mathrm{J·K<sup>-1</sup>}</span>.</li><li>C_B — Capacidad calorífica del bloque B; unidad: <span data-tex=\"\\mathrm{J\\,K^{-1}}\">\\mathrm{J·K<sup>-1</sup>}</span>.</li><li>T_f — Temperatura final común; unidad: <span data-tex=\"\\mathrm{K}\">K</span>.</li><li><span data-tex=\"T_{A,i}\">T<sub>A,i</sub></span> — Temperatura inicial de A; unidad: <span data-tex=\"\\mathrm{K}\">K</span>.</li><li><span data-tex=\"T_{B,i}\">T<sub>B,i</sub></span> — Temperatura inicial de B; unidad: <span data-tex=\"\\mathrm{K}\">K</span>.</li></ul><p>Los subíndices inicial y final indican estados; los de fuente y frontera identifican lugares. Los incrementos conservan las unidades de la propiedad correspondiente.</p><figure class=\"concept-figure\"><svg aria-labelledby=\"entropy-fig-0\" role=\"img\" style=\"width:100%;height:auto;background:#faf8f5;font-family:system-ui,sans-serif;font-size:18px\" viewbox=\"0 0 600 320\" xmlns=\"http://www.w3.org/2000/svg\"><title id=\"entropy-fig-0\">Dos bloques intercambian calor dentro de una frontera aislada</title><defs><marker id=\"entropy-arrow-0\" markerheight=\"7\" markerwidth=\"7\" orient=\"auto-start-reverse\" refx=\"9\" refy=\"5\" viewbox=\"0 0 10 10\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#242424\"></path></marker></defs><text fill=\"#242424\" text-anchor=\"start\" x=\"30\" y=\"30\">Contacto térmico en una caja aislada</text><rect fill=\"#242424\" fill-opacity=\"0.08\" height=\"210\" rx=\"8\" stroke=\"#242424\" stroke-width=\"2\" width=\"540\" x=\"30\" y=\"55\"></rect><rect fill=\"#7e2836\" fill-opacity=\"0.08\" height=\"105\" rx=\"8\" stroke=\"#7e2836\" stroke-width=\"2\" width=\"170\" x=\"55\" y=\"85\"></rect><rect fill=\"#285b70\" fill-opacity=\"0.08\" height=\"105\" rx=\"8\" stroke=\"#285b70\" stroke-width=\"2\" width=\"170\" x=\"375\" y=\"85\"></rect><text fill=\"#7e2836\" text-anchor=\"middle\" x=\"140\" y=\"115\">Bloque A</text><text fill=\"#7e2836\" text-anchor=\"middle\" x=\"140\" y=\"148\">360 K</text><text fill=\"#285b70\" text-anchor=\"middle\" x=\"460\" y=\"115\">Bloque B</text><text fill=\"#285b70\" text-anchor=\"middle\" x=\"460\" y=\"148\">280 K</text><line marker-end=\"url(#entropy-arrow-0)\" stroke=\"#242424\" stroke-width=\"3\" x1=\"235\" x2=\"365\" y1=\"140\" y2=\"140\"></line><text fill=\"#242424\" text-anchor=\"middle\" x=\"300\" y=\"115\">28 800 J</text><text fill=\"#242424\" text-anchor=\"middle\" x=\"300\" y=\"225\">Equilibrio común: 312 K</text><text fill=\"#242424\" text-anchor=\"start\" x=\"30\" y=\"298\">Flecha: energía transferida; sin trabajo externo</text></svg><figcaption>Diagrama original del ejercicio: el calor pasa del bloque caliente al frío. La frontera exterior no intercambia energía; la primera ley fija la temperatura final, pero no la dirección espontánea.</figcaption></figure><section class=\"sears-recommendations\"><h2>Ejercicios recomendados de Sears</h2><p>Sears, Zemansky, Young y Freedman, <cite>Física universitaria</cite>, 12.ª edición, volumen 1, capítulo 20. Numeración y páginas impresas verificadas en el texto. Las orientaciones siguientes son originales.</p><p>Aplicación anticipada: después del diagnóstico cualitativo, usa las herramientas de entropía de las páginas 5–6 para cuantificar la dirección.</p><ol><li><strong>20.25</strong> — sección 20.7, p. impresa 704. Básico: separar entropía de fusión, cambio del depósito y generación total.</li><li><strong>20.26</strong> — sección 20.7, p. impresa 704. Intermedio: hallar equilibrio por energía y evaluar la irreversibilidad de mezclar aguas.</li><li><strong>20.27</strong> — sección 20.7, p. impresa 704. Básico: justificar la irreversibilidad de una fusión impulsada por diferencia finita de temperatura.</li><li><strong>20.28</strong> — sección 20.7, p. impresa 704. Intermedio: contrastar el logaritmo térmico del agua con el cociente de calor del aire.</li><li><strong>20.29</strong> — sección 20.7, p. impresa 704. Básico: recuperar el signo del cambio de entropía durante compresión isotérmica reversible.</li><li><strong>20.33</strong> — sección 20.7, p. impresa 704. Intermedio: comparar los signos y magnitudes de entropía del galio y de la mano.</li><li><strong>20.36</strong> — sección 20.8, p. impresa 705. Intermedio: evaluar la expansión libre de un gas ideal mediante sus estados extremos.</li><li><strong>20.58</strong> — sección Problemas; aplica 20.7, p. impresa 707. Avanzado: separar calentamiento del hielo, fusión y equilibrio final antes de sumar entropías.</li><li><strong>20.61</strong> — sección Problemas; aplica 20.7, p. impresa 708. Intermedio: distinguir entropía estacionaria de una varilla y generación en la conducción.</li><li><strong>20.63</strong> — sección Problemas; aplica 20.7, p. impresa 708. Avanzado: demostrar que el equilibrio de dos cuerpos maximiza la entropía compatible con su energía.</li></ol></section>",
+      "formulas": [
+        {
+          "title": "Primera ley",
+          "latex": "\\Delta U=Q-W,\\qquad \\Delta U=U_f-U_i",
+          "symbols": [
+            {
+              "latex": "U",
+              "meaning": "Energía interna",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "Q",
+              "meaning": "Calor recibido con signo",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "W",
+              "meaning": "Trabajo realizado por el sistema",
+              "unit": "\\mathrm{J}"
+            }
+          ],
+          "conditions": "Sistema cerrado; cambios cinéticos y potenciales macroscópicos despreciables. Calor entrante y trabajo saliente positivos."
+        },
+        {
+          "title": "Equilibrio de dos bloques",
+          "latex": "C_A(T_f-T_{A,i})+C_B(T_f-T_{B,i})=0",
+          "symbols": [
+            {
+              "latex": "C_A",
+              "meaning": "Capacidad calorífica del bloque A",
+              "unit": "\\mathrm{J\\,K^{-1}}"
+            },
+            {
+              "latex": "C_B",
+              "meaning": "Capacidad calorífica del bloque B",
+              "unit": "\\mathrm{J\\,K^{-1}}"
+            },
+            {
+              "latex": "T_f",
+              "meaning": "Temperatura final común",
+              "unit": "\\mathrm{K}"
+            },
+            {
+              "latex": "T_{A,i}",
+              "meaning": "Temperatura inicial de A",
+              "unit": "\\mathrm{K}"
+            },
+            {
+              "latex": "T_{B,i}",
+              "meaning": "Temperatura inicial de B",
+              "unit": "\\mathrm{K}"
+            }
+          ],
+          "conditions": "Conjunto aislado, sin trabajo, cambio de fase ni capacidad térmica del recipiente; capacidades constantes."
+        },
+        {
+          "title": "Primera ley diferencial e integral",
+          "latex": "\\mathrm dU=\\delta Q-\\delta W,\\qquad U_f-U_i=\\int_i^f\\delta Q-\\int_i^f\\delta W",
+          "symbols": [
+            {
+              "latex": "U",
+              "meaning": "Energía interna",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "Q",
+              "meaning": "Calor recibido con signo",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "W",
+              "meaning": "Trabajo realizado por el sistema",
+              "unit": "\\mathrm{J}"
+            }
+          ],
+          "conditions": "Sistema cerrado; las integrales de calor y trabajo corresponden a la trayectoria real."
+        },
+        {
+          "title": "Temperatura de equilibrio",
+          "latex": "T_f=\\frac{C_AT_{A,i}+C_BT_{B,i}}{C_A+C_B}",
+          "symbols": [
+            {
+              "latex": "T_f",
+              "meaning": "Temperatura final común",
+              "unit": "\\mathrm{K}"
+            },
+            {
+              "latex": "C_A",
+              "meaning": "Capacidad calorífica del bloque A",
+              "unit": "\\mathrm{J\\,K^{-1}}"
+            },
+            {
+              "latex": "C_B",
+              "meaning": "Capacidad calorífica del bloque B",
+              "unit": "\\mathrm{J\\,K^{-1}}"
+            },
+            {
+              "latex": "T_{A,i}",
+              "meaning": "Temperatura inicial de A",
+              "unit": "\\mathrm{K}"
+            },
+            {
+              "latex": "T_{B,i}",
+              "meaning": "Temperatura inicial de B",
+              "unit": "\\mathrm{K}"
+            }
+          ],
+          "conditions": "Dos bloques aislados con capacidades constantes positivas."
+        }
+      ],
+      "recommendations": [
+        {
+          "number": "20.25",
+          "page": 704,
+          "focus": "Básico: separar entropía de fusión, cambio del depósito y generación total."
+        },
+        {
+          "number": "20.26",
+          "page": 704,
+          "focus": "Intermedio: hallar equilibrio por energía y evaluar la irreversibilidad de mezclar aguas."
+        },
+        {
+          "number": "20.27",
+          "page": 704,
+          "focus": "Básico: justificar la irreversibilidad de una fusión impulsada por diferencia finita de temperatura."
+        },
+        {
+          "number": "20.28",
+          "page": 704,
+          "focus": "Intermedio: contrastar el logaritmo térmico del agua con el cociente de calor del aire."
+        },
+        {
+          "number": "20.29",
+          "page": 704,
+          "focus": "Básico: recuperar el signo del cambio de entropía durante compresión isotérmica reversible."
+        },
+        {
+          "number": "20.33",
+          "page": 704,
+          "focus": "Intermedio: comparar los signos y magnitudes de entropía del galio y de la mano."
+        },
+        {
+          "number": "20.36",
+          "page": 705,
+          "focus": "Intermedio: evaluar la expansión libre de un gas ideal mediante sus estados extremos."
+        },
+        {
+          "number": "20.58",
+          "page": 707,
+          "focus": "Avanzado: separar calentamiento del hielo, fusión y equilibrio final antes de sumar entropías."
+        },
+        {
+          "number": "20.61",
+          "page": 708,
+          "focus": "Intermedio: distinguir entropía estacionaria de una varilla y generación en la conducción."
+        },
+        {
+          "number": "20.63",
+          "page": 708,
+          "focus": "Avanzado: demostrar que el equilibrio de dos cuerpos maximiza la entropía compatible con su energía."
+        }
+      ]
+    },
+    {
+      "id": "enunciados-y-maquinas",
+      "title": "2. Kelvin–Planck, Clausius y máquinas térmicas",
+      "html": "<p>Una máquina térmica produce trabajo tomando calor de una región caliente y rechazando parte de él hacia una región fría. Analizarla exige dos preguntas distintas: cuánto trabajo permite el balance de energía y qué restricciones añade la segunda ley.</p>\n<h2>Fuentes térmicas y convención de magnitudes</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Un motor recibe calor, entrega trabajo y rechaza una parte del calor. En este módulo, los calores de las fuentes se escriben como magnitudes positivas.</p><figure class=\"concept-figure\"><img alt=\"El motor recibe calor del foco caliente, entrega trabajo y cede parte de la energía al foco frío. Aquí ambos calores se representan como magnitudes positivas.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/motor.svg\" width=\"600\"/><figcaption>Diagrama propio. El motor recibe calor del foco caliente, entrega trabajo y cede parte de la energía al foco frío. Aquí ambos calores se representan como magnitudes positivas.</figcaption></figure></div>\n<ul class=\"symbol-list\"><li>Una fuente o depósito térmico ideal intercambia energía sin cambiar apreciablemente su temperatura. No es cualquier cuerpo caliente: un bloque pequeño que se enfría durante el proceso no es una fuente a temperatura fija. Estudiaremos dispositivos cíclicos entre dos fuentes a temperaturas absolutas <span data-tex=\"T_{H}\">T<sub>H</sub></span> y <span data-tex=\"T_{C}\">T<sub>C</sub></span>, con <span data-tex=\"T_{H}\">T<sub>H</sub></span> mayor que <span data-tex=\"T_{C}\">T<sub>C</sub></span>, ambas en <span data-tex=\"\\mathrm{K}\">K</span></li><li>H identifica la caliente y <span data-tex=\"C\">C</span> la fría.</li></ul>\n<p>En los diagramas de máquinas y refrigeradores usaremos <span data-tex=\"Q_{H}\">Q<sub>H</sub></span> y <span data-tex=\"Q_{C}\">Q<sub>C</sub></span> como <strong>magnitudes positivas</strong> de los calores intercambiados con las fuentes caliente y fría. El sentido se indicará expresamente. Esta elección es convencional: Sears usa también calores con signo. Al escribir un balance general volveremos a <span data-tex=\"Q\">Q</span> positivo al entrar al sistema.</p>\n<div class=\"equation\" data-tex=\"W_{\\mathrm{sal}}=Q_H-Q_C,\\qquad \\eta=\\frac{W_{\\mathrm{sal}}}{Q_H}=1-\\frac{Q_C}{Q_H}\">W<sub>sal</sub> = Q<sub>H</sub> − Q<sub>C</sub>;   η = W<sub>sal</sub>/Q<sub>H</sub> = 1 − Q<sub>C</sub>/Q<sub>H</sub>.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"W_{\\mathrm{sal}}\">W<sub>sal</sub></span> es el trabajo neto entregado por ciclo, <span data-tex=\"Q_{H}\">Q<sub>H</sub></span> el calor absorbido de la fuente caliente y <span data-tex=\"Q_{C}\">Q<sub>C</sub></span> el calor rechazado a la fría</li><li>todos se miden en <span data-tex=\"\\mathrm{J}\">J</span>. <span data-tex=\"\\eta \">η</span>, «eta», es la eficiencia térmica, sin unidades</li><li>multiplicarla por 100 la expresa en porcentaje. La igualdad energética se obtiene porque <span data-tex=\"\\Delta U = 0\">ΔU = 0</span> en un ciclo. La fórmula de eficiencia es una definición, no presupone reversibilidad.</li></ul>\n<h2>Dos enunciados de una misma restricción</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Un motor cíclico no puede convertir todo el calor de una sola fuente en trabajo. Un refrigerador necesita otro efecto, como trabajo de entrada, para llevar calor del frío al caliente.</p><figure class=\"concept-figure\"><img alt=\"El refrigerador extrae calor del foco frío usando trabajo externo. La suma de ambas energías se entrega al foco caliente.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/refrigerador.svg\" width=\"600\"/><figcaption>Diagrama propio. El refrigerador extrae calor del foco frío usando trabajo externo. La suma de ambas energías se entrega al foco caliente.</figcaption></figure></div>\n<p><strong>Kelvin–Planck:</strong> es imposible construir un dispositivo cíclico cuyo único efecto sea extraer calor de una única fuente y transformarlo íntegramente en trabajo. Las expresiones «cíclico» y «único efecto» son esenciales: un gas ideal puede absorber calor y convertirlo completamente en trabajo en una expansión isotérmica, pero termina con otro volumen. Falta restaurar el estado inicial.</p>\n<p><strong>Clausius:</strong> es imposible que el único efecto de un proceso sea transferir calor de un cuerpo frío a otro caliente. Un refrigerador no lo contradice: necesita trabajo y altera el balance energético de su entorno. Tampoco se prohíbe el transporte de calor hacia una región caliente cuando existe otro efecto compensador.</p>\n<p>Ambos enunciados son equivalentes. Si existiera un refrigerador sin trabajo, podría devolver a la fuente caliente todo el calor rechazado por un motor ordinario. La fuente fría quedaría sin cambio neto y el conjunto convertiría calor de una sola fuente íntegramente en trabajo: violaría Kelvin–Planck. A la inversa, un motor imposible que convirtiera íntegramente calor en trabajo podría impulsar un refrigerador normal. El trabajo se cancelaría dentro del conjunto y el único efecto externo sería llevar calor del frío al caliente: violaría Clausius.</p>\n<p class=\"note\">Cumplir la primera ley no basta para garantizar que una máquina exista. Una eficiencia inferior al 100 % tampoco es prueba suficiente: las temperaturas de las fuentes imponen un límite más estricto, que se obtendrá con Carnot.</p>\n<h2>Contabilidad de un motor y de una propuesta imposible</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Comprueba primero la energía: lo recibido debe repartirse entre trabajo y calor cedido. Luego comprueba si la segunda ley permite esa propuesta.</p><figure class=\"concept-figure\"><img alt=\"El motor recibe calor del foco caliente, entrega trabajo y cede parte de la energía al foco frío. Aquí ambos calores se representan como magnitudes positivas.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/motor.svg\" width=\"600\"/><figcaption>Diagrama propio. El motor recibe calor del foco caliente, entrega trabajo y cede parte de la energía al foco frío. Aquí ambos calores se representan como magnitudes positivas.</figcaption></figure></div>\n<section class=\"derivation\" id=\"fundamento\"><h2>Cómo se obtienen las fórmulas, paso a paso</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Los enunciados de Kelvin–Planck y Clausius son expresiones de la segunda ley. El rendimiento se define como trabajo útil dividido por calor recibido.</p><figure class=\"concept-figure\"><img alt=\"Un recorrido horario de este ciclo rectangular da trabajo neto positivo. La compresión resta área a la expansión.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/ciclo.svg\" width=\"600\"/><figcaption>Diagrama propio. Un recorrido horario de este ciclo rectangular da trabajo neto positivo. La compresión resta área a la expansión.</figcaption></figure></div><ol><li><p>En un ciclo no hay cambio neto de energía interna. Con QH y QC como magnitudes positivas, el calor neto es su diferencia.</p><div class=\"equation\" data-tex=\"0=Q_H-Q_C-W_{\\mathrm{sal}}\\quad\\Longrightarrow\\quad W_{\\mathrm{sal}}=Q_H-Q_C\">0=Q_H-Q_C-W_{\\mathrm{sal}}\\quad\\Longrightarrow\\quad W_{\\mathrm{sal}}=Q_H-Q_C</div></li><li><p>Sustituye ese trabajo en la definición de rendimiento y divide cada término por QH.</p><div class=\"equation\" data-tex=\"\\eta=\\frac{W_{\\mathrm{sal}}}{Q_H}=\\frac{Q_H-Q_C}{Q_H}=1-\\frac{Q_C}{Q_H}\">\\eta=\\frac{W_{\\mathrm{sal}}}{Q_H}=\\frac{Q_H-Q_C}{Q_H}=1-\\frac{Q_C}{Q_H}</div></li><li><p>Una conversión completa exigiría QC = 0. La segunda ley prohíbe ese único efecto para un dispositivo cíclico que toma calor de una sola fuente.</p><div class=\"equation\" data-tex=\"Q_C=0\\quad\\Longrightarrow\\quad\\eta=1\\quad\\text{(propuesta prohibida bajo esas condiciones)}\">Q_C=0\\quad\\Longrightarrow\\quad\\eta=1\\quad\\text{(propuesta prohibida bajo esas condiciones)}</div></li></ol><p class=\"derivation-source\">Desarrollo propio a partir de las definiciones y los principios citados en esta lección. Las condiciones indicadas son parte de cada resultado.</p></section><section class=\"exercise\"><h3>Ejercicio original: motor y recuperador sin consumo</h3><p>Un motor recibe <span data-tex=\"2400 \\mathrm{J}\">2400 J</span> por ciclo de una fuente caliente, entrega <span data-tex=\"840 \\mathrm{J}\">840 J</span> de trabajo y funciona a 25 ciclos por segundo. Un inventor propone añadir un dispositivo que devuelva a la fuente caliente todo el calor rechazado, sin consumir trabajo y sin otro cambio. Calcula el calor rechazado, la eficiencia, la potencia y el efecto neto del conjunto propuesto.</p>\n<div class=\"solution\"><h3>Solución paso a paso</h3><ol><li><strong>Cerrar el balance de un ciclo.</strong> <span data-tex=\"Q_{C} = Q_{H} - W_{\\mathrm{sal}} = 2400 - 840\">Q<sub>C</sub> = Q<sub>H</sub> − W<sub>sal</sub> = 2400 − 840</span> = <strong><span data-tex=\"1560 \\mathrm{J}\">1560 J</span></strong>. Es una magnitud positiva; el calor con signo para el motor en ese intercambio es −<span data-tex=\"1560 \\mathrm{J}\">1560 J</span>.</li><li><strong>Calcular eficiencia.</strong> <span data-tex=\"\\eta  = 840/2400\">η = 840/2400</span> = <strong><span data-tex=\"0,350 = 35,0\">0,350 = 35,0</span> %</strong>. El resto de la energía recibida se rechaza como calor.</li><li><strong>Pasar de energía a potencia.</strong><div class=\"equation\" data-tex=\"P=fW_{\\mathrm{sal}}=(25\\,\\mathrm{s^{-1}})(840\\,\\mathrm J)=21\\,000\\,\\mathrm W\">P = f W<sub>sal</sub> = (25 s<sup>−1</sup>)(840 J) = 21 000 W.</div><ul class=\"symbol-list\"><li><span data-tex=\"P\">P</span> es potencia media en vatios (<span data-tex=\"\\mathrm{W}\">W</span>), equivalentes a <span data-tex=\"\\mathrm{J}/\\mathrm{s}\">J/s</span></li><li><span data-tex=\"f\">f</span> es la frecuencia de ciclos en <span data-tex=\"\\mathrm{s}^{-1}\">s<sup>−1</sup></span>. La letra <span data-tex=\"W\">W</span> en la unidad vatio no debe confundirse con el símbolo de trabajo. Se supone funcionamiento periódico estable.</li></ul></li><li><strong>Sumar los efectos del dispositivo ficticio.</strong> La fuente fría recibe <span data-tex=\"1560 \\mathrm{J}\">1560 J</span> del motor y pierde <span data-tex=\"1560 \\mathrm{J}\">1560 J</span> por el recuperador: su cambio neto es cero. La caliente pierde <span data-tex=\"2400 \\mathrm{J}\">2400 J</span> y recupera <span data-tex=\"1560 \\mathrm{J}\">1560 J</span>: pierde netamente <span data-tex=\"840 \\mathrm{J}\">840 J</span>.</li><li><strong>Identificar la contradicción.</strong> El conjunto entrega <span data-tex=\"840 \\mathrm{J}\">840 J</span> de trabajo y toma exactamente <span data-tex=\"840 \\mathrm{J}\">840 J</span> de una sola fuente. Conserva energía, pero viola Kelvin–Planck. El supuesto recuperador ya violaba Clausius. No puede realizarse con esas condiciones.</li></ol></div></section>\n<details><summary>Autoevaluación: ¿una expansión isotérmica con <span data-tex=\"Q = W\">Q = W</span> viola Kelvin–Planck?</summary><p>No, porque no es un ciclo: el volumen final difiere del inicial. El enunciado exige restaurar la sustancia de trabajo y considerar todos los efectos externos. El trabajo obtenido en una etapa no es automáticamente el trabajo neto de un ciclo.</p></details>\n<ul class=\"symbol-list\"><li>Referencias comprobadas: Sears, capítulo 20, sección 20.2, pp. impresas 675–678, máquinas, balance y eficiencia</li><li>sección 20.5, pp. 682–684, enunciados de Kelvin–Planck y Clausius y equivalencia.</li></ul>\n<ul class=\"symbol-list\"><li>Contraste bibliográfico: Douglas Figueroa, <cite>Fluidos y termodinámica</cite>, Física para Ciencias e Ingeniería, vol. 4, 3.ª edición (2008), capítulo 5, apartados «Máquinas térmicas» y «Eficiencia de una máquina térmica», p. impresa 264 (PDF 136, izquierda), y «Segunda ley de la termodinámica» y «Refrigerador», p. 265 (PDF 136, derecha). Se contrastaron el carácter cíclico, los intercambios de energía y los enunciados de Kelvin–Planck y Clausius. Atención a los subíndices: Figueroa identifica caliente con <span data-tex=\"C\">C</span> y frío con F</li><li>aquí H identifica caliente y <span data-tex=\"C\">C</span> identifica frío. Las letras deben interpretarse según la convención de cada texto. Lectura de las secciones en la caché OCR</li><li>correspondencia de páginas impresas y PDF cotejada con <cite>figueroa-fuentes.md</cite>. Las páginas PDF se cuentan desde 1.</li></ul><h2>Por qué un ciclo entrega el calor neto</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Al terminar el ciclo, la energía interna vuelve al inicio. Por eso el trabajo neto coincide con el calor neto recibido.</p><figure class=\"concept-figure\"><img alt=\"Un recorrido horario de este ciclo rectangular da trabajo neto positivo. La compresión resta área a la expansión.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/ciclo.svg\" width=\"600\"/><figcaption>Diagrama propio. Un recorrido horario de este ciclo rectangular da trabajo neto positivo. La compresión resta área a la expansión.</figcaption></figure></div><p>Al integrar la primera ley sobre el ciclo, la energía interna vuelve al valor inicial. Si además el único trabajo es el de un pistón cuasiestático sin fricción, su integral tiene interpretación geométrica:</p><div class=\"equation\" data-tex=\"\\oint\\mathrm dU=0,\\qquad W=\\oint p\\,\\mathrm dV=Q\">Integral cíclica de dU = 0; W = integral cíclica de p dV = Q neto.</div><ul class=\"symbol-list\"><li>El área encerrada en el plano presión–volumen representa el trabajo neto, positivo al recorrer un ciclo motor en sentido horario. Esta interpretación requiere presión de equilibrio</li><li>en un proceso irreversible no se sustituye automáticamente la presión externa por la del gas. Separar el calor neto en calor absorbido menos rechazado y dividir el trabajo por el absorbido da la eficiencia.</li></ul><h2>Símbolos y unidades de esta página</h2><ul class=\"symbol-list\"><li><span data-tex=\"W_{\\mathrm{sal}}\">W<sub>sal</sub></span> — Trabajo neto entregado; unidad: <span data-tex=\"\\mathrm{J}\">J</span>.</li><li>Q_H — Magnitud del calor intercambiado con la fuente caliente; unidad: <span data-tex=\"\\mathrm{J}\">J</span>.</li><li>Q_C — Magnitud del calor intercambiado con la fuente fría; unidad: <span data-tex=\"\\mathrm{J}\">J</span>.</li><li><span data-tex=\"\\eta\">η</span> — Eficiencia térmica; unidad: <span data-tex=\"1\">adimensional</span>.</li><li><span data-tex=\"P\">P</span> — Potencia media; unidad: <span data-tex=\"\\mathrm{W}\">W</span>.</li><li><span data-tex=\"f\">f</span> — Frecuencia de ciclos; unidad: <span data-tex=\"\\mathrm{s^{-1}}\">\\mathrm{s<sup>-1</sup>}</span>.</li><li><span data-tex=\"U\">U</span> — Energía interna; unidad: <span data-tex=\"\\mathrm{J}\">J</span>.</li><li><span data-tex=\"W\">W</span> — Trabajo realizado por el sistema; unidad: <span data-tex=\"\\mathrm{J}\">J</span>.</li><li><span data-tex=\"p\">p</span> — Presión de equilibrio; unidad: <span data-tex=\"\\mathrm{Pa}\">Pa</span>.</li><li><span data-tex=\"V\">V</span> — Volumen; unidad: <span data-tex=\"\\mathrm{m^3}\">m^3</span>.</li><li><span data-tex=\"Q\">Q</span> — Calor recibido con signo; unidad: <span data-tex=\"\\mathrm{J}\">J</span>.</li></ul><p>Los subíndices inicial y final indican estados; los de fuente y frontera identifican lugares. Los incrementos conservan las unidades de la propiedad correspondiente.</p><figure class=\"concept-figure\"><svg aria-labelledby=\"entropy-fig-1\" role=\"img\" style=\"width:100%;height:auto;background:#faf8f5;font-family:system-ui,sans-serif;font-size:18px\" viewbox=\"0 0 600 320\" xmlns=\"http://www.w3.org/2000/svg\"><title id=\"entropy-fig-1\">Balance de energía del motor original, por ciclo</title><defs><marker id=\"entropy-arrow-1\" markerheight=\"7\" markerwidth=\"7\" orient=\"auto-start-reverse\" refx=\"9\" refy=\"5\" viewbox=\"0 0 10 10\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#242424\"></path></marker></defs><text fill=\"#242424\" text-anchor=\"start\" x=\"25\" y=\"28\">Motor: energías por ciclo</text><rect fill=\"#7e2836\" fill-opacity=\"0.08\" height=\"65\" rx=\"8\" stroke=\"#7e2836\" stroke-width=\"2\" width=\"180\" x=\"35\" y=\"45\"></rect><text fill=\"#7e2836\" text-anchor=\"middle\" x=\"125\" y=\"83\">Fuente caliente</text><rect fill=\"#242424\" fill-opacity=\"0.08\" height=\"65\" rx=\"8\" stroke=\"#242424\" stroke-width=\"2\" width=\"155\" x=\"245\" y=\"132\"></rect><text fill=\"#242424\" text-anchor=\"middle\" x=\"322\" y=\"170\">Motor</text><rect fill=\"#285b70\" fill-opacity=\"0.08\" height=\"65\" rx=\"8\" stroke=\"#285b70\" stroke-width=\"2\" width=\"180\" x=\"35\" y=\"230\"></rect><text fill=\"#285b70\" text-anchor=\"middle\" x=\"125\" y=\"268\">Fuente fría</text><line marker-end=\"url(#entropy-arrow-1)\" stroke=\"#7e2836\" stroke-width=\"3\" x1=\"215\" x2=\"277\" y1=\"78\" y2=\"130\"></line><text fill=\"#7e2836\" text-anchor=\"start\" x=\"235\" y=\"68\">QH = 2400 J</text><line marker-end=\"url(#entropy-arrow-1)\" stroke=\"#285b70\" stroke-width=\"3\" x1=\"280\" x2=\"215\" y1=\"200\" y2=\"253\"></line><text fill=\"#285b70\" text-anchor=\"start\" x=\"238\" y=\"245\">QC = 1560 J</text><line marker-end=\"url(#entropy-arrow-1)\" stroke=\"#242424\" stroke-width=\"3\" x1=\"403\" x2=\"560\" y1=\"163\" y2=\"163\"></line><text fill=\"#242424\" text-anchor=\"start\" x=\"420\" y=\"142\">W = 840 J</text><text fill=\"#242424\" text-anchor=\"start\" x=\"420\" y=\"192\">Trabajo útil</text></svg><figcaption>Diagrama original: el trabajo útil es la diferencia entre el calor absorbido y el rechazado. Las flechas muestran sentidos; los calores indicados son magnitudes positivas.</figcaption></figure><section class=\"sears-recommendations\"><h2>Ejercicios recomendados de Sears</h2><p>Sears, Zemansky, Young y Freedman, <cite>Física universitaria</cite>, 12.ª edición, volumen 1, capítulo 20. Numeración y páginas impresas verificadas en el texto. Las orientaciones siguientes son originales.</p><p>Los ejercicios de Carnot son aplicaciones combinadas con la página 4; comprueba primero el balance de energía de esta página.</p><ol><li><strong>20.1</strong> — sección 20.2, p. impresa 703. Básico: reconstruir el calor de entrada desde el trabajo y el rechazo de un motor.</li><li><strong>20.2</strong> — sección 20.2, p. impresa 703. Básico: cerrar un balance cíclico y distinguir trabajo de calor absorbido.</li><li><strong>20.3</strong> — sección 20.2, p. impresa 703. Intermedio: conectar eficiencia, combustible por ciclo y frecuencia de operación.</li><li><strong>20.4</strong> — sección 20.2, p. impresa 703. Básico: pasar de eficiencia y potencia a tasas de entrada y rechazo de calor.</li><li><strong>20.5</strong> — sección 20.2, p. impresa 703. Intermedio: separar potencia mecánica, aporte térmico y calor residual de una central.</li><li><strong>20.13</strong> — sección 20.6, p. impresa 703. Básico: inferir la temperatura fría y el trabajo de una máquina reversible.</li><li><strong>20.14</strong> — sección 20.6, p. impresa 703. Básico: relacionar razón de temperaturas, calor rechazado y eficiencia.</li><li><strong>20.21</strong> — sección 20.6, p. impresa 704. Básico: reconstruir trabajo por ciclo desde la eficiencia y el calor rechazado.</li><li><strong>20.23</strong> — sección 20.6, p. impresa 704. Intermedio: combinar el límite térmico con la frecuencia para acotar la potencia útil.</li><li><strong>20.51</strong> — sección Problemas; aplica 20.6, p. impresa 707. Avanzado: demostrar qué ocurre con el rendimiento al encadenar dos motores reversibles.</li></ol></section>",
+      "formulas": [
+        {
+          "title": "Balance y eficiencia de un motor",
+          "latex": "W_{\\mathrm{sal}}=Q_H-Q_C,\\qquad \\eta=\\frac{W_{\\mathrm{sal}}}{Q_H}=1-\\frac{Q_C}{Q_H}",
+          "symbols": [
+            {
+              "latex": "W_{\\mathrm{sal}}",
+              "meaning": "Trabajo neto entregado",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "Q_H",
+              "meaning": "Magnitud del calor intercambiado con la fuente caliente",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "Q_C",
+              "meaning": "Magnitud del calor intercambiado con la fuente fría",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "\\eta",
+              "meaning": "Eficiencia térmica",
+              "unit": "1"
+            }
+          ],
+          "conditions": "Motor cíclico; calores como magnitudes positivas; no exige reversibilidad."
+        },
+        {
+          "title": "Potencia de un motor periódico",
+          "latex": "P=fW_{\\mathrm{sal}}",
+          "symbols": [
+            {
+              "latex": "P",
+              "meaning": "Potencia media",
+              "unit": "\\mathrm{W}"
+            },
+            {
+              "latex": "f",
+              "meaning": "Frecuencia de ciclos",
+              "unit": "\\mathrm{s^{-1}}"
+            },
+            {
+              "latex": "W_{\\mathrm{sal}}",
+              "meaning": "Trabajo neto entregado",
+              "unit": "\\mathrm{J}"
+            }
+          ],
+          "conditions": "Trabajo por ciclo y frecuencia constantes o promedios compatibles."
+        },
+        {
+          "title": "Trabajo de un ciclo cuasiestático",
+          "latex": "\\oint\\mathrm dU=0,\\qquad W=\\oint p\\,\\mathrm dV=Q",
+          "symbols": [
+            {
+              "latex": "U",
+              "meaning": "Energía interna",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "W",
+              "meaning": "Trabajo realizado por el sistema",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "p",
+              "meaning": "Presión de equilibrio",
+              "unit": "\\mathrm{Pa}"
+            },
+            {
+              "latex": "V",
+              "meaning": "Volumen",
+              "unit": "\\mathrm{m^3}"
+            },
+            {
+              "latex": "Q",
+              "meaning": "Calor recibido con signo",
+              "unit": "\\mathrm{J}"
+            }
+          ],
+          "conditions": "Sistema simple compresible, ciclo cuasiestático sin fricción y solo trabajo de volumen; p es la presión del gas."
+        }
+      ],
+      "recommendations": [
+        {
+          "number": "20.1",
+          "page": 703,
+          "focus": "Básico: reconstruir el calor de entrada desde el trabajo y el rechazo de un motor."
+        },
+        {
+          "number": "20.2",
+          "page": 703,
+          "focus": "Básico: cerrar un balance cíclico y distinguir trabajo de calor absorbido."
+        },
+        {
+          "number": "20.3",
+          "page": 703,
+          "focus": "Intermedio: conectar eficiencia, combustible por ciclo y frecuencia de operación."
+        },
+        {
+          "number": "20.4",
+          "page": 703,
+          "focus": "Básico: pasar de eficiencia y potencia a tasas de entrada y rechazo de calor."
+        },
+        {
+          "number": "20.5",
+          "page": 703,
+          "focus": "Intermedio: separar potencia mecánica, aporte térmico y calor residual de una central."
+        },
+        {
+          "number": "20.13",
+          "page": 703,
+          "focus": "Básico: inferir la temperatura fría y el trabajo de una máquina reversible."
+        },
+        {
+          "number": "20.14",
+          "page": 703,
+          "focus": "Básico: relacionar razón de temperaturas, calor rechazado y eficiencia."
+        },
+        {
+          "number": "20.21",
+          "page": 704,
+          "focus": "Básico: reconstruir trabajo por ciclo desde la eficiencia y el calor rechazado."
+        },
+        {
+          "number": "20.23",
+          "page": 704,
+          "focus": "Intermedio: combinar el límite térmico con la frecuencia para acotar la potencia útil."
+        },
+        {
+          "number": "20.51",
+          "page": 707,
+          "focus": "Avanzado: demostrar qué ocurre con el rendimiento al encadenar dos motores reversibles."
+        }
+      ]
+    },
+    {
+      "id": "refrigeradores-y-bombas",
+      "title": "3. Refrigeradores y bombas de calor",
+      "html": "<p>Un refrigerador no destruye calor: extrae energía de un espacio frío y la entrega a un entorno más caliente. Una bomba de calor utiliza el mismo principio, pero el efecto útil es calentar el recinto que recibe la energía. Cambiar la finalidad cambia el indicador de rendimiento.</p>\n<h2>Seguir cada transferencia de energía</h2><div class=\"concept-intro\"><p class=\"concept-summary\">El equipo toma energía del recinto frío y recibe trabajo. Entrega la suma al recinto caliente; no crea ni destruye esa energía.</p><figure class=\"concept-figure\"><img alt=\"El refrigerador extrae calor del foco frío usando trabajo externo. La suma de ambas energías se entrega al foco caliente.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/refrigerador.svg\" width=\"600\"/><figcaption>Diagrama propio. El refrigerador extrae calor del foco frío usando trabajo externo. La suma de ambas energías se entrega al foco caliente.</figcaption></figure></div>\n<ul class=\"symbol-list\"><li>La sustancia refrigerante recorre un ciclo. En el evaporador absorbe calor del recinto frío</li><li>el compresor recibe trabajo</li><li>en el condensador se entrega calor al ambiente caliente. La expansión a través de una válvula real es irreversible: un refrigerador doméstico no es un ciclo de Carnot. Para el balance global no necesitamos describir cada molécula ni conocer los detalles del refrigerante.</li></ul>\n<div class=\"equation\" data-tex=\"Q_H=Q_C+W_{\\mathrm{ent}}\">Q<sub>H</sub> = Q<sub>C</sub> + W<sub>ent</sub>.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"Q_H\">QH</span>: calor entregado al lado caliente, en <span data-tex=\"\\mathrm{J}\">J</span>.</li><li><span data-tex=\"Q_C\">QC</span>: calor extraído del lado frío, en <span data-tex=\"\\mathrm{J}\">J</span>.</li><li><span data-tex=\"W_{\\mathrm{ent}}\">W entrada</span>: trabajo neto suministrado, en <span data-tex=\"\\mathrm{J}\">J</span>.</li></ul><p>Son magnitudes positivas durante un ciclo o un intervalo de operación periódica. El ciclo no acumula energía. Si hay cambios transitorios de temperatura en el equipo, habrá que incluir su acumulación de energía.</p>\n<div class=\"equation\" data-tex=\"\\mathrm{COP}_R=\\frac{Q_C}{W_{\\mathrm{ent}}},\\qquad \\mathrm{COP}_{BC}=\\frac{Q_H}{W_{\\mathrm{ent}}}=\\mathrm{COP}_R+1\">COP<sub>R</sub> = Q<sub>C</sub>/W<sub>ent</sub>;   COP<sub>BC</sub> = Q<sub>H</sub>/W<sub>ent</sub> = COP<sub>R</sub> + 1.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"\\mathrm{COP}\">COP</span> es el coeficiente de rendimiento, adimensional</li><li><span data-tex=\"R\">R</span> identifica refrigeración y BC bomba de calor. Los calores y el trabajo son los de la ecuación anterior, en <span data-tex=\"\\mathrm{J}\">J</span>. La relación entre ambos <span data-tex=\"\\mathrm{COP}\">COP</span> se aplica al mismo dispositivo, con la misma frontera y las mismas condiciones de operación.</li></ul>\n<ul class=\"symbol-list\"><li>Un <span data-tex=\"\\mathrm{COP}\">COP</span> de 4 significa que se extraen <span data-tex=\"4 \\mathrm{J}\">4 J</span> del recinto frío por cada <span data-tex=\"1 \\mathrm{J}\">1 J</span> de trabajo</li><li>entonces se entregan <span data-tex=\"5 \\mathrm{J}\">5 J</span> al caliente. No significa transformar <span data-tex=\"1 \\mathrm{J}\">1 J</span> en <span data-tex=\"4 \\mathrm{J}\">4 J</span> ni tener una eficiencia térmica del 400 %. El calor adicional procede del lado frío. La eficiencia de un motor y el <span data-tex=\"\\mathrm{COP}\">COP</span> responden a preguntas diferentes.</li></ul>\n<table><caption>Qué se considera útil</caption><thead><tr><th scope=\"col\">Dispositivo</th><th scope=\"col\">Efecto útil</th><th scope=\"col\">Aporte que se paga</th></tr></thead><tbody><tr><th scope=\"row\">Motor térmico</th><td>Trabajo entregado</td><td>Calor de la fuente caliente</td></tr><tr><th scope=\"row\">Refrigerador</th><td>Calor retirado del recinto frío</td><td>Trabajo de entrada</td></tr><tr><th scope=\"row\">Bomba de calor</th><td>Calor entregado al recinto caliente</td><td>Trabajo de entrada</td></tr></tbody></table>\n<h2>Potencia, consumo y fronteras</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Una potencia es energía por tiempo. Para comparar consumo y efecto útil, usa energías del mismo intervalo o tasas medidas bajo las mismas condiciones.</p><figure class=\"concept-figure\"><img alt=\"La energía transferida es el área bajo la potencia útil frente al tiempo. Solo con potencia útil constante se reduce a un producto.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/potencia.svg\" width=\"600\"/><figcaption>Diagrama propio. La energía transferida es el área bajo la potencia útil frente al tiempo. Solo con potencia útil constante se reduce a un producto.</figcaption></figure></div>\n<div class=\"equation\" data-tex=\"Q_C=\\dot Q_C\\Delta t,\\quad W_{\\mathrm{ent}}=P_{\\mathrm{ent}}\\Delta t,\\quad \\mathrm{COP}_R=\\frac{\\dot Q_C}{P_{\\mathrm{ent}}}\">Q<sub>C</sub> = Q̇<sub>C</sub> Δt;   W<sub>ent</sub> = P<sub>ent</sub> Δt;   COP<sub>R</sub> = Q̇<sub>C</sub>/P<sub>ent</sub>.</div>\n<ul class=\"symbol-list\"><li>El punto sobre <span data-tex=\"Q\">Q</span> indica una tasa: <span data-tex=\"\\dot Q_{C}\">Q̇<sub>C</sub></span> es calor extraído por unidad de tiempo en <span data-tex=\"W = \\mathrm{J}/\\mathrm{s}\">W = J/s</span></li><li><span data-tex=\"P_{\\mathrm{ent}}\">P<sub>ent</sub></span> es potencia de entrada en <span data-tex=\"\\mathrm{W}\">W</span>. Δt es duración final menos inicial en segundos (<span data-tex=\"\\mathrm{s}\">s</span>). <span data-tex=\"Q_{C}\">Q<sub>C</sub></span> y <span data-tex=\"W_{\\mathrm{ent}}\">W<sub>ent</sub></span> son energías en <span data-tex=\"\\mathrm{J}\">J</span>. Estas multiplicaciones suponen tasas constantes o medias sobre el intervalo. El símbolo <span data-tex=\"\\Delta \">Δ</span> significa diferencia, no derivada.</li></ul>\n<p class=\"note\">Los <span data-tex=\"\\mathrm{COP}\">COP</span> dependen de temperaturas, carga y equipo: no son constantes universales. Un valor medido para el compresor solo no incluye necesariamente ventiladores y electrónica. Debe fijarse la frontera antes de comparar consumo eléctrico y calor útil. Abrir la puerta de un frigorífico dentro de una habitación aislada calienta globalmente esa habitación: el equipo devuelve el calor extraído más el trabajo recibido.</p>\n<section class=\"derivation\" id=\"fundamento\"><h2>Cómo se obtienen las fórmulas, paso a paso</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Usamos conservación de energía sobre un ciclo y definimos COP como efecto útil dividido por trabajo de entrada. Todos los intercambios siguientes son magnitudes positivas.</p><figure class=\"concept-figure\"><img alt=\"La energía transferida es el área bajo la potencia útil frente al tiempo. Solo con potencia útil constante se reduce a un producto.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/potencia.svg\" width=\"600\"/><figcaption>Diagrama propio. La energía transferida es el área bajo la potencia útil frente al tiempo. Solo con potencia útil constante se reduce a un producto.</figcaption></figure></div><ol><li><p>El calor entregado al foco caliente reúne el retirado del frío y el trabajo recibido.</p><div class=\"equation\" data-tex=\"Q_H=Q_C+W_{\\mathrm{ent}}\">Q_H=Q_C+W_{\\mathrm{ent}}</div></li><li><p>Para refrigerar interesa QC; para calentar, QH. Divide el balance por el trabajo de entrada.</p><div class=\"equation\" data-tex=\"\\mathrm{COP}_R=\\frac{Q_C}{W_{\\mathrm{ent}}},\\qquad\\mathrm{COP}_{BC}=\\frac{Q_H}{W_{\\mathrm{ent}}}=\\frac{Q_C}{W_{\\mathrm{ent}}}+1\">\\mathrm{COP}_R=\\frac{Q_C}{W_{\\mathrm{ent}}},\\qquad\\mathrm{COP}_{BC}=\\frac{Q_H}{W_{\\mathrm{ent}}}=\\frac{Q_C}{W_{\\mathrm{ent}}}+1</div></li><li><p>Con tasas constantes durante el mismo intervalo, el tiempo se cancela. Si cambian, usa cociente de integrales.</p><div class=\"equation\" data-tex=\"\\mathrm{COP}_R=\\frac{\\dot Q_C\\Delta t}{P_{\\mathrm{ent}}\\Delta t}=\\frac{\\dot Q_C}{P_{\\mathrm{ent}}},\\qquad\\mathrm{COP}_{R,\\mathrm{intervalo}}=\\frac{\\int\\dot Q_C\\,\\mathrm dt}{\\int P_{\\mathrm{ent}}\\,\\mathrm dt}\">\\mathrm{COP}_R=\\frac{\\dot Q_C\\Delta t}{P_{\\mathrm{ent}}\\Delta t}=\\frac{\\dot Q_C}{P_{\\mathrm{ent}}},\\qquad\\mathrm{COP}_{R,\\mathrm{intervalo}}=\\frac{\\int\\dot Q_C\\,\\mathrm dt}{\\int P_{\\mathrm{ent}}\\,\\mathrm dt}</div></li></ol><p class=\"derivation-source\">Desarrollo propio a partir de las definiciones y los principios citados en esta lección. Las condiciones indicadas son parte de cada resultado.</p></section><section class=\"exercise\"><h3>Ejercicio original: cámara de conservación</h3><p>Una cámara se mantiene a temperatura constante mientras recibe del exterior una carga térmica de <span data-tex=\"1800 \\mathrm{W}\">1800 W</span>. El conjunto completo de refrigeración tiene <span data-tex=\"\\mathrm{COP}_{R} = 3,20\">COP<sub>R</sub> = 3,20</span> constante. Opera durante <span data-tex=\"2400 \\mathrm{s}\">2400 s</span>. Calcula potencia eléctrica, calor retirado, energía consumida y calor entregado al ambiente. Supón que toda la entrada eléctrica está incluida en el balance del equipo.</p>\n<div class=\"solution\"><h3>Solución paso a paso</h3><ol><li><strong>Reconocer el estado estacionario de la cámara.</strong> Para mantener su temperatura, el equipo retira la misma tasa que entra: <span data-tex=\"\\dot Q_{C} = 1800 W\">Q̇<sub>C</sub> = 1800 W</span>. No hay acumulación neta de energía.</li><li><strong>Despejar la potencia requerida.</strong> <span data-tex=\"P_{\\mathrm{ent}} = 1800/3,20 W\">P<sub>ent</sub> = 1800/3,20 W</span> = <strong><span data-tex=\"562,5 \\mathrm{W}\">562,5 W</span></strong>.</li><li><strong>Integrar las tasas constantes en el tiempo.</strong> <span data-tex=\"Q_{C} = 1800 \\times  2400 \\mathrm{J}\">Q<sub>C</sub> = 1800 × 2400 J</span> = <strong><span data-tex=\"4 320 000 \\mathrm{J}\">4 320 000 J</span></strong>; <span data-tex=\"W_{\\mathrm{ent}} = 562,5 \\times  2400 \\mathrm{J}\">W<sub>ent</sub> = 562,5 × 2400 J</span> = <strong><span data-tex=\"1 350 000 \\mathrm{J}\">1 350 000 J</span></strong>.</li><li><strong>Aplicar conservación de energía al equipo.</strong> <span data-tex=\"Q_{H} = 4 320 000 + 1 350 000\">Q<sub>H</sub> = 4 320 000 + 1 350 000</span> = <strong><span data-tex=\"5 670 000 \\mathrm{J}\">5 670 000 J</span></strong>. La tasa entregada al ambiente es <span data-tex=\"2362,5 \\mathrm{W}\">2362,5 W</span>, mayor que los <span data-tex=\"1800 \\mathrm{W}\">1800 W</span> extraídos.</li><li><strong>Cambiar la finalidad.</strong> Si ese calor se aprovechara para calefacción, el <span data-tex=\"\\mathrm{COP}_{BC}\">COP<sub>BC</sub></span> del mismo conjunto sería <span data-tex=\"5 670 000/1 350 000\">5 670 000/1 350 000</span> = <strong>4,20</strong>. La diferencia de una unidad corresponde al trabajo que acaba contribuyendo al calentamiento.</li></ol></div></section>\n<details><summary>Autoevaluación: ¿un <span data-tex=\"\\mathrm{COP}\">COP</span> mayor que uno viola la conservación de energía?</summary><p>No. El dispositivo transporta energía desde otro lugar. Con <span data-tex=\"\\mathrm{COP}_{R} = 3\">COP<sub>R</sub> = 3</span> se extraen <span data-tex=\"3 \\mathrm{J}\">3 J</span> del frío y se entregan <span data-tex=\"4 \\mathrm{J}\">4 J</span> al caliente por cada <span data-tex=\"1 \\mathrm{J}\">1 J</span> de trabajo. La suma energética se cumple exactamente dentro del modelo.</p></details>\n<p class=\"note\">Referencia comprobada: Sears, capítulo 20, sección 20.4, pp. impresas 680–682, refrigeradores, coeficiente de rendimiento, tasas y bombas de calor. La notación <span data-tex=\"\\mathrm{COP}\">COP</span> sustituye a <span data-tex=\"\\mathrm{K}\">K</span> usado por Sears para evitar confundir el coeficiente con la unidad kelvin.</p>\n<ul class=\"symbol-list\"><li>Contraste bibliográfico: Douglas Figueroa, <cite>Fluidos y termodinámica</cite>, Física para Ciencias e Ingeniería, vol. 4, 3.ª edición (2008), capítulo 5, apartado «Refrigerador», p. impresa 265 (PDF 136, derecha). Se contrastaron la entrada de trabajo, la extracción de calor del foco frío y la entrega al caliente. La exposición del <span data-tex=\"\\mathrm{COP}\">COP</span> y de las bombas de calor se apoya en la sección de Sears citada arriba</li><li>no se atribuye a esta página de Figueroa. Lectura de las secciones en la caché OCR</li><li>correspondencia de páginas impresas y PDF cotejada con <cite>figueroa-fuentes.md</cite>. Las páginas PDF se cuentan desde 1.</li></ul><h2>De las tasas variables al caso constante</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Si las tasas varían, intégralas. El cociente entre energías del intervalo no es, en general, el promedio de los COP instantáneos.</p><figure class=\"concept-figure\"><img alt=\"La energía transferida es el área bajo la potencia útil frente al tiempo. Solo con potencia útil constante se reduce a un producto.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/potencia.svg\" width=\"600\"/><figcaption>Diagrama propio. La energía transferida es el área bajo la potencia útil frente al tiempo. Solo con potencia útil constante se reduce a un producto.</figcaption></figure></div><p>Las tasas son energías por unidad de tiempo. Su suma continua produce las energías del intervalo:</p><div class=\"equation\" data-tex=\"Q_C=\\int_{t_i}^{t_f}\\dot Q_C(t)\\,\\mathrm dt,\\qquad W_{\\mathrm{ent}}=\\int_{t_i}^{t_f}P_{\\mathrm{ent}}(t)\\,\\mathrm dt\">Q frío = integral de la tasa de calor entre t inicial y t final; trabajo de entrada = integral de potencia en ese intervalo.</div><ul class=\"symbol-list\"><li>Al sacar tasas constantes fuera de las integrales se recuperan los productos por la duración. El <span data-tex=\"\\mathrm{COP}\">COP</span> del intervalo es el cociente entre esas dos integrales</li><li>no es en general el promedio temporal del <span data-tex=\"\\mathrm{COP}\">COP</span> instantáneo. Para obtener el <span data-tex=\"\\mathrm{COP}\">COP</span> de calefacción, divide el balance energético por el trabajo suministrado: el término del propio trabajo aporta exactamente una unidad.</li></ul><h2>Símbolos y unidades de esta página</h2><ul class=\"symbol-list\"><li>Q_H — Magnitud del calor intercambiado con la fuente caliente; unidad: <span data-tex=\"\\mathrm{J}\">J</span>.</li><li>Q_C — Magnitud del calor intercambiado con la fuente fría; unidad: <span data-tex=\"\\mathrm{J}\">J</span>.</li><li><span data-tex=\"W_{\\mathrm{ent}}\">W<sub>ent</sub></span> — Trabajo neto suministrado; unidad: <span data-tex=\"\\mathrm{J}\">J</span>.</li><li><span data-tex=\"\\mathrm{COP}_R\">COP_R</span> — Coeficiente de rendimiento frigorífico; unidad: <span data-tex=\"1\">adimensional</span>.</li><li><span data-tex=\"\\mathrm{COP}_{BC}\">COP<sub>BC</sub></span> — Coeficiente de rendimiento de calefacción; unidad: <span data-tex=\"1\">adimensional</span>.</li><li><span data-tex=\"\\dot Q_C\">Q̇_C</span> — Tasa de extracción de calor; unidad: <span data-tex=\"\\mathrm{W}\">W</span>.</li><li><span data-tex=\"t\">t</span> — Tiempo; unidad: <span data-tex=\"\\mathrm{s}\">s</span>.</li><li><span data-tex=\"P_{\\mathrm{ent}}\">P<sub>ent</sub></span> — Potencia de entrada; unidad: <span data-tex=\"\\mathrm{W}\">W</span>.</li></ul><p>Los subíndices inicial y final indican estados; los de fuente y frontera identifican lugares. Los incrementos conservan las unidades de la propiedad correspondiente.</p><figure class=\"concept-figure\"><svg aria-labelledby=\"entropy-fig-2\" role=\"img\" style=\"width:100%;height:auto;background:#faf8f5;font-family:system-ui,sans-serif;font-size:18px\" viewbox=\"0 0 600 320\" xmlns=\"http://www.w3.org/2000/svg\"><title id=\"entropy-fig-2\">Balance de potencias de la cámara de conservación</title><defs><marker id=\"entropy-arrow-2\" markerheight=\"7\" markerwidth=\"7\" orient=\"auto-start-reverse\" refx=\"9\" refy=\"5\" viewbox=\"0 0 10 10\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#242424\"></path></marker></defs><text fill=\"#242424\" text-anchor=\"start\" x=\"25\" y=\"28\">Refrigeración: tasas en régimen periódico</text><rect fill=\"#285b70\" fill-opacity=\"0.08\" height=\"75\" rx=\"8\" stroke=\"#285b70\" stroke-width=\"2\" width=\"155\" x=\"25\" y=\"115\"></rect><text fill=\"#285b70\" text-anchor=\"middle\" x=\"102\" y=\"145\">Cámara fría</text><text fill=\"#285b70\" text-anchor=\"middle\" x=\"102\" y=\"171\">1800 W</text><rect fill=\"#242424\" fill-opacity=\"0.08\" height=\"75\" rx=\"8\" stroke=\"#242424\" stroke-width=\"2\" width=\"145\" x=\"245\" y=\"115\"></rect><text fill=\"#242424\" text-anchor=\"middle\" x=\"317\" y=\"156\">Equipo</text><rect fill=\"#7e2836\" fill-opacity=\"0.08\" height=\"75\" rx=\"8\" stroke=\"#7e2836\" stroke-width=\"2\" width=\"130\" x=\"450\" y=\"115\"></rect><text fill=\"#7e2836\" text-anchor=\"middle\" x=\"515\" y=\"145\">Ambiente</text><text fill=\"#7e2836\" text-anchor=\"middle\" x=\"515\" y=\"171\">2362,5 W</text><line marker-end=\"url(#entropy-arrow-2)\" stroke=\"#285b70\" stroke-width=\"3\" x1=\"183\" x2=\"240\" y1=\"153\" y2=\"153\"></line><line marker-end=\"url(#entropy-arrow-2)\" stroke=\"#7e2836\" stroke-width=\"3\" x1=\"394\" x2=\"445\" y1=\"153\" y2=\"153\"></line><line marker-end=\"url(#entropy-arrow-2)\" stroke=\"#242424\" stroke-width=\"3\" x1=\"318\" x2=\"318\" y1=\"250\" y2=\"195\"></line><text fill=\"#242424\" text-anchor=\"middle\" x=\"317\" y=\"278\">Entrada eléctrica: 562,5 W</text><text fill=\"#242424\" text-anchor=\"start\" x=\"25\" y=\"65\">Azul: extraído · burdeos: entregado</text></svg><figcaption>Diagrama original del ejercicio: la tasa entregada al ambiente suma el calor extraído y la potencia eléctrica. Las tres tasas tienen unidades de vatio; no son energías por ciclo.</figcaption></figure><section class=\"sears-recommendations\"><h2>Ejercicios recomendados de Sears</h2><p>Sears, Zemansky, Young y Freedman, <cite>Física universitaria</cite>, 12.ª edición, volumen 1, capítulo 20. Numeración y páginas impresas verificadas en el texto. Las orientaciones siguientes son originales.</p><p>Los ejercicios de Carnot y entropía combinan esta página con las páginas 4–6; separa balance, límite ideal y generación.</p><ol><li><strong>20.9</strong> — sección 20.4, p. impresa 703. Básico: usar el COP para hallar trabajo de entrada y calor entregado al depósito caliente.</li><li><strong>20.10</strong> — sección 20.4, p. impresa 703. Básico: integrar tasas constantes durante un minuto y comparar los dos calores.</li><li><strong>20.11</strong> — sección 20.4, p. impresa 703. Intermedio: deducir potencia eléctrica desde dos intercambios y examinar la calificación energética.</li><li><strong>20.12</strong> — sección 20.4, p. impresa 703. Intermedio: sumar enfriamiento, congelación y enfriamiento del hielo antes de aplicar el COP.</li><li><strong>20.16</strong> — sección 20.6, p. impresa 703. Intermedio: combinar calor latente de congelación y trabajo mínimo de refrigeración.</li><li><strong>20.17</strong> — sección 20.6, p. impresa 704. Intermedio: conectar el calor por ciclo con frecuencia, potencia requerida y COP reversible.</li><li><strong>20.19</strong> — sección 20.6, p. impresa 704. Intermedio: convertir consumo anual a potencia de operación y acotar la producción de hielo.</li><li><strong>20.24</strong> — sección 20.6, p. impresa 704. Intermedio: deducir la relación entre eficiencia de motor y COP frigorífico y estudiar sus límites.</li><li><strong>20.42</strong> — sección Problemas; aplica 20.4 y 20.6, p. impresa 705. Intermedio: comparar calefacción por bomba reversible y por resistencia eléctrica.</li><li><strong>20.48</strong> — sección Problemas; aplica 20.4, p. impresa 706. Avanzado: reconstruir balances por etapas del refrigerante y deducir su COP.</li><li><strong>20.54</strong> — sección Problemas; aplica 20.4 y 20.7, p. impresa 707. Intermedio: pasar de potencia y COP a tasas de calor y cambios de entropía de los recintos.</li><li><strong>20.57</strong> — sección Problemas; aplica 20.6, p. impresa 707. Intermedio: comparar el trabajo frigorífico necesario para dos temperaturas exteriores.</li></ol></section>",
+      "formulas": [
+        {
+          "title": "Balance del refrigerador",
+          "latex": "Q_H=Q_C+W_{\\mathrm{ent}}",
+          "symbols": [
+            {
+              "latex": "Q_H",
+              "meaning": "Magnitud del calor intercambiado con la fuente caliente",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "Q_C",
+              "meaning": "Magnitud del calor intercambiado con la fuente fría",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "W_{\\mathrm{ent}}",
+              "meaning": "Trabajo neto suministrado",
+              "unit": "\\mathrm{J}"
+            }
+          ],
+          "conditions": "Operación cíclica sin acumulación neta; magnitudes positivas."
+        },
+        {
+          "title": "Coeficientes de rendimiento",
+          "latex": "\\mathrm{COP}_R=\\frac{Q_C}{W_{\\mathrm{ent}}},\\qquad \\mathrm{COP}_{BC}=\\frac{Q_H}{W_{\\mathrm{ent}}}=\\mathrm{COP}_R+1",
+          "symbols": [
+            {
+              "latex": "\\mathrm{COP}_R",
+              "meaning": "Coeficiente de rendimiento frigorífico",
+              "unit": "1"
+            },
+            {
+              "latex": "\\mathrm{COP}_{BC}",
+              "meaning": "Coeficiente de rendimiento de calefacción",
+              "unit": "1"
+            },
+            {
+              "latex": "Q_C",
+              "meaning": "Magnitud del calor intercambiado con la fuente fría",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "Q_H",
+              "meaning": "Magnitud del calor intercambiado con la fuente caliente",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "W_{\\mathrm{ent}}",
+              "meaning": "Trabajo neto suministrado",
+              "unit": "\\mathrm{J}"
+            }
+          ],
+          "conditions": "Mismo dispositivo, frontera e intervalo de operación."
+        },
+        {
+          "title": "Tasas constantes",
+          "latex": "Q_C=\\dot Q_C\\Delta t,\\quad W_{\\mathrm{ent}}=P_{\\mathrm{ent}}\\Delta t,\\quad \\mathrm{COP}_R=\\frac{\\dot Q_C}{P_{\\mathrm{ent}}}",
+          "symbols": [
+            {
+              "latex": "Q_C",
+              "meaning": "Magnitud del calor intercambiado con la fuente fría",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "\\dot Q_C",
+              "meaning": "Tasa de extracción de calor",
+              "unit": "\\mathrm{W}"
+            },
+            {
+              "latex": "t",
+              "meaning": "Tiempo",
+              "unit": "\\mathrm{s}"
+            },
+            {
+              "latex": "W_{\\mathrm{ent}}",
+              "meaning": "Trabajo neto suministrado",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "P_{\\mathrm{ent}}",
+              "meaning": "Potencia de entrada",
+              "unit": "\\mathrm{W}"
+            },
+            {
+              "latex": "\\mathrm{COP}_R",
+              "meaning": "Coeficiente de rendimiento frigorífico",
+              "unit": "1"
+            }
+          ],
+          "conditions": "Tasas constantes o promedios sobre el mismo intervalo."
+        },
+        {
+          "title": "Consumo con tasas variables",
+          "latex": "Q_C=\\int_{t_i}^{t_f}\\dot Q_C(t)\\,\\mathrm dt,\\qquad W_{\\mathrm{ent}}=\\int_{t_i}^{t_f}P_{\\mathrm{ent}}(t)\\,\\mathrm dt",
+          "symbols": [
+            {
+              "latex": "Q_C",
+              "meaning": "Magnitud del calor intercambiado con la fuente fría",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "\\dot Q_C",
+              "meaning": "Tasa de extracción de calor",
+              "unit": "\\mathrm{W}"
+            },
+            {
+              "latex": "W_{\\mathrm{ent}}",
+              "meaning": "Trabajo neto suministrado",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "P_{\\mathrm{ent}}",
+              "meaning": "Potencia de entrada",
+              "unit": "\\mathrm{W}"
+            },
+            {
+              "latex": "t",
+              "meaning": "Tiempo",
+              "unit": "\\mathrm{s}"
+            }
+          ],
+          "conditions": "Operación evaluada sobre un intervalo completo; usar cociente de integrales para el COP integrado."
+        }
+      ],
+      "recommendations": [
+        {
+          "number": "20.9",
+          "page": 703,
+          "focus": "Básico: usar el COP para hallar trabajo de entrada y calor entregado al depósito caliente."
+        },
+        {
+          "number": "20.10",
+          "page": 703,
+          "focus": "Básico: integrar tasas constantes durante un minuto y comparar los dos calores."
+        },
+        {
+          "number": "20.11",
+          "page": 703,
+          "focus": "Intermedio: deducir potencia eléctrica desde dos intercambios y examinar la calificación energética."
+        },
+        {
+          "number": "20.12",
+          "page": 703,
+          "focus": "Intermedio: sumar enfriamiento, congelación y enfriamiento del hielo antes de aplicar el COP."
+        },
+        {
+          "number": "20.16",
+          "page": 703,
+          "focus": "Intermedio: combinar calor latente de congelación y trabajo mínimo de refrigeración."
+        },
+        {
+          "number": "20.17",
+          "page": 704,
+          "focus": "Intermedio: conectar el calor por ciclo con frecuencia, potencia requerida y COP reversible."
+        },
+        {
+          "number": "20.19",
+          "page": 704,
+          "focus": "Intermedio: convertir consumo anual a potencia de operación y acotar la producción de hielo."
+        },
+        {
+          "number": "20.24",
+          "page": 704,
+          "focus": "Intermedio: deducir la relación entre eficiencia de motor y COP frigorífico y estudiar sus límites."
+        },
+        {
+          "number": "20.42",
+          "page": 705,
+          "focus": "Intermedio: comparar calefacción por bomba reversible y por resistencia eléctrica."
+        },
+        {
+          "number": "20.48",
+          "page": 706,
+          "focus": "Avanzado: reconstruir balances por etapas del refrigerante y deducir su COP."
+        },
+        {
+          "number": "20.54",
+          "page": 707,
+          "focus": "Intermedio: pasar de potencia y COP a tasas de calor y cambios de entropía de los recintos."
+        },
+        {
+          "number": "20.57",
+          "page": 707,
+          "focus": "Intermedio: comparar el trabajo frigorífico necesario para dos temperaturas exteriores."
+        }
+      ]
+    },
+    {
+      "id": "carnot-y-limites",
+      "title": "4. Ciclo de Carnot y límites de rendimiento",
+      "html": "<p>Carnot proporciona una referencia ideal: el máximo rendimiento de una máquina que intercambia calor únicamente con dos fuentes a temperaturas constantes. No es una receta para eliminar todas las pérdidas de un motor real, sino un límite que permite evaluar cualquier propuesta.</p>\n<h2>Cuatro etapas reversibles</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Carnot combina dos isotermas y dos adiabáticas reversibles. El gas vuelve al inicio y la energía recibida se reparte entre trabajo y calor cedido.</p><figure class=\"concept-figure\"><img alt=\"Ciclo motor de Carnot calculado para un gas ideal con γ = 5/3 y una razón TH/TC = 2. Las dos isotermas se conectan mediante adiabáticas reversibles; las coordenadas son relativas al estado a.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/carnot.svg\" width=\"600\"/><figcaption>Diagrama propio. Ciclo motor de Carnot calculado para un gas ideal con γ = 5/3 y una razón TH/TC = 2. Las dos isotermas se conectan mediante adiabáticas reversibles; las coordenadas son relativas al estado a.</figcaption></figure></div>\n<p>Imaginemos un gas ideal bajo un pistón sin fricción. En un ciclo motor recorre dos isotermas, que mantienen la temperatura, y dos adiabáticas reversibles, que conectan las isotermas sin transferencia de calor. Las temperaturas de las fuentes son <span data-tex=\"T_{H}\">T<sub>H</sub></span> y <span data-tex=\"T_{C}\">T<sub>C</sub></span>, en <span data-tex=\"\\mathrm{K}\">K</span>, con <span data-tex=\"T_{H}\">T<sub>H</sub></span> mayor que <span data-tex=\"T_{C}\">T<sub>C</sub></span>. Los estados se nombran a, b, <span data-tex=\"c\">c</span> y d.</p>\n<table><caption>Etapas de un ciclo motor de Carnot con gas ideal</caption><thead><tr><th scope=\"col\">Etapa</th><th scope=\"col\">Proceso</th><th scope=\"col\">Energía y temperatura</th></tr></thead><tbody><tr><th scope=\"row\">a → b</th><td>Expansión isotérmica reversible</td><td>Absorbe <span data-tex=\"Q_{H}\">Q<sub>H</sub></span>, realiza trabajo y permanece a <span data-tex=\"T_{H}\">T<sub>H</sub></span></td></tr><tr><th scope=\"row\">b → <span data-tex=\"c\">c</span></th><td>Expansión adiabática reversible</td><td>Realiza trabajo a costa de energía interna; baja a <span data-tex=\"T_{C}\">T<sub>C</sub></span></td></tr><tr><th scope=\"row\"><span data-tex=\"c\">c</span> → d</th><td>Compresión isotérmica reversible</td><td>Recibe trabajo, rechaza <span data-tex=\"Q_{C}\">Q<sub>C</sub></span> y permanece a <span data-tex=\"T_{C}\">T<sub>C</sub></span></td></tr><tr><th scope=\"row\">d → a</th><td>Compresión adiabática reversible</td><td>Recibe trabajo, aumenta su energía interna y vuelve a <span data-tex=\"T_{H}\">T<sub>H</sub></span></td></tr></tbody></table>\n<div class=\"equation\" data-tex=\"Q_H=nRT_H\\ln\\frac{V_b}{V_a},\\qquad Q_C=nRT_C\\ln\\frac{V_c}{V_d}\">Q<sub>H</sub> = nRT<sub>H</sub> ln(V<sub>b</sub>/V<sub>a</sub>);   Q<sub>C</sub> = nRT<sub>C</sub> ln(V<sub>c</sub>/V<sub>d</sub>).</div>\n<ul class=\"symbol-list\"><li>Los <span data-tex=\"Q\">Q</span> son magnitudes positivas en <span data-tex=\"\\mathrm{J}\">J</span></li><li><span data-tex=\"n\">n</span> es cantidad de gas en <span data-tex=\"\\mathrm{mol}\">mol</span></li><li><span data-tex=\"V\">V</span> es volumen en <span data-tex=\"\\mathrm{m}^{3}\">m<sup>3</sup></span></li><li><span data-tex=\"R \\approx  8,314 \\mathrm{J}/(\\mathrm{mol}\\,\\mathrm{K})\">R ≈ 8,314 J/(mol·K)</span> es la constante molar de los gases, aquí redondeada para calcular. <span data-tex=\"\\ln \">ln</span> es el logaritmo natural, inverso de la función exponencial de base e ≈ 2,71828</li><li>su argumento debe ser adimensional. Los cocientes de volúmenes lo son. Estas expresiones exigen gas ideal y etapas isotérmicas reversibles</li><li>no describen una expansión libre.</li></ul>\n<div class=\"equation\" data-tex=\"TV^{\\gamma-1}=\\mathrm{constante},\\quad \\gamma=\\frac{C_{p,m}}{C_{V,m}},\\quad \\frac{V_b}{V_a}=\\frac{V_c}{V_d}\">T V<sup>γ−1</sup> = constante en cada adiabática;   γ = C<sub>p,m</sub>/C<sub>V,m</sub>;   V<sub>b</sub>/V<sub>a</sub> = V<sub>c</sub>/V<sub>d</sub>.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"T\">T</span> es temperatura en <span data-tex=\"\\mathrm{K}\">K</span> y <span data-tex=\"V\">V</span> volumen en <span data-tex=\"\\mathrm{m}^{3}\">m<sup>3</sup></span>. <span data-tex=\"\\gamma \">γ</span>, «gamma», es adimensional</li><li><span data-tex=\"C_{p,m}\">C<sub>p,m</sub></span> y <span data-tex=\"C_{V,m}\">C<sub>V,m</sub></span> son capacidades caloríficas molares a presión y volumen constantes, en <span data-tex=\"\\mathrm{J}/(\\mathrm{mol}\\,\\mathrm{K})\">J/(mol·K)</span>. La relación adiabática supone gas ideal con estas capacidades aproximadamente constantes. Su «constante» depende de la trayectoria, no es universal. Aplicarla a las dos adiabáticas y dividir las relaciones produce la igualdad de razones de volumen.</li></ul>\n<h2>El límite que no depende del gas</h2><div class=\"concept-intro\"><p class=\"concept-summary\">El límite depende de las temperaturas absolutas de los focos, no de elegir un gas mejor. Toda máquina real entre esos focos tiene menor rendimiento.</p><figure class=\"concept-figure\"><img alt=\"El rendimiento máximo baja al acercarse las temperaturas de los focos. Se usan temperaturas absolutas; el extremo de foco frío a cero kelvin no es alcanzable.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/eficiencia.svg\" width=\"600\"/><figcaption>Diagrama propio. El rendimiento máximo baja al acercarse las temperaturas de los focos. Se usan temperaturas absolutas; el extremo de foco frío a cero kelvin no es alcanzable.</figcaption></figure></div>\n<div class=\"equation\" data-tex=\"\\frac{Q_C}{Q_H}=\\frac{T_C}{T_H},\\quad \\eta_{\\mathrm{Carnot}}=1-\\frac{T_C}{T_H},\\quad \\eta\\leq\\eta_{\\mathrm{Carnot}}\">Q<sub>C</sub>/Q<sub>H</sub> = T<sub>C</sub>/T<sub>H</sub>;   η<sub>Carnot</sub> = 1 − T<sub>C</sub>/T<sub>H</sub>;   η ≤ η<sub>Carnot</sub>.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"Q_{C}\">Q<sub>C</sub></span> y <span data-tex=\"Q_{H}\">Q<sub>H</sub></span> son calores positivos en <span data-tex=\"\\mathrm{J}\">J</span></li><li><span data-tex=\"T_{C}\">T<sub>C</sub></span> y <span data-tex=\"T_{H}\">T<sub>H</sub></span> son temperaturas absolutas en <span data-tex=\"\\mathrm{K}\">K</span>. <span data-tex=\"\\eta \">η</span> y <span data-tex=\"\\eta _{Carnot}\">η<sub>Carnot</sub></span> son eficiencias sin unidades. La razón de calores y la igualdad de eficiencia corresponden al caso reversible</li><li>la desigualdad se aplica a motores entre esas dos fuentes. La igualdad no depende de la sustancia de trabajo.</li></ul>\n<p>Si una máquina superara a Carnot, podría impulsar un Carnot invertido y cancelar el intercambio con una de las fuentes dejando conversión completa de calor de una sola fuente en trabajo. Eso violaría Kelvin–Planck. Aplicando el argumento a dos máquinas reversibles se concluye que todas tienen la misma eficiencia entre las mismas temperaturas.</p>\n<div class=\"equation\" data-tex=\"\\mathrm{COP}_R\\leq\\frac{T_C}{T_H-T_C},\\qquad \\mathrm{COP}_{BC}\\leq\\frac{T_H}{T_H-T_C}\">COP<sub>R</sub> ≤ T<sub>C</sub>/(T<sub>H</sub> − T<sub>C</sub>);   COP<sub>BC</sub> ≤ T<sub>H</sub>/(T<sub>H</sub> − T<sub>C</sub>).</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"\\mathrm{COP}_{R}\">COP<sub>R</sub></span> y <span data-tex=\"\\mathrm{COP}_{BC}\">COP<sub>BC</sub></span> son rendimientos adimensionales de refrigeración y calefacción</li><li>las <span data-tex=\"T\">T</span> son temperaturas de fuentes en <span data-tex=\"\\mathrm{K}\">K</span>. La igualdad corresponde al dispositivo reversible. Con temperaturas variables de cuerpos finitos no se usa una única pareja de temperaturas sin justificarla.</li></ul>\n<ul class=\"symbol-list\"><li>Para convertir una lectura Celsius a kelvin, suma 273,15: por ejemplo, 25 + 273,15 = 298,15; la temperatura es 298,15 K. En leyes de gases y cocientes termodinámicos usa siempre temperatura absoluta. <a href=\"calor-temperatura-equilibrio-escalas.html\">Ver la conversión paso a paso</a>.</li><li>el <span data-tex=\"\\mathrm{COP}\">COP</span> reversible crece, sin prometer capacidad frigorífica infinita ni potencia finita en el límite ideal.</li></ul>\n<section class=\"derivation\" id=\"fundamento\"><h2>Cómo se obtienen las fórmulas, paso a paso</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Para el cálculo explícito usamos un gas ideal de capacidades constantes en un ciclo reversible. El teorema de Carnot extiende el límite a cualquier sustancia mediante la segunda ley.</p><figure class=\"concept-figure\"><img alt=\"En una isoterma ideal la presión disminuye al aumentar el volumen. La integral de 1/V produce el logaritmo en la fórmula del trabajo.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/isoterma.svg\" width=\"600\"/><figcaption>Diagrama propio. En una isoterma ideal la presión disminuye al aumentar el volumen. La integral de 1/V produce el logaritmo en la fórmula del trabajo.</figcaption></figure></div><ol><li><p>En las isotermas, ΔU = 0 y el calor es igual al trabajo. Escribe como positivas las magnitudes absorbida y cedida.</p><div class=\"equation\" data-tex=\"Q_H=nRT_H\\ln\\frac{V_b}{V_a},\\qquad Q_C=nRT_C\\ln\\frac{V_c}{V_d}\">Q_H=nRT_H\\ln\\frac{V_b}{V_a},\\qquad Q_C=nRT_C\\ln\\frac{V_c}{V_d}</div></li><li><p>Las adiabáticas b→c y d→a satisfacen TV elevado a γ−1 constante. Divide sus relaciones para cancelar las temperaturas.</p><div class=\"equation\" data-tex=\"T_HV_b^{\\gamma-1}=T_CV_c^{\\gamma-1},\\quad T_HV_a^{\\gamma-1}=T_CV_d^{\\gamma-1}\\quad\\Longrightarrow\\quad\\frac{V_b}{V_a}=\\frac{V_c}{V_d}\">T_HV_b^{\\gamma-1}=T_CV_c^{\\gamma-1},\\quad T_HV_a^{\\gamma-1}=T_CV_d^{\\gamma-1}\\quad\\Longrightarrow\\quad\\frac{V_b}{V_a}=\\frac{V_c}{V_d}</div></li><li><p>Los logaritmos son iguales. Al dividir los calores, desaparecen n, R y las razones de volumen.</p><div class=\"equation\" data-tex=\"\\frac{Q_C}{Q_H}=\\frac{T_C}{T_H}\\quad\\Longrightarrow\\quad\\eta_C=1-\\frac{T_C}{T_H}\">\\frac{Q_C}{Q_H}=\\frac{T_C}{T_H}\\quad\\Longrightarrow\\quad\\eta_C=1-\\frac{T_C}{T_H}</div></li><li><p>Para el ciclo invertido, sustituye la misma razón en las definiciones de COP. Los dispositivos reales tienen valores inferiores.</p><div class=\"equation\" data-tex=\"\\mathrm{COP}_{R,C}=\\frac{Q_C}{Q_H-Q_C}=\\frac{T_C}{T_H-T_C},\\qquad\\mathrm{COP}_{BC,C}=\\frac{T_H}{T_H-T_C}\">\\mathrm{COP}_{R,C}=\\frac{Q_C}{Q_H-Q_C}=\\frac{T_C}{T_H-T_C},\\qquad\\mathrm{COP}_{BC,C}=\\frac{T_H}{T_H-T_C}</div></li></ol><p class=\"derivation-source\">Desarrollo propio a partir de las definiciones y los principios citados en esta lección. Las condiciones indicadas son parte de cada resultado.</p></section><section class=\"exercise\"><h3>Ejercicio original: un ciclo completo con balance por etapas</h3><p>Un gas ideal monoatómico de <span data-tex=\"0,500 \\mathrm{mol}\">0,500 mol</span> opera reversiblemente entre <span data-tex=\"600 \\mathrm{K}\">600 K</span> y <span data-tex=\"300 \\mathrm{K}\">300 K</span>. Durante la isoterma caliente su volumen se multiplica por 3. Usa <span data-tex=\"R \\approx  8,314 \\mathrm{J}/(\\mathrm{mol}\\,\\mathrm{K})\">R ≈ 8,314 J/(mol·K)</span>, <span data-tex=\"C_{V,m}\">C<sub>V,m</sub></span> = 3R/2 y <span data-tex=\"\\gamma  = 5/3\">γ = 5/3</span>, valores exactos dentro del modelo monoatómico clásico de capacidades constantes. Obtén los calores, trabajos y cambios de energía interna.</p>\n<div class=\"solution\"><h3>Solución paso a paso</h3><ol><li><strong>Isoterma caliente.</strong> <span data-tex=\"\\ln (3) \\approx  1,098612\">ln(3) ≈ 1,098612</span>. <span data-tex=\"Q_{H} = 0,500 \\times  8,314 \\times  600 \\times  \\ln (3)\">Q<sub>H</sub> = 0,500 × 8,314 × 600 × ln(3)</span> ≈ <strong><span data-tex=\"2740,2 \\mathrm{J}\">2740,2 J</span></strong>. Para gas ideal isotérmico <span data-tex=\"\\Delta U = 0\">ΔU = 0</span> y <span data-tex=\"W = Q\">W = Q</span>: el gas entrega <span data-tex=\"2740,2 \\mathrm{J}\">2740,2 J</span>.</li><li><strong>Adiabática de expansión.</strong> Usamos <span data-tex=\"\\Delta U = nC_{V,m}(T_{f} - T_{i})\">ΔU = nC<sub>V,m</sub>(T<sub>f</sub> − T<sub>i</sub>)</span>, con <span data-tex=\"\\Delta U\">ΔU</span> en <span data-tex=\"\\mathrm{J}\">J</span>, <span data-tex=\"n\">n</span> en <span data-tex=\"\\mathrm{mol}\">mol</span>, <span data-tex=\"C_{V,m}\">C<sub>V,m</sub></span> en <span data-tex=\"\\mathrm{J}/(\\mathrm{mol}\\,\\mathrm{K})\">J/(mol·K)</span> y <span data-tex=\"T\">T</span> en <span data-tex=\"\\mathrm{K}\">K</span>. Resulta <span data-tex=\"\\Delta U = 0,500 \\times  12,471 \\times  (300 - 600)\">ΔU = 0,500 × 12,471 × (300 − 600)</span> = −<span data-tex=\"1870,65 \\mathrm{J}\">1870,65 J</span>. Como <span data-tex=\"Q = 0\">Q = 0</span>, <span data-tex=\"W\">W</span> = −<span data-tex=\"\\Delta U\">ΔU</span> = +<span data-tex=\"1870,65 \\mathrm{J}\">1870,65 J</span>.</li><li><strong>Isoterma fría.</strong> Las adiabáticas imponen <span data-tex=\"V_{c}/V_{d} = 3\">V<sub>c</sub>/V<sub>d</sub> = 3</span>. La magnitud rechazada es <span data-tex=\"Q_{C} = 0,500 \\times  8,314 \\times  300 \\times  \\ln (3)\">Q<sub>C</sub> = 0,500 × 8,314 × 300 × ln(3)</span> ≈ <strong><span data-tex=\"1370,1 \\mathrm{J}\">1370,1 J</span></strong>. Con signos para el gas, <span data-tex=\"Q = W\">Q = W</span> = −<span data-tex=\"1370,1 \\mathrm{J}\">1370,1 J</span> y <span data-tex=\"\\Delta U = 0\">ΔU = 0</span>.</li><li><strong>Adiabática de compresión.</strong> <span data-tex=\"Q = 0\">Q = 0</span>, <span data-tex=\"\\Delta U\">ΔU</span> = +<span data-tex=\"1870,65 \\mathrm{J}\">1870,65 J</span> y <span data-tex=\"W\">W</span> = −<span data-tex=\"1870,65 \\mathrm{J}\">1870,65 J</span>. Las contribuciones de trabajo de las dos adiabáticas se cancelan.</li><li><strong>Sumar el ciclo.</strong> <span data-tex=\"W_{\\mathrm{sal}} \\approx  2740,2 - 1370,1\">W<sub>sal</sub> ≈ 2740,2 − 1370,1</span> = <strong><span data-tex=\"1370,1 \\mathrm{J}\">1370,1 J</span></strong>; <span data-tex=\"\\Delta U\">ΔU</span> total = 0. La eficiencia es <span data-tex=\"1370,1/2740,2\">1370,1/2740,2</span> = <strong>0,500</strong>, igual a <span data-tex=\"1 - 300/600\">1 − 300/600</span>. Ningún motor entre esas mismas dos fuentes puede superar el 50 %.</li><li><strong>Invertir el ciclo.</strong> El refrigerador reversible extrae <span data-tex=\"1370,1 \\mathrm{J}\">1370,1 J</span> del frío consumiendo <span data-tex=\"1370,1 \\mathrm{J}\">1370,1 J</span>: <span data-tex=\"\\mathrm{COP}_{R} = 1\">COP<sub>R</sub> = 1</span>. Como bomba de calor entrega <span data-tex=\"2740,2 \\mathrm{J}\">2740,2 J</span> con ese trabajo: <span data-tex=\"\\mathrm{COP}_{BC} = 2\">COP<sub>BC</sub> = 2</span>.</li></ol></div></section>\n<details><summary>Autoevaluación: ¿un mejor gas puede superar el límite de Carnot?</summary><p>No. La sustancia afecta los tamaños, presiones y detalles del dispositivo, pero el límite entre dos fuentes depende únicamente de sus temperaturas absolutas. Un equipo real puede mejorar acercándose a ese límite al reducir irreversibilidades.</p></details>\n<ul class=\"symbol-list\"><li>Referencias comprobadas: Sears, capítulo 20, sección 20.6, pp. impresas 684–686, construcción y ecuaciones del ciclo</li><li>pp. 687–688, balances por etapas</li><li>p. 688, refrigerador de Carnot</li><li>p. 689, teorema de máxima eficiencia. Los datos numéricos del ejercicio son originales.</li></ul>\n<ul class=\"symbol-list\"><li>Contraste bibliográfico: Douglas Figueroa, <cite>Fluidos y termodinámica</cite>, Física para Ciencias e Ingeniería, vol. 4, 3.ª edición (2008), capítulo 5, apartado «El ciclo de Carnot», p. impresa 267 (PDF 137, derecha), y apartados «La eficiencia en el ciclo de Carnot» y «Teorema de Carnot», p. 268 (PDF 138, izquierda). Se contrastaron la sucesión de dos isotermas y dos adiabáticas reversibles, la dependencia del rendimiento respecto a las temperaturas de los focos y su independencia de la sustancia de trabajo. Lectura de las secciones en la caché OCR</li><li>correspondencia de páginas impresas y PDF cotejada con <cite>figueroa-fuentes.md</cite>. Las páginas PDF se cuentan desde 1.</li></ul><h2>Derivación de las etapas que fijan el límite</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Integra el trabajo en las isotermas y relaciona sus volúmenes con las adiabáticas. Así se cancelan los factores del gas y quedan las temperaturas.</p><figure class=\"concept-figure\"><img alt=\"En una isoterma ideal la presión disminuye al aumentar el volumen. La integral de 1/V produce el logaritmo en la fórmula del trabajo.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/isoterma.svg\" width=\"600\"/><figcaption>Diagrama propio. En una isoterma ideal la presión disminuye al aumentar el volumen. La integral de 1/V produce el logaritmo en la fórmula del trabajo.</figcaption></figure></div><p>Para gas ideal isotérmico, la energía interna no varía. Con un pistón reversible, <span data-tex=\"\\delta W = p \\mathrm dV\">δW = p dV</span> y <span data-tex=\"p = nRT/V\">p = nRT/V</span>. La primera ley se integra así:</p><div class=\"equation\" data-tex=\"Q_{\\mathrm{rev}}=W=\\int_{V_i}^{V_f}\\frac{nRT}{V}\\,\\mathrm dV=nRT\\ln\\frac{V_f}{V_i}\">Calor reversible = trabajo = integral de nRT/V dV = nRT ln(V final/V inicial).</div><p>En una adiabática reversible, <span data-tex=\"nC_{V,m} \\mathrm dT\">nC<sub>V,m</sub> dT</span> = −<span data-tex=\"nRT \\mathrm dV/V\">nRT dV/V</span>. Dividir por la temperatura e integrar con capacidad constante produce la relación adiabática ya indicada. Aplicarla a ambas ramas elimina las razones de volumen de los calores. El resultado no requiere usar esa relación de gas ideal para otras sustancias: el argumento de la segunda ley extiende el límite a toda máquina reversible.</p><h2>Símbolos y unidades de esta página</h2><ul class=\"symbol-list\"><li>Q_H — Magnitud del calor intercambiado con la fuente caliente; unidad: <span data-tex=\"\\mathrm{J}\">J</span>.</li><li>Q_C — Magnitud del calor intercambiado con la fuente fría; unidad: <span data-tex=\"\\mathrm{J}\">J</span>.</li><li><span data-tex=\"n\">n</span> — Cantidad de sustancia; unidad: <span data-tex=\"\\mathrm{mol}\">mol</span>.</li><li><span data-tex=\"R\">R</span> — Constante molar de los gases; unidad: <span data-tex=\"\\mathrm{J\\,mol^{-1}\\,K^{-1}}\">\\mathrm{J·mol<sup>-1</sup>·K<sup>-1</sup>}</span>.</li><li>T_H — Temperatura del depósito caliente; unidad: <span data-tex=\"\\mathrm{K}\">K</span>.</li><li>T_C — Temperatura del depósito frío; unidad: <span data-tex=\"\\mathrm{K}\">K</span>.</li><li>V_a — Volumen del estado a; unidad: <span data-tex=\"\\mathrm{m^3}\">m^3</span>.</li><li>V_b — Volumen del estado b; unidad: <span data-tex=\"\\mathrm{m^3}\">m^3</span>.</li><li>V_c — Volumen del estado <span data-tex=\"c\">c</span>; unidad: <span data-tex=\"\\mathrm{m^3}\">m^3</span>.</li><li>V_d — Volumen del estado d; unidad: <span data-tex=\"\\mathrm{m^3}\">m^3</span>.</li><li><span data-tex=\"T\">T</span> — Temperatura absoluta; unidad: <span data-tex=\"\\mathrm{K}\">K</span>.</li><li><span data-tex=\"V\">V</span> — Volumen; unidad: <span data-tex=\"\\mathrm{m^3}\">m^3</span>.</li><li><span data-tex=\"\\gamma\">γ</span> — Razón de capacidades caloríficas molares; unidad: <span data-tex=\"1\">adimensional</span>.</li><li><span data-tex=\"C_{p,m}\">C<sub>p,m</sub></span> — Capacidad calorífica molar a presión constante; unidad: <span data-tex=\"\\mathrm{J\\,mol^{-1}\\,K^{-1}}\">\\mathrm{J·mol<sup>-1</sup>·K<sup>-1</sup>}</span>.</li><li><span data-tex=\"C_{V,m}\">C<sub>V,m</sub></span> — Capacidad calorífica molar a volumen constante; unidad: <span data-tex=\"\\mathrm{J\\,mol^{-1}\\,K^{-1}}\">\\mathrm{J·mol<sup>-1</sup>·K<sup>-1</sup>}</span>.</li><li><span data-tex=\"\\eta\">η</span> — Eficiencia térmica; unidad: <span data-tex=\"1\">adimensional</span>.</li><li><span data-tex=\"\\mathrm{COP}_R\">COP_R</span> — Coeficiente de rendimiento frigorífico; unidad: <span data-tex=\"1\">adimensional</span>.</li><li><span data-tex=\"\\mathrm{COP}_{BC}\">COP<sub>BC</sub></span> — Coeficiente de rendimiento de calefacción; unidad: <span data-tex=\"1\">adimensional</span>.</li><li><span data-tex=\"Q_{\\mathrm{rev}}\">Q<sub>rev</sub></span> — Calor con signo del camino reversible auxiliar; unidad: <span data-tex=\"\\mathrm{J}\">J</span>.</li><li><span data-tex=\"W\">W</span> — Trabajo realizado por el sistema; unidad: <span data-tex=\"\\mathrm{J}\">J</span>.</li><li>V_i — Volumen inicial; unidad: <span data-tex=\"\\mathrm{m^3}\">m^3</span>.</li><li>V_f — Volumen final; unidad: <span data-tex=\"\\mathrm{m^3}\">m^3</span>.</li></ul><p>Los subíndices inicial y final indican estados; los de fuente y frontera identifican lugares. Los incrementos conservan las unidades de la propiedad correspondiente.</p><figure class=\"concept-figure\"><svg aria-labelledby=\"entropy-fig-3\" role=\"img\" style=\"width:100%;height:auto;background:#faf8f5;font-family:system-ui,sans-serif;font-size:18px\" viewbox=\"0 0 600 320\" xmlns=\"http://www.w3.org/2000/svg\"><title id=\"entropy-fig-3\">Ciclo de Carnot en coordenadas presión y volumen, con dos isotermas y dos adiabáticas</title><defs><marker id=\"entropy-arrow-3\" markerheight=\"7\" markerwidth=\"7\" orient=\"auto-start-reverse\" refx=\"9\" refy=\"5\" viewbox=\"0 0 10 10\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#242424\"></path></marker></defs><text fill=\"#242424\" text-anchor=\"start\" x=\"25\" y=\"25\">Carnot ideal · sentido a → b → c → d → a</text><line marker-end=\"url(#entropy-arrow-3)\" stroke=\"#242424\" stroke-width=\"3\" x1=\"75\" x2=\"555\" y1=\"257\" y2=\"257\"></line><line marker-end=\"url(#entropy-arrow-3)\" stroke=\"#242424\" stroke-width=\"3\" x1=\"75\" x2=\"75\" y1=\"257\" y2=\"42\"></line><text fill=\"#242424\" text-anchor=\"start\" x=\"18\" y=\"53\">p (Pa)</text><text fill=\"#242424\" text-anchor=\"start\" x=\"500\" y=\"287\">V (m³)</text><polyline fill=\"none\" points=\"150.00,65.00 151.25,68.15 152.50,71.19 153.75,74.14 155.00,77.00 156.25,79.77 157.50,82.45 158.75,85.06 160.00,87.59 161.25,90.04 162.50,92.43 163.75,94.75 165.00,97.00 166.25,99.19 167.50,101.32 168.75,103.40 170.00,105.42 171.25,107.39 172.50,109.31 173.75,111.18 175.00,113.00 176.25,114.78 177.50,116.51 178.75,118.20 180.00,119.86 181.25,121.47 182.50,123.05 183.75,124.59 185.00,126.09 186.25,127.56 187.50,129.00 188.75,130.41 190.00,131.78 191.25,133.13 192.50,134.45 193.75,135.74 195.00,137.00 196.25,138.24 197.50,139.45 198.75,140.64 200.00,141.80 201.25,142.94 202.50,144.06 203.75,145.16 205.00,146.23 206.25,147.29 207.50,148.32 208.75,149.34 210.00,150.33 211.25,151.31 212.50,152.27 213.75,153.22 215.00,154.14 216.25,155.05 217.50,155.95 218.75,156.83 220.00,157.69 221.25,158.54 222.50,159.37 223.75,160.19 225.00,161.00\" stroke=\"#7e2836\" stroke-width=\"3\"></polyline><line marker-end=\"url(#entropy-arrow-3)\" stroke=\"#7e2836\" stroke-width=\"3\" x1=\"185.0\" x2=\"190.0\" y1=\"126.0909090909091\" y2=\"131.78260869565216\"></line><polyline fill=\"none\" points=\"225.00,161.00 229.57,165.68 234.14,170.01 238.71,174.02 243.28,177.75 247.86,181.21 252.43,184.44 257.00,187.45 261.57,190.26 266.14,192.90 270.71,195.38 275.28,197.70 279.85,199.89 284.42,201.96 288.99,203.90 293.57,205.74 298.14,207.48 302.71,209.12 307.28,210.68 311.85,212.16 316.42,213.57 320.99,214.91 325.56,216.18 330.13,217.39 334.71,218.54 339.28,219.65 343.85,220.70 348.42,221.71 352.99,222.67 357.56,223.59 362.13,224.47 366.70,225.31 371.27,226.13 375.85,226.90 380.42,227.65 384.99,228.37 389.56,229.06 394.13,229.72 398.70,230.36 403.27,230.98 407.84,231.57 412.41,232.14 416.98,232.69 421.56,233.22 426.13,233.74 430.70,234.23 435.27,234.71 439.84,235.18 444.41,235.62 448.98,236.06 453.55,236.48 458.12,236.88 462.70,237.28 467.27,237.66 471.84,238.03 476.41,238.39 480.98,238.74 485.55,239.07 490.12,239.40 494.69,239.72 499.26,240.03\" stroke=\"#285b70\" stroke-width=\"3\"></polyline><line marker-end=\"url(#entropy-arrow-3)\" stroke=\"#285b70\" stroke-width=\"3\" x1=\"352.9898987322333\" x2=\"371.2741699796952\" y1=\"222.6672725470833\" y2=\"226.12547050787927\"></line><polyline fill=\"none\" points=\"499.26,240.03 495.73,239.89 492.19,239.74 488.66,239.59 485.12,239.44 481.59,239.29 478.05,239.14 474.52,238.98 470.98,238.82 467.44,238.65 463.91,238.49 460.37,238.32 456.84,238.14 453.30,237.97 449.77,237.79 446.23,237.61 442.70,237.42 439.16,237.23 435.62,237.03 432.09,236.84 428.55,236.64 425.02,236.43 421.48,236.22 417.95,236.01 414.41,235.79 410.88,235.56 407.34,235.34 403.80,235.10 400.27,234.86 396.73,234.62 393.20,234.37 389.66,234.12 386.13,233.86 382.59,233.59 379.06,233.32 375.52,233.04 371.98,232.76 368.45,232.46 364.91,232.17 361.38,231.86 357.84,231.54 354.31,231.22 350.77,230.89 347.24,230.55 343.70,230.20 340.17,229.85 336.63,229.48 333.09,229.10 329.56,228.72 326.02,228.32 322.49,227.91 318.95,227.49 315.42,227.05 311.88,226.60 308.35,226.14 304.81,225.67 301.27,225.18 297.74,224.68 294.20,224.15 290.67,223.62 287.13,223.06\" stroke=\"#7e2836\" stroke-width=\"3\"></polyline><line marker-end=\"url(#entropy-arrow-3)\" stroke=\"#7e2836\" stroke-width=\"3\" x1=\"400.26911934581193\" x2=\"386.1269837220809\" y1=\"234.86448337155156\" y2=\"233.8583235248039\"></line><polyline fill=\"none\" points=\"287.13,223.06 284.85,222.44 282.56,221.80 280.28,221.15 277.99,220.47 275.70,219.78 273.42,219.06 271.13,218.32 268.85,217.56 266.56,216.77 264.28,215.96 261.99,215.12 259.71,214.25 257.42,213.35 255.13,212.43 252.85,211.47 250.56,210.48 248.28,209.45 245.99,208.38 243.71,207.28 241.42,206.14 239.14,204.95 236.85,203.72 234.56,202.44 232.28,201.12 229.99,199.74 227.71,198.30 225.42,196.81 223.14,195.25 220.85,193.63 218.57,191.94 216.28,190.18 213.99,188.33 211.71,186.41 209.42,184.40 207.14,182.29 204.85,180.09 202.57,177.78 200.28,175.36 198.00,172.81 195.71,170.14 193.43,167.33 191.14,164.37 188.85,161.25 186.57,157.95 184.28,154.48 182.00,150.80 179.71,146.91 177.43,142.79 175.14,138.41 172.86,133.76 170.57,128.81 168.28,123.53 166.00,117.89 163.71,111.87 161.43,105.42 159.14,98.49 156.86,91.05 154.57,83.03 152.29,74.37 150.00,65.00\" stroke=\"#285b70\" stroke-width=\"3\"></polyline><line marker-end=\"url(#entropy-arrow-3)\" stroke=\"#285b70\" stroke-width=\"3\" x1=\"223.1370849898476\" x2=\"213.99494936611666\" y1=\"195.25094101575854\" y2=\"188.33454509416657\"></line><text fill=\"#242424\" text-anchor=\"start\" x=\"128\" y=\"61.0\">a</text><text fill=\"#242424\" text-anchor=\"start\" x=\"234\" y=\"153.0\">b</text><text fill=\"#242424\" text-anchor=\"start\" x=\"507.26406871192853\" y=\"243.02943725152286\">c</text><text fill=\"#242424\" text-anchor=\"start\" x=\"267.13203435596427\" y=\"245.05887450304573\">d</text><text fill=\"#7e2836\" text-anchor=\"start\" x=\"283\" y=\"85\">Isotermas: 600 K y 300 K</text><text fill=\"#285b70\" text-anchor=\"start\" x=\"282\" y=\"111\">Adiabáticas: Q = 0</text><text fill=\"#242424\" text-anchor=\"start\" x=\"30\" y=\"312\">Escala: nR = 1 J/K; γ = 5/3; área = trabajo neto</text><text fill=\"#242424\" text-anchor=\"middle\" x=\"150\" y=\"279\">1</text><text fill=\"#242424\" text-anchor=\"middle\" x=\"225\" y=\"279\">2</text><text fill=\"#242424\" text-anchor=\"middle\" x=\"375\" y=\"279\">4</text><text fill=\"#242424\" text-anchor=\"middle\" x=\"525\" y=\"279\">6</text><text fill=\"#242424\" text-anchor=\"end\" x=\"67\" y=\"167.0\">300</text><text fill=\"#242424\" text-anchor=\"end\" x=\"67\" y=\"71.0\">600</text></svg><figcaption>Gráfico original calculado para un gas ideal. Burdeos: isotermas; azul: adiabáticas reversibles. La curva fría se recorre hacia volúmenes menores y el área encerrada es trabajo positivo. La escala ilustrativa difiere de los datos del ejercicio resuelto.</figcaption></figure><section class=\"sears-recommendations\"><h2>Ejercicios recomendados de Sears</h2><p>Sears, Zemansky, Young y Freedman, <cite>Física universitaria</cite>, 12.ª edición, volumen 1, capítulo 20. Numeración y páginas impresas verificadas en el texto. Las orientaciones siguientes son originales.</p><p>Repaso combinado: reutiliza los balances de motor y refrigerador de las páginas 2–3 antes de imponer reversibilidad.</p><ol><li><strong>20.13</strong> — sección 20.6, p. impresa 703. Básico: inferir la temperatura fría y el trabajo de una máquina reversible.</li><li><strong>20.14</strong> — sección 20.6, p. impresa 703. Básico: relacionar razón de temperaturas, calor rechazado y eficiencia.</li><li><strong>20.15</strong> — sección 20.6, p. impresa 703. Intermedio: recuperar la temperatura caliente a partir del rendimiento y de la fuente fría.</li><li><strong>20.16</strong> — sección 20.6, p. impresa 703. Intermedio: combinar calor latente de congelación y trabajo mínimo de refrigeración.</li><li><strong>20.17</strong> — sección 20.6, p. impresa 704. Intermedio: conectar el calor por ciclo con frecuencia, potencia requerida y COP reversible.</li><li><strong>20.18</strong> — sección 20.6, p. impresa 704. Intermedio: decidir cuándo el dispositivo opera como motor o refrigerador según sus fuentes.</li><li><strong>20.20</strong> — sección 20.6, p. impresa 704. Intermedio: convertir trabajo de Carnot en un número mínimo de ciclos para elevar una carga.</li><li><strong>20.21</strong> — sección 20.6, p. impresa 704. Básico: reconstruir trabajo por ciclo desde la eficiencia y el calor rechazado.</li><li><strong>20.22</strong> — sección 20.6, p. impresa 704. Intermedio: usar hielo fundido como medida del rechazo térmico y obtener el trabajo.</li><li><strong>20.23</strong> — sección 20.6, p. impresa 704. Intermedio: combinar el límite térmico con la frecuencia para acotar la potencia útil.</li><li><strong>20.24</strong> — sección 20.6, p. impresa 704. Intermedio: deducir la relación entre eficiencia de motor y COP frigorífico y estudiar sus límites.</li><li><strong>20.37</strong> — sección Problemas; aplica 20.6, p. impresa 705. Intermedio: comparar áreas de dos ciclos de Carnot al cambiar la temperatura fría.</li><li><strong>20.51</strong> — sección Problemas; aplica 20.6, p. impresa 707. Avanzado: demostrar qué ocurre con el rendimiento al encadenar dos motores reversibles.</li><li><strong>20.60</strong> — sección Problemas; aplica 20.6 y 20.7, p. impresa 708. Avanzado: construir el diagrama temperatura–entropía y relacionar área reversible con calor.</li></ol></section>",
+      "formulas": [
+        {
+          "title": "Calores de las isotermas de Carnot",
+          "latex": "Q_H=nRT_H\\ln\\frac{V_b}{V_a},\\qquad Q_C=nRT_C\\ln\\frac{V_c}{V_d}",
+          "symbols": [
+            {
+              "latex": "Q_H",
+              "meaning": "Magnitud del calor intercambiado con la fuente caliente",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "Q_C",
+              "meaning": "Magnitud del calor intercambiado con la fuente fría",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "n",
+              "meaning": "Cantidad de sustancia",
+              "unit": "\\mathrm{mol}"
+            },
+            {
+              "latex": "R",
+              "meaning": "Constante molar de los gases",
+              "unit": "\\mathrm{J\\,mol^{-1}\\,K^{-1}}"
+            },
+            {
+              "latex": "T_H",
+              "meaning": "Temperatura del depósito caliente",
+              "unit": "\\mathrm{K}"
+            },
+            {
+              "latex": "T_C",
+              "meaning": "Temperatura del depósito frío",
+              "unit": "\\mathrm{K}"
+            },
+            {
+              "latex": "V_a",
+              "meaning": "Volumen del estado a",
+              "unit": "\\mathrm{m^3}"
+            },
+            {
+              "latex": "V_b",
+              "meaning": "Volumen del estado b",
+              "unit": "\\mathrm{m^3}"
+            },
+            {
+              "latex": "V_c",
+              "meaning": "Volumen del estado c",
+              "unit": "\\mathrm{m^3}"
+            },
+            {
+              "latex": "V_d",
+              "meaning": "Volumen del estado d",
+              "unit": "\\mathrm{m^3}"
+            }
+          ],
+          "conditions": "Gas ideal, isotermas reversibles; Q_C es la magnitud positiva rechazada."
+        },
+        {
+          "title": "Adiabáticas reversibles",
+          "latex": "TV^{\\gamma-1}=\\mathrm{constante},\\quad \\gamma=\\frac{C_{p,m}}{C_{V,m}},\\quad \\frac{V_b}{V_a}=\\frac{V_c}{V_d}",
+          "symbols": [
+            {
+              "latex": "T",
+              "meaning": "Temperatura absoluta",
+              "unit": "\\mathrm{K}"
+            },
+            {
+              "latex": "V",
+              "meaning": "Volumen",
+              "unit": "\\mathrm{m^3}"
+            },
+            {
+              "latex": "\\gamma",
+              "meaning": "Razón de capacidades caloríficas molares",
+              "unit": "1"
+            },
+            {
+              "latex": "C_{p,m}",
+              "meaning": "Capacidad calorífica molar a presión constante",
+              "unit": "\\mathrm{J\\,mol^{-1}\\,K^{-1}}"
+            },
+            {
+              "latex": "C_{V,m}",
+              "meaning": "Capacidad calorífica molar a volumen constante",
+              "unit": "\\mathrm{J\\,mol^{-1}\\,K^{-1}}"
+            },
+            {
+              "latex": "V_a",
+              "meaning": "Volumen del estado a",
+              "unit": "\\mathrm{m^3}"
+            },
+            {
+              "latex": "V_b",
+              "meaning": "Volumen del estado b",
+              "unit": "\\mathrm{m^3}"
+            },
+            {
+              "latex": "V_c",
+              "meaning": "Volumen del estado c",
+              "unit": "\\mathrm{m^3}"
+            },
+            {
+              "latex": "V_d",
+              "meaning": "Volumen del estado d",
+              "unit": "\\mathrm{m^3}"
+            }
+          ],
+          "conditions": "Gas ideal con capacidades constantes; última igualdad para las dos adiabáticas del ciclo de Carnot."
+        },
+        {
+          "title": "Límite de Carnot",
+          "latex": "\\frac{Q_C}{Q_H}=\\frac{T_C}{T_H},\\quad \\eta_{\\mathrm{Carnot}}=1-\\frac{T_C}{T_H},\\quad \\eta\\leq\\eta_{\\mathrm{Carnot}}",
+          "symbols": [
+            {
+              "latex": "Q_C",
+              "meaning": "Magnitud del calor intercambiado con la fuente fría",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "Q_H",
+              "meaning": "Magnitud del calor intercambiado con la fuente caliente",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "T_C",
+              "meaning": "Temperatura del depósito frío",
+              "unit": "\\mathrm{K}"
+            },
+            {
+              "latex": "T_H",
+              "meaning": "Temperatura del depósito caliente",
+              "unit": "\\mathrm{K}"
+            },
+            {
+              "latex": "\\eta",
+              "meaning": "Eficiencia térmica",
+              "unit": "1"
+            }
+          ],
+          "conditions": "Razón de calores para el ciclo reversible; desigualdad para motores entre esas dos fuentes constantes."
+        },
+        {
+          "title": "Límites de refrigeración y calefacción",
+          "latex": "\\mathrm{COP}_R\\leq\\frac{T_C}{T_H-T_C},\\qquad \\mathrm{COP}_{BC}\\leq\\frac{T_H}{T_H-T_C}",
+          "symbols": [
+            {
+              "latex": "\\mathrm{COP}_R",
+              "meaning": "Coeficiente de rendimiento frigorífico",
+              "unit": "1"
+            },
+            {
+              "latex": "\\mathrm{COP}_{BC}",
+              "meaning": "Coeficiente de rendimiento de calefacción",
+              "unit": "1"
+            },
+            {
+              "latex": "T_H",
+              "meaning": "Temperatura del depósito caliente",
+              "unit": "\\mathrm{K}"
+            },
+            {
+              "latex": "T_C",
+              "meaning": "Temperatura del depósito frío",
+              "unit": "\\mathrm{K}"
+            }
+          ],
+          "conditions": "Dos depósitos con T_H mayor que T_C mayor que cero; igualdad en operación reversible."
+        },
+        {
+          "title": "Integral de una isoterma ideal",
+          "latex": "Q_{\\mathrm{rev}}=W=\\int_{V_i}^{V_f}\\frac{nRT}{V}\\,\\mathrm dV=nRT\\ln\\frac{V_f}{V_i}",
+          "symbols": [
+            {
+              "latex": "Q_{\\mathrm{rev}}",
+              "meaning": "Calor con signo del camino reversible auxiliar",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "W",
+              "meaning": "Trabajo realizado por el sistema",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "n",
+              "meaning": "Cantidad de sustancia",
+              "unit": "\\mathrm{mol}"
+            },
+            {
+              "latex": "R",
+              "meaning": "Constante molar de los gases",
+              "unit": "\\mathrm{J\\,mol^{-1}\\,K^{-1}}"
+            },
+            {
+              "latex": "T",
+              "meaning": "Temperatura absoluta",
+              "unit": "\\mathrm{K}"
+            },
+            {
+              "latex": "V",
+              "meaning": "Volumen",
+              "unit": "\\mathrm{m^3}"
+            },
+            {
+              "latex": "V_i",
+              "meaning": "Volumen inicial",
+              "unit": "\\mathrm{m^3}"
+            },
+            {
+              "latex": "V_f",
+              "meaning": "Volumen final",
+              "unit": "\\mathrm{m^3}"
+            }
+          ],
+          "conditions": "Gas ideal a temperatura constante, pistón reversible, solo trabajo de volumen."
+        }
+      ],
+      "recommendations": [
+        {
+          "number": "20.13",
+          "page": 703,
+          "focus": "Básico: inferir la temperatura fría y el trabajo de una máquina reversible."
+        },
+        {
+          "number": "20.14",
+          "page": 703,
+          "focus": "Básico: relacionar razón de temperaturas, calor rechazado y eficiencia."
+        },
+        {
+          "number": "20.15",
+          "page": 703,
+          "focus": "Intermedio: recuperar la temperatura caliente a partir del rendimiento y de la fuente fría."
+        },
+        {
+          "number": "20.16",
+          "page": 703,
+          "focus": "Intermedio: combinar calor latente de congelación y trabajo mínimo de refrigeración."
+        },
+        {
+          "number": "20.17",
+          "page": 704,
+          "focus": "Intermedio: conectar el calor por ciclo con frecuencia, potencia requerida y COP reversible."
+        },
+        {
+          "number": "20.18",
+          "page": 704,
+          "focus": "Intermedio: decidir cuándo el dispositivo opera como motor o refrigerador según sus fuentes."
+        },
+        {
+          "number": "20.20",
+          "page": 704,
+          "focus": "Intermedio: convertir trabajo de Carnot en un número mínimo de ciclos para elevar una carga."
+        },
+        {
+          "number": "20.21",
+          "page": 704,
+          "focus": "Básico: reconstruir trabajo por ciclo desde la eficiencia y el calor rechazado."
+        },
+        {
+          "number": "20.22",
+          "page": 704,
+          "focus": "Intermedio: usar hielo fundido como medida del rechazo térmico y obtener el trabajo."
+        },
+        {
+          "number": "20.23",
+          "page": 704,
+          "focus": "Intermedio: combinar el límite térmico con la frecuencia para acotar la potencia útil."
+        },
+        {
+          "number": "20.24",
+          "page": 704,
+          "focus": "Intermedio: deducir la relación entre eficiencia de motor y COP frigorífico y estudiar sus límites."
+        },
+        {
+          "number": "20.37",
+          "page": 705,
+          "focus": "Intermedio: comparar áreas de dos ciclos de Carnot al cambiar la temperatura fría."
+        },
+        {
+          "number": "20.51",
+          "page": 707,
+          "focus": "Avanzado: demostrar qué ocurre con el rendimiento al encadenar dos motores reversibles."
+        },
+        {
+          "number": "20.60",
+          "page": 708,
+          "focus": "Avanzado: construir el diagrama temperatura–entropía y relacionar área reversible con calor."
+        }
+      ]
+    },
+    {
+      "id": "calcular-entropia",
+      "title": "5. Entropía como propiedad y cálculo de sus cambios",
+      "html": "<p>La entropía permite cuantificar la dirección de los procesos. Es una propiedad del estado, como la energía interna, pero no es energía y no se conserva en general. Su cambio puede calcularse aunque la trayectoria real sea irreversible, siempre que conozcamos estados inicial y final de equilibrio y una trayectoria reversible que los conecte.</p>\n<h2>Definición macroscópica y notación</h2><div class=\"concept-intro\"><p class=\"concept-summary\">La entropía es una propiedad del estado. Para calcular su cambio, usa un camino reversible que conecte los mismos estados, aunque el proceso real no lo sea.</p><figure class=\"concept-figure\"><img alt=\"La entropía se transfiere y también se genera. Un sistema puede perder entropía si exporta más de la que recibe y genera.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/entropia.svg\" width=\"600\"/><figcaption>Diagrama propio. La entropía se transfiere y también se genera. Un sistema puede perder entropía si exporta más de la que recibe y genera.</figcaption></figure></div>\n<div class=\"equation\" data-tex=\"\\mathrm dS=\\frac{\\delta Q_{\\mathrm{rev}}}{T},\\qquad \\Delta S=S_f-S_i=\\int_i^f\\frac{\\delta Q_{\\mathrm{rev}}}{T}\">dS = δQ<sub>rev</sub>/T;   ΔS = S<sub>f</sub> − S<sub>i</sub> = ∫<sub>i</sub><sup>f</sup> δQ<sub>rev</sub>/T.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"S\">S</span> es entropía en <span data-tex=\"\\mathrm{J}/\\mathrm{K}\">J/K</span></li><li><span data-tex=\"\\Delta \">Δ</span> es diferencia final menos inicial</li><li><span data-tex=\"\\mathrm dS\">dS</span> es un cambio infinitesimal de una propiedad. <span data-tex=\"\\delta Q_{\\mathrm{rev}}\">δQ<sub>rev</sub></span> es calor infinitesimal recibido en una trayectoria reversible, en <span data-tex=\"\\mathrm{J}\">J</span></li><li>δ recuerda que el calor depende de la trayectoria. <span data-tex=\"T\">T</span> es la temperatura absoluta del sistema a lo largo de esa trayectoria, en <span data-tex=\"\\mathrm{K}\">K</span>. La integral <span data-tex=\"\\int \">∫</span> significa sumar contribuciones infinitesimales entre los estados indicados por sus límites i y <span data-tex=\"f\">f</span>. No significa dividir todo el calor por una temperatura elegida arbitrariamente.</li></ul>\n<ul class=\"symbol-list\"><li>La entropía es extensiva: dos cantidades iguales de una sustancia en el mismo estado tienen el doble de entropía que una sola. En este módulo calculamos diferencias, por lo que no necesitamos fijar un cero de entropía absoluta. La imagen de «desorden» puede orientar, pero no sustituye una definición ni un balance</li><li>la apariencia visual de un sistema no permite medir su entropía.</li></ul>\n<ul class=\"symbol-list\"><li>El subíndice rev es decisivo. Para un proceso irreversible no se sustituye sin más su calor real en la integral de definición. Se construye un camino reversible auxiliar con los mismos extremos. La entropía cambia igual en ambos caminos</li><li>el calor y el trabajo pueden ser diferentes.</li></ul>\n<h2>Tres herramientas de cálculo</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Elige la herramienta según el proceso auxiliar: temperatura constante, calentamiento con capacidad conocida o cambio de estado de un gas ideal.</p><figure class=\"concept-figure\"><img alt=\"Para un cuerpo con capacidad constante y sin cambio de fase, integrar C/T da C ln(Tf/Ti). Enfriar invierte los límites y produce un cambio negativo de entropía.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/logaritmo.svg\" width=\"600\"/><figcaption>Diagrama propio. Para un cuerpo con capacidad constante y sin cambio de fase, integrar C/T da C ln(Tf/Ti). Enfriar invierte los límites y produce un cambio negativo de entropía.</figcaption></figure></div>\n<div class=\"equation\" data-tex=\"\\Delta S=\\frac{Q_{\\mathrm{rev}}}{T},\\qquad \\Delta S_{\\mathrm{fase}}=\\frac{mL}{T_{tr}}\">ΔS = Q<sub>rev</sub>/T;   ΔS<sub>fase</sub> = mL/T<sub>tr</sub>.</div>\n<ul class=\"symbol-list\"><li>La primera igualdad vale para una transferencia reversible isotérmica: <span data-tex=\"Q_{\\mathrm{rev}}\">Q<sub>rev</sub></span> es calor con signo en <span data-tex=\"\\mathrm{J}\">J</span> y <span data-tex=\"T\">T</span> temperatura constante en <span data-tex=\"\\mathrm{K}\">K</span>. En la segunda, <span data-tex=\"m\">m</span> es masa en <span data-tex=\"\\mathrm{kg}\">kg</span>, <span data-tex=\"L\">L</span> calor latente específico absorbido en <span data-tex=\"\\mathrm{J}/\\mathrm{kg}\">J/kg</span> y <span data-tex=\"T_{tr}\">T<sub>tr</sub></span> temperatura de transición en <span data-tex=\"\\mathrm{K}\">K</span></li><li><span data-tex=\"\\Delta S\">ΔS</span> está en <span data-tex=\"\\mathrm{J}/\\mathrm{K}\">J/K</span>. Describe, por ejemplo, fusión completa en equilibrio a presión fija. Para la transformación inversa cambia el signo. <span data-tex=\"L\">L</span> y <span data-tex=\"T_{tr}\">T<sub>tr</sub></span> dependen de sustancia y presión: no son constantes universales.</li></ul>\n<div class=\"equation\" data-tex=\"\\Delta S=m\\int_{T_i}^{T_f}\\frac{c(T)}{T}\\,\\mathrm dT\\xrightarrow{c\\ \\mathrm{constante}}mc\\ln\\frac{T_f}{T_i}\">ΔS = m ∫<sub>T inicial</sub><sup>T final</sup> c(T) dT/T;   si c es constante: ΔS = mc ln(T<sub>f</sub>/T<sub>i</sub>).</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"m\">m</span> es masa en <span data-tex=\"\\mathrm{kg}\">kg</span></li><li><span data-tex=\"c(T)\">c(T)</span> es capacidad calorífica específica apropiada al proceso reversible auxiliar en <span data-tex=\"\\mathrm{J}/(\\mathrm{kg}\\,\\mathrm{K})\">J/(kg·K)</span></li><li><span data-tex=\"T\">T</span>, <span data-tex=\"T_{i}\">T<sub>i</sub></span> y <span data-tex=\"T_{f}\">T<sub>f</sub></span> son temperaturas en <span data-tex=\"\\mathrm{K}\">K</span></li><li><span data-tex=\"\\mathrm dT\">dT</span> es un incremento infinitesimal de temperatura. La integral acumula los pequeños cocientes de calor y temperatura. <span data-tex=\"\\ln \">ln</span> es logaritmo natural: <span data-tex=\"\\ln (1) = 0\">ln(1) = 0</span> y su argumento <span data-tex=\"T_{f}/T_{i}\">T<sub>f</sub>/T<sub>i</sub></span> no tiene unidades. En líquidos y sólidos usamos esta expresión sin cambio de fase y con dilatación despreciable</li><li>para un gas debe especificarse la restricción mecánica. Si <span data-tex=\"c\">c</span> varía significativamente, se conserva dentro de la integral.</li></ul>\n<div class=\"equation\" data-tex=\"\\Delta S=nC_{V,m}\\ln\\frac{T_f}{T_i}+nR\\ln\\frac{V_f}{V_i}\">ΔS = nC<sub>V,m</sub> ln(T<sub>f</sub>/T<sub>i</sub>) + nR ln(V<sub>f</sub>/V<sub>i</sub>).</div>\n<ul class=\"symbol-list\"><li>Esta expresión une estados de un gas ideal con cantidad <span data-tex=\"n\">n</span> fija en <span data-tex=\"\\mathrm{mol}\">mol</span> y capacidad molar <span data-tex=\"C_{V,m}\">C<sub>V,m</sub></span> constante en <span data-tex=\"\\mathrm{J}/(\\mathrm{mol}\\,\\mathrm{K})\">J/(mol·K)</span>. <span data-tex=\"R \\approx  8,314 \\mathrm{J}/(\\mathrm{mol}\\,\\mathrm{K})\">R ≈ 8,314 J/(mol·K)</span> es un valor redondeado</li><li><span data-tex=\"V_{i}\">V<sub>i</sub></span> y <span data-tex=\"V_{f}\">V<sub>f</sub></span> son volúmenes en <span data-tex=\"\\mathrm{m}^{3}\">m<sup>3</sup></span></li><li>las <span data-tex=\"T\">T</span> están en <span data-tex=\"\\mathrm{K}\">K</span> y <span data-tex=\"\\Delta S\">ΔS</span> en <span data-tex=\"\\mathrm{J}/\\mathrm{K}\">J/K</span>. Ambos logaritmos tienen argumentos adimensionales. Puede deducirse calentando reversiblemente a volumen fijo y expandiendo después isotérmicamente. No exige que el proceso real siga esas etapas. Si la capacidad depende de <span data-tex=\"T\">T</span>, su contribución térmica debe integrarse.</li></ul>\n<h2>La expansión libre: calor cero, entropía creciente</h2><div class=\"concept-intro\"><p class=\"concept-summary\">En expansión libre aislada no entra calor ni se realiza trabajo externo. Aun así, aumenta la entropía al crecer el volumen accesible al gas.</p><figure class=\"concept-figure\"><img alt=\"Al retirar una división hacia el vacío en un recipiente aislado y rígido, Q = W = 0. Para gas ideal, T no cambia, pero la entropía aumenta.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/expansion-libre.svg\" width=\"600\"/><figcaption>Diagrama propio. Al retirar una división hacia el vacío en un recipiente aislado y rígido, Q = W = 0. Para gas ideal, T no cambia, pero la entropía aumenta.</figcaption></figure></div>\n<p>En una expansión hacia el vacío dentro de un recipiente rígido aislado, el gas no realiza trabajo externo ni recibe calor. Su energía interna permanece constante. Si el gas es ideal, sus temperaturas inicial y final son iguales. Su entropía, en cambio, aumenta porque ocupa más volumen. El camino reversible auxiliar isotérmico sí necesita calor: no hay contradicción porque ese camino es imaginario y sirve exclusivamente para calcular una propiedad.</p>\n<section class=\"derivation\" id=\"fundamento\"><h2>Cómo se obtienen las fórmulas, paso a paso</h2><div class=\"concept-intro\"><p class=\"concept-summary\">La relación dS = δQrev/T define el cambio de entropía en un camino reversible. El cambio depende de los estados, no del camino real.</p><figure class=\"concept-figure\"><img alt=\"Si la capacidad calorífica depende de la temperatura, el cambio de energía se obtiene integrando. El producto simple solo sirve si puede considerarse constante.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/capacidad-variable.svg\" width=\"600\"/><figcaption>Diagrama propio. Si la capacidad calorífica depende de la temperatura, el cambio de energía se obtiene integrando. El producto simple solo sirve si puede considerarse constante.</figcaption></figure></div><ol><li><p>Si la temperatura del intercambio reversible es constante, sácala de la integral. En una transición de fase, conserva el signo del calor.</p><div class=\"equation\" data-tex=\"\\Delta S=\\int_i^f\\frac{\\delta Q_{\\mathrm{rev}}}{T}=\\frac{Q_{\\mathrm{rev}}}{T},\\qquad\\Delta S_{\\mathrm{fase}}=\\pm\\frac{mL}{T_{\\mathrm{tr}}}\">\\Delta S=\\int_i^f\\frac{\\delta Q_{\\mathrm{rev}}}{T}=\\frac{Q_{\\mathrm{rev}}}{T},\\qquad\\Delta S_{\\mathrm{fase}}=\\pm\\frac{mL}{T_{\\mathrm{tr}}}</div></li><li><p>Para un cuerpo con capacidad mc constante y sin transición, sustituye el calor elemental e integra 1/T.</p><div class=\"equation\" data-tex=\"\\Delta S=mc\\int_{T_i}^{T_f}\\frac{\\mathrm dT}{T}=mc\\ln\\frac{T_f}{T_i}\">\\Delta S=mc\\int_{T_i}^{T_f}\\frac{\\mathrm dT}{T}=mc\\ln\\frac{T_f}{T_i}</div></li><li><p>En un gas ideal, la primera ley reversible da calor igual a cambio de energía interna más trabajo. Divide por T.</p><div class=\"equation\" data-tex=\"T\\,\\mathrm dS=\\mathrm dU+p\\,\\mathrm dV\\quad\\Longrightarrow\\quad\\mathrm dS=nC_V(T)\\frac{\\mathrm dT}{T}+nR\\frac{\\mathrm dV}{V}\">T\\,\\mathrm dS=\\mathrm dU+p\\,\\mathrm dV\\quad\\Longrightarrow\\quad\\mathrm dS=nC_V(T)\\frac{\\mathrm dT}{T}+nR\\frac{\\mathrm dV}{V}</div></li><li><p>Integra cada término. Para expansión libre ideal aislada, las temperaturas de los extremos coinciden y solo queda el término de volumen.</p><div class=\"equation\" data-tex=\"\\Delta S=n\\int_{T_i}^{T_f}\\frac{C_V(T)}T\\,\\mathrm dT+nR\\ln\\frac{V_f}{V_i},\\qquad\\Delta S_{\\mathrm{libre}}=nR\\ln\\frac{V_f}{V_i}&gt;0\\quad(V_f&gt;V_i)\">\\Delta S=n\\int_{T_i}^{T_f}\\frac{C_V(T)}T\\,\\mathrm dT+nR\\ln\\frac{V_f}{V_i},\\qquad\\Delta S_{\\mathrm{libre}}=nR\\ln\\frac{V_f}{V_i}&gt;0\\quad(V_f&gt;V_i)</div></li></ol><p class=\"derivation-source\">Desarrollo propio a partir de las definiciones y los principios citados en esta lección. Las condiciones indicadas son parte de cada resultado.</p></section><section class=\"exercise\"><h3>Ejercicio original: gas liberado a un volumen mayor</h3><p>En un recipiente aislado, <span data-tex=\"0,750 \\mathrm{mol}\">0,750 mol</span> de gas ideal a <span data-tex=\"310 \\mathrm{K}\">310 K</span> ocupan inicialmente <span data-tex=\"0,00400 \\mathrm{m}^{3}\">0,00400 m<sup>3</sup></span>. Se rompe una separación con una región evacuada y el gas alcanza un volumen final de <span data-tex=\"0,0110 \\mathrm{m}^{3}\">0,0110 m<sup>3</sup></span>. Calcula <span data-tex=\"\\Delta U\">ΔU</span>, la temperatura final y <span data-tex=\"\\Delta S\">ΔS</span>. Usa <span data-tex=\"R \\approx  8,314 \\mathrm{J}/(\\mathrm{mol}\\,\\mathrm{K})\">R ≈ 8,314 J/(mol·K)</span>.</p>\n<div class=\"solution\"><h3>Solución paso a paso</h3><ol><li><strong>Balance de la trayectoria real.</strong> La frontera exterior es rígida y aislada: <span data-tex=\"Q = 0\">Q = 0</span> y <span data-tex=\"W = 0\">W = 0</span>. Por tanto <span data-tex=\"\\Delta U = 0 \\mathrm{J}\">ΔU = 0 J</span>.</li><li><strong>Usar la hipótesis de gas ideal.</strong> Su energía interna depende solo de <span data-tex=\"T\">T</span>, por lo que <span data-tex=\"T_{f} = T_{i}\">T<sub>f</sub> = T<sub>i</sub></span> = <strong><span data-tex=\"310 \\mathrm{K}\">310 K</span></strong>. Para un gas real no se podría asegurar esta igualdad solo a partir de <span data-tex=\"\\Delta U = 0\">ΔU = 0</span>.</li><li><strong>Elegir una trayectoria auxiliar.</strong> Una expansión isotérmica reversible a <span data-tex=\"310 \\mathrm{K}\">310 K</span> conecta los mismos extremos. El término térmico del cambio de entropía es cero porque <span data-tex=\"\\ln (T_{f}/T_{i}) = \\ln (1) = 0\">ln(T<sub>f</sub>/T<sub>i</sub>) = ln(1) = 0</span>.</li><li><strong>Calcular la propiedad.</strong> <span data-tex=\"\\Delta S = 0,750 \\times  8,314 \\times  \\ln (0,0110/0,00400) \\mathrm{J}/\\mathrm{K} = 0,750 \\times  8,314 \\times  \\ln (2,75) \\mathrm{J}/\\mathrm{K}\">ΔS = 0,750 × 8,314 × ln(0,0110/0,00400) J/K = 0,750 × 8,314 × ln(2,75) J/K</span> ≈ <strong><span data-tex=\"6,308 \\mathrm{J}/\\mathrm{K}\">6,308 J/K</span></strong>.</li><li><strong>Distinguir los caminos.</strong> En el auxiliar reversible, <span data-tex=\"Q_{\\mathrm{rev}} = T\\Delta S \\approx  1955 \\mathrm{J}\">Q<sub>rev</sub> = TΔS ≈ 1955 J</span> y <span data-tex=\"W\">W</span> tiene el mismo valor. En el real ambos son cero. El cambio de entropía es idéntico porque sus estados extremos coinciden; su valor positivo indica irreversibilidad en este sistema aislado.</li></ol></div></section>\n<section class=\"exercise\"><h3>Segundo ejercicio original: calentamiento sin cambio de fase</h3><p>Un bloque de <span data-tex=\"0,400 \\mathrm{kg}\">0,400 kg</span>, con <span data-tex=\"c \\approx  500 \\mathrm{J}/(\\mathrm{kg}\\,\\mathrm{K})\">c ≈ 500 J/(kg·K)</span> constante, pasa de <span data-tex=\"290 \\mathrm{K}\">290 K</span> a <span data-tex=\"350 \\mathrm{K}\">350 K</span>. Calcula su cambio de entropía.</p><div class=\"solution\"><ol><li>La capacidad total es <span data-tex=\"mc = 0,400 \\times  500 = 200 \\mathrm{J}/\\mathrm{K}\">mc = 0,400 × 500 = 200 J/K</span>; <span data-tex=\"c\">c</span> es una aproximación material, no un valor exacto universal.</li><li>Usamos un calentamiento reversible auxiliar: <span data-tex=\"\\Delta S = 200 \\ln (350/290) \\mathrm{J}/\\mathrm{K}\">ΔS = 200 ln(350/290) J/K</span> ≈ <strong><span data-tex=\"37,61 \\mathrm{J}/\\mathrm{K}\">37,61 J/K</span></strong>.</li><li>El calor requerido bajo la aproximación de dilatación despreciable es <span data-tex=\"200(350 - 290) = 12 000 \\mathrm{J}\">200(350 − 290) = 12 000 J</span>. Dividirlo por <span data-tex=\"290 \\mathrm{K}\">290 K</span> o por <span data-tex=\"350 \\mathrm{K}\">350 K</span> no da el cambio correcto porque la temperatura cambia. Para decidir cuánto se genera hay que conocer también el entorno real.</li></ol></div></section>\n<details><summary>Autoevaluación: ¿adiabático implica entropía constante?</summary><p>No. Un proceso adiabático reversible es isentrópico, es decir, de entropía constante. Un proceso adiabático irreversible de un sistema cerrado genera entropía y aumenta <span data-tex=\"S\">S</span>. La expansión libre del ejercicio es un ejemplo.</p></details>\n<ul class=\"symbol-list\"><li>Referencias comprobadas: Sears, capítulo 20, sección 20.7, pp. impresas 691–692, definición, integral y cambio de fase</li><li>p. 693, calentamiento y adiabática reversible</li><li>pp. 693–694, expansión libre</li><li>p. 695, independencia de trayectoria. La fórmula general del gas ideal se presenta aquí como deducción mediante un camino auxiliar.</li></ul>\n<ul class=\"symbol-list\"><li>Contraste bibliográfico: Douglas Figueroa, <cite>Fluidos y termodinámica</cite>, Física para Ciencias e Ingeniería, vol. 4, 3.ª edición (2008), capítulo 5, apartados «Entropía» y «Entropía en procesos irreversibles», p. impresa 269 (PDF 138, derecha). Se contrastaron la unidad <span data-tex=\"\\mathrm{J}/\\mathrm{K}\">J/K</span>, el carácter de función de estado y el uso de una trayectoria reversible auxiliar. El problema PR-5.09, «Entropía en expansión isotérmica reversible», pp. 280–281 (PDF 144, ambas mitades), desarrolla además el cambio del gas y la compensación del reservorio. Ese problema trata una expansión reversible</li><li>la expansión libre del módulo es otro proceso con un camino auxiliar reversible. Lectura de las secciones en la caché OCR</li><li>correspondencia de páginas impresas y PDF cotejada con <cite>figueroa-fuentes.md</cite>. Las páginas PDF se cuentan desde 1.</li></ul><h2>Derivación y capacidad calorífica variable</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Sustituye la primera ley en la definición de entropía. Para gas ideal aparecen dos contribuciones: una por temperatura y otra por volumen.</p><figure class=\"concept-figure\"><img alt=\"Si la capacidad calorífica depende de la temperatura, el cambio de energía se obtiene integrando. El producto simple solo sirve si puede considerarse constante.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/capacidad-variable.svg\" width=\"600\"/><figcaption>Diagrama propio. Si la capacidad calorífica depende de la temperatura, el cambio de energía se obtiene integrando. El producto simple solo sirve si puede considerarse constante.</figcaption></figure></div><p>En un camino reversible de un sistema simple compresible, sustituir <span data-tex=\"\\delta Q_{\\mathrm{rev}} = T \\mathrm dS\">δQ<sub>rev</sub> = T dS</span> y <span data-tex=\"\\delta W = p \\mathrm dV\">δW = p dV</span> en la primera ley da la identidad termodinámica. Para gas ideal de cantidad fija:</p><div class=\"equation\" data-tex=\"T\\,\\mathrm dS=\\mathrm dU+p\\,\\mathrm dV,\\qquad \\mathrm dS=\\frac{nC_{V,m}(T)}{T}\\,\\mathrm dT+\\frac{nR}{V}\\,\\mathrm dV\">T dS = dU + p dV; dS = n C V,m(T) dT/T + nR dV/V.</div><p>Los dos términos se integran entre los estados inicial y final:</p><div class=\"equation\" data-tex=\"\\Delta S=n\\int_{T_i}^{T_f}\\frac{C_{V,m}(T)}{T}\\,\\mathrm dT+nR\\ln\\frac{V_f}{V_i}\">ΔS = n integral entre T inicial y T final de C V,m(T)/T dT + nR ln(V final/V inicial).</div><ul class=\"symbol-list\"><li>Cuando la capacidad es constante, sale de la integral y aparece el logaritmo térmico. Si las temperaturas coinciden, solo queda el término de volumen</li><li>si el volumen no cambia, solo queda el térmico. Estos casos son cambios de una propiedad y no identifican por sí mismos el calor de la trayectoria real.</li></ul><h2>Símbolos y unidades de esta página</h2><ul class=\"symbol-list\"><li><span data-tex=\"S\">S</span> — Entropía; unidad: <span data-tex=\"\\mathrm{J\\,K^{-1}}\">\\mathrm{J·K<sup>-1</sup>}</span>.</li><li><span data-tex=\"Q_{\\mathrm{rev}}\">Q<sub>rev</sub></span> — Calor con signo del camino reversible auxiliar; unidad: <span data-tex=\"\\mathrm{J}\">J</span>.</li><li><span data-tex=\"T\">T</span> — Temperatura absoluta; unidad: <span data-tex=\"\\mathrm{K}\">K</span>.</li><li><span data-tex=\"m\">m</span> — Masa; unidad: <span data-tex=\"\\mathrm{kg}\">kg</span>.</li><li><span data-tex=\"L\">L</span> — Calor latente específico absorbido; unidad: <span data-tex=\"\\mathrm{J\\,kg^{-1}}\">\\mathrm{J·kg<sup>-1</sup>}</span>.</li><li><span data-tex=\"T_{tr}\">T<sub>tr</sub></span> — Temperatura de transición; unidad: <span data-tex=\"\\mathrm{K}\">K</span>.</li><li><span data-tex=\"c(T)\">c(T)</span> — Capacidad calorífica específica según la restricción indicada; unidad: <span data-tex=\"\\mathrm{J\\,kg^{-1}\\,K^{-1}}\">\\mathrm{J·kg<sup>-1</sup>·K<sup>-1</sup>}</span>.</li><li>T_i — Temperatura inicial; unidad: <span data-tex=\"\\mathrm{K}\">K</span>.</li><li>T_f — Temperatura final común; unidad: <span data-tex=\"\\mathrm{K}\">K</span>.</li><li><span data-tex=\"n\">n</span> — Cantidad de sustancia; unidad: <span data-tex=\"\\mathrm{mol}\">mol</span>.</li><li><span data-tex=\"C_{V,m}\">C<sub>V,m</sub></span> — Capacidad calorífica molar a volumen constante; unidad: <span data-tex=\"\\mathrm{J\\,mol^{-1}\\,K^{-1}}\">\\mathrm{J·mol<sup>-1</sup>·K<sup>-1</sup>}</span>.</li><li><span data-tex=\"R\">R</span> — Constante molar de los gases; unidad: <span data-tex=\"\\mathrm{J\\,mol^{-1}\\,K^{-1}}\">\\mathrm{J·mol<sup>-1</sup>·K<sup>-1</sup>}</span>.</li><li>V_i — Volumen inicial; unidad: <span data-tex=\"\\mathrm{m^3}\">m^3</span>.</li><li>V_f — Volumen final; unidad: <span data-tex=\"\\mathrm{m^3}\">m^3</span>.</li><li><span data-tex=\"U\">U</span> — Energía interna; unidad: <span data-tex=\"\\mathrm{J}\">J</span>.</li><li><span data-tex=\"p\">p</span> — Presión de equilibrio; unidad: <span data-tex=\"\\mathrm{Pa}\">Pa</span>.</li><li><span data-tex=\"V\">V</span> — Volumen; unidad: <span data-tex=\"\\mathrm{m^3}\">m^3</span>.</li></ul><p>Los subíndices inicial y final indican estados; los de fuente y frontera identifican lugares. Los incrementos conservan las unidades de la propiedad correspondiente.</p><figure class=\"concept-figure\"><svg aria-labelledby=\"entropy-fig-4\" role=\"img\" style=\"width:100%;height:auto;background:#faf8f5;font-family:system-ui,sans-serif;font-size:18px\" viewbox=\"0 0 600 320\" xmlns=\"http://www.w3.org/2000/svg\"><title id=\"entropy-fig-4\">Entropía de gas ideal frente a razón de volúmenes</title><defs><marker id=\"entropy-arrow-4\" markerheight=\"7\" markerwidth=\"7\" orient=\"auto-start-reverse\" refx=\"9\" refy=\"5\" viewbox=\"0 0 10 10\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#242424\"></path></marker></defs><text fill=\"#242424\" text-anchor=\"start\" x=\"25\" y=\"28\">Gas ideal: expansión isotérmica auxiliar</text><line marker-end=\"url(#entropy-arrow-4)\" stroke=\"#242424\" stroke-width=\"3\" x1=\"75\" x2=\"552\" y1=\"260\" y2=\"260\"></line><line marker-end=\"url(#entropy-arrow-4)\" stroke=\"#242424\" stroke-width=\"3\" x1=\"75\" x2=\"75\" y1=\"260\" y2=\"53\"></line><text fill=\"#242424\" text-anchor=\"start\" x=\"12\" y=\"58\">ΔS (J/K)</text><text fill=\"#242424\" text-anchor=\"start\" x=\"480\" y=\"292\">V/Vi (1)</text><polyline fill=\"none\" points=\"75.00,260.00 79.99,256.05 84.98,252.19 89.96,248.41 94.95,244.72 99.94,241.11 104.93,237.57 109.91,234.11 114.90,230.71 119.89,227.39 124.88,224.12 129.86,220.92 134.85,217.78 139.84,214.70 144.82,211.67 149.81,208.70 154.80,205.77 159.79,202.90 164.77,200.08 169.76,197.30 174.75,194.57 179.74,191.88 184.72,189.23 189.71,186.62 194.70,184.06 199.69,181.53 204.67,179.04 209.66,176.59 214.65,174.17 219.64,171.78 224.62,169.43 229.61,167.11 234.60,164.82 239.59,162.57 244.57,160.34 249.56,158.14 254.55,155.97 259.54,153.83 264.52,151.72 269.51,149.63 274.50,147.57 279.49,145.53 284.48,143.51 289.46,141.52 294.45,139.56 299.44,137.61 304.42,135.69 309.41,133.79 314.40,131.91 319.39,130.05 324.38,128.22 329.36,126.40 334.35,124.60 339.34,122.82 344.32,121.06 349.31,119.32 354.30,117.59 359.29,115.88 364.27,114.19 369.26,112.52 374.25,110.86 379.24,109.22 384.23,107.60 389.21,105.99 394.20,104.39 399.19,102.81 404.17,101.25 409.16,99.70 414.15,98.16 419.14,96.64 424.12,95.13 429.11,93.64 434.10,92.16 439.09,90.69 444.07,89.23 449.06,87.79 454.05,86.35 459.04,84.93 464.03,83.53 469.01,82.13 474.00,80.75\" stroke=\"#7e2836\" stroke-width=\"3\"></polyline><line stroke=\"#285b70\" stroke-width=\"3\" x1=\"442.5\" x2=\"442.5\" y1=\"260\" y2=\"89.7\"></line><text fill=\"#242424\" text-anchor=\"start\" x=\"250\" y=\"71\">n = 0,750 mol; T = 310 K</text><text fill=\"#7e2836\" text-anchor=\"start\" x=\"190\" y=\"113\">ΔS = nR ln(V/Vi)</text><text fill=\"#285b70\" text-anchor=\"start\" x=\"270\" y=\"154\">2,75 → 6,308 J/K</text><text fill=\"#242424\" text-anchor=\"middle\" x=\"75\" y=\"281\">1</text><text fill=\"#242424\" text-anchor=\"middle\" x=\"285\" y=\"281\">2</text><text fill=\"#242424\" text-anchor=\"middle\" x=\"495\" y=\"281\">3</text><text fill=\"#242424\" text-anchor=\"end\" x=\"65\" y=\"265\">0</text><text fill=\"#242424\" text-anchor=\"end\" x=\"65\" y=\"184\">3</text><text fill=\"#242424\" text-anchor=\"end\" x=\"65\" y=\"103\">6</text></svg><figcaption>Gráfico original: el cambio de entropía depende de los estados extremos. La curva corresponde a estados de un camino isotérmico reversible auxiliar; no representa estados intermedios de equilibrio de la expansión libre real.</figcaption></figure><section class=\"sears-recommendations\"><h2>Ejercicios recomendados de Sears</h2><p>Sears, Zemansky, Young y Freedman, <cite>Física universitaria</cite>, 12.ª edición, volumen 1, capítulo 20. Numeración y páginas impresas verificadas en el texto. Las orientaciones siguientes son originales.</p><p>Repaso combinado con la página 6: los problemas de varios cuerpos requieren sumar también la entropía del entorno.</p><ol><li><strong>20.25</strong> — sección 20.7, p. impresa 704. Básico: separar entropía de fusión, cambio del depósito y generación total.</li><li><strong>20.26</strong> — sección 20.7, p. impresa 704. Intermedio: hallar equilibrio por energía y evaluar la irreversibilidad de mezclar aguas.</li><li><strong>20.28</strong> — sección 20.7, p. impresa 704. Intermedio: contrastar el logaritmo térmico del agua con el cociente de calor del aire.</li><li><strong>20.29</strong> — sección 20.7, p. impresa 704. Básico: recuperar el signo del cambio de entropía durante compresión isotérmica reversible.</li><li><strong>20.30</strong> — sección 20.7, p. impresa 704. Básico: calcular la disminución de entropía del helio al condensarse.</li><li><strong>20.31</strong> — sección 20.7, p. impresa 704. Básico: comparar entropías de vaporización y fusión usando temperaturas absolutas.</li><li><strong>20.32</strong> — sección 20.7, p. impresa 704. Intermedio: comparar cambios molares de entropía de vaporización de distintas sustancias.</li><li><strong>20.33</strong> — sección 20.7, p. impresa 704. Intermedio: comparar los signos y magnitudes de entropía del galio y de la mano.</li><li><strong>20.35</strong> — sección 20.8, p. impresa 704. Intermedio: contrastar el cálculo termodinámico y microscópico en expansión isotérmica; continúa en p. 705.</li><li><strong>20.36</strong> — sección 20.8, p. impresa 705. Intermedio: evaluar la expansión libre de un gas ideal mediante sus estados extremos.</li><li><strong>20.58</strong> — sección Problemas; aplica 20.7, p. impresa 707. Avanzado: separar calentamiento del hielo, fusión y equilibrio final antes de sumar entropías.</li><li><strong>20.62</strong> — sección Problemas; aplica 20.7, p. impresa 708. Intermedio: contrastar cambios de entropía del agua y de un calentador a temperatura fija.</li></ol></section>",
+      "formulas": [
+        {
+          "title": "Definición de entropía",
+          "latex": "\\mathrm dS=\\frac{\\delta Q_{\\mathrm{rev}}}{T},\\qquad \\Delta S=S_f-S_i=\\int_i^f\\frac{\\delta Q_{\\mathrm{rev}}}{T}",
+          "symbols": [
+            {
+              "latex": "S",
+              "meaning": "Entropía",
+              "unit": "\\mathrm{J\\,K^{-1}}"
+            },
+            {
+              "latex": "Q_{\\mathrm{rev}}",
+              "meaning": "Calor con signo del camino reversible auxiliar",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "T",
+              "meaning": "Temperatura absoluta",
+              "unit": "\\mathrm{K}"
+            }
+          ],
+          "conditions": "Camino reversible entre los estados de equilibrio; el camino real puede ser irreversible."
+        },
+        {
+          "title": "Entropía isotérmica y de transición",
+          "latex": "\\Delta S=\\frac{Q_{\\mathrm{rev}}}{T},\\qquad \\Delta S_{\\mathrm{fase}}=\\frac{mL}{T_{tr}}",
+          "symbols": [
+            {
+              "latex": "S",
+              "meaning": "Entropía",
+              "unit": "\\mathrm{J\\,K^{-1}}"
+            },
+            {
+              "latex": "Q_{\\mathrm{rev}}",
+              "meaning": "Calor con signo del camino reversible auxiliar",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "T",
+              "meaning": "Temperatura absoluta",
+              "unit": "\\mathrm{K}"
+            },
+            {
+              "latex": "m",
+              "meaning": "Masa",
+              "unit": "\\mathrm{kg}"
+            },
+            {
+              "latex": "L",
+              "meaning": "Calor latente específico absorbido",
+              "unit": "\\mathrm{J\\,kg^{-1}}"
+            },
+            {
+              "latex": "T_{tr}",
+              "meaning": "Temperatura de transición",
+              "unit": "\\mathrm{K}"
+            }
+          ],
+          "conditions": "Primera: temperatura constante. Segunda: transición completa en equilibrio a presión fija; invertir el signo al invertir la transición."
+        },
+        {
+          "title": "Calentamiento sensible",
+          "latex": "\\Delta S=m\\int_{T_i}^{T_f}\\frac{c(T)}{T}\\,\\mathrm dT\\xrightarrow{c\\ \\mathrm{constante}}mc\\ln\\frac{T_f}{T_i}",
+          "symbols": [
+            {
+              "latex": "S",
+              "meaning": "Entropía",
+              "unit": "\\mathrm{J\\,K^{-1}}"
+            },
+            {
+              "latex": "m",
+              "meaning": "Masa",
+              "unit": "\\mathrm{kg}"
+            },
+            {
+              "latex": "c(T)",
+              "meaning": "Capacidad calorífica específica según la restricción indicada",
+              "unit": "\\mathrm{J\\,kg^{-1}\\,K^{-1}}"
+            },
+            {
+              "latex": "T",
+              "meaning": "Temperatura absoluta",
+              "unit": "\\mathrm{K}"
+            },
+            {
+              "latex": "T_i",
+              "meaning": "Temperatura inicial",
+              "unit": "\\mathrm{K}"
+            },
+            {
+              "latex": "T_f",
+              "meaning": "Temperatura final común",
+              "unit": "\\mathrm{K}"
+            }
+          ],
+          "conditions": "Sin transición de fase; capacidad apropiada al camino reversible auxiliar; sólidos y líquidos con dilatación despreciable."
+        },
+        {
+          "title": "Cambio de entropía del gas ideal",
+          "latex": "\\Delta S=nC_{V,m}\\ln\\frac{T_f}{T_i}+nR\\ln\\frac{V_f}{V_i}",
+          "symbols": [
+            {
+              "latex": "S",
+              "meaning": "Entropía",
+              "unit": "\\mathrm{J\\,K^{-1}}"
+            },
+            {
+              "latex": "n",
+              "meaning": "Cantidad de sustancia",
+              "unit": "\\mathrm{mol}"
+            },
+            {
+              "latex": "C_{V,m}",
+              "meaning": "Capacidad calorífica molar a volumen constante",
+              "unit": "\\mathrm{J\\,mol^{-1}\\,K^{-1}}"
+            },
+            {
+              "latex": "R",
+              "meaning": "Constante molar de los gases",
+              "unit": "\\mathrm{J\\,mol^{-1}\\,K^{-1}}"
+            },
+            {
+              "latex": "T_i",
+              "meaning": "Temperatura inicial",
+              "unit": "\\mathrm{K}"
+            },
+            {
+              "latex": "T_f",
+              "meaning": "Temperatura final común",
+              "unit": "\\mathrm{K}"
+            },
+            {
+              "latex": "V_i",
+              "meaning": "Volumen inicial",
+              "unit": "\\mathrm{m^3}"
+            },
+            {
+              "latex": "V_f",
+              "meaning": "Volumen final",
+              "unit": "\\mathrm{m^3}"
+            }
+          ],
+          "conditions": "Cantidad de gas fija y capacidad molar constante; estados extremos en equilibrio."
+        },
+        {
+          "title": "Identidad diferencial del gas ideal",
+          "latex": "T\\,\\mathrm dS=\\mathrm dU+p\\,\\mathrm dV,\\qquad \\mathrm dS=\\frac{nC_{V,m}(T)}{T}\\,\\mathrm dT+\\frac{nR}{V}\\,\\mathrm dV",
+          "symbols": [
+            {
+              "latex": "T",
+              "meaning": "Temperatura absoluta",
+              "unit": "\\mathrm{K}"
+            },
+            {
+              "latex": "S",
+              "meaning": "Entropía",
+              "unit": "\\mathrm{J\\,K^{-1}}"
+            },
+            {
+              "latex": "U",
+              "meaning": "Energía interna",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "p",
+              "meaning": "Presión de equilibrio",
+              "unit": "\\mathrm{Pa}"
+            },
+            {
+              "latex": "V",
+              "meaning": "Volumen",
+              "unit": "\\mathrm{m^3}"
+            },
+            {
+              "latex": "n",
+              "meaning": "Cantidad de sustancia",
+              "unit": "\\mathrm{mol}"
+            },
+            {
+              "latex": "C_{V,m}",
+              "meaning": "Capacidad calorífica molar a volumen constante",
+              "unit": "\\mathrm{J\\,mol^{-1}\\,K^{-1}}"
+            },
+            {
+              "latex": "R",
+              "meaning": "Constante molar de los gases",
+              "unit": "\\mathrm{J\\,mol^{-1}\\,K^{-1}}"
+            }
+          ],
+          "conditions": "Sistema simple compresible de composición fija; segunda igualdad para gas ideal. Se evalúa mediante estados de equilibrio."
+        },
+        {
+          "title": "Gas ideal con capacidad variable",
+          "latex": "\\Delta S=n\\int_{T_i}^{T_f}\\frac{C_{V,m}(T)}{T}\\,\\mathrm dT+nR\\ln\\frac{V_f}{V_i}",
+          "symbols": [
+            {
+              "latex": "S",
+              "meaning": "Entropía",
+              "unit": "\\mathrm{J\\,K^{-1}}"
+            },
+            {
+              "latex": "n",
+              "meaning": "Cantidad de sustancia",
+              "unit": "\\mathrm{mol}"
+            },
+            {
+              "latex": "C_{V,m}",
+              "meaning": "Capacidad calorífica molar a volumen constante",
+              "unit": "\\mathrm{J\\,mol^{-1}\\,K^{-1}}"
+            },
+            {
+              "latex": "R",
+              "meaning": "Constante molar de los gases",
+              "unit": "\\mathrm{J\\,mol^{-1}\\,K^{-1}}"
+            },
+            {
+              "latex": "T_i",
+              "meaning": "Temperatura inicial",
+              "unit": "\\mathrm{K}"
+            },
+            {
+              "latex": "T_f",
+              "meaning": "Temperatura final común",
+              "unit": "\\mathrm{K}"
+            },
+            {
+              "latex": "V_i",
+              "meaning": "Volumen inicial",
+              "unit": "\\mathrm{m^3}"
+            },
+            {
+              "latex": "V_f",
+              "meaning": "Volumen final",
+              "unit": "\\mathrm{m^3}"
+            }
+          ],
+          "conditions": "Gas ideal de composición fija; permite capacidad dependiente de temperatura."
+        }
+      ],
+      "recommendations": [
+        {
+          "number": "20.25",
+          "page": 704,
+          "focus": "Básico: separar entropía de fusión, cambio del depósito y generación total."
+        },
+        {
+          "number": "20.26",
+          "page": 704,
+          "focus": "Intermedio: hallar equilibrio por energía y evaluar la irreversibilidad de mezclar aguas."
+        },
+        {
+          "number": "20.28",
+          "page": 704,
+          "focus": "Intermedio: contrastar el logaritmo térmico del agua con el cociente de calor del aire."
+        },
+        {
+          "number": "20.29",
+          "page": 704,
+          "focus": "Básico: recuperar el signo del cambio de entropía durante compresión isotérmica reversible."
+        },
+        {
+          "number": "20.30",
+          "page": 704,
+          "focus": "Básico: calcular la disminución de entropía del helio al condensarse."
+        },
+        {
+          "number": "20.31",
+          "page": 704,
+          "focus": "Básico: comparar entropías de vaporización y fusión usando temperaturas absolutas."
+        },
+        {
+          "number": "20.32",
+          "page": 704,
+          "focus": "Intermedio: comparar cambios molares de entropía de vaporización de distintas sustancias."
+        },
+        {
+          "number": "20.33",
+          "page": 704,
+          "focus": "Intermedio: comparar los signos y magnitudes de entropía del galio y de la mano."
+        },
+        {
+          "number": "20.35",
+          "page": 704,
+          "focus": "Intermedio: contrastar el cálculo termodinámico y microscópico en expansión isotérmica; continúa en p. 705."
+        },
+        {
+          "number": "20.36",
+          "page": 705,
+          "focus": "Intermedio: evaluar la expansión libre de un gas ideal mediante sus estados extremos."
+        },
+        {
+          "number": "20.58",
+          "page": 707,
+          "focus": "Avanzado: separar calentamiento del hielo, fusión y equilibrio final antes de sumar entropías."
+        },
+        {
+          "number": "20.62",
+          "page": 708,
+          "focus": "Intermedio: contrastar cambios de entropía del agua y de un calentador a temperatura fija."
+        }
+      ]
+    },
+    {
+      "id": "balances-y-desigualdad",
+      "title": "6. Balances de entropía y desigualdad de Clausius",
+      "html": "<ul class=\"symbol-list\"><li>La entropía puede cruzar la frontera de un sistema acompañando al calor o a la materia, y también puede generarse dentro por irreversibilidades. Un balance distingue esas contribuciones. La energía se conserva</li><li>la entropía generada nunca es negativa.</li></ul>\n<h2>Balance de un sistema cerrado</h2><div class=\"concept-intro\"><p class=\"concept-summary\">El cambio de entropía suma lo que se transfiere y lo que se genera. La generación nunca es negativa; el cambio del sistema sí puede serlo.</p><figure class=\"concept-figure\"><img alt=\"La entropía se transfiere y también se genera. Un sistema puede perder entropía si exporta más de la que recibe y genera.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/entropia.svg\" width=\"600\"/><figcaption>Diagrama propio. La entropía se transfiere y también se genera. Un sistema puede perder entropía si exporta más de la que recibe y genera.</figcaption></figure></div>\n<div class=\"equation\" data-tex=\"\\Delta S_{\\mathrm{sist}}=\\sum_j\\int_i^f\\frac{\\delta Q_j}{T_{b,j}}+S_{\\mathrm{gen}},\\qquad S_{\\mathrm{gen}}\\geq0\">ΔS<sub>sist</sub> = ∫ δQ/T<sub>b</sub> + S<sub>gen</sub>;   S<sub>gen</sub> ≥ 0.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"\\Delta S_{\\mathrm{sist}}\">ΔS<sub>sist</sub></span> es el cambio final menos inicial de la entropía del sistema en <span data-tex=\"\\mathrm{J}/\\mathrm{K}\">J/K</span>. <span data-tex=\"\\delta Q\">δQ</span> es calor infinitesimal real que entra, en <span data-tex=\"\\mathrm{J}\">J</span></li><li><span data-tex=\"T_{b}\">T<sub>b</sub></span> es la temperatura absoluta local de la frontera por donde cruza, en <span data-tex=\"\\mathrm{K}\">K</span>. La integral suma todas las transferencias durante el proceso y sobre las zonas pertinentes de la frontera. <span data-tex=\"S_{\\mathrm{gen}}\">S<sub>gen</sub></span> es entropía generada dentro de la frontera, en <span data-tex=\"\\mathrm{J}/\\mathrm{K}\">J/K</span>. Vale cero si no hay irreversibilidades internas</li><li>es positiva si las hay. El trabajo no transporta entropía.</li></ul>\n<div class=\"equation\" data-tex=\"\\Delta S_{\\mathrm{sist}}=\\sum_j\\frac{Q_j}{T_{b,j}}+S_{\\mathrm{gen}}\">ΔS<sub>sist</sub> = Σ<sub>j</sub> Q<sub>j</sub>/T<sub>b,j</sub> + S<sub>gen</sub>.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"\\sum \">Σ</span>, «sigma mayúscula», significa sumar todos los términos etiquetados con el índice j. <span data-tex=\"Q_{j}\">Q<sub>j</sub></span> es calor neto con signo en <span data-tex=\"\\mathrm{J}\">J</span> que cruza una zona a temperatura constante <span data-tex=\"T_{b,j}\">T<sub>b,j</sub></span> en <span data-tex=\"\\mathrm{K}\">K</span>. Esta forma discreta solo sustituye a la integral cuando esas temperaturas son constantes durante cada intercambio</li><li>no se deben promediar sin justificación. Cada cociente y <span data-tex=\"S_{\\mathrm{gen}}\">S<sub>gen</sub></span> tienen unidades <span data-tex=\"\\mathrm{J}/\\mathrm{K}\">J/K</span>.</li></ul>\n<p>Para un sistema cerrado adiabático el término de transferencia desaparece: su aumento de entropía es la entropía generada. En un sistema cerrado no adiabático, <span data-tex=\"S\">S</span> puede disminuir si se exporta suficiente entropía con el calor. Por ello, «la entropía de cualquier sistema siempre aumenta» es una afirmación incorrecta.</p>\n<h2>Incluir el entorno y elegir bien la frontera</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Al incluir el entorno, las transferencias internas se cancelan. Para un conjunto aislado, solo queda la generación total.</p><figure class=\"concept-figure\"><img alt=\"La frontera decide qué transferencias se contabilizan. Para un conjunto aislado, el cambio de entropía total coincide con la entropía generada.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/entorno.svg\" width=\"600\"/><figcaption>Diagrama propio. La frontera decide qué transferencias se contabilizan. Para un conjunto aislado, el cambio de entropía total coincide con la entropía generada.</figcaption></figure></div>\n<div class=\"equation\" data-tex=\"\\Delta S_{\\mathrm{total}}=\\Delta S_{\\mathrm{sist}}+\\Delta S_{\\mathrm{entorno}}=S_{\\mathrm{gen,total}}\\geq0,\\quad \\Delta S_{\\mathrm{dep},j}=-\\frac{Q_j}{T_j}\">ΔS<sub>total</sub> = ΔS<sub>sist</sub> + ΔS<sub>entorno</sub> = S<sub>gen,total</sub> ≥ 0;   ΔS<sub>dep,j</sub> = −Q<sub>j</sub>/T<sub>j</sub>.</div>\n<ul class=\"symbol-list\"><li>El total es un conjunto aislado que incluye todos los participantes</li><li>sus cambios y su generación están en <span data-tex=\"\\mathrm{J}/\\mathrm{K}\">J/K</span>. En la segunda expresión, <span data-tex=\"Q_{j}\">Q<sub>j</sub></span> es calor en <span data-tex=\"\\mathrm{J}\">J</span> que un depósito entrega al sistema, positivo al entrar en este, y <span data-tex=\"T_{j}\">T<sub>j</sub></span> es la temperatura constante del depósito en <span data-tex=\"\\mathrm{K}\">K</span>. El signo menos aparece porque ese calor sale del depósito.</li></ul>\n<p class=\"note\">La temperatura de un depósito y la de una superficie no siempre coinciden. Si hay una diferencia finita, se genera entropía en la transferencia. Usar la temperatura del depósito en un balance global atribuye al conjunto también la irreversibilidad del contacto. Para localizar la generación exclusivamente dentro de un dispositivo se necesita la temperatura de su propia frontera. Hay que mantener la misma frontera en todo el cálculo.</p>\n<h2>Desigualdad de Clausius</h2><div class=\"concept-intro\"><p class=\"concept-summary\">En un ciclo la entropía del dispositivo vuelve al inicio. La suma de calor dividido por temperatura de frontera debe compensar su generación.</p><figure class=\"concept-figure\"><img alt=\"Un recorrido horario de este ciclo rectangular da trabajo neto positivo. La compresión resta área a la expansión.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/ciclo.svg\" width=\"600\"/><figcaption>Diagrama propio. Un recorrido horario de este ciclo rectangular da trabajo neto positivo. La compresión resta área a la expansión.</figcaption></figure></div>\n<div class=\"equation\" data-tex=\"\\oint\\frac{\\delta Q}{T_b}=-S_{\\mathrm{gen,ciclo}}\\leq0\">∮ δQ/T<sub>b</sub> = −S<sub>gen,ciclo</sub> ≤ 0.</div>\n<ul class=\"symbol-list\"><li>∮ es una integral sobre un ciclo completo: suma las transferencias infinitesimales de calor <span data-tex=\"\\delta Q\">δQ</span>, en <span data-tex=\"\\mathrm{J}\">J</span>, divididas por la temperatura local de frontera <span data-tex=\"T_{b}\">T<sub>b</sub></span>, en <span data-tex=\"\\mathrm{K}\">K</span>. <span data-tex=\"S_{gen,ciclo}\">S<sub>gen,ciclo</sub></span> es la generación dentro de esa frontera durante el ciclo, en <span data-tex=\"\\mathrm{J}/\\mathrm{K}\">J/K</span>. El cambio de entropía del dispositivo es cero porque regresa al mismo estado</li><li>el término de transferencia no tiene por qué ser cero.</li></ul>\n<p>La igualdad corresponde a ausencia de generación dentro de la frontera elegida. Para la formulación que incluye todos los contactos con fuentes, la igualdad caracteriza el ciclo global reversible y una desigualdad estricta señala irreversibilidad global. Así se evita confundir un dispositivo internamente reversible con intercambios reversibles hacia su entorno.</p>\n<div class=\"equation\" data-tex=\"\\frac{Q_H}{T_H}-\\frac{Q_C}{T_C}\\leq0,\\qquad \\eta\\leq1-\\frac{T_C}{T_H}\">Q<sub>H</sub>/T<sub>H</sub> − Q<sub>C</sub>/T<sub>C</sub> ≤ 0;   η ≤ 1 − T<sub>C</sub>/T<sub>H</sub>.</div>\n<ul class=\"symbol-list\"><li>Para un motor cíclico entre dos depósitos, <span data-tex=\"Q_{H}\">Q<sub>H</sub></span> y <span data-tex=\"Q_{C}\">Q<sub>C</sub></span> son magnitudes positivas absorbida y rechazada, en <span data-tex=\"\\mathrm{J}\">J</span></li><li><span data-tex=\"T_{H}\">T<sub>H</sub></span> y <span data-tex=\"T_{C}\">T<sub>C</sub></span> son temperaturas de depósitos en <span data-tex=\"\\mathrm{K}\">K</span></li><li><span data-tex=\"\\eta \">η</span> es eficiencia adimensional. La primera desigualdad considera el conjunto con sus contactos. Despejar la razón de calores y usar el balance de energía recupera el límite de Carnot.</li></ul>\n<section class=\"derivation\" id=\"fundamento\"><h2>Cómo se obtienen las fórmulas, paso a paso</h2><div class=\"concept-intro\"><p class=\"concept-summary\">La segunda ley impone generación de entropía no negativa. Tb es la temperatura de la frontera por donde cruza el calor; las temperaturas de cocientes y logaritmos se expresan en kelvin.</p><figure class=\"concept-figure\"><img alt=\"La entropía se transfiere y también se genera. Un sistema puede perder entropía si exporta más de la que recibe y genera.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/entropia.svg\" width=\"600\"/><figcaption>Diagrama propio. La entropía se transfiere y también se genera. Un sistema puede perder entropía si exporta más de la que recibe y genera.</figcaption></figure></div><ol><li><p>Integra el balance de un sistema cerrado. Una temperatura de frontera variable debe permanecer dentro de la integral.</p><div class=\"equation\" data-tex=\"\\Delta S_{\\mathrm{sist}}=\\int\\frac{\\delta Q}{T_b}+S_{\\mathrm{gen}},\\qquad S_{\\mathrm{gen}}\\geq0\">\\Delta S_{\\mathrm{sist}}=\\int\\frac{\\delta Q}{T_b}+S_{\\mathrm{gen}},\\qquad S_{\\mathrm{gen}}\\geq0</div></li><li><p>En un ciclo, el cambio de entropía del dispositivo es cero. Despeja el término de transferencia.</p><div class=\"equation\" data-tex=\"0=\\oint\\frac{\\delta Q}{T_b}+S_{\\mathrm{gen,ciclo}}\\quad\\Longrightarrow\\quad\\oint\\frac{\\delta Q}{T_b}\\leq0\">0=\\oint\\frac{\\delta Q}{T_b}+S_{\\mathrm{gen,ciclo}}\\quad\\Longrightarrow\\quad\\oint\\frac{\\delta Q}{T_b}\\leq0</div></li><li><p>Incluye los contactos y dos focos constantes. Para un motor, QH es recibido y QC cedido, ambos escritos como magnitudes positivas.</p><div class=\"equation\" data-tex=\"\\frac{Q_H}{T_H}-\\frac{Q_C}{T_C}\\leq0\\quad\\Longrightarrow\\quad\\frac{Q_C}{Q_H}\\geq\\frac{T_C}{T_H}\\quad\\Longrightarrow\\quad\\eta\\leq1-\\frac{T_C}{T_H}\">\\frac{Q_H}{T_H}-\\frac{Q_C}{T_C}\\leq0\\quad\\Longrightarrow\\quad\\frac{Q_C}{Q_H}\\geq\\frac{T_C}{T_H}\\quad\\Longrightarrow\\quad\\eta\\leq1-\\frac{T_C}{T_H}</div></li><li><p>En un volumen de control adiabático estacionario con una entrada y una salida de igual caudal, la acumulación y la transferencia térmica son nulas.</p><div class=\"equation\" data-tex=\"0=\\dot m s_{\\mathrm{ent}}-\\dot m s_{\\mathrm{sal}}+\\dot S_{\\mathrm{gen}}\\quad\\Longrightarrow\\quad\\dot S_{\\mathrm{gen}}=\\dot m(s_{\\mathrm{sal}}-s_{\\mathrm{ent}})\\geq0\">0=\\dot m s_{\\mathrm{ent}}-\\dot m s_{\\mathrm{sal}}+\\dot S_{\\mathrm{gen}}\\quad\\Longrightarrow\\quad\\dot S_{\\mathrm{gen}}=\\dot m(s_{\\mathrm{sal}}-s_{\\mathrm{ent}})\\geq0</div></li></ol><p class=\"derivation-source\">Desarrollo propio a partir de las definiciones y los principios citados en esta lección. Las condiciones indicadas son parte de cada resultado.</p></section><section class=\"exercise\"><h3>Ejercicio original: auditar una máquina</h3><p>Un motor recibe <span data-tex=\"3600 \\mathrm{J}\">3600 J</span> por ciclo de un depósito a <span data-tex=\"600 \\mathrm{K}\">600 K</span> y rechaza <span data-tex=\"2400 \\mathrm{J}\">2400 J</span> a otro a <span data-tex=\"300 \\mathrm{K}\">300 K</span>. Calcula trabajo, eficiencia y generación total de entropía. Evalúa además una propuesta que, con los mismos <span data-tex=\"3600 \\mathrm{J}\">3600 J</span> y las mismas fuentes, promete <span data-tex=\"2100 \\mathrm{J}\">2100 J</span> de trabajo por ciclo.</p><div class=\"solution\"><h3>Solución paso a paso</h3><ol><li><strong>Energía del motor original.</strong> <span data-tex=\"W_{\\mathrm{sal}} = 3600 - 2400\">W<sub>sal</sub> = 3600 − 2400</span> = <strong><span data-tex=\"1200 \\mathrm{J}\">1200 J</span></strong>. Su eficiencia es <span data-tex=\"1200/3600\">1200/3600</span> = <strong>33,33 %</strong>.</li><li><strong>Cambio de los depósitos.</strong> El caliente cambia −<span data-tex=\"3600/600\">3600/600</span> = −<span data-tex=\"6 \\mathrm{J}/\\mathrm{K}\">6 J/K</span>; el frío cambia +<span data-tex=\"2400/300\">2400/300</span> = +<span data-tex=\"8 \\mathrm{J}/\\mathrm{K}\">8 J/K</span>. El motor cambia <span data-tex=\"0 \\mathrm{J}/\\mathrm{K}\">0 J/K</span> por ciclo.</li><li><strong>Generación total.</strong> <span data-tex=\"S_{gen,total}\">S<sub>gen,total</sub></span> = −<span data-tex=\"6 + 8\">6 + 8</span> = <strong><span data-tex=\"2 \\mathrm{J}/\\mathrm{K}\">2 J/K</span></strong>. Es positiva: los datos son compatibles con ambas leyes y describen un ciclo global irreversible. El resultado no determina por sí solo en qué componente se genera cada parte.</li><li><strong>Comprobar Clausius.</strong> La suma de intercambios divididos por las temperaturas de depósitos es <span data-tex=\"3600/600 - 2400/300\">3600/600 − 2400/300</span> = <strong>−<span data-tex=\"2 \\mathrm{J}/\\mathrm{K}\">2 J/K</span></strong>, coherente con la generación positiva.</li><li><strong>Auditar la propuesta.</strong> Su balance energético exigiría <span data-tex=\"Q_{C} = 3600 - 2100 = 1500 \\mathrm{J}\">Q<sub>C</sub> = 3600 − 2100 = 1500 J</span>. Entonces el cambio total sería −<span data-tex=\"3600/600 + 1500/300\">3600/600 + 1500/300</span> = <strong>−<span data-tex=\"1 \\mathrm{J}/\\mathrm{K}\">1 J/K</span></strong>: imposible para el conjunto aislado.</li><li><strong>Verificar por Carnot.</strong> El máximo es <span data-tex=\"1 - 300/600 = 50\">1 − 300/600 = 50</span> %, o <span data-tex=\"1800 \\mathrm{J}\">1800 J</span> por ciclo. La propuesta de <span data-tex=\"2100 \\mathrm{J}\">2100 J</span> exigiría 58,33 %. La primera ley permite hacer la resta, pero la segunda descarta el dispositivo.</li></ol></div></section>\n<h2>Cuerpos finitos: las temperaturas no son constantes</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Un cuerpo finito cambia de temperatura al ceder o recibir calor. Por eso no puede tratarse automáticamente como una fuente de temperatura constante.</p><figure class=\"concept-figure\"><img alt=\"Con capacidades constantes y sin transición de fase, el calor ganado por un cuerpo compensa el cedido por el otro. El recipiente también cuenta si su capacidad es apreciable.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/calorimetria.svg\" width=\"600\"/><figcaption>Diagrama propio. Con capacidades constantes y sin transición de fase, el calor ganado por un cuerpo compensa el cedido por el otro. El recipiente también cuenta si su capacidad es apreciable.</figcaption></figure></div>\n<section class=\"exercise\"><h3>Ejercicio original: cuantificar la irreversibilidad de los bloques</h3><p>Retoma los bloques de capacidades constantes <span data-tex=\"600 \\mathrm{J}/\\mathrm{K}\">600 J/K</span> y <span data-tex=\"900 \\mathrm{J}/\\mathrm{K}\">900 J/K</span>, inicialmente a <span data-tex=\"360 \\mathrm{K}\">360 K</span> y <span data-tex=\"280 \\mathrm{K}\">280 K</span>. La caja aislada alcanza <span data-tex=\"312 \\mathrm{K}\">312 K</span>. Calcula la entropía generada.</p><div class=\"solution\"><ol><li><strong>Calcular cada cambio por un camino reversible auxiliar.</strong> Para cada bloque, <span data-tex=\"\\Delta S = C \\ln (T_{f}/T_{i})\">ΔS = C ln(T<sub>f</sub>/T<sub>i</sub>)</span>; <span data-tex=\"C\">C</span> es capacidad en <span data-tex=\"\\mathrm{J}/\\mathrm{K}\">J/K</span>, las <span data-tex=\"T\">T</span> están en <span data-tex=\"\\mathrm{K}\">K</span> y <span data-tex=\"\\ln \">ln</span> es logaritmo natural de una razón sin unidades.</li><li><strong>Bloque caliente.</strong> <span data-tex=\"\\Delta S_{A} = 600 \\ln (312/360)\">ΔS<sub>A</sub> = 600 ln(312/360)</span> ≈ <strong>−<span data-tex=\"85,86 \\mathrm{J}/\\mathrm{K}\">85,86 J/K</span></strong>. Su disminución individual está permitida.</li><li><strong>Bloque frío.</strong> <span data-tex=\"\\Delta S_{B} = 900 \\ln (312/280)\">ΔS<sub>B</sub> = 900 ln(312/280)</span> ≈ <strong><span data-tex=\"97,39 \\mathrm{J}/\\mathrm{K}\">97,39 J/K</span></strong>.</li><li><strong>Sumar y aplicar aislamiento.</strong> <span data-tex=\"S_{gen,total} = \\Delta S_{A} + \\Delta S_{B}\">S<sub>gen,total</sub> = ΔS<sub>A</sub> + ΔS<sub>B</sub></span> ≈ <strong><span data-tex=\"11,53 \\mathrm{J}/\\mathrm{K}\">11,53 J/K</span></strong>, usando valores sin redondear antes de sumar. No se transfiere entropía a través de la frontera exterior. La evolución inversa tendría cambio negativo y no puede ocurrir espontáneamente en la caja.</li></ol></div></section>\n<h2>Ampliación: cuando la materia también cruza</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Cuando entra o sale materia, también transporta entropía. En estado estacionario no hay acumulación, pero puede seguir habiendo generación.</p><figure class=\"concept-figure\"><img alt=\"En un sistema abierto, los caudales transportan energía y entropía. Estado estacionario significa acumulación nula, no generación nula.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/flujo.svg\" width=\"600\"/><figcaption>Diagrama propio. En un sistema abierto, los caudales transportan energía y entropía. Estado estacionario significa acumulación nula, no generación nula.</figcaption></figure></div>\n<p>Una turbina o un intercambiador suele analizarse como volumen de control fijo. Aunque sus propiedades macroscópicas no cambien con el tiempo, entra y sale materia que transporta entropía. Estado estacionario no significa ausencia de generación.</p>\n<div class=\"equation\" data-tex=\"\\frac{\\mathrm dS_{VC}}{\\mathrm dt}=\\sum_j\\frac{\\dot Q_j}{T_{b,j}}+\\sum_{\\mathrm{entradas}}\\dot m s-\\sum_{\\mathrm{salidas}}\\dot m s+\\dot S_{\\mathrm{gen}}\">dS<sub>VC</sub>/dt = Σ<sub>j</sub> Q̇<sub>j</sub>/T<sub>b,j</sub> + Σ<sub>entradas</sub> ṁ s − Σ<sub>salidas</sub> ṁ s + Ṡ<sub>gen</sub>.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"S_{VC}\">S<sub>VC</sub></span> es entropía contenida en el volumen de control, en <span data-tex=\"\\mathrm{J}/\\mathrm{K}\">J/K</span></li><li>d/dt indica tasa de cambio con tiempo <span data-tex=\"t\">t</span> en <span data-tex=\"\\mathrm{s}\">s</span>. <span data-tex=\"\\dot Q\">Q̇</span> es tasa de calor en <span data-tex=\"\\mathrm{W}\">W</span>, positiva hacia dentro, <span data-tex=\"T_{b,j}\">T<sub>b,j</sub></span> temperatura de frontera en <span data-tex=\"\\mathrm{K}\">K</span>, <span data-tex=\"\\dot m\">ṁ</span> flujo másico en <span data-tex=\"\\mathrm{kg}/\\mathrm{s}\">kg/s</span> y <span data-tex=\"s\">s</span> entropía específica en <span data-tex=\"\\mathrm{J}/(\\mathrm{kg}\\,\\mathrm{K})\">J/(kg·K)</span>. <span data-tex=\"\\dot S_{\\mathrm{gen}}\">Ṡ<sub>gen</sub></span> es generación por segundo en <span data-tex=\"\\mathrm{J}/(\\mathrm{K}\\,s)\">J/(K·s)</span>. Cada <span data-tex=\"\\sum \">Σ</span> suma todas las conexiones del tipo indicado. Las superficies térmicas se suponen a temperatura uniforme por zona</li><li>en otro caso se requiere integrar localmente.</li></ul>\n<p>En régimen estacionario la acumulación de la izquierda es cero. En un equipo adiabático con una entrada y una salida, la generación es el caudal másico multiplicado por el aumento de entropía específica. Así, para <span data-tex=\"0,20 \\mathrm{kg}/\\mathrm{s}\">0,20 kg/s</span> y un incremento de <span data-tex=\"35 \\mathrm{J}/(\\mathrm{kg}\\,\\mathrm{K})\">35 J/(kg·K)</span>, se obtiene primero la diferencia de entropías de salida y entrada, se multiplica <span data-tex=\"0,20 \\times  35\">0,20 × 35</span> y resulta una generación de <strong><span data-tex=\"7,0 \\mathrm{J}/(\\mathrm{K}\\,\\mathrm{s})\">7,0 J/(K·s)</span></strong>. Es una tasa, no una cantidad de entropía ni una potencia energética.</p>\n<details><summary>Autoevaluación: una máquina cíclica tiene <span data-tex=\"\\Delta S = 0\">ΔS = 0</span>; ¿es necesariamente reversible?</summary><p>No. En una máquina real puede generarse entropía durante el ciclo y exportarse la misma cantidad con las transferencias térmicas. Lo que vuelve a cero es la variación de la propiedad del dispositivo. La generación del conjunto, incluidos sus contactos y depósitos, determina la reversibilidad global.</p></details>\n<ul class=\"symbol-list\"><li>Referencias comprobadas: Sears, capítulo 20, sección 20.7, pp. impresas 694–695, entropía en ciclos e independencia de trayectoria</li><li>p. 696, ejemplo de cuerpos a distinta temperatura y formulación entrópica de la segunda ley</li><li>sección 20.6, p. 689, límite de Carnot. Los balances con generación explícita, la desigualdad de Clausius y el volumen de control son desarrollos pedagógicos del principio, no ecuaciones atribuidas literalmente a esas páginas.</li></ul>\n<ul class=\"symbol-list\"><li>Contraste bibliográfico: Douglas Figueroa, <cite>Fluidos y termodinámica</cite>, Física para Ciencias e Ingeniería, vol. 4, 3.ª edición (2008), capítulo 5, apartado «Entropía y 2ª ley de la termodinámica», pp. impresas 269–270 (PDF 138, derecha, y PDF 139, izquierda). Se contrastó la constancia de la entropía total de un sistema aislado en un proceso reversible y su aumento en uno irreversible. La forma explícita con generación, la desigualdad integral de Clausius y el balance de volumen de control son desarrollos del módulo y no se atribuyen literalmente a estas páginas. Lectura de las secciones en la caché OCR</li><li>correspondencia de páginas impresas y PDF cotejada con <cite>figueroa-fuentes.md</cite>. Las páginas PDF se cuentan desde 1.</li></ul><h2>Del balance local a la prueba de posibilidad</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Parte del balance infinitesimal, suma todas las etapas y exige generación no negativa. Una generación negativa señala una propuesta imposible o datos inconsistentes.</p><figure class=\"concept-figure\"><img alt=\"La entropía se transfiere y también se genera. Un sistema puede perder entropía si exporta más de la que recibe y genera.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/entropia.svg\" width=\"600\"/><figcaption>Diagrama propio. La entropía se transfiere y también se genera. Un sistema puede perder entropía si exporta más de la que recibe y genera.</figcaption></figure></div><p>Un intercambio elemental introduce entropía con el calor y la disipación produce una contribución adicional:</p><div class=\"equation\" data-tex=\"\\mathrm dS_{\\mathrm{sist}}=\\sum_j\\frac{\\delta Q_j}{T_{b,j}}+\\mathrm dS_{\\mathrm{gen}}\">dS sistema = suma de δQ j/T frontera j + dS generada.</div><ul class=\"symbol-list\"><li>Integrar en tiempo y sumar los contactos da el balance cerrado. Si cada contacto mantiene su temperatura, las integrales se reducen a cocientes de calor y temperatura</li><li>si el dispositivo completa un ciclo, el cambio de su propiedad es cero y aparece Clausius. No se puede sacar una temperatura variable de la integral. Para el conjunto aislado formado por dispositivo, contactos y depósitos, las transferencias internas se cancelan y solo queda generación.</li></ul><h2>Símbolos y unidades de esta página</h2><ul class=\"symbol-list\"><li><span data-tex=\"S_{\\mathrm{sist}}\">S<sub>sist</sub></span> — Entropía del sistema; unidad: <span data-tex=\"\\mathrm{J\\,K^{-1}}\">\\mathrm{J·K<sup>-1</sup>}</span>.</li><li>Q_j — Calor real con signo recibido por la zona j; unidad: <span data-tex=\"\\mathrm{J}\">J</span>.</li><li><span data-tex=\"T_{b,j}\">T<sub>b,j</sub></span> — Temperatura absoluta local de la zona j de la frontera; unidad: <span data-tex=\"\\mathrm{K}\">K</span>.</li><li><span data-tex=\"S_{\\mathrm{gen}}\">S<sub>gen</sub></span> — Entropía generada dentro de la frontera; unidad: <span data-tex=\"\\mathrm{J\\,K^{-1}}\">\\mathrm{J·K<sup>-1</sup>}</span>.</li><li><span data-tex=\"S_{\\mathrm{entorno}}\">S<sub>entorno</sub></span> — Entropía del entorno; unidad: <span data-tex=\"\\mathrm{J\\,K^{-1}}\">\\mathrm{J·K<sup>-1</sup>}</span>.</li><li>T_j — Temperatura constante del depósito j; unidad: <span data-tex=\"\\mathrm{K}\">K</span>.</li><li><span data-tex=\"Q\">Q</span> — Calor recibido con signo; unidad: <span data-tex=\"\\mathrm{J}\">J</span>.</li><li>Q_H — Magnitud del calor intercambiado con la fuente caliente; unidad: <span data-tex=\"\\mathrm{J}\">J</span>.</li><li>Q_C — Magnitud del calor intercambiado con la fuente fría; unidad: <span data-tex=\"\\mathrm{J}\">J</span>.</li><li>T_H — Temperatura del depósito caliente; unidad: <span data-tex=\"\\mathrm{K}\">K</span>.</li><li>T_C — Temperatura del depósito frío; unidad: <span data-tex=\"\\mathrm{K}\">K</span>.</li><li><span data-tex=\"\\eta\">η</span> — Eficiencia térmica; unidad: <span data-tex=\"1\">adimensional</span>.</li><li><span data-tex=\"S_{VC}\">S<sub>VC</sub></span> — Entropía contenida en el volumen de control; unidad: <span data-tex=\"\\mathrm{J\\,K^{-1}}\">\\mathrm{J·K<sup>-1</sup>}</span>.</li><li><span data-tex=\"t\">t</span> — Tiempo; unidad: <span data-tex=\"\\mathrm{s}\">s</span>.</li><li><span data-tex=\"\\dot Q_j\">Q̇_j</span> — Tasa de calor hacia la zona j; unidad: <span data-tex=\"\\mathrm{W}\">W</span>.</li><li><span data-tex=\"\\dot m\">ṁ</span> — Caudal másico; unidad: <span data-tex=\"\\mathrm{kg\\,s^{-1}}\">\\mathrm{kg·s<sup>-1</sup>}</span>.</li><li><span data-tex=\"\\mathrm{s}\">s</span> — Entropía específica; unidad: <span data-tex=\"\\mathrm{J\\,kg^{-1}\\,K^{-1}}\">\\mathrm{J·kg<sup>-1</sup>·K<sup>-1</sup>}</span>.</li><li><span data-tex=\"\\dot S_{\\mathrm{gen}}\">Ṡ<sub>gen</sub></span> — Tasa de generación de entropía; unidad: <span data-tex=\"\\mathrm{J\\,K^{-1}\\,s^{-1}}\">\\mathrm{J·K<sup>-1</sup>·s<sup>-1</sup>}</span>.</li></ul><p>Los subíndices inicial y final indican estados; los de fuente y frontera identifican lugares. Los incrementos conservan las unidades de la propiedad correspondiente.</p><figure class=\"concept-figure\"><svg aria-labelledby=\"entropy-fig-5\" role=\"img\" style=\"width:100%;height:auto;background:#faf8f5;font-family:system-ui,sans-serif;font-size:18px\" viewbox=\"0 0 600 320\" xmlns=\"http://www.w3.org/2000/svg\"><title id=\"entropy-fig-5\">Cambios de entropía de los depósitos y generación global del motor</title><defs><marker id=\"entropy-arrow-5\" markerheight=\"7\" markerwidth=\"7\" orient=\"auto-start-reverse\" refx=\"9\" refy=\"5\" viewbox=\"0 0 10 10\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#242424\"></path></marker></defs><text fill=\"#242424\" text-anchor=\"start\" x=\"25\" y=\"28\">Balance global por ciclo · contactos incluidos</text><rect fill=\"#7e2836\" fill-opacity=\"0.08\" height=\"68\" rx=\"8\" stroke=\"#7e2836\" stroke-width=\"2\" width=\"210\" x=\"30\" y=\"50\"></rect><text fill=\"#7e2836\" text-anchor=\"middle\" x=\"135\" y=\"78\">Depósito a 600 K</text><text fill=\"#7e2836\" text-anchor=\"middle\" x=\"135\" y=\"104\">ΔS = −6 J/K</text><rect fill=\"#285b70\" fill-opacity=\"0.08\" height=\"68\" rx=\"8\" stroke=\"#285b70\" stroke-width=\"2\" width=\"210\" x=\"30\" y=\"220\"></rect><text fill=\"#285b70\" text-anchor=\"middle\" x=\"135\" y=\"248\">Depósito a 300 K</text><text fill=\"#285b70\" text-anchor=\"middle\" x=\"135\" y=\"274\">ΔS = +8 J/K</text><rect fill=\"#242424\" fill-opacity=\"0.08\" height=\"104\" rx=\"8\" stroke=\"#242424\" stroke-width=\"2\" width=\"260\" x=\"310\" y=\"112\"></rect><text fill=\"#242424\" text-anchor=\"middle\" x=\"440\" y=\"143\">Dispositivo: ΔS = 0</text><text fill=\"#242424\" text-anchor=\"middle\" x=\"440\" y=\"174\">Generación global:</text><text fill=\"#242424\" text-anchor=\"middle\" x=\"440\" y=\"201\">2 J/K por ciclo</text><line marker-end=\"url(#entropy-arrow-5)\" stroke=\"#7e2836\" stroke-width=\"3\" x1=\"244\" x2=\"337\" y1=\"84\" y2=\"110\"></line><line marker-end=\"url(#entropy-arrow-5)\" stroke=\"#285b70\" stroke-width=\"3\" x1=\"337\" x2=\"244\" y1=\"219\" y2=\"250\"></line><text fill=\"#242424\" text-anchor=\"start\" x=\"35\" y=\"166\">Entra calor: 3600 J</text><text fill=\"#242424\" text-anchor=\"start\" x=\"35\" y=\"193\">Sale calor: 2400 J</text></svg><figcaption>Diagrama original de la auditoría: el depósito frío gana más entropía de la que pierde el caliente. El motor vuelve al mismo estado; la generación global incluye dispositivo y contactos, sin localizar arbitrariamente dónde ocurre. El trabajo no transporta entropía.</figcaption></figure><section class=\"sears-recommendations\"><h2>Ejercicios recomendados de Sears</h2><p>Sears, Zemansky, Young y Freedman, <cite>Física universitaria</cite>, 12.ª edición, volumen 1, capítulo 20. Numeración y páginas impresas verificadas en el texto. Las orientaciones siguientes son originales.</p><p>Repaso aplicado: reutiliza los cambios de propiedad de la página 5 y distingue acumulación, transferencia y generación.</p><ol><li><strong>20.25</strong> — sección 20.7, p. impresa 704. Básico: separar entropía de fusión, cambio del depósito y generación total.</li><li><strong>20.26</strong> — sección 20.7, p. impresa 704. Intermedio: hallar equilibrio por energía y evaluar la irreversibilidad de mezclar aguas.</li><li><strong>20.27</strong> — sección 20.7, p. impresa 704. Básico: justificar la irreversibilidad de una fusión impulsada por diferencia finita de temperatura.</li><li><strong>20.28</strong> — sección 20.7, p. impresa 704. Intermedio: contrastar el logaritmo térmico del agua con el cociente de calor del aire.</li><li><strong>20.33</strong> — sección 20.7, p. impresa 704. Intermedio: comparar los signos y magnitudes de entropía del galio y de la mano.</li><li><strong>20.54</strong> — sección Problemas; aplica 20.4 y 20.7, p. impresa 707. Intermedio: pasar de potencia y COP a tasas de calor y cambios de entropía de los recintos.</li><li><strong>20.58</strong> — sección Problemas; aplica 20.7, p. impresa 707. Avanzado: separar calentamiento del hielo, fusión y equilibrio final antes de sumar entropías.</li><li><strong>20.59</strong> — sección Problemas; aplica 20.3 y 20.7, p. impresa 707. Avanzado: reconciliar entropía nula del gas por ciclo con irreversibilidades de un motor real; continúa en p. 708.</li><li><strong>20.60</strong> — sección Problemas; aplica 20.6 y 20.7, p. impresa 708. Avanzado: construir el diagrama temperatura–entropía y relacionar área reversible con calor.</li><li><strong>20.61</strong> — sección Problemas; aplica 20.7, p. impresa 708. Intermedio: distinguir entropía estacionaria de una varilla y generación en la conducción.</li><li><strong>20.62</strong> — sección Problemas; aplica 20.7, p. impresa 708. Intermedio: contrastar cambios de entropía del agua y de un calentador a temperatura fija.</li><li><strong>20.63</strong> — sección Problemas; aplica 20.7, p. impresa 708. Avanzado: demostrar que el equilibrio de dos cuerpos maximiza la entropía compatible con su energía.</li></ol></section>",
+      "formulas": [
+        {
+          "title": "Balance integral cerrado",
+          "latex": "\\Delta S_{\\mathrm{sist}}=\\sum_j\\int_i^f\\frac{\\delta Q_j}{T_{b,j}}+S_{\\mathrm{gen}},\\qquad S_{\\mathrm{gen}}\\geq0",
+          "symbols": [
+            {
+              "latex": "S_{\\mathrm{sist}}",
+              "meaning": "Entropía del sistema",
+              "unit": "\\mathrm{J\\,K^{-1}}"
+            },
+            {
+              "latex": "Q_j",
+              "meaning": "Calor real con signo recibido por la zona j",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "T_{b,j}",
+              "meaning": "Temperatura absoluta local de la zona j de la frontera",
+              "unit": "\\mathrm{K}"
+            },
+            {
+              "latex": "S_{\\mathrm{gen}}",
+              "meaning": "Entropía generada dentro de la frontera",
+              "unit": "\\mathrm{J\\,K^{-1}}"
+            }
+          ],
+          "conditions": "Sistema cerrado; sumar las zonas de intercambio y usar temperatura local de frontera. Si no es uniforme por zona, integrar también espacialmente."
+        },
+        {
+          "title": "Intercambios a temperaturas constantes",
+          "latex": "\\Delta S_{\\mathrm{sist}}=\\sum_j\\frac{Q_j}{T_{b,j}}+S_{\\mathrm{gen}}",
+          "symbols": [
+            {
+              "latex": "S_{\\mathrm{sist}}",
+              "meaning": "Entropía del sistema",
+              "unit": "\\mathrm{J\\,K^{-1}}"
+            },
+            {
+              "latex": "Q_j",
+              "meaning": "Calor real con signo recibido por la zona j",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "T_{b,j}",
+              "meaning": "Temperatura absoluta local de la zona j de la frontera",
+              "unit": "\\mathrm{K}"
+            },
+            {
+              "latex": "S_{\\mathrm{gen}}",
+              "meaning": "Entropía generada dentro de la frontera",
+              "unit": "\\mathrm{J\\,K^{-1}}"
+            }
+          ],
+          "conditions": "Cada zona permanece a temperatura constante durante su intercambio."
+        },
+        {
+          "title": "Conjunto aislado y depósitos",
+          "latex": "\\Delta S_{\\mathrm{total}}=\\Delta S_{\\mathrm{sist}}+\\Delta S_{\\mathrm{entorno}}=S_{\\mathrm{gen,total}}\\geq0,\\quad \\Delta S_{\\mathrm{dep},j}=-\\frac{Q_j}{T_j}",
+          "symbols": [
+            {
+              "latex": "S_{\\mathrm{sist}}",
+              "meaning": "Entropía del sistema",
+              "unit": "\\mathrm{J\\,K^{-1}}"
+            },
+            {
+              "latex": "S_{\\mathrm{entorno}}",
+              "meaning": "Entropía del entorno",
+              "unit": "\\mathrm{J\\,K^{-1}}"
+            },
+            {
+              "latex": "S_{\\mathrm{gen}}",
+              "meaning": "Entropía generada dentro de la frontera",
+              "unit": "\\mathrm{J\\,K^{-1}}"
+            },
+            {
+              "latex": "Q_j",
+              "meaning": "Calor real con signo recibido por la zona j",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "T_j",
+              "meaning": "Temperatura constante del depósito j",
+              "unit": "\\mathrm{K}"
+            }
+          ],
+          "conditions": "El total incluye todos los participantes; cada depósito mantiene temperatura constante y entrega Q_j al sistema."
+        },
+        {
+          "title": "Desigualdad de Clausius",
+          "latex": "\\oint\\frac{\\delta Q}{T_b}=-S_{\\mathrm{gen,ciclo}}\\leq0",
+          "symbols": [
+            {
+              "latex": "Q",
+              "meaning": "Calor recibido con signo",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "T_{b,j}",
+              "meaning": "Temperatura absoluta local de la zona j de la frontera",
+              "unit": "\\mathrm{K}"
+            },
+            {
+              "latex": "S_{\\mathrm{gen}}",
+              "meaning": "Entropía generada dentro de la frontera",
+              "unit": "\\mathrm{J\\,K^{-1}}"
+            }
+          ],
+          "conditions": "Sistema cerrado cíclico; sumar todos los contactos. La generación se refiere a la frontera elegida."
+        },
+        {
+          "title": "Carnot desde la entropía",
+          "latex": "\\frac{Q_H}{T_H}-\\frac{Q_C}{T_C}\\leq0,\\qquad \\eta\\leq1-\\frac{T_C}{T_H}",
+          "symbols": [
+            {
+              "latex": "Q_H",
+              "meaning": "Magnitud del calor intercambiado con la fuente caliente",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "Q_C",
+              "meaning": "Magnitud del calor intercambiado con la fuente fría",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "T_H",
+              "meaning": "Temperatura del depósito caliente",
+              "unit": "\\mathrm{K}"
+            },
+            {
+              "latex": "T_C",
+              "meaning": "Temperatura del depósito frío",
+              "unit": "\\mathrm{K}"
+            },
+            {
+              "latex": "\\eta",
+              "meaning": "Eficiencia térmica",
+              "unit": "1"
+            }
+          ],
+          "conditions": "Motor cíclico entre dos depósitos; balance global incluyendo las irreversibilidades de los contactos."
+        },
+        {
+          "title": "Balance de volumen de control",
+          "latex": "\\frac{\\mathrm dS_{VC}}{\\mathrm dt}=\\sum_j\\frac{\\dot Q_j}{T_{b,j}}+\\sum_{\\mathrm{entradas}}\\dot m s-\\sum_{\\mathrm{salidas}}\\dot m s+\\dot S_{\\mathrm{gen}}",
+          "symbols": [
+            {
+              "latex": "S_{VC}",
+              "meaning": "Entropía contenida en el volumen de control",
+              "unit": "\\mathrm{J\\,K^{-1}}"
+            },
+            {
+              "latex": "t",
+              "meaning": "Tiempo",
+              "unit": "\\mathrm{s}"
+            },
+            {
+              "latex": "\\dot Q_j",
+              "meaning": "Tasa de calor hacia la zona j",
+              "unit": "\\mathrm{W}"
+            },
+            {
+              "latex": "T_{b,j}",
+              "meaning": "Temperatura absoluta local de la zona j de la frontera",
+              "unit": "\\mathrm{K}"
+            },
+            {
+              "latex": "\\dot m",
+              "meaning": "Caudal másico",
+              "unit": "\\mathrm{kg\\,s^{-1}}"
+            },
+            {
+              "latex": "s",
+              "meaning": "Entropía específica",
+              "unit": "\\mathrm{J\\,kg^{-1}\\,K^{-1}}"
+            },
+            {
+              "latex": "\\dot S_{\\mathrm{gen}}",
+              "meaning": "Tasa de generación de entropía",
+              "unit": "\\mathrm{J\\,K^{-1}\\,s^{-1}}"
+            }
+          ],
+          "conditions": "Volumen de control fijo; propiedades uniformes en cada corriente y temperatura uniforme por zona térmica."
+        },
+        {
+          "title": "Balance diferencial cerrado",
+          "latex": "\\mathrm dS_{\\mathrm{sist}}=\\sum_j\\frac{\\delta Q_j}{T_{b,j}}+\\mathrm dS_{\\mathrm{gen}}",
+          "symbols": [
+            {
+              "latex": "S_{\\mathrm{sist}}",
+              "meaning": "Entropía del sistema",
+              "unit": "\\mathrm{J\\,K^{-1}}"
+            },
+            {
+              "latex": "Q_j",
+              "meaning": "Calor real con signo recibido por la zona j",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "T_{b,j}",
+              "meaning": "Temperatura absoluta local de la zona j de la frontera",
+              "unit": "\\mathrm{K}"
+            },
+            {
+              "latex": "S_{\\mathrm{gen}}",
+              "meaning": "Entropía generada dentro de la frontera",
+              "unit": "\\mathrm{J\\,K^{-1}}"
+            }
+          ],
+          "conditions": "La generación acumulada es no decreciente; integrar sobre la trayectoria real recupera el balance integral."
+        }
+      ],
+      "recommendations": [
+        {
+          "number": "20.25",
+          "page": 704,
+          "focus": "Básico: separar entropía de fusión, cambio del depósito y generación total."
+        },
+        {
+          "number": "20.26",
+          "page": 704,
+          "focus": "Intermedio: hallar equilibrio por energía y evaluar la irreversibilidad de mezclar aguas."
+        },
+        {
+          "number": "20.27",
+          "page": 704,
+          "focus": "Básico: justificar la irreversibilidad de una fusión impulsada por diferencia finita de temperatura."
+        },
+        {
+          "number": "20.28",
+          "page": 704,
+          "focus": "Intermedio: contrastar el logaritmo térmico del agua con el cociente de calor del aire."
+        },
+        {
+          "number": "20.33",
+          "page": 704,
+          "focus": "Intermedio: comparar los signos y magnitudes de entropía del galio y de la mano."
+        },
+        {
+          "number": "20.54",
+          "page": 707,
+          "focus": "Intermedio: pasar de potencia y COP a tasas de calor y cambios de entropía de los recintos."
+        },
+        {
+          "number": "20.58",
+          "page": 707,
+          "focus": "Avanzado: separar calentamiento del hielo, fusión y equilibrio final antes de sumar entropías."
+        },
+        {
+          "number": "20.59",
+          "page": 707,
+          "focus": "Avanzado: reconciliar entropía nula del gas por ciclo con irreversibilidades de un motor real; continúa en p. 708."
+        },
+        {
+          "number": "20.60",
+          "page": 708,
+          "focus": "Avanzado: construir el diagrama temperatura–entropía y relacionar área reversible con calor."
+        },
+        {
+          "number": "20.61",
+          "page": 708,
+          "focus": "Intermedio: distinguir entropía estacionaria de una varilla y generación en la conducción."
+        },
+        {
+          "number": "20.62",
+          "page": 708,
+          "focus": "Intermedio: contrastar cambios de entropía del agua y de un calentador a temperatura fija."
+        },
+        {
+          "number": "20.63",
+          "page": 708,
+          "focus": "Avanzado: demostrar que el equilibrio de dos cuerpos maximiza la entropía compatible con su energía."
+        }
+      ]
+    }
+  ]
+}

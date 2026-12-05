@@ -1,0 +1,107 @@
+Transcripción automática o manual de YouTube. Sin revisión editorial.
+Tiempos relativos al video; VTT original conservado.
+
+[00:00:00.000] Eh pues yo estaba con la componente x de
+[00:00:01.920] la
+[00:00:10.920] velocidad quiere decir entonces que cada
+[00:00:14.000] una de estas debe ser un
+[00:00:17.199] tercio de la velocidad cuadrática media
+[00:00:20.160] porque no puede haber más según x que
+[00:00:23.439] según y según Z porque está todo
+[00:00:26.119] distribuido al azar quiere decir que
+[00:00:29.119] esto es
+[00:00:31.680] m sobre L
+[00:00:35.320] cub por un
+[00:00:39.160] tercio de la
+[00:00:51.000] suma y
+[00:00:56.920] esto es
+[00:00:58.920] igual a
+[00:01:01.120] m sobre l
+[00:01:03.879] cubo por un
+[00:01:08.520] tercio esto es igual si cada una cada
+[00:01:13.640] uno de estos
+[00:01:15.159] términos es igual puesto que es la
+[00:01:17.560] velocidad cuadrática media tengo que
+[00:01:19.640] sumar sobre todas las partículas
+[00:01:22.079] entonces aquí me queda el número total
+[00:01:24.640] de partículas sobre
+[00:01:31.479] la velocidad cuadrática media de una
+[00:01:46.600] componente muy
+[00:01:49.479] bien quiere decir que la
+[00:01:53.200] presión es igual a la masa de una
+[00:01:57.159] partícula sobre l cubo
+[00:02:01.799] número total de partículas sobre
+[00:02:04.600] 3 velocidad cuadrática
+[00:02:14.000] media pero la presión era
+[00:02:19.720] proporcional a la
+[00:02:22.280] temperatura
+[00:02:26.040] visto a través de los gases ideales los
+[00:02:30.200] ideales dicen que la presión por el
+[00:02:32.680] volumen los gases ideales dicen que la
+[00:02:35.640] presión por el volumen es el número de
+[00:02:38.360] moles por r por t quiere decir que a mi
+[00:02:42.040] expresión recién deducida si la
+[00:02:45.159] multiplico por el volumen me queda
+[00:02:49.280] m sobre L cub por n sobre 3 multiplicada
+[00:02:57.200] por el volumen por la velocidad
+[00:03:00.959] cuadrática media pero el volumen si Yo
+[00:03:04.400] supongo que mi caja es
+[00:03:07.200] cúbica es el cubo del
+[00:03:10.080] lado quiere decir
+[00:03:16.360] que p * V con mi teoría
+[00:03:20.879] cinética es igual a la
+[00:03:24.440] masa de cada una de las moléculas por el
+[00:03:27.879] número de moléculas que tengo
+[00:03:30.360] entre
+[00:03:31.760] 3
+[00:03:34.080] por la velocidad cuadrática
+[00:03:37.120] media
+[00:03:39.120] y la teoría cinética de los gases perdón
+[00:03:42.760] y
+[00:03:44.760] y la ecuación general de estado de los
+[00:03:47.720] gases que es cierta puesto que la he
+[00:03:50.680] comprobado experimentalmente
+[00:03:53.159] dice que este producto es igual a
+[00:03:57.599] nrt quiere decir
+[00:04:00.760] que llego a una conclusión
+[00:04:03.959] importantísima y es que este
+[00:04:07.680] término está asociado con este
+[00:04:13.720] término para que las dos cosas se
+[00:04:16.560] empaten la mecánica de Newton con las
+[00:04:20.440] descripciones experimentales de los
+[00:04:23.199] gases resulta que la masa de cada
+[00:04:27.639] partícula por n entre
+[00:04:31.960] 3 por el valor de la velocidad
+[00:04:34.759] cuadrática media es igual a n
+[00:04:40.840] RT y de aquí va a salir algo
+[00:04:46.880] importantísimo y es que la
+[00:04:50.840] temperatura después vamos a analizar
+[00:04:53.000] estas constantes esto es la masa de Cada
+[00:04:55.720] molécula el número de moléculas esto es
+[00:05:00.320] el número de moléculas relativo al
+[00:05:03.000] número de
+[00:05:04.840] abogadro este es r la constante de los
+[00:05:08.039] gases la
+[00:05:10.160] temperatura va a ser una
+[00:05:13.479] medida de la velocidad cuadrática media
+[00:05:17.320] o sea esa magnitud que yo introduje como
+[00:05:21.360] la medida del Estado térmico en
+[00:05:25.000] realidad está asociada a la velocidad
+[00:05:28.400] cuadrática media de las mul eso es lo
+[00:05:32.000] que enriquece enormemente este panorama
+[00:05:35.720] a través de un análisis elemental y
+[00:05:39.160] simple como el que acabo de hacer que es
+[00:05:41.240] un análisis estadístico y es la base de
+[00:05:45.840] la descripción estadística de los gases
+[00:05:49.600] retengan esto por ahí en sus cuadernos
+[00:05:51.960] la clase próxima le voy a dar otra
+[00:05:54.919] forma porque voy a asociar esto es la
+[00:05:58.960] masa toal esto es la masa sobre el peso
+[00:06:02.080] molecular va a haber relaciones para
+[00:06:04.520] hacer aquí para sacar como conclusión el
+[00:06:08.360] sentido de la temperatura pero ya lo
+[00:06:10.520] puedo ver la temperatura está asociada a
+[00:06:13.800] la velocidad cuadrática media de la
+[00:06:15.599] molécula
+[00:06:19.660] [Música]
+[00:06:26.870] [Aplausos]

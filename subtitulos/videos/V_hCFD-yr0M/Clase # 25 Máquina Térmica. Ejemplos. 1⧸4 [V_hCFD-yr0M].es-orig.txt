@@ -1,0 +1,478 @@
+Transcripción automática o manual de YouTube. Sin revisión editorial.
+Tiempos relativos al video; VTT original conservado.
+
+[00:00:04.080] siguiendo
+[00:00:05.560] la con la secuencia de la clase
+[00:00:09.559] anterior vamos a a repasarlo todos los
+[00:00:14.320] conceptos
+[00:00:18.160] de termodinámica
+[00:00:20.800] con algunos problemas que yo seleccioné
+[00:00:24.760] de este libro que es del mismo tipo que
+[00:00:27.240] el texto de ustedes el holid rednik
+[00:00:30.720] durante muchos años Fue nuestro
+[00:00:33.120] texto de hecho lo sigue siendo porque es
+[00:00:36.239] parecido
+[00:00:38.000] al
+[00:00:41.600] alas una edición un poco más antigua y
+[00:00:44.559] con dibujos más feos pero pero el nivel
+[00:00:48.680] del libro es un poco superior
+[00:00:51.320] no Okay este este problema dice así dice
+[00:00:56.520] un mol de gas
+[00:01:00.320] monoatómico ideal es llevado desde un
+[00:01:03.399] estado inicial de presión y volumen p
+[00:01:07.479] sub cero a un estado que duplica la
+[00:01:11.159] presión y el volumen por dos procesos
+[00:01:15.640] diferentes por si alguno le interesa es
+[00:01:18.759] el
+[00:01:19.880] 41 del capítulo 26 del Holiday y resnik
+[00:01:26.479] es el número 41
+[00:01:30.600] del
+[00:01:33.240] capítulo
+[00:01:37.079] 26 Uy la
+[00:01:42.479] edición la cuarta
+[00:01:51.119] edición en general los problemas no
+[00:01:54.119] cambian con las
+[00:01:56.159] ediciones cambian a veces el orden pero
+[00:02:00.479] en general la la secuencia de problemas
+[00:02:03.119] es la
+[00:02:04.240] misma entonces dice que un
+[00:02:12.000] mol que está a presión inicial y volumen
+[00:02:16.959] inicial es
+[00:02:21.080] llevado a un estado de presión 2p sub
+[00:02:31.480] 2 B sub
+[00:02:33.560] 0 mediante Dos Caminos
+[00:02:37.040] Diferentes en el primero se expande
+[00:02:42.159] isotérmicamente hasta que su volumen se
+[00:02:44.879] duplica cuando ustedes vean esto en un
+[00:02:48.080] en una en un parcial en un examen
+[00:02:51.239] presten atención la expansión es
+[00:02:54.480] isotérmica esto es un dato no Entonces
+[00:02:58.080] se expande isotérmicamente hasta que su
+[00:03:00.480] volumen se
+[00:03:01.800] duplica y luego se aumenta la presión a
+[00:03:05.760] volumen constante hasta el estado final
+[00:03:09.000] quiere decir que está haciendo
+[00:03:12.400] esto desde una
+[00:03:14.920] presión y volumen inicial se expande
+[00:03:20.920] isotérmicamente Hasta que el volumen se
+[00:03:27.280] duplica y luego
+[00:03:34.159] isobáricamente se aumenta la presión a
+[00:03:36.599] volumen constante hasta el estado
+[00:03:42.799] final
+[00:03:46.000] así ese es un camino el otro camino se
+[00:03:51.360] comprime isotérmicamente hasta que su
+[00:03:54.680] presión se duplica
+[00:04:14.439] se comprime
+[00:04:16.959] isotérmicamente hasta que la presión se
+[00:04:23.960] duplica y luego a presión constante se
+[00:04:28.080] lo lleva al estado final
+[00:04:33.199] o sea el estado final es el mismo en
+[00:04:36.160] ambos
+[00:04:44.080] casos Okay Dice que se muestre la
+[00:04:47.720] trayectoria Ya lo
+[00:04:49.960] hice y que para cada parte del
+[00:04:54.240] proceso se calcule el calor absorbido el
+[00:04:58.360] trabajo efectuado el cambio de energía
+[00:05:01.240] interna y el cambio de
+[00:05:04.400] entropía que se
+[00:05:06.800] calcule q
+[00:05:11.039] W el cambio de energía interna y el
+[00:05:15.039] cambio de
+[00:05:18.600] entropía para cada
+[00:05:24.759] evolución
+[00:05:26.600] Bueno entonces vamos a hacer
+[00:05:30.840] Sí vamos a llamar
+[00:05:35.919] e vamos a llamar esta la evolución
+[00:05:41.199] uno la isotérmica que duplica el volumen
+[00:05:44.759] y
+[00:05:46.560] dos la isocora que lo lleva al doble de
+[00:05:51.199] presión
+[00:05:53.600] tres a esta que duplica la presión a lo
+[00:05:59.039] largo de un un camino isotérmico y
+[00:06:02.000] cuatro a esta que duplica el volumen a
+[00:06:05.560] lo largo de un isobara O sea desde aquí
+[00:06:09.120] con dos caminos distintos se va a llegar
+[00:06:12.360] a un estado final que tiene dos b0 2 p
+[00:06:16.680] sub 0 Okay conviene
+[00:06:20.520] inicialmente tener una idea de cuáles
+[00:06:23.199] son las coordenadas de los extremos
+[00:06:29.720] este
+[00:06:31.120] punto se ha duplicado la presión y se ha
+[00:06:35.160] mantenido constante la
+[00:06:38.440] temperatura quiere decir que Perdón dije
+[00:06:42.479] mal se duplicó el volumen se a mantenido
+[00:06:46.120] constante la temperatura quiere decir
+[00:06:48.919] que la presión se redujo a la
+[00:06:51.319] mitad aquí se duplicó el volumen se
+[00:06:55.360] duplicó la
+[00:06:56.560] temperatura Perdón se duplicó el
+[00:07:00.080] volumen se duplicó la presión la
+[00:07:03.400] temperatura se multiplicó por cuatro
+[00:07:06.759] quiere decir que aquí
+[00:07:08.960] necesariamente tenemos eh cuatro veces
+[00:07:14.080] la temperatura
+[00:07:16.720] inicial Okay entonces vamos a ver para
+[00:07:21.280] la evolución
+[00:07:22.680] uno qué tenemos q a lo largo de 1 qué
+[00:07:28.199] particularidad tiene es una evolución
+[00:07:30.400] sobre un
+[00:07:31.800] isoterma verdad Entonces si es un
+[00:07:35.240] isoterma y Está realizando trabajo
+[00:07:38.879] Quiere decir que el trabajo que realiza
+[00:07:42.440] propio de esta expansión es un trabajo
+[00:07:45.520] positivo el sistema entrega trabajo al
+[00:07:48.879] exterior la energía interna no cambia
+[00:07:51.879] porque la temperatura es la misma las
+[00:07:54.240] moléculas del gas no pierden energía
+[00:07:56.800] interna esa energía
+[00:07:59.599] viene del hecho que al
+[00:08:07.159] sistema le está ingresando calor que se
+[00:08:11.120] convierte íntegramente en trabajo
+[00:08:14.720] mecánico Entonces ese q sub 1 es igual a
+[00:08:19.520] la integral de p diferencial B O sea el
+[00:08:24.960] trabajo
+[00:08:26.080] mecánico realizado desde B sub 0 hasta 2
+[00:08:32.479] B sub como la presión en cada caso se
+[00:08:37.479] mantiene como el producto de la
+[00:08:41.399] temperatura sobre el volumen por
+[00:08:44.839] diferencial de B esa integral me va a
+[00:08:48.200] quedar
+[00:08:50.080] nr t sub sub
+[00:08:54.920] qué si t sub
+[00:09:00.320] por el logaritmo neperiano
+[00:09:03.360] de
+[00:09:04.920] 2 porque va a duplicar el
+[00:09:08.920] volumen obviamente
+[00:09:12.600] positivo calor que ingresa en el sistema
+[00:09:15.440] la expansión isotérmica y el calor vamos
+[00:09:20.560] a ver qué pasa
+[00:09:22.480] ahora en
+[00:09:26.399] la compresión aumenta
+[00:09:30.040] a volumen constante no se realiza
+[00:09:33.720] trabajo el sistema aumenta la presión
+[00:09:37.480] qué va a pasar con la temperatura
+[00:09:39.320] obviamente aumenta pasa de esta
+[00:09:43.399] isoterma a esta
+[00:09:45.839] isoterma 4 t0 se calienta no no realiza
+[00:09:51.880] trabajo si se calienta y no realiza
+[00:09:55.079] trabajo está aumentando su energía
+[00:09:57.720] interna porque
+[00:10:00.440] hay un ingreso de
+[00:10:03.079] calor un ingreso de calor a volumen
+[00:10:06.440] constante entonces q
+[00:10:13.600] sub2 va a ser igual a la
+[00:10:17.079] integral de la cantidad de calor que
+[00:10:19.920] entra a volumen constante que es n el
+[00:10:24.360] número de moles por la capacidad
+[00:10:26.560] calorífica a volumen constante por el
+[00:10:29.920] incremento de
+[00:10:32.200] temperatura para los gases ideales esto
+[00:10:35.120] es una constante esto Sale afuera y esto
+[00:10:38.279] me queda
+[00:10:41.200] nr
+[00:10:43.000] por c Perdón ncb me equivoqué
+[00:10:47.760] ncb
+[00:10:52.920] por 4 t0 - t0
+[00:11:03.839] Okay entonces entra energía térmica se
+[00:11:07.680] realiza trabajo entra energía térmica se
+[00:11:11.760] calienta muy bien para la primera
+[00:11:15.000] evolución
+[00:11:16.240] eh cuánto vale el trabajo realizado en
+[00:11:19.760] esta evolución el trabajo realizado en
+[00:11:23.240] esta evolución es solo el trabajo cuando
+[00:11:28.000] duplica su volumen sobre la isoterma que
+[00:11:31.320] será igual a p diferencial B que será
+[00:11:34.920] igual a n r t sub 0 por el logaritmo de
+[00:11:41.279] 2 o sea igual a la cantidad de calor que
+[00:11:44.720] ingresa porque a lo largo de la
+[00:11:47.600] isoterma
+[00:11:50.600] Ah esto es en uno a lo largo de la
+[00:11:54.320] isoterma Delta u a lo largo de un es cer
+[00:12:00.519] es un isoterma la energía interna del
+[00:12:03.079] gas ideal solo depende de la temperatura
+[00:12:06.079] que aquí no cambia
+[00:12:08.600] y el incremento de energía interna a lo
+[00:12:13.320] largo del camino dos es siendo la
+[00:12:16.639] energía interna una función de estado
+[00:12:20.000] ncb por Delta
+[00:12:26.360] t y Delta t es
+[00:12:29.880] t men t0 Okay tenemos todo listo a lo
+[00:12:35.600] largo de la
+[00:12:36.800] evolución 1 2 vamos con la evolución
+[00:12:46.320] 34 antes
+[00:12:49.760] de Bueno me falta Delta s Perdón me
+[00:12:54.600] falta
+[00:12:57.120] esto aquí va un
+[00:13:00.399] incremento de entropía por este
+[00:13:03.199] incremento de calor y aquí va a haber un
+[00:13:06.199] incremento de entropía por este ingreso
+[00:13:09.360] de calor
+[00:13:11.240] entonces cuánto vale Delta s a lo largo
+[00:13:15.760] de la isoterma vale la integral de la
+[00:13:19.560] cantidad de calor que
+[00:13:22.399] entrego
+[00:13:24.519] Ah con este signo para recordar que no
+[00:13:27.880] es un diferencial de de coordenadas
+[00:13:30.360] sobre la temperatura a la cual ingresa
+[00:13:32.760] ese calor sobre la isoterma el calor
+[00:13:36.079] ingresa a temperatura constante quiere
+[00:13:38.880] decir que esto sale fuera y esto es 1
+[00:13:44.000] sobre t sub cero se
+[00:13:46.639] llamaba por la cantidad de calor que
+[00:13:49.320] ingresa que es el número de moles por la
+[00:13:52.399] capacidad calorífica a volumen constante
+[00:13:55.360] por la temperatura final
+[00:14:01.199] que
+[00:14:02.360] es Perdón no no
+[00:14:13.079] no Gracias por el que dijo ahí no esto
+[00:14:17.519] sale la cantidad de calor que ingresa ya
+[00:14:20.120] la calculé es igual al trabajo y
+[00:14:23.759] es
+[00:14:25.600] nr t logaritmo 2 que con este c0 se
+[00:14:30.880] va Ah y la variación de entropía El
+[00:14:34.920] incremento de entropía en este proceso
+[00:14:37.680] que tiene que ser
+[00:14:39.000] positivo
+[00:14:41.399] este va con el logaritmo de la
+[00:14:44.240] duplicación de volumen Y cuánto vale
+[00:14:46.920] ahora el incremento de
+[00:14:49.480] entropía a lo largo del camino dos bueno
+[00:14:53.199] Esto es
+[00:14:55.320] general la suma de los calores
+[00:14:57.920] ingresados
+[00:14:59.519] sobre la temperatura a la que
+[00:15:02.240] ingresan a lo largo de este camino el
+[00:15:05.360] calor ingresa a volumen constante
+[00:15:08.199] entonces uno puede escribir que esto es
+[00:15:11.279] igual a la integral de n cb d
+[00:15:17.600] t ingresa a volumen constante sobre
+[00:15:22.519] t desde
+[00:15:24.600] t0 a 4
+[00:15:27.399] t0 y est es
+[00:15:30.959] igual esto es igual a
+[00:15:36.079] ncb por el logaritmo
+[00:15:40.120] de
+[00:15:41.759] 4 porque es el logaritmo de 4 t0 sobre
+[00:15:46.440] t0 Delta s1 y Delta s2 la suma de estas
+[00:15:51.440] dos cosas positivas
+[00:16:00.319] es el Delta s para ir
+[00:16:04.480] de esta posición inicial a esta posición
+[00:16:08.800] final y eso
+[00:16:12.480] queda
+[00:16:14.519] bueno
+[00:16:17.600] nr logaritmo de 2 más
+[00:16:23.600] ncb
+[00:16:25.600] logaritmo de 4 la variación entropía
+[00:16:29.440] total positiva para el proceso para ir
+[00:16:33.440] desde la posición inicial a la final por
+[00:16:36.360] uno dos Bueno entonces
+[00:16:40.160] ahora qué va a pasar cuando haga el
+[00:16:43.880] proceso 34 Bueno cuando haga el proceso
+[00:16:47.839] 34 hay cosas que van a cambiar porque el
+[00:16:52.399] calor total
+[00:16:55.040] intercambiado para ir desde la posición
+[00:16:58.079] inicial a la final va a cambiar a pesar
+[00:17:01.319] de que la posición final es la
+[00:17:03.919] misma que en el otro camino pero el
+[00:17:06.480] calor no es una función de
+[00:17:09.319] camino
+[00:17:11.520] Perdón quise decir el calor no es una
+[00:17:14.280] función de estado y sí depende del
+[00:17:16.919] camino así que nos va a dar distinto lo
+[00:17:19.839] que no nos va a dar distinto es el
+[00:17:22.880] aumento de entropía ni el aumento de
+[00:17:25.000] energía interna que sí son funciones de
+[00:17:27.520] estado Enton ent vamos a calcular el
+[00:17:30.160] calor
+[00:17:38.480] 34 a lo largo del camino
+[00:17:41.480] 3 tenemos una evolución que es
+[00:17:45.520] isoterma vamos por un
+[00:17:49.200] isoterma
+[00:17:57.840] este y como es un
+[00:18:01.159] isoterma y no hay variación de energía
+[00:18:04.360] interna porque la energía interna es
+[00:18:07.200] solo función de camino la cantidad de
+[00:18:10.840] calor que
+[00:18:11.880] entra o sale es igual a la cantidad de
+[00:18:17.000] trabajo que realiza el
+[00:18:19.000] sistema porque no hay variación de
+[00:18:21.320] energía interna en esa parte y eso va a
+[00:18:24.360] ser igual va a ser positivo o
+[00:18:27.400] negativo va negativo por qué va a ser
+[00:18:31.039] negativo porque sobre el sistema se
+[00:18:34.200] trabaja el gas se comprime desde fuera
+[00:18:37.600] es negativo como el gas se comprime se
+[00:18:41.200] le entrega trabajo como el gas no va a
+[00:18:44.000] cambiar su energía interna entonces sale
+[00:18:48.240] una cantidad de calor que voy a llamar q
+[00:18:51.919] sub3 va a ser negativo entonces la
+[00:18:55.960] integral del trabajo va a ser la
+[00:18:58.760] integral de p diferencial B
+[00:19:03.080] desde desde V sub 0
+[00:19:10.200] Hasta cuánto vale Este
+[00:19:15.000] volumen Bueno vamos a
+[00:19:17.440] ver si la presión se
+[00:19:20.919] duplica y el la temperatura se mantiene
+[00:19:25.600] constante el volumen se tiene que
+[00:19:27.720] reducir a la mitad
+[00:19:29.799] para que el producto de la presión por
+[00:19:32.760] el volumen se mantenga con la misma
+[00:19:35.320] temperatura qui decir que esto es b0
+[00:19:40.280] 2 entonces tengo que integrar desde B
+[00:19:43.600] sub 0 hasta B sub 0 entre 2 y eso va a
+[00:19:49.840] ser igual a la integral la presión es
+[00:19:54.200] nr t sobre V diferencial D B pero a lo
+[00:19:59.720] largo de la
+[00:20:03.559] isoterma a lo largo de la isoterma la
+[00:20:06.679] temperatura es constante Entonces esto
+[00:20:09.520] es n
+[00:20:13.960] RT por el
+[00:20:15.840] logaritmo de b0 / 2 sobre b0 el
+[00:20:20.240] logaritmo de 1/2 Que obviamente es
+[00:20:24.520] negativo esto es q sub3 Y qué va a pasar
+[00:20:28.320] acá
+[00:20:31.480] cuando aumento el
+[00:20:34.360] volumen Lo voy a triplicar desde acá un
+[00:20:38.679] dos 3 a presión constante el gas realiza
+[00:20:43.000] trabajo la presión se mantiene constante
+[00:20:46.280] el gas se calienta porque pasa de T sub
+[00:20:50.480] 0 a 4t sub 0 hay un ingreso de calor que
+[00:20:55.120] lo voy a llamar q sub4
+[00:20:59.760] Entonces ese ingreso de calor ese
+[00:21:02.080] ingreso de energía térmica q
+[00:21:05.880] sub4 va a ser igual
+[00:21:10.159] a el calor va
+[00:21:14.400] ingresa Sobre un sobre una
+[00:21:18.320] isobara quiere decir que lo puedo
+[00:21:20.679] escribir como
+[00:21:21.960] n
+[00:21:23.960] CP diferencial t desde
+[00:21:28.840] cuánto era t0 no A4
+[00:21:33.039] t0 Y eso es igual a n
+[00:21:37.640] CP
+[00:21:40.080] por 4 t0 - t0 que es 3 t0 y obviamente
+[00:21:48.440] positivo Entonces si
+[00:21:51.039] uno
+[00:21:55.240] Cómo no pero arranco acá eh arranco aquí
+[00:22:01.480] arranco en la isoterma a quién le estoy
+[00:22:04.240] diciendo arranco en la isoterma
+[00:22:07.840] inicial entonces va de t0 a 4
+[00:22:12.200] t0 Este Entonces esto es
+[00:22:16.480] positivo este es negativo y q3 + q4 el
+[00:22:22.200] total
+[00:22:23.720] intercambiado en la rama 34 no va a ser
+[00:22:27.600] igual a q1 +
+[00:22:41.000] q2
+[00:22:46.440] esta est Es perdón es q sub3 va a lo
+[00:22:51.640] largo de la
+[00:22:53.720] isoterma que
+[00:22:55.679] está es la isoterma
+[00:22:58.880] que va del Estado inicial hasta hasta la
+[00:23:02.200] isobara si es
+[00:23:04.840] esta q3 es acá y sobre esta
+[00:23:10.000] isoterma que está a temperatura
+[00:23:13.799] de0 la inicial OK entonces q1 + q2 es
+[00:23:18.240] distinto de q3 + q4 Es lógico porque en
+[00:23:21.720] un
+[00:23:22.559] caso en un caso
+[00:23:29.200] el trabajo involucrado es solo este y en
+[00:23:32.440] el otro caso es todo
+[00:23:35.760] esto menos este
+[00:23:40.480] pedazo los calores son distintos los
+[00:23:43.760] trabajos son distintos la energía
+[00:23:46.080] interna es
+[00:23:47.919] igual porque voy de un punto al mismo
+[00:23:51.200] estado final hay un cambio de energía
+[00:23:53.799] interna bueno
+[00:23:56.720] eh ahora Cuánto vale el cambio de
+[00:24:02.360] entropía cuánto vale ahora Delta
+[00:24:08.520] s un segundo cuánto vale Delta S3 más
+[00:24:13.400] Delta S4 sí escucho la pregunta
+[00:24:31.919] para
+[00:24:44.399] qué no
+[00:24:46.760] No acá entra calor se realiza el sistema
+[00:24:51.000] trabaja y el sistema se
+[00:24:54.559] calienta claro Hay aumento de energía
+[00:24:57.320] interna hay realización de trabajo hay
+[00:25:00.480] ingreso de energía
+[00:25:02.480] térmica y yo calculé el calor que
+[00:25:08.520] entra entra presión
+[00:25:17.000] constante
+[00:25:18.640] sí No te olvides que c p esb +
+[00:25:23.520] r o sea hay una parte para el trabajo y
+[00:25:26.600] hay una parte para la energía interna
+[00:25:30.399] Okay Entonces ahora cuánto vale el
+[00:25:32.480] cambio de
+[00:25:34.080] entropía por el camino 3 bueno el cambio
+[00:25:37.799] de entropía por el camino 3 va a ser
+[00:25:40.640] igual a la
+[00:25:43.279] integral de las cantidades de calor que
+[00:25:46.880] entran sobre la temperatura a la cual se
+[00:25:49.960] produce el
+[00:25:52.399] intercambio Pero esto en tres es un
+[00:25:55.679] isoterma quiere decir que la temperatura
+[00:25:58.559] fuera así que es igual a 1 sobre
+[00:26:05.520] t0 es la isoterma t0 por la integral de
+[00:26:09.919] la cantidad de calor que entra que es la
+[00:26:13.000] cantidad de calor que entra en la
+[00:26:15.600] isoterma que es lo mismo que el trabajo
+[00:26:20.720] que se realiza que es
+[00:26:24.760] nr t ya lo calculé a este delta q es
+[00:26:30.080] igual al trabajo que entra en la
+[00:26:31.880] isoterma por el logaritmo de
+[00:26:36.000] 1/2 esto se va y me
+[00:26:41.720] queda Bueno okay esto que es menor que
+[00:26:47.840] cer0 aquí Delta S3 es negativo la
+[00:26:52.399] entropía del gas
+[00:26:57.240] disminuye está a la misma temperatura
+[00:26:59.919] pero la entropía disminuye está en un
+[00:27:02.960] estado más compacto el volumen se ha
+[00:27:05.640] reducido lo cual muestra que la entropía
+[00:27:08.279] de un sistema No necesariamente tiene
+[00:27:11.080] que aumentar
+[00:27:13.399] siempre recuerden lo que siempre es
+[00:27:17.240] positivo es la variación de entropi en
+[00:27:20.240] un proceso Irreversible en los procesos
+[00:27:23.440] reversibles la variación de entropía es
+[00:27:27.159] nula
+[00:27:28.960] verdad este Perdón
+[00:27:33.159] perdón en un proceso
+[00:27:36.039] Irreversible la variación de entropía
+[00:27:38.440] del sistema y el
+[00:27:39.960] entorno en un proceso Irreversible La
+[00:27:43.720] total es
+[00:27:45.600] positiva en un proceso reversible la
+[00:27:48.919] total se mantiene constante pero acá no
+[00:27:51.640] estoy hablando de entropía total acá
+[00:27:53.679] estoy hablando de la entropía del gas la
+[00:27:56.080] entropía del gas puede aumentar o
+[00:27:57.559] disminuir
+[00:27:59.159] Ah en este caso
+[00:28:01.679] disminuye
+[00:28:03.880] eh qué me falta me falta calcular el
+[00:28:07.640] cambio de entropía en la evolución
+[00:28:16.960] 4 en la evolución 4 el cambio de
+[00:28:20.519] entropía que va a ser la suma de los
+[00:28:23.799] cambios diferenciales de entropía eh
+[00:28:27.760] perdón
+[00:28:28.640] de los intercambios diferenciales de
+[00:28:31.240] calor sobre la temperatura voy a lo
+[00:28:34.360] largo de una evolución a presión
+[00:28:38.039] constante Entonces el calor
+[00:28:41.880] entra
+[00:28:43.760] entra generando Un aumento de
+[00:28:48.760] temperatura a presión
+[00:28:55.679] constante O sea que esto es
+[00:28:58.919] a
+[00:29:02.279] ncp por el
+[00:29:04.679] logaritmo de la temperatura final Aquí
+[00:29:08.159] voy desde
+[00:29:11.000] t0
+[00:29:13.080] hasta 4
+[00:29:27.039] t0 es delta
+[00:29:30.159] S4
+[00:29:32.440] entonces bueno es todo lo que quiera el
+[00:29:39.480] problema el trabajo
+[00:29:43.159] cu Oigan es muy
+[00:29:45.720] fácil es el área bajo la
+[00:29:57.039] curva ah

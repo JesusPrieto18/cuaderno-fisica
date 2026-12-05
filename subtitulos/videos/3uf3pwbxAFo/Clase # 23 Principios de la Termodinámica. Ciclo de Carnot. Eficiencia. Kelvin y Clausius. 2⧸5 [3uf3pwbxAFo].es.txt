@@ -1,0 +1,509 @@
+Transcripción automática o manual de YouTube. Sin revisión editorial.
+Tiempos relativos al video; VTT original conservado.
+
+[00:00:00.799] de la misma manera que yo no
+[00:00:04.960] logro invirtiendo este proceso a pegué
+[00:00:09.000] estos cuerpos llegué a una temperatura
+[00:00:12.120] final intermedia si los
+[00:00:15.080] despego o sea hago lo contrario A lo
+[00:00:18.080] mejor evolucionan en este sentido
+[00:00:21.480] no el primer principio no dice nada es
+[00:00:25.119] mudo el primer principio acá dice el
+[00:00:28.199] calor que salió de t1
+[00:00:30.640] y llegó a T2 es tal que la energía se
+[00:00:34.360] conserva pero yo despegando esto no
+[00:00:38.000] logro que te que este cuerpo se caliente
+[00:00:41.480] y que este cuerpo se enfríe no logro
+[00:00:44.680] sacar calor del
+[00:00:46.760] cuerpo que estaba frío y pasar calor al
+[00:00:50.199] cuerpo que estaba caliente o sea hay
+[00:00:53.199] reversibilidad e irreversibilidades que
+[00:00:56.160] son propias de los procesos y neamente
+[00:01:01.079] dependen de la lentitud con la que los
+[00:01:03.080] haga muy
+[00:01:07.680] bien precisado
+[00:01:15.560] Eso
+[00:01:25.680] sí cómo perdón en los Disculpa en los
+[00:01:28.920] procesos no se pier ener
+[00:01:31.880] eh puedo no
+[00:01:34.240] perderla evidentemente si la
+[00:01:37.960] pierdo eso es naturalmente Irreversible
+[00:01:41.799] Por ejemplo si hay fricción
+[00:01:44.399] Ah si yo froto una cosa y hay fricción
+[00:01:48.000] va a haber calor disipado si hay calor
+[00:01:51.079] disipado y el sistema perdió energía que
+[00:01:55.280] yo no puedo volver a incorporar mal voy
+[00:01:58.399] a poder volver a la situación inicial es
+[00:02:02.200] como cuando pierdes masa Yo tengo un
+[00:02:05.600] globo sí a una cierta presión volumen y
+[00:02:08.720] temperatura le dejo salir
+[00:02:11.879] aire el globo se va a enfriar pero por
+[00:02:15.280] más que yo lo caliente otra vez no puedo
+[00:02:18.800] volver a la situación original porque
+[00:02:21.080] hay menos moles de los que había y las
+[00:02:23.519] condiciones termodinámicas son otras
+[00:02:26.000] Entonces cuando hay pérdida de energía
+[00:02:28.879] es
+[00:02:31.840] Irreversible de acuerdo
+[00:02:38.959] Ok quiero decir pérdida de
+[00:02:42.319] energía en el
+[00:02:45.200] sentido que el primer principio de la
+[00:02:48.560] termodinámica deje de cumplirse el
+[00:02:51.200] sistema la
+[00:02:56.239] perdió bien Vamos a ver ahora una una
+[00:03:00.840] vez que tenemos este una idea ya de la
+[00:03:04.400] reversibilidad e
+[00:03:06.080] irreversibilidad un
+[00:03:07.879] proceso
+[00:03:09.840] importante y referencial que se llama el
+[00:03:14.120] ciclo de
+[00:03:21.360] carn carno era un ingeniero
+[00:03:24.799] francés que trabajaba con máquinas
+[00:03:27.599] térmicas esto todo esto la Revolución
+[00:03:31.280] Industrial ya se sabía que se podía
+[00:03:34.080] convertir el calor en trabajo mecánico a
+[00:03:36.360] través de de una una máquina
+[00:03:40.480] térmica este que transformaba calor en
+[00:03:44.040] trabajo
+[00:03:45.040] mecánico y entonces se trabajaba en
+[00:03:48.439] tratar de mejorar lo que ahora voy a
+[00:03:51.720] definir que es la eficiencia de las
+[00:03:53.920] máquinas el ciclo de carn es un
+[00:03:58.079] proceso cíclico como su nombre lo
+[00:04:02.079] indica en el cual una sustancia de gas
+[00:04:07.120] trabaja con un ciclo Como se muestra en
+[00:04:09.879] la figura formado por dos isotermas y
+[00:04:14.000] dos
+[00:04:14.959] adiabáticas o sea esto es un isoterma
+[00:04:17.919] temperatura t1 esta es un isoterma a
+[00:04:21.000] temperatura más baja T2 el sistema
+[00:04:24.960] evoluciona desde aquí desde un estado
+[00:04:28.080] uno a lo
+[00:04:30.720] de una
+[00:04:32.360] isoterma pasa a un estado dos de ahí a
+[00:04:37.560] un estado 3 de ahí a un
+[00:04:42.400] estado prefiero llamarlo con letras para
+[00:04:45.360] no confundir con una nomenclatura
+[00:04:47.360] habitual
+[00:04:55.680] Disculpen y el sistema se puede recorrer
+[00:04:59.759] en este
+[00:05:03.360] sentido esto es una expansión
+[00:05:06.039] adiabática hay un gas que es el que está
+[00:05:08.680] trabajando metido dentro de un cilindro
+[00:05:12.280] eh a lo largo de la expansión
+[00:05:16.560] isotérmica a temperatura t1 el gas
+[00:05:20.800] realiza trabajo porque ingresa calor lo
+[00:05:24.039] convierte íntegramente en
+[00:05:27.039] trabajo no hay variación de energía
+[00:05:29.759] interna de B a c no entra ni Sale calor
+[00:05:34.880] porque es una diabética el sistema sigue
+[00:05:37.800] trabajando a expensas de energía interna
+[00:05:40.639] Qué hace se enfría en la
+[00:05:45.039] parte c
+[00:05:48.440] d el gas es
+[00:05:52.039] comprimido es comprimido se trabaja
+[00:05:55.280] sobre el gas
+[00:05:58.120] verdad este
+[00:06:00.680] e se trabaja sobre el gas O sea se
+[00:06:05.639] incorpora trabajo
+[00:06:08.440] mecánico en se incorpora trabajo Se
+[00:06:12.400] realiza trabajo mecánico negativo con
+[00:06:14.800] ingreso de calor y hay una compresión
+[00:06:20.440] isotérmica a expensas de energía interna
+[00:06:24.000] eso se llama un ciclo de carn el ciclo
+[00:06:27.160] de carn tiene la particularidad que
+[00:06:30.160] trabaja entre dos adiabáticas dos
+[00:06:33.080] isotermas
+[00:06:35.280] aquí ingresa una cantidad de calor q sub
+[00:06:42.160] 1 durante el ciclo se realiza todo este
+[00:06:46.199] trabajo mecánico y hay una cantidad de
+[00:06:50.039] calor Q
+[00:06:52.919] sub2 que sale del
+[00:06:56.720] sistema en la comprensión isotérmica a
+[00:07:00.400] menor
+[00:07:02.560] temperatura Qué dice el primer principio
+[00:07:05.080] de la termodinámica el primer principio
+[00:07:08.240] dice que la cantidad de calor neta que
+[00:07:11.440] entra es igual al cambio de energía
+[00:07:14.800] interna más el trabajo que se
+[00:07:19.039] realiza pero como es una evolución
+[00:07:21.759] cíclica que sale de un punto y vuelve al
+[00:07:24.879] mismo
+[00:07:26.319] punto necesariamente esto es cer0
+[00:07:32.000] porque la energía interna es una función
+[00:07:33.919] de estado si sale de un estado y vuelve
+[00:07:38.440] al mismo estado no va a haber variación
+[00:07:40.560] de energía interna ella es función de
+[00:07:43.400] estado muy bien entonces el calor que
+[00:07:47.120] entra el trabajo realizado y el calor
+[00:07:50.680] que sale del sistema tiene que
+[00:07:54.840] cumplir esta igualdad q sub 1 má Q sub2
+[00:08:01.120] que es el que sale es igual al trabajo
+[00:08:04.720] total
+[00:08:05.680] realizado eso se llama una máquina
+[00:08:09.639] térmica como todas las máquinas es
+[00:08:12.440] cíclica
+[00:08:15.360] importa que vuelva al punto inicial Para
+[00:08:19.319] volver a continuar otro ciclo y que pase
+[00:08:22.800] lo que a mí me interesa qué está pasando
+[00:08:26.240] está pasando que el calor que F
+[00:08:30.120] corporado se
+[00:08:31.959] convierte en trabajo mecánico una parte
+[00:08:35.919] y otra
+[00:08:37.440] parte es eyectado del sistema a una
+[00:08:42.440] temperatura menor hay una cantidad de
+[00:08:45.680] calor q1 que ingresa en la expansión
+[00:08:49.600] isotérmica y se convierte en trabajo y
+[00:08:52.560] hay una cantidad de calor Q
+[00:08:55.880] sub2 que sale del
+[00:08:58.440] sistema pierde se realiza trabajo sobre
+[00:09:01.440] el sistema y hay una cantidad de calor
+[00:09:03.640] que sale a otra temperatura inferior
+[00:09:07.519] conclusión
+[00:09:09.200] metí
+[00:09:11.440] calor y al cabo de un ciclo obtuve una
+[00:09:15.079] cierta cantidad de trabajo y este calor
+[00:09:20.760] fue a una fuente térmica a una
+[00:09:23.920] temperatura
+[00:09:25.760] inferior está bien Es buena la máquina
+[00:09:28.440] térmica que toma calor de un
+[00:09:33.839] combustible lo que yo queme leña
+[00:09:37.760] caliento agua tengo agua caliente a
+[00:09:40.360] cierta temperatura saco calor hago
+[00:09:43.959] trabajar la máquina pero la máquina
+[00:09:46.920] después que completa el ciclo parte del
+[00:09:50.200] calor lo entrega a una fuente térmica
+[00:09:53.360] con una temperatura menor una fuente
+[00:09:56.079] térmica es un reservorio de
+[00:09:58.320] calor que le puede entrar o salir todo
+[00:10:01.760] el calor que yo quiera y la temperatura
+[00:10:03.680] no cambia básicamente es un sistema con
+[00:10:06.480] una masa grande verdad es como como si
+[00:10:10.839] dijéramos el mar Bueno yo puedo meter
+[00:10:14.320] ahí calorías y calorías y calorías que
+[00:10:17.079] no voy a aumentar la temperatura del
+[00:10:19.040] agua porque tiene una masa una inercia
+[00:10:21.880] enorme Muy bien Entonces estamos bien
+[00:10:25.279] Eso es una máquina
+[00:10:27.200] térmica pero cualquier ingeniero carn
+[00:10:30.399] era un buen
+[00:10:33.240] ingeniero pensó Por qué tengo que
+[00:10:35.680] desaprovechar esto si a mí el calor me
+[00:10:39.279] cuesta Bueno me cuesta Leña para
+[00:10:41.839] calentar agua me cuesta carbón para
+[00:10:43.920] calentar
+[00:10:45.079] agua me cuesta gasolina poco pero me
+[00:10:48.399] cuesta gasolina para hacerla
+[00:10:52.480] explotar y que funcione el motor si yo
+[00:10:56.560] pudiera convertir todo el calor en
+[00:10:58.279] trabajo sería
+[00:11:03.040] mayor acabo de pronunciar la palabra
+[00:11:06.880] eficiencia la palabra eficiencia de la
+[00:11:09.639] máquina es qué me
+[00:11:12.040] da dividido Qué le
+[00:11:16.040] pongo esa es la eficiencia a mí me
+[00:11:18.680] gustaría que esa eficiencia fuera lo
+[00:11:21.240] mayor posible O sea que este W que es q
+[00:11:26.440] sub 1 men q sub2
+[00:11:31.120] sub 1 fuera la más grande
+[00:11:43.399] posible un segundo ya te escucho déjame
+[00:11:46.200] escribir esto
+[00:11:47.959] bien
+[00:11:54.440] Perdón es
+[00:11:58.240] eso simplificación dice que esto es 1 -
+[00:12:03.120] q
+[00:12:04.240] sub2 sobre q sub1
+[00:12:07.920] Okay uno de los problemas con los cuales
+[00:12:10.639] me voy a encontrar es que esa eficiencia
+[00:12:13.040] evidentemente es menor que
+[00:12:16.519] uno esta cantidad q sub2 ya el signo
+[00:12:19.560] negativo se lo puse es un módulo es la
+[00:12:21.959] cantidad de calor que sale del proceso
+[00:12:24.320] cuando completo el ciclo Entonces esto
+[00:12:27.800] es menor que uno
+[00:12:33.079] y uno no puede hacer que sea
+[00:12:37.399] uno esta máquina de
+[00:12:40.120] carn se puede hacer funcionar al revés
+[00:12:43.560] puesto que es
+[00:12:44.920] reversible la máquina de carn es una
+[00:12:47.880] máquina que funciona entre dos
+[00:12:53.560] temperaturas en un sentido o en el otro
+[00:12:56.160] puesto que es reversible yo puedo
+[00:12:59.639] el sentido de la
+[00:13:01.040] máquina con lo cual qué pasaría vamos a
+[00:13:07.440] ver la máquina de
+[00:13:14.360] carn como máquina
+[00:13:17.079] térmica es una cosa que
+[00:13:20.440] toma de una fuente térmica a temperatura
+[00:13:24.120] t1 una cantidad de calor q sub 1 la
+[00:13:28.560] máquina funciona
+[00:13:31.560] cíclicamente realiza una cierta cantidad
+[00:13:34.720] de trabajo
+[00:13:36.519] y entrega a una temperatura T2 menor una
+[00:13:42.120] cantidad de calor q
+[00:13:46.279] sub2 Esta es la disposición habitual
+[00:13:49.760] para dibujar una máquina térmica que
+[00:13:53.120] opera entre dos Fuentes térmicas que
+[00:13:55.920] están a temperatura t1 y T2 de las
+[00:13:59.160] Cuáles es extraída la cantidad de calor
+[00:14:02.079] que va a ingresar al sistema que va a
+[00:14:06.440] progresar la de carn a través de dos
+[00:14:10.079] isotermas y dos adiabáticas otra
+[00:14:12.720] progresará de otra manera pero la dibujo
+[00:14:15.639] como circular porque es cíclica realiza
+[00:14:19.480] trabajo mecánico y parte del calor que
+[00:14:23.079] ingresa se entrega a una temperatura
+[00:14:26.639] menor esa máquina térmica K se puede
+[00:14:29.759] hacer funcionar al
+[00:14:31.399] revés o
+[00:14:33.480] sea se puede hacer que funcionando entre
+[00:14:37.839] la temperatura t1 y la temperatura T2
+[00:14:42.120] esa máquina térmica tome una cierta
+[00:14:45.720] cantidad de calor q sub2 de la Fuente a
+[00:14:50.360] temperatura más
+[00:14:52.240] baja se le meta trabajo obviamente
+[00:14:56.199] Porque si recorro el Z el cic
+[00:14:59.720] en el sentido
+[00:15:01.320] inverso este trabajo generado por la
+[00:15:04.399] máquina va a ser negativo O sea si lo
+[00:15:07.120] recorro en este sentido el trabajo
+[00:15:10.600] positivo a temperatura menor va a ser
+[00:15:14.519] menor que el trabajo negativo a
+[00:15:17.800] temperatura superior quiere decir que el
+[00:15:19.639] trabajo total realizado siempre el área
+[00:15:23.680] del ciclo en el caso que se recorra en
+[00:15:26.480] el sentido inverso va a ser negativo Qué
+[00:15:29.319] quiere decir que está entrando trabajo a
+[00:15:32.000] la máquina y que de la máquina sale una
+[00:15:35.600] cantidad de calor q sub 1 que
+[00:15:40.079] va a la fuente que está a temperatura
+[00:15:44.360] superior el primer principio dice acá
+[00:15:49.199] que q sub
+[00:15:52.360] 1 es igual a w má q sub2 y el primer
+[00:15:59.199] principio acá dice que q sub 1 es igual
+[00:16:03.480] a w má
+[00:16:05.959] Perdón
+[00:16:08.160] e
+[00:16:10.319] Perdón
+[00:16:16.199] este conservación
+[00:16:18.959] eh q sub un Sí está
+[00:16:24.000] bien Lo que entra lo recupero parte en
+[00:16:27.399] trabajo y parte en calor se me va aquí
+[00:16:30.800] el calor que ingresa más W q sub2 +
+[00:16:37.519] W igual q
+[00:16:40.240] sub1 visto desde otro punto de vista la
+[00:16:43.360] máquina toma calor de una fuente fría yo
+[00:16:46.639] le meto trabajo
+[00:16:49.079] mecánico y la máquina transfiere una
+[00:16:51.800] cantidad de calor mayor que la que
+[00:16:54.399] extraje a la Fuente
+[00:16:57.240] caliente es eso se llama una máquina
+[00:17:02.000] frigorífica toma calor de la Fuente fría
+[00:17:06.160] se trabaja sobre ella entrega calor a la
+[00:17:10.039] Fuente caliente esto se llama una
+[00:17:12.880] máquina térmica toma energía a una
+[00:17:16.760] cierta
+[00:17:18.079] temperatura convierte una parte en
+[00:17:21.199] trabajo
+[00:17:22.439] mecánico y otra parte la devuelve a una
+[00:17:26.520] temperatura menor Este es el motor
+[00:17:29.440] explosión toma
+[00:17:32.080] energía de una fuente que suministra
+[00:17:36.240] calor a una temperatura alta la
+[00:17:39.880] explosión de la mezcla de aire con
+[00:17:42.919] gasolina convierte eso en trabajo
+[00:17:45.840] mecánico y parte del calor sale por el
+[00:17:49.120] escape la temperatura de los gases del
+[00:17:51.640] escape y van a un sistema el ambiente
+[00:17:55.039] que tiene una temperatura menor a la
+[00:17:57.240] temperatura a la cual se produce la
+[00:17:59.320] explosión lo contrario es la máquina
+[00:18:01.799] frigorífica y la máquina de carn puede
+[00:18:04.320] trabajar como máquina térmica o como
+[00:18:06.840] máquina frigorífica Por qué Porque es
+[00:18:09.760] reversible se la puede hacer trabajar de
+[00:18:12.400] una u otra manera
+[00:18:15.360] Entonces ahora vamos a calcular Cuánto
+[00:18:19.200] vale la eficiencia de la máquina de
+[00:18:27.760] carn
+[00:18:32.000] Bueno ahora tengo que hacer algunas
+[00:18:40.480] cuentas vamos a ver
+[00:18:45.280] eh vamos a
+[00:18:47.840] recorrer el ciclo de
+[00:18:51.120] carn si salgo de a a b y evoluciona
+[00:18:57.120] sobre una isoterma
+[00:19:00.080] quiere decir que la temperatura se
+[00:19:01.520] mantiene constante quiere decir que p
+[00:19:05.840] sub a V sub a es igual a p sub B V sub B
+[00:19:13.400] bueno porque el producto de presión por
+[00:19:15.840] volumen para un gas ideal es el número
+[00:19:19.200] de moles por r por la temperatura en a Y
+[00:19:22.799] esto es el producto de la presión por el
+[00:19:25.840] volumen va a ser el número de moles por
+[00:19:28.760] r por la temperatura en el estado B que
+[00:19:31.320] es la misma que la de a puesto que voy
+[00:19:33.840] por un isoterma quiere decir que el
+[00:19:36.080] producto de la presión por el volumen se
+[00:19:38.720] mantiene constante en la primera
+[00:19:40.600] isoterma luego tomo recorro la primera
+[00:19:44.360] diabética en la primera diabética p sub
+[00:19:47.919] B por B sub B a la
+[00:19:53.039] gama
+[00:19:54.600] G qué
+[00:19:57.640] era
+[00:20:03.640] No no es el gam No no es el calor
+[00:20:07.760] específico
+[00:20:09.520] la la razón el cociente de
+[00:20:13.679] qué CP sobre cb el calor específico a
+[00:20:17.960] presión constante sobre el calor
+[00:20:20.200] específico a volumen constante gam que
+[00:20:22.960] es propio de ese gas tengo un G Si es
+[00:20:25.720] monoatómico tengo un G Si es diatómico
+[00:20:28.760] Okay como es una adiabática pb por B sub
+[00:20:31.480] B a la gama tiene que
+[00:20:33.880] ser p sub c por B sub c la
+[00:20:39.320] g vamos ahora con esta isotérmica con
+[00:20:43.000] esta isoterma Perdón p sub c por B sub c
+[00:20:48.320] tiene que ser igual a p sub d por B sub
+[00:20:53.679] d porque voy por un isoterma y acá
+[00:20:57.080] vuelvo a ir otra vez por una diabética O
+[00:20:59.919] sea que p sub d por B sub d a la gama
+[00:21:06.080] tiene que ser igual a p sub a por B sub
+[00:21:11.760] a a la
+[00:21:14.159] gam
+[00:21:21.640] bueno
+[00:21:23.200] bueno Okay entonces ahora me vengo para
+[00:21:26.520] acá voy a multiplicar
+[00:21:29.080] esto por esto por esto por esto y eso
+[00:21:32.080] tiene que ser igual a esto por esto por
+[00:21:34.200] esto por esto
+[00:21:36.799] entonces p sub
+[00:21:40.480] a por B sub a por p sub B por B sub B a
+[00:21:48.120] la gama por p sub c por B sub c por p
+[00:21:54.360] sub d por B sub d a la Gama
+[00:21:59.360] tiene que ser igual a p sub B por B sub
+[00:22:05.080] B por p sub c por B sub c a la gama
+[00:22:12.159] Uy p sub d por B sub
+[00:22:16.799] d por a ver si lo meto ahí
+[00:22:20.840] chiquitito p
+[00:22:23.679] sub
+[00:22:27.520] a
+[00:22:29.400] B sub a a la
+[00:22:34.360] gam
+[00:22:36.640] okay Bueno entonces aquí hay cosas que
+[00:22:39.679] se va esto se va con
+[00:22:44.960] esto Esto se va con esto Ay qu divertido
+[00:22:48.200] se pone p sub c se va con p sub c y p
+[00:22:54.039] sub
+[00:22:55.159] d esta se va
+[00:23:00.039] con
+[00:23:02.320] esta
+[00:23:04.240] bueno quiere decir que B sub
+[00:23:07.640] B sobre a la gama sobre B sub B acá
+[00:23:13.000] quiere decir que B sub B a la gama - 1 y
+[00:23:18.600] esto se va con esto Ah no un
+[00:23:24.120] momento de Sub
+[00:23:27.440] B Sí está
+[00:23:30.039] bien Esto se va con
+[00:23:35.000] esto y este p sub c no se
+[00:23:39.919] fue y por qué no
+[00:23:43.520] está este se tiene que
+[00:23:48.000] ir Ay Por qué no me dijeron se va con
+[00:23:51.640] este Okay entonces B sub B a la g -
+[00:23:57.440] 1 Ajá Y acá tengo B sub d a la gama y
+[00:24:02.679] aquí B sub d Entonces por B sub d a la
+[00:24:06.480] gama -
+[00:24:08.559] 1 B sub B Ajá con este B sub B que está
+[00:24:17.120] acá muy bien Se fue tiene que ser igual
+[00:24:20.799] a b sub c a la gama -
+[00:24:27.360] 1
+[00:24:32.360] por por V sub
+[00:24:35.960] a
+[00:24:37.919] este dividido
+[00:24:40.399] este
+[00:24:45.279] okay Bueno pero si tengo todo elevado a
+[00:24:48.080] la ama -1 quiere decir que las bases son
+[00:24:50.279] iguales B sub b * b sub d tiene que ser
+[00:24:55.760] igual a b sub C
+[00:24:59.080] por B sub a okay A eso quería
+[00:25:05.360] llegar y todavía Quiero escribir algo B
+[00:25:10.000] sub
+[00:25:11.880] B sobre B sub
+[00:25:14.840] a esto lo paso para acá igual a b sub
+[00:25:22.720] c
+[00:25:24.240] sobre B sub
+[00:25:27.320] d muy bien ciclo de carn se tiene que
+[00:25:31.640] cumplir
+[00:25:32.919] esto
+[00:25:34.559] dados los puntos los vértices de las
+[00:25:38.279] variables termodinámicas para ese ciclo
+[00:25:40.520] de carn Muy bien Entonces ahora le
+[00:25:43.640] quiero calcular la eficiencia al ciclo
+[00:25:46.559] de carn o sea le quiero calcular q sub2
+[00:25:51.399] sobre q sub1 vamos a ver cuánto vale q
+[00:25:55.679] sub 1 q sub1 es la cantidad de calor que
+[00:25:59.440] entra en la
+[00:26:00.799] isoterma Qué pasa entonces en la
+[00:26:03.679] isoterma en la
+[00:26:06.279] isoterma la cantidad de calor que
+[00:26:10.080] entra Es
+[00:26:14.919] igual Perdón borré el primer
+[00:26:21.600] principio Bueno aquí lo tengo ahí está
+[00:26:24.720] ahí está ahí la cantidad de calor que
+[00:26:27.240] entra
+[00:26:32.000] se transforma íntegramente en trabajo es
+[00:26:34.279] una evolución isotérmica entra energía
+[00:26:38.200] térmica esa energía térmica se utiliza
+[00:26:41.039] en expansión del gas O sea el gas no
+[00:26:43.200] cambia su temperatura su estado de
+[00:26:45.360] agitación interno es el mismo Entonces
+[00:26:48.919] el calor que entra es el trabajo que
+[00:26:51.880] realiza en la isoterma AB y ese trabajo
+[00:26:56.600] cuánto vale ese trabajo es la integral
+[00:26:59.720] de p diferencial V Ah a lo largo de un
+[00:27:05.600] isoterma a lo largo de un isoterma ese
+[00:27:08.799] trabajo desde a hasta B vale la presión
+[00:27:13.200] es n
+[00:27:15.720] RT
+[00:27:17.240] sobre V diferencial de B muy bien quiere
+[00:27:22.120] decir que la cantidad de calor que entra
+[00:27:25.080] en función de los estados termodinámicos
+[00:27:27.640] es el número de moles va por un isoterma
+[00:27:32.080] quiere decir que la temperatura se
+[00:27:33.679] mantiene constante n r t sale fuera del
+[00:27:37.840] integral la integral de diferencial B
+[00:27:40.600] sobre B desde B sub a hasta B sub B es
+[00:27:44.600] igual a
+[00:27:46.880] nrt por el
+[00:27:53.360] eh t1 es
+[00:27:57.120] esta Ah es t1 la
+[00:28:00.919] isoterma de a a b es lo que yo llamé la
+[00:28:04.360] temperatura t1 la del foco superior t1
+[00:28:08.360] Entonces esto es nr t1 por el logaritmo
+[00:28:13.399] de V sub B sobre V sub a muy
+[00:28:21.399] bien y q
+[00:28:25.720] sub2 siguiendo el razonamiento
+[00:28:29.000] va a ser igual a n RT
+[00:28:32.600] sub2 por el
+[00:28:35.640] logaritmo
+[00:28:39.000] de B sub d sobre B sub
+[00:28:46.320] C Que es lo mismo que decir menos n r t
+[00:28:54.080] sub2
+[00:28:56.200] logaritmo de c Ah si invierto aquí
+[00:29:00.880] cambio el signo de B sub c sobre B sub
+[00:29:05.559] d Ok pero resulta que B sub B sobre B
+[00:29:11.080] sub a en el ciclo de carn es igual a b
+[00:29:15.039] sub c sobre B sub d que esto es igual a
+[00:29:19.679] esto quiere decir que q sub
+[00:29:26.000] 1 que sub
+[00:29:29.240] sobre el módulo de q
+[00:29:32.240] sub2 voy a tomar el módulo que no tiene
+[00:29:36.120] cuenta este signo como este
+[00:29:40.039] logaritmo es igual a
+[00:29:42.480] este puesto que BC sobre bd es igual a b
+[00:29:46.600] sub B sobre B sub a en r se va en r se
+[00:29:51.000] va me queda t1 sobre
+[00:29:57.039] t2
+[00:30:03.279] quiere decir que la eficiencia de una
+[00:30:05.399] máquina de
+[00:30:07.559] carn

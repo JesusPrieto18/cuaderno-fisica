@@ -1,0 +1,18 @@
+{
+  "classes": 8,
+  "sourceSections": 42,
+  "sourceParagraphsIncludingReconstructions": 196,
+  "inferredBridges": 3,
+  "figuresInClasses": 45,
+  "newFigures": 10,
+  "complementaryExercises": 8,
+  "referenceTopics": 24,
+  "searchEntries": 32,
+  "textCoverage": "complete",
+  "downloads": "identical to source TXT",
+  "sourceOrder": "passed",
+  "navigation": "passed",
+  "progressAndPersistence": "passed",
+  "search": "passed",
+  "browserLayout": "not verified: Chrome cannot start because sandbox denies its socket operation"
+}

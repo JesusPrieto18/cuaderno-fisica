@@ -1,0 +1,499 @@
+Transcripción automática o manual de YouTube. Sin revisión editorial.
+Tiempos relativos al video; VTT original conservado.
+
+[00:00:01.199] verdad O sea tiene la forma que ustedes
+[00:00:03.840] quieran pero el líquido llena por
+[00:00:08.160] completo este tubo la cosa no cambia
+[00:00:11.519] para nada Si en lugar de tener este tubo
+[00:00:15.799] yo corto el vidrio por acá y tengo un
+[00:00:20.199] envase en el cual Esto está lleno de
+[00:00:23.240] líquido de modo que como la presión aquí
+[00:00:26.439] es igual a la presión
+[00:00:28.960] aquí y aquí arriba yo debo
+[00:00:32.480] tener la presión
+[00:00:35.079] atmosférica entonces la presión en x va
+[00:00:38.120] a ser igual a la presión atmosférica más
+[00:00:42.200] la densidad de este líquido la de este
+[00:00:47.039] líquido por
+[00:00:49.320] G
+[00:00:51.559] por esta altura
+[00:01:05.159] la presión en la parte
+[00:01:07.080] inferior va a ser la presión en la parte
+[00:01:10.000] superior más la densidad por G por la
+[00:01:13.479] altura de la columna la presión en la
+[00:01:16.200] parte inferior va a ser la presión en la
+[00:01:18.920] parte superior más Delta por G por la
+[00:01:22.240] altura de la columna de líquido
+[00:01:27.360] H Entonces si Yo mido esta diferencia de
+[00:01:30.920] alturas cosa que se hace con una regla
+[00:01:33.920] calibrada Y si conozco la presión
+[00:01:36.399] atmosférica cosa que se hace con un
+[00:01:39.360] manómetro especial para medir la presión
+[00:01:41.920] atmosférica puedo calcular Cuánto vale
+[00:01:44.320] la presión en el
+[00:01:47.479] recipiente
+[00:01:50.600] Eh
+[00:01:54.759] Esto el hecho de que esta presión sea
+[00:01:57.560] igual a esta presión es
+[00:02:00.759] solo en el caso de que el mismo lquido
+[00:02:04.960] llene este tubo y no lo es en el caso
+[00:02:08.959] que se mezclen lquidos no misibles
+[00:02:20.200] Dime es la misma que la que está en todo
+[00:02:22.840] el gas porque el gas tiene un volumen
+[00:02:25.959] pequeño y su presión prácticamente no
+[00:02:28.879] cambia con con modificaciones de altura
+[00:02:32.280] de centímetros
+[00:02:34.080] o sea todo esto está a la misma presión
+[00:02:38.720] y lo que quiero destacar Es que la
+[00:02:40.800] presión en este punto como hay
+[00:02:43.800] continuidad de líquido en este tubo es
+[00:02:46.159] igual a la presión en el otro
+[00:02:48.480] punto porque todo este líquido está en
+[00:02:51.360] reposo Una vez que se produjo el
+[00:02:54.239] desbalance me
+[00:02:56.720] explico ahora
+[00:03:01.280] que la presión en este punto es igual a
+[00:03:03.560] la presión en este punto es cierto si
+[00:03:07.159] tengo continuidad de líquido en el caso
+[00:03:10.879] que no lo
+[00:03:14.200] tenga puedo construir un
+[00:03:23.080] densímetro para líquidos
+[00:03:31.879] no misibles
+[00:03:39.000] los líquidos misibles son los líquidos
+[00:03:42.200] que se mezclan
+[00:03:44.159] Ah el agua con el vino Yo tengo un vaso
+[00:03:47.239] de vino y le echo agua y espero un
+[00:03:49.560] momento al cabo de un tiempo se
+[00:03:51.879] mezcló verdad sin embargo si tengo un
+[00:03:55.879] vaso con aceite y le echo vinagre no se
+[00:03:59.000] mezcla Esos son los líquidos no misibles
+[00:04:02.400] o por ejemplo el aceite con el agua se
+[00:04:06.120] forman láminas superficiales que impiden
+[00:04:09.159] que los líquidos difundan uno dentro de
+[00:04:11.879] otros para los líquidos no misibles
+[00:04:15.400] se puede pensar que va a ocurrir si los
+[00:04:19.799] coloco en un tubo en U los tubos en U
+[00:04:22.600] son muy comunes con las experiencia en
+[00:04:25.240] los experimentos con líquidos si coloco
+[00:04:28.240] un líquido no misible
+[00:04:31.440] en un tubo en U que va a
+[00:04:39.639] pasar va a pasar que voy a tener una
+[00:04:43.919] columna con un líquido supongamos mucho
+[00:04:47.000] más denso que el
+[00:04:52.000] otro mercurio por ejemplo es un líquido
+[00:04:55.639] muy muy denso 13,6 es del Mercurio es
+[00:05:01.000] 133,6 veces la del
+[00:05:04.720] agua entonces si coloco ahí
+[00:05:10.400] mercurio y aquí
+[00:05:21.759] agua va a pasar esto
+[00:05:39.440] o bien aceite y agua va a pasar
+[00:05:47.360] qué toda esta columna de
+[00:05:52.720] mercurio que tiene una
+[00:05:55.840] altura h1
+[00:06:01.360] va a hacer que toda esta columna de agua
+[00:06:04.759] que tiene una altura
+[00:06:08.080] h2 estén en equilibrio de esa forma
+[00:06:12.160] Bueno mi dibujo
+[00:06:18.720] es supongamos se ha restablecido el
+[00:06:21.440] equilibrio ya no hay más movimiento de
+[00:06:24.160] líquido qué
+[00:06:26.080] ocurre ocurre que en toda
+[00:06:30.440] que es la que va a dibujar mi dedo A
+[00:06:32.960] partir de aquí todo esto es
+[00:06:37.240] agua Quiere decir que estos
+[00:06:46.440] puntos quiere decir que este punto
+[00:06:50.160] a y este punto B tienen que estar a la
+[00:06:54.039] misma
+[00:06:55.800] presión tienen que estar a la misma
+[00:06:58.520] presión puesto que la diferencia de
+[00:07:01.080] alturas entre ellos es
+[00:07:03.720] nula la presión acá debido a que hay
+[00:07:08.720] continuidad de agua o del líquido de
+[00:07:10.960] este
+[00:07:12.440] líquido hace que la presión en a tenga
+[00:07:15.960] que ser igual a la presión en
+[00:07:21.879] B
+[00:07:27.599] porque la diferencia de alturas es
+[00:07:35.319] cero Pero por otra parte la presión en
+[00:07:39.759] a la puedo escribir supongan que tenemos
+[00:07:43.080] ramas abiertas aquí tenemos la presión
+[00:07:46.599] atmosférica la de la atmósfera sobre
+[00:07:49.120] esta superficie y aquí también por qué
+[00:07:52.560] la misma si las alturas son muy
+[00:07:55.000] distintas porque la presión atmosférica
+[00:07:57.479] no cambia como es un gas
+[00:08:00.280] para diferencias de alturas de los
+[00:08:02.840] órdenes de los centímetros o del
+[00:08:06.680] metro
+[00:08:09.440] Entonces por otra parte p sub
+[00:08:13.599] a es igual a la presión que genera toda
+[00:08:17.960] esta columna de mercurio que va a ser
+[00:08:20.520] igual a p sub 0
+[00:08:23.960] má
+[00:08:25.520] Delta llamémoslo 1 por G
+[00:08:30.240] por
+[00:08:32.279] h1 donde h1 es la
+[00:08:35.880] altura de esta columna es la diferencia
+[00:08:38.719] de
+[00:08:39.599] niveles y eso tiene que ser igual a la
+[00:08:42.320] presión en B que es p sub 0
+[00:08:46.320] má Delta 2 por G Por h2 qué es delta 2
+[00:08:52.680] es la densidad de este otro
+[00:08:56.720] líquido Entonces como las pres en a y en
+[00:09:00.320] B tienen que ser
+[00:09:02.200] iguales es suficiente una altura
+[00:09:06.600] h1 de un líquido de densidad Delta
+[00:09:11.000] 1 o bien una altura más
+[00:09:15.000] grande de un líquido de densidad menor
+[00:09:18.640] para lograr que las presiones estén
+[00:09:21.000] equilibradas en otros
+[00:09:23.480] términos como la densidad del Mercurio
+[00:09:26.800] es mayor que la del líquido supongamos
+[00:09:31.079] agua basta con una altura menor que en
+[00:09:35.160] el caso del agua requiere una altura
+[00:09:37.079] mayor para que se equilibren las
+[00:09:39.440] presiones En otras
+[00:09:43.680] palabras Delta 1
+[00:09:46.880] G por h1 tiene que ser igual a Delta 2
+[00:09:53.240] G por
+[00:09:56.240] h2 quiere decir que la relación de las
+[00:10:06.000] densidades
+[00:10:15.720] está en relación con las
+[00:10:19.800] alturas si la densidad del Mercurio es
+[00:10:22.959] mucho mayor que la del
+[00:10:25.959] agua la altura eh perdón acá es
+[00:10:31.600] h2 si la densidad del Mercurio es mucho
+[00:10:34.720] mayor que la del agua si esto es mucho
+[00:10:37.839] más grande que uno entonces el agua
+[00:10:41.279] necesitará una columna de longitud mucho
+[00:10:44.560] mayor que la de mercurio para equilibrar
+[00:10:48.519] las presiones en el mismo nivel Entonces
+[00:10:53.240] esto Esto me permite medir la densidad
+[00:10:59.480] de la cosa que estoy estoy colocando si
+[00:11:02.839] conozco la densidad del líquido que está
+[00:11:05.399] en la otra rama basta con medir la
+[00:11:07.560] diferencia de
+[00:11:10.959] alturas
+[00:11:15.160] bien vamos ahora
+[00:11:24.279] a al principio de Pascal y el principio
+[00:11:27.839] de Arquímedes
+[00:11:51.000] B
+[00:12:06.120] esto de estos
+[00:12:08.160] prefijos de
+[00:12:11.720] principios
+[00:12:14.440] hipótesis en realidad es
+[00:12:20.160] una es una consecuencia
+[00:12:23.920] histórica lo que les voy a decir ahora
+[00:12:26.839] recibe el nombre de principio de p
+[00:12:30.040] o el de Arquímedes porque ni Pascal ni
+[00:12:32.480] Arquímedes Tenían un formalismo
+[00:12:36.199] claro para explicar lo que ellos
+[00:12:39.000] observaban Entonces ellos observaban y
+[00:12:41.800] lo hacían una ley general de la misma
+[00:12:45.160] manera que durante mucho tiempo cuando
+[00:12:47.880] no se conocía el ADN bueno los biólogos
+[00:12:52.120] observaban y hacían una lo que os llaman
+[00:12:55.320] una taxonomía una clasificación
+[00:12:59.320] resultado era el resultado de la
+[00:13:00.519] observación Ahora yo tengo una posición
+[00:13:04.079] mucho más cómoda que Pascal y Arquímedes
+[00:13:06.079] porque tenemos un marco de una
+[00:13:09.920] teoría relativamente completa para
+[00:13:13.320] describir estos fenos pero en honor a
+[00:13:16.320] esta gente se le sigue conservando el
+[00:13:19.199] nombre de principio de no es una cosa
+[00:13:22.240] aislada afortunadamente la física no se
+[00:13:25.880] construye con ladrillos aislados
+[00:13:29.519] pero no es menos cierto
+[00:13:33.240] que la física históricamente no se hizo
+[00:13:37.440] en orden no apareció primero la mecánica
+[00:13:40.480] y después la
+[00:13:41.920] electricidad fueron fueron este
+[00:13:45.279] experiencias y desarrollos que iban
+[00:13:48.839] apareciendo y hasta que no se hizo una
+[00:13:51.639] teoría que armonizó todo no se pudo
+[00:13:56.120] explicar organizada y y
+[00:13:59.959] y como les diría adecuadamente
+[00:14:03.800] presentada que es lo que se hace hoy con
+[00:14:05.920] ustedes Entonces es un poco esos nombres
+[00:14:09.320] consecuencia de hechos históricos no
+[00:14:12.720] entonces Pascal lo que observó fue que
+[00:14:16.199] un aumento de
+[00:14:18.360] presión se transmite íntegramente a todo
+[00:14:21.800] el
+[00:14:25.639] líquido Eso quiere decir lo siguiente
+[00:14:29.320] supónganse que yo tengo un
+[00:14:31.600] fluido un líquido Perdón encerrado en
+[00:14:35.399] este
+[00:14:37.759] recipiente y lo encierro con una
+[00:14:41.639] tapa que puede deslizar sobre las
+[00:14:45.759] paredes del recipiente Eso después se va
+[00:14:48.440] a llamar un pistón o sea un cilindro con
+[00:14:53.600] una tapa que puede subir o
+[00:14:56.000] bajar Si yo hago aquí una fuerza F
+[00:15:02.399] suplementaria yo voy a aumentar la
+[00:15:05.440] presión en los puntos en que están en
+[00:15:09.720] contacto con el
+[00:15:12.079] pistón pero también la voy a aumentar en
+[00:15:15.160] todos los puntos del fluido Por qué
+[00:15:18.360] Porque la presión del
+[00:15:21.519] fluido es igual a la presión en ier acá
+[00:15:31.440] más Delta por
+[00:15:34.959] G por
+[00:15:38.240] y bueno vamos a hacerlo más fácil vamos
+[00:15:41.720] a
+[00:15:55.040] suponer O sea si est es
+[00:16:01.480] y y esta llamé
+[00:16:04.639] i0 a la profundidad
+[00:16:19.199] aquí la presión en este punto será la
+[00:16:22.680] presión inmediatamente debajo del pistón
+[00:16:26.079] más la densidad por G por por la
+[00:16:29.279] diferencia de profundidades
+[00:16:31.959] y- y sub
+[00:16:34.279] 0 si yo ahora aumento Este término
+[00:16:38.920] porque hago una fuerza acá y aumento la
+[00:16:42.319] presión en este
+[00:16:44.959] punto debido a este término va a
+[00:16:48.639] aumentar la presión en
+[00:16:51.880] y quiere decir que si hago una fuerza en
+[00:16:55.399] el extremo
+[00:16:57.279] superior eso va a aumentar la presión
+[00:17:01.519] local y ese aumento de la presión local
+[00:17:04.600] se va a transmitir a todo el
+[00:17:07.559] líquido Entonces el principio de Pascal
+[00:17:10.199] dice eso que todo aumento de presión en
+[00:17:14.199] un nivel de líquido se va a transmitir a
+[00:17:17.559] todo el seno de
+[00:17:19.319] líquido todo por igual va a aumentar su
+[00:17:23.280] presión Eso es propio de un líquido
+[00:17:27.280] incompresible en ese fenómeno no es
+[00:17:32.960] instantáneo si yo hago una cierta
+[00:17:37.320] fuerza sobre un pistón en la superficie
+[00:17:40.360] de un líquido el proceso no es
+[00:17:44.240] instantáneo el aumento de presión aquí
+[00:17:47.559] en el fondo no aparece de manera
+[00:17:50.840] instantánea tarda un cierto tiempo bueno
+[00:17:54.760] el tiempo que tarda está asociado con la
+[00:17:58.840] la velocidad del sonido en ese
+[00:18:00.799] fluido O sea la perturbación cambio de
+[00:18:05.919] presión aparece un tiempo después que
+[00:18:10.679] Depende depende de el tiempo que tarde
+[00:18:15.400] el sonido en recorrer esta
+[00:18:20.640] distancia
+[00:18:22.360] digamos
+[00:18:24.360] l perdón
+[00:18:30.159] las perturbaciones en los fluidos viajan
+[00:18:32.919] con la velocidad del
+[00:18:34.559] sonido primera primera observación
+[00:18:37.720] principio de Pascal si en un punto de un
+[00:18:40.080] fluido se aumenta la presión ese aumento
+[00:18:42.400] de presión se transmite
+[00:18:45.200] integramente a las otras partes del
+[00:18:47.600] fluido O sea no existe la posibilidad de
+[00:18:51.280] que un recinto de fluido se quede más
+[00:18:54.880] presionado que el resto ese aumento de
+[00:18:57.760] presión se va
+[00:18:59.480] por completo y por último tenemos el
+[00:19:03.039] famoso principio de Arquímedes
+[00:19:12.919] del cual deben haber
+[00:19:16.000] oído muchas
+[00:19:18.480] historias yo también
+[00:19:20.880] pero no no les voy a contar la historia
+[00:19:24.159] porque o no me
+[00:19:26.400] acuerdo Yo no sé si no me acuerdo
+[00:19:29.799] entend era la cosa es que Arquímedes
+[00:19:33.360] quería
+[00:19:34.919] saber hay una historia con una corona y
+[00:19:39.520] Arquímedes quería saber si la corona
+[00:19:42.120] estaba hecha de oro o no
+[00:19:51.320] y yo
+[00:19:54.880] creo Creo que la pesó dos veces
+[00:19:59.679] la pesó y después la pesó en agua
+[00:20:02.919] sumergida en agua y creo que de acuerdo
+[00:20:06.760] a eso después vamos a hacer la cuenta a
+[00:20:09.159] ver si reconstruimos la experiencia de
+[00:20:11.520] Arquímedes se dio cuenta si estaba hecha
+[00:20:14.039] de oro o no Claro en realidad lo que
+[00:20:16.440] hizo fue un densímetro ahora estoy
+[00:20:18.520] pensando una cosa para medir la densidad
+[00:20:20.840] la densidad del Oro es muy alta Bueno
+[00:20:23.080] pero en todo caso el principio de
+[00:20:24.360] Arquímedes que es
+[00:20:26.159] importantísimo porque tiene que ver con
+[00:20:34.120] flotación a ver a ver a ver historia era
+[00:20:37.400] que arqu el rey o una cosa así le mandó
+[00:20:41.559] a saber cuánto volumen de oro tenía la
+[00:20:44.039] corona para saber porque era Tenía una
+[00:20:47.559] forma muy Y entonces la metió en agua
+[00:20:50.799] para ver qué volumen tenía y con la
+[00:20:53.960] diferencia con la diferencia alio Ah
+[00:20:57.200] pero es muy fácil entonces
+[00:20:59.320] escucharon lo que dice acá cómo es tu
+[00:21:01.760] nombre Ana dice que lo que el problema
+[00:21:04.799] de Arquímedes era que quería medir el
+[00:21:08.080] volumen de la
+[00:21:10.520] corona y la corona tenía una forma rara
+[00:21:13.679] claro medir el volumen de una cosa de
+[00:21:15.440] forma rara es complicado si es un cubo
+[00:21:19.039] Bueno uno mide las tres aristas y
+[00:21:21.320] calcula el volumen pero una forma
+[00:21:23.080] complicada No se sabe entonces é lo que
+[00:21:25.760] hizo Fue sumergirla en un líquido
+[00:21:29.279] el líquido se desplazó él Pudo medir
+[00:21:33.360] cuánto líquido había
+[00:21:35.559] desplazado la corona y entonces calculó
+[00:21:38.159] el volumen de la corona yo creo este Ana
+[00:21:42.400] Cristina yo creo que no es
+[00:21:45.919] eso no yo creo que es bastante más
+[00:21:48.760] elaborado que lo que te contaron yo creo
+[00:21:51.679] que lo que quería saber Arquímedes
+[00:21:54.799] era la densidad de la corona que debía
+[00:21:58.679] ser una aleación de oro con otra cosa el
+[00:22:02.080] oro casi nunca es puro porque el oro se
+[00:22:05.600] deforma con facilidad entonces las joyas
+[00:22:08.400] nunca son de oro puro por completo
+[00:22:10.559] Entonces le meten una aleación y ahí
+[00:22:13.440] bueno puede venir el truco no cuánto oro
+[00:22:16.159] tiene Recuerden que el oro era la moneda
+[00:22:19.799] Hoy es el barril Pero antes el El Bueno
+[00:22:22.159] Sigue siendo todavía el oro el oro era
+[00:22:24.440] la moneda entonces importaba saber
+[00:22:26.200] cuánto oro tenía tenía una cosas yo mira
+[00:22:29.159] me voy a fijar este lo vamos a googlear
+[00:22:33.080] como se dice hoy en día y y vamos a
+[00:22:35.720] saber cuál fue Cuál era la si es que se
+[00:22:39.279] sabe si es que se sabe bueno el
+[00:22:42.080] principio de Arquímedes es importante
+[00:22:44.080] Por lo siguiente requiere toda una
+[00:22:49.400] abstracción supónganse que esto es un
+[00:22:51.760] fluido vamos a empezar con un
+[00:22:55.760] líquido y
+[00:23:01.120] acá yo estoy
+[00:23:03.799] dibujando una forma rara con lo cual
+[00:23:06.480] quiero decir cualquier
+[00:23:09.360] forma cuando yo dibujo una cosa así rara
+[00:23:12.480] quiero decir cualquiera no que es una
+[00:23:14.559] esfera un cubo un cilindro Entonces yo
+[00:23:17.840] digo Bueno vamos a
+[00:23:20.840] ver si yo fuera
+[00:23:24.200] capaz de de este saco
+[00:23:29.440] sacar el agua que tiene dentro o el
+[00:23:31.919] líquido que tiene dentro me quedaría una
+[00:23:34.400] cosa
+[00:23:36.720] vacía sobre esa cosa actúan
+[00:23:41.039] fuerzas Sí claro actúa la suma de todas
+[00:23:45.919] las
+[00:23:46.960] presiones
+[00:23:48.919] multiplicadas por el área
+[00:23:52.279] local verdad porque el fluido hace
+[00:23:57.440] fuerzas ese
+[00:24:00.120] contorno quiere decir que sobre
+[00:24:04.520] esto actúa una fuerza
+[00:24:08.559] Total que sería igual a la integral de
+[00:24:14.080] los diferenciales de fuerza elementales
+[00:24:18.240] y cada diferencial de fuerza es p por
+[00:24:26.520] DS quiere decir que si yo sumo todas las
+[00:24:29.919] fuercitas
+[00:24:31.159] producto de las presiones sobre esta
+[00:24:34.720] superficie me va a dar la fuerza Total
+[00:24:38.240] que
+[00:24:39.919] actúa
+[00:24:42.480] sobre esta
+[00:24:46.640] forma vamos a suponer que esa forma yo
+[00:24:49.960] ahora la reemplazo por un cuerpo de esa
+[00:24:54.880] forma O sea que yo lo que hago es meter
+[00:24:57.640] en el
+[00:24:59.000] un cuerpo que tiene esa
+[00:25:01.279] forma Cuál es la fuerza Total que actúa
+[00:25:05.159] sobre ese cuerpo de esa forma rara bueno
+[00:25:11.240] esta Y esa fuerza no depende de que yo
+[00:25:15.880] haya metido un cuerpo que tiene esa
+[00:25:20.240] forma de hierro o de madera fíjense bien
+[00:25:25.919] porque acá está la clave del argumento
+[00:25:28.520] la fuerza que va a hacer el
+[00:25:30.760] líquido
+[00:25:33.080] circundante sobre esa superficie no
+[00:25:36.279] dependen de lo que hay
+[00:25:38.240] adentro adentro yo puedo tener madera
+[00:25:41.720] puedo tener hierro puedo tener plomo el
+[00:25:45.640] líquido no se entera De qué está
+[00:25:49.720] hecho de lo que se entera es de cuál es
+[00:25:52.480] su
+[00:25:53.600] volumen más aún si yo ahora lo que hago
+[00:25:58.600] es llenar esto de
+[00:26:03.080] líquido el sistema se va a mantener en
+[00:26:06.919] equilibrio quiere decir que esta fuerza
+[00:26:10.440] total A qué tiene que ser
+[00:26:15.080] igual al peso de esta masa de
+[00:26:20.000] líquido por qué
+[00:26:28.960] porque el
+[00:26:31.080] líquido hace fuerza sobre mi superficie
+[00:26:35.279] ideal tal es que el sistema se mantiene
+[00:26:38.320] en
+[00:26:39.480] reposo o sea yo tomo un recipiente y me
+[00:26:43.159] imagino en mi cabeza esta
+[00:26:47.120] superficie lo que está ahí dentro está
+[00:26:50.120] en equilibrio Por qué está en equilibrio
+[00:26:53.159] y bueno Es evidente que está en
+[00:26:54.640] equilibrio porque si no estaría cayendo
+[00:26:56.480] no se cae el fluido está reposo quiere
+[00:26:59.360] decir que toda esta masa está
+[00:27:02.480] equilibrada Por quién por el resto del
+[00:27:06.240] fluido si esa masa yo la cambio saco el
+[00:27:10.320] líquido y pongo hierro el líquido va a
+[00:27:14.600] ser lo mismo qué es lo que va a pasar
+[00:27:17.360] después es otra cosa pero la acción del
+[00:27:19.720] líquido tiene que ser la misma a ella lo
+[00:27:23.520] único que le importa a la acción del
+[00:27:25.520] líquido es el volumen de esta cosa
+[00:27:29.159] de modo que En
+[00:27:31.000] definitiva la acción del líquido sobre
+[00:27:33.960] esta superficie tiene que ser igual al
+[00:27:36.159] peso del
+[00:27:37.919] líquido
+[00:27:40.279] okay Pero entonces si yo ahora saco el
+[00:27:45.320] líquido y pongo otra cosa que pesa menos
+[00:27:50.080] que el líquido qué va a
+[00:27:53.240] pasar se va para arriba
+[00:27:58.360] todo el líquido equilibra peso de
+[00:28:00.880] líquido si yo saco el líquido y meto
+[00:28:04.200] otra cosa lo de afuera Va a hacer lo
+[00:28:07.799] mismo va a equilibrar el peso del
+[00:28:11.880] líquido en realidad es
+[00:28:16.120] así va a equilibrar el peso del líquido
+[00:28:19.760] si lo que estoy
+[00:28:21.159] poniendo es una cosa más liviana que ese
+[00:28:25.840] líquido lo saca para arriba
+[00:28:29.159] esa fuerza se llama el
+[00:28:35.080] empuje y es el que da lugar a casi todas
+[00:28:39.200] las
+[00:28:39.960] paradojas cuando uno trabaja con
+[00:28:42.399] líquidos Qué es el empuje es el peso del
+[00:28:48.039] líquido
+[00:28:51.080] desalojado o sea cuando a mí me dicen
+[00:28:53.440] que un
+[00:28:54.320] transatlántico o un tanquero
+[00:28:58.159] es un buque que desplaza 200000
+[00:29:00.720] toneladas de
+[00:29:02.519] agua Quiere decir que él pesa 200000
+[00:29:06.000] toneladas en otras palabras si yo agarro
+[00:29:08.720] el buque y lo pongo en una piscina a
+[00:29:12.240] nivel Mejor
+[00:29:15.039] dicho tengo una piscina a nivel meto el
+[00:29:18.440] buque con una
+[00:29:20.039] grúa 200.000 toneladas de agua se van
+[00:29:23.039] para afuera el peso de esa agua es el
+[00:29:25.880] peso del buque y Por qué se fue para
+[00:29:28.919] afuera y porque sobra
+[00:29:31.240] agua porque la densidad del agua es
+[00:29:33.720] mayor que la densidad del buque cosa que
+[00:29:36.279] les voy a mostrar rápidamente
+[00:29:40.200] Entonces el principio de arquimedes dice
+[00:29:43.960] todo cuerpo
+[00:29:46.240] sumergido Recibe un empuje de abajo
+[00:29:50.840] hacia arriba igual al peso del líquido
+[00:29:55.960] desalojado
+[00:29:58.559] Entonces esto lo vamos a escribir
+[00:30:03.720] así si yo tengo acá un cuerpo
+[00:30:10.799] sumergido sobre este cuerpo actúa su
+[00:30:14.600] peso

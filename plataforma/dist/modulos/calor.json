@@ -1,0 +1,1073 @@
+{
+  "id": "calor",
+  "title": "Calor y primera ley",
+  "intro": "Módulo del bloque 6 de FS-1112: de la temperatura y el equilibrio térmico al balance de energía. Seis páginas desarrollan escalas, calor específico, calorimetría, fases, equivalente mecánico, trabajo pV y primera ley, con ejercicios originales y aplicaciones a procesos. Convención común: calor recibido positivo y trabajo realizado por el sistema positivo. Referencias contrastadas con las páginas impresas de Sears, volumen 1, 12.ª edición, con Figueroa, Fluidos y termodinámica, volumen 4, 3.ª edición (secciones de las pp. impresas 134–137 y 196–203), y con el programa de abril de 2017.",
+  "pages": [
+    {
+      "id": "temperatura-equilibrio-escalas",
+      "title": "Temperatura, equilibrio térmico y escalas",
+      "html": "<p>Un termómetro permite comparar qué tan caliente o frío está un cuerpo. Primero veremos cuándo podemos confiar en su lectura; después convertiremos esa misma temperatura entre escalas y calcularemos cuánto cambia.</p>\n<h2>Del contacto térmico a la ley cero</h2><div class=\"concept-intro\"><p class=\"concept-summary\">La ley cero permite comparar dos cuerpos usando el mismo termómetro. Si ambos están en equilibrio con él, tienen la misma temperatura.</p><figure class=\"concept-figure\"><img alt=\"Equilibrio térmico de A y B con un tercer sistema C, y después entre sí.\" decoding=\"async\" height=\"450\" loading=\"lazy\" src=\"assets/figuras-sears/ley-cero-17-2.png\" width=\"1040\"/><figcaption>Figura 17.2 de Sears–Zemansky, Física universitaria, vol. 1, 12.ª ed., p. 572 (PDF 595). En el dibujo, C identifica un cuerpo; no la escala Celsius.</figcaption></figure></div><p>Cuando pones en contacto dos cuerpos a distinta temperatura, la energía se transfiere espontáneamente del caliente al frío. En el equilibrio térmico ambos tienen la misma temperatura y deja de haber transferencia neta por esa diferencia.</p><p>La <strong>ley cero</strong> dice: si dos cuerpos están, cada uno, en equilibrio térmico con un mismo termómetro, también están en equilibrio térmico entre sí. No exige que tengan igual masa ni la misma energía interna.</p><div class=\"equation\" data-tex=\"\\theta_A=\\theta_R,\\quad\\theta_B=\\theta_R\\quad\\Longrightarrow\\quad\\theta_A=\\theta_B\">\\theta_A=\\theta_R,\\quad\\theta_B=\\theta_R\\quad\\Longrightarrow\\quad\\theta_A=\\theta_B</div><p>A y B identifican los cuerpos; R identifica el termómetro. Las letras griegas θ representan sus temperaturas. <strong>Esta ley es un principio respaldado por experimentos</strong>: no se deduce de una fórmula anterior.</p><p>El termómetro mide su propia temperatura. Debe alcanzar equilibrio con la muestra para representarla bien. Un sensor pequeño altera menos la temperatura de la muestra. Una lectura constante no basta si hay un flujo continuo de calor que mantiene un estado estacionario.</p>\n<h2>Escalas y conversiones</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Una temperatura tiene distintas lecturas según la escala. El subíndice K, C o F dirá qué lectura estamos usando, sin dividir temperaturas entre símbolos de unidad.</p><figure class=\"concept-figure\"><img alt=\"Comparación de las lecturas kelvin, Celsius y Fahrenheit para las mismas temperaturas.\" decoding=\"async\" height=\"330\" loading=\"lazy\" src=\"assets/figuras-sears/escalas-17-7.png\" width=\"510\"/><figcaption>Figura 17.7 de Sears–Zemansky, Física universitaria, vol. 1, 12.ª ed., p. 576 (PDF 599). El original redondea a grados enteros. Para calcular usa 273,15 y las conversiones exactas del texto. Los puntos de cambio de fase son referencias aproximadas a presión atmosférica.</figcaption></figure></div><p>Celsius, Fahrenheit y kelvin describen la misma temperatura con lecturas distintas. Para convertir usaremos nombres que indican directamente la escala:</p><ul class=\"symbol-list\"><li><span data-tex=\"T_C\">T_C</span>: lectura Celsius. Para 25 °C, escribe 25.</li><li><span data-tex=\"T_F\">T_F</span>: lectura Fahrenheit. Para 77 °F, escribe 77.</li><li><span data-tex=\"T_K\">T_K</span>: lectura kelvin. Para 298,15 K, escribe 298,15.</li></ul><p><strong>En las fórmulas de conversión sustituye las lecturas sin escribir las unidades dentro de la operación. Añade la unidad al resultado.</strong> Se escribe K, sin el signo de grado.</p><div class=\"equation\" data-tex=\"\\begin{aligned}T_K&amp;=T_C+273{,}15\\\\T_C&amp;=T_K-273{,}15\\\\T_F&amp;=\\frac95T_C+32\\\\T_C&amp;=\\frac59(T_F-32)\\end{aligned}\">\\begin{aligned}T_K&amp;=T_C+273{,}15\\\\T_C&amp;=T_K-273{,}15\\\\T_F&amp;=\\frac95T_C+32\\\\T_C&amp;=\\frac59(T_F-32)\\end{aligned}</div><p>Por ejemplo, para pasar 25 °C a kelvin, suma 273,15:</p><div class=\"equation\" data-tex=\"T_K=25+273{,}15=298{,}15\">T_K=25+273{,}15=298{,}15</div><p>La temperatura es <strong>298,15 K</strong>. Para pasar los mismos 25 °C a Fahrenheit:</p><div class=\"equation\" data-tex=\"T_F=\\frac95(25)+32=77\">T_F=\\frac95(25)+32=77</div><p>La temperatura es <strong>77 °F</strong>. En una ley física como la ecuación del gas ideal, T es la temperatura absoluta con su unidad; se usa 298,15 K para este ejemplo.</p><table><caption>La misma temperatura en tres escalas</caption><thead><tr><th>Referencia</th><th>Celsius</th><th>Kelvin</th><th>Fahrenheit</th></tr></thead><tbody><tr><th>Cero absoluto</th><td>−273,15 °C</td><td>0 K</td><td>−459,67 °F</td></tr><tr><th>Fusión del agua, aproximadamente a 1 atm</th><td>0 °C</td><td>273,15 K</td><td>32 °F</td></tr><tr><th>Ejemplo</th><td>25 °C</td><td>298,15 K</td><td>77 °F</td></tr><tr><th>Ebullición del agua, aproximadamente a 1 atm</th><td>100 °C</td><td>373,15 K</td><td>212 °F</td></tr></tbody></table><p>Los factores 9/5 y 5/9 y los desplazamientos 32 y 273,15 son exactos por convención. Los puntos reales de fusión y ebullición dependen de presión y pureza. El cero absoluto no significa que desaparezca toda energía microscópica.</p>\n<h2 id=\"fundamento\">De dónde salen las conversiones</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Para obtener la conversión Fahrenheit–Celsius hacen falta dos datos: cuánto cambia el tamaño del intervalo y dónde empieza cada escala.</p><figure class=\"concept-figure\"><img alt=\"Las lecturas 0 °C ↔ 32 °F y 100 °C ↔ 212 °F fijan la recta de conversión. Los orígenes son distintos y cada intervalo Celsius equivale a 1,8 intervalos Fahrenheit.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/conversion.svg\" width=\"600\"/><figcaption>Diagrama propio. Las lecturas 0 °C ↔ 32 °F y 100 °C ↔ 212 °F fijan la recta de conversión. Los orígenes son distintos y cada intervalo Celsius equivale a 1,8 intervalos Fahrenheit.</figcaption></figure></div><p>Una conversión lineal entre escalas tiene una pendiente y un desplazamiento. Para Celsius–Fahrenheit, las correspondencias 0 ↔ 32 y 100 ↔ 212 permiten calcular ambos.</p><ol><li>Al aumentar 100 unidades Celsius, la lectura Fahrenheit aumenta 212 − 32 = 180. La pendiente es:</li></ol><div class=\"equation\" data-tex=\"a=\\frac{212-32}{100-0}=\\frac{180}{100}=\\frac95\">a=\\frac{212-32}{100-0}=\\frac{180}{100}=\\frac95</div><p>Cuando Celsius marca cero, Fahrenheit marca 32. Por eso el desplazamiento es 32:</p><div class=\"equation\" data-tex=\"T_F=aT_C+b=\\frac95T_C+32\">T_F=aT_C+b=\\frac95T_C+32</div><p>Para invertirla, resta 32 y multiplica ambos lados por 5/9:</p><div class=\"equation\" data-tex=\"T_F-32=\\frac95T_C\\quad\\Longrightarrow\\quad T_C=\\frac59(T_F-32)\">T_F-32=\\frac95T_C\\quad\\Longrightarrow\\quad T_C=\\frac59(T_F-32)</div><p>Kelvin y Celsius tienen intervalos de igual tamaño: su pendiente es uno. Sus orígenes están separados por 273,15; por eso solo hay que sumar o restar ese desplazamiento. Estas relaciones entre escalas no suponen que cualquier propiedad de un termómetro sea lineal: cada instrumento necesita calibración.</p>\n<h2>Temperatura final menos temperatura inicial</h2><div class=\"concept-intro\"><p class=\"concept-summary\">No confundas una lectura con un cambio. Pasar de 20 a 30 °C es aumentar 10 °C, equivalentes a 10 K.</p><figure class=\"concept-figure\"><img alt=\"Cambiar el origen de una escala no cambia el tamaño del intervalo: de 20 a 30 °C hay 10 °C de diferencia, equivalentes a 10 K.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/intervalos.svg\" width=\"600\"/><figcaption>Diagrama propio. Cambiar el origen de una escala no cambia el tamaño del intervalo: de 20 a 30 °C hay 10 °C de diferencia, equivalentes a 10 K.</figcaption></figure></div><p>Una temperatura indica un estado; un intervalo indica cuánto cambió. La letra Δ (delta) significa <strong>final menos inicial</strong>. Si un cuerpo pasa de 20 °C a 30 °C, aumentó 10 °C, equivalentes a 10 K.</p><div class=\"equation\" data-tex=\"\\begin{aligned}\\Delta T_K&amp;=T_{K,f}-T_{K,i}=\\Delta T_C\\\\\\Delta T_F&amp;=\\frac95\\Delta T_C\\end{aligned}\">\\begin{aligned}\\Delta T_K&amp;=T_{K,f}-T_{K,i}=\\Delta T_C\\\\\\Delta T_F&amp;=\\frac95\\Delta T_C\\end{aligned}</div><p>Los subíndices i y f indican lectura inicial y final. Un resultado positivo es calentamiento; uno negativo es enfriamiento. Para convertir intervalos entre Celsius y kelvin no se suma 273,15. Para Fahrenheit solo cambia el tamaño del intervalo.</p><p>En cocientes de temperaturas físicas, como el rendimiento de Carnot, usa siempre kelvin: 40 °C no es el doble de temperatura absoluta que 20 °C.</p>\n<h2>Por qué los intervalos se convierten sin desplazamiento</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Al restar la lectura inicial de la final, los desplazamientos de origen desaparecen. Por eso no se suma 273,15 ni 32 a un intervalo.</p><figure class=\"concept-figure\"><img alt=\"Cambiar el origen de una escala no cambia el tamaño del intervalo: de 20 a 30 °C hay 10 °C de diferencia, equivalentes a 10 K.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/intervalos.svg\" width=\"600\"/><figcaption>Diagrama propio. Cambiar el origen de una escala no cambia el tamaño del intervalo: de 20 a 30 °C hay 10 °C de diferencia, equivalentes a 10 K.</figcaption></figure></div><p>Escribe la conversión para el estado final y para el inicial. Al restarlas, el mismo desplazamiento aparece con signo más y con signo menos, y se cancela:</p><div class=\"equation\" data-tex=\"\\begin{aligned}\\Delta T_K&amp;=(T_{C,f}+273{,}15)-(T_{C,i}+273{,}15)\\\\&amp;=T_{C,f}-T_{C,i}=\\Delta T_C\\end{aligned}\">\\begin{aligned}\\Delta T_K&amp;=(T_{C,f}+273{,}15)-(T_{C,i}+273{,}15)\\\\&amp;=T_{C,f}-T_{C,i}=\\Delta T_C\\end{aligned}</div><div class=\"equation\" data-tex=\"\\begin{aligned}\\Delta T_F&amp;=\\left(\\frac95T_{C,f}+32\\right)-\\left(\\frac95T_{C,i}+32\\right)\\\\&amp;=\\frac95(T_{C,f}-T_{C,i})=\\frac95\\Delta T_C\\end{aligned}\">\\begin{aligned}\\Delta T_F&amp;=\\left(\\frac95T_{C,f}+32\\right)-\\left(\\frac95T_{C,i}+32\\right)\\\\&amp;=\\frac95(T_{C,f}-T_{C,i})=\\frac95\\Delta T_C\\end{aligned}</div><p>La conclusión sale de una resta, sin necesidad de cálculo diferencial. Para cambios infinitesimales también se cumple:</p><div class=\"equation\" data-tex=\"\\mathrm dT_K=\\mathrm dT_C,\\qquad\\mathrm dT_F=\\frac95\\mathrm dT_C\">\\mathrm dT_K=\\mathrm dT_C,\\qquad\\mathrm dT_F=\\frac95\\mathrm dT_C</div><figure class=\"concept-figure\"><svg aria-labelledby=\"calor-fig-0\" role=\"img\" style=\"width:100%;height:auto;max-width:600px;font-family:Arial,sans-serif\" viewbox=\"0 0 600 320\" xmlns=\"http://www.w3.org/2000/svg\"><title id=\"calor-fig-0\">Escalas con igual amplitud de intervalo</title><rect fill=\"#faf8f4\" height=\"320\" width=\"600\"></rect><line stroke=\"#242424\" stroke-width=\"3\" x1=\"75\" x2=\"540\" y1=\"255\" y2=\"255\"></line><line stroke=\"#242424\" stroke-width=\"3\" x1=\"75\" x2=\"75\" y1=\"255\" y2=\"45\"></line><text fill=\"#242424\" font-size=\"20\" x=\"400\" y=\"312\">t Celsius (°C)</text><text fill=\"#242424\" font-size=\"20\" x=\"20\" y=\"28\">T Kelvin (K)</text><path d=\"M 100 235 L 500 75\" fill=\"none\" stroke=\"#7e2836\" stroke-width=\"3\"></path><line stroke=\"#285b70\" stroke-dasharray=\"6 6\" stroke-width=\"3\" x1=\"100\" x2=\"100\" y1=\"235\" y2=\"255\"></line><line stroke=\"#285b70\" stroke-dasharray=\"6 6\" stroke-width=\"3\" x1=\"500\" x2=\"500\" y1=\"75\" y2=\"255\"></line><text fill=\"#242424\" font-size=\"20\" x=\"82\" y=\"280\">0</text><text fill=\"#242424\" font-size=\"20\" x=\"480\" y=\"280\">100</text><text fill=\"#242424\" font-size=\"20\" x=\"110\" y=\"225\">273,15</text><text fill=\"#242424\" font-size=\"20\" x=\"390\" y=\"60\">373,15</text><text fill=\"#242424\" font-size=\"18\" x=\"200\" y=\"140\">Mismo intervalo: 100 K = 100 °C</text></svg><figcaption>Gráfico original de la relación afín entre Celsius y Kelvin. El eje vertical está truncado: la recta ilustra el desplazamiento de origen, no un cambio en la amplitud del intervalo.</figcaption></figure><section class=\"exercise\"><h2>Ejercicio original: dos sensores y un enfriamiento</h2><p>Un sensor marca 35,0 °C y otro 95,0 °F. Después la primera muestra baja a 18,0 °C. ¿Indican la misma temperatura inicial? ¿Cuánto se enfría la primera muestra?</p><div class=\"solution\"><h3>Solución paso a paso</h3><ol><li>Convierte la lectura Fahrenheit a Celsius: (5/9) × (95,0 − 32) = 35,0. Los sensores son compatibles con la misma temperatura.</li><li>La lectura inicial kelvin es 35,0 + 273,15 = 308,15. La temperatura inicial es 308,15 K; redondeada a décimas, 308,2 K.</li><li>Resta final menos inicial: 18,0 − 35,0 = −17,0. El cambio es −17,0 °C, equivalente a −17,0 K.</li><li>Convierte el intervalo a Fahrenheit: (9/5) × (−17,0) = −30,6. El cambio es −30,6 °F. No se suma 32.</li></ol><p>El signo negativo indica enfriamiento. No podemos calcular el calor con estos datos: faltan masa, material y condiciones del proceso.</p></div></section><details><summary>Autoevaluación: ¿dos cuerpos a 300 K tienen igual energía interna?</summary><p>No. Tienen la misma temperatura. Su energía interna también depende de la cantidad de materia, composición y estado físico.</p></details><p class=\"note\"><strong>Referencias verificadas:</strong> Sears, Zemansky, Young y Freedman, <cite>Física universitaria</cite>, volumen 1, 12.ª edición: sección 17.1, pp. impresas 571–572; sección 17.2, pp. 572–573; sección 17.3, pp. 574–576. Se usa la relación Kelvin–Celsius de esa sección, sin adoptar como vigente su definición histórica basada en el punto triple. Programa FS-1112, abril de 2017, apartado 8, bloque 6, segunda página del PDF sin numeración impresa.</p><p class=\"note\"><strong>Referencia contrastada con Figueroa:</strong> Douglas Figueroa, <cite>Fluidos y termodinámica</cite>, serie Física para Ciencias e Ingeniería, volumen 4, 3.ª edición, 2008. Capítulo 3, «Sistemas termodinámicos» y «Equilibrio térmico», p. impresa 134 (PDF 71, izquierda); «La ley cero de la termodinámica», «Temperatura» y «El termómetro», p. 135 (PDF 71, derecha); «Termómetro de gas a volumen fijo» y «Escala absoluta de temperatura», p. 136 (PDF 72, izquierda); «Escala centígrada de temperatura», p. 137 (PDF 72, derecha). La relación Kelvin–Celsius concuerda con el módulo; la definición mediante el punto triple se presenta como contexto histórico. Se leyeron las secciones del OCR y se cotejaron con las imágenes originales. Los números PDF cuentan desde 1 y se distinguen de la numeración impresa.</p><section class=\"sears-recommendations\"><h2>Ejercicios recomendados de Sears</h2><p>Sears, Zemansky, Young y Freedman, <cite>Física universitaria</cite>, 12.ª edición, volumen 1. Numeración y páginas impresas verificadas en los capítulos 17 y 19. Las orientaciones siguientes son originales; consulta los enunciados en el libro. Las aplicaciones combinadas enlazan esta página con el balance energético o la mecánica.</p><ol><li><strong>17.1</strong> — sección 17.2, p. impresa 601. Básico: convertir lecturas Celsius a Fahrenheit manteniendo el signo.</li><li><strong>17.2</strong> — sección 17.2, p. impresa 601. Básico: invertir la conversión de escala.</li><li><strong>17.3</strong> — sección 17.2, p. impresa 601. Básico: convertir un incremento, sin sumar el desplazamiento de origen.</li><li><strong>17.4</strong> — sección 17.2, p. impresa 601. Conceptual: comparar incrementos iguales escritos en escalas diferentes.</li><li><strong>17.5</strong> — sección 17.2, p. impresa 601. Básico: expresar un enfriamiento en tres escalas.</li><li><strong>17.6</strong> — sección 17.2, p. impresa 601. Intermedio: restar temperaturas y distinguir cambios de lecturas.</li><li><strong>17.7</strong> — sección 17.2, p. impresa 601. Básico: interpretar una lectura cotidiana en otra escala.</li><li><strong>17.8</strong> — sección 17.3, p. impresa 601. Intermedio: resolver coincidencias numéricas entre escalas.</li><li><strong>17.9</strong> — sección 17.3, p. impresa 601. Básico: obtener temperatura absoluta desde Fahrenheit.</li><li><strong>17.14</strong> — sección 17.3, p. impresa 601. Intermedio: relacionar dos escalas absolutas con diferente amplitud de unidad.</li></ol></section>",
+      "formulas": [
+        {
+          "title": "Ley cero",
+          "latex": "\\theta_A=\\theta_R,\\quad\\theta_B=\\theta_R\\quad\\Longrightarrow\\quad\\theta_A=\\theta_B",
+          "symbols": [
+            {
+              "latex": "\\theta_A,\\theta_B,\\theta_R",
+              "meaning": "temperaturas de los cuerpos A, B y del termómetro R, expresadas en la misma escala",
+              "unit": "\\mathrm K"
+            }
+          ],
+          "conditions": "Equilibrio térmico de cada cuerpo con el termómetro. Es un principio experimental."
+        },
+        {
+          "title": "Conversiones de escala",
+          "latex": "\\begin{aligned}T_K&=T_C+273{,}15\\\\T_C&=T_K-273{,}15\\\\T_F&=\\frac95T_C+32\\\\T_C&=\\frac59(T_F-32)\\end{aligned}",
+          "symbols": [
+            {
+              "latex": "T_K",
+              "meaning": "lectura en la escala kelvin (por ejemplo, 298,15)",
+              "unit": "\\mathrm{K}"
+            },
+            {
+              "latex": "T_C",
+              "meaning": "lectura en la escala Celsius (por ejemplo, 25)",
+              "unit": "{}^\\circ\\mathrm C"
+            },
+            {
+              "latex": "T_F",
+              "meaning": "lectura en la escala Fahrenheit (por ejemplo, 77)",
+              "unit": "{}^\\circ\\mathrm F"
+            }
+          ],
+          "conditions": "T_K, T_C y T_F son las lecturas de las escalas indicadas. Sustituye solo los números y escribe la unidad al dar el resultado. Conversiones exactas."
+        },
+        {
+          "title": "Diferencias de temperatura",
+          "latex": "\\begin{aligned}\\Delta T_K&=T_{K,f}-T_{K,i}=\\Delta T_C\\\\\\Delta T_F&=\\frac95\\Delta T_C\\end{aligned}",
+          "symbols": [
+            {
+              "latex": "\\Delta T_K",
+              "meaning": "cambio de lectura kelvin: final menos inicial",
+              "unit": "\\mathrm K"
+            },
+            {
+              "latex": "\\Delta T_C",
+              "meaning": "cambio de lectura Celsius: final menos inicial",
+              "unit": "{}^\\circ\\mathrm C"
+            },
+            {
+              "latex": "\\Delta T_F",
+              "meaning": "cambio de lectura Fahrenheit: final menos inicial",
+              "unit": "{}^\\circ\\mathrm F"
+            }
+          ],
+          "conditions": "Son cambios de lectura, no temperaturas finales. No se suman 273,15 ni 32 a un intervalo."
+        }
+      ],
+      "recommendations": [
+        {
+          "number": "17.1",
+          "page": 601,
+          "focus": "Sección 17.2. Básico: convertir lecturas Celsius a Fahrenheit manteniendo el signo."
+        },
+        {
+          "number": "17.2",
+          "page": 601,
+          "focus": "Sección 17.2. Básico: invertir la conversión de escala."
+        },
+        {
+          "number": "17.3",
+          "page": 601,
+          "focus": "Sección 17.2. Básico: convertir un incremento, sin sumar el desplazamiento de origen."
+        },
+        {
+          "number": "17.4",
+          "page": 601,
+          "focus": "Sección 17.2. Conceptual: comparar incrementos iguales escritos en escalas diferentes."
+        },
+        {
+          "number": "17.5",
+          "page": 601,
+          "focus": "Sección 17.2. Básico: expresar un enfriamiento en tres escalas."
+        },
+        {
+          "number": "17.6",
+          "page": 601,
+          "focus": "Sección 17.2. Intermedio: restar temperaturas y distinguir cambios de lecturas."
+        },
+        {
+          "number": "17.7",
+          "page": 601,
+          "focus": "Sección 17.2. Básico: interpretar una lectura cotidiana en otra escala."
+        },
+        {
+          "number": "17.8",
+          "page": 601,
+          "focus": "Sección 17.3. Intermedio: resolver coincidencias numéricas entre escalas."
+        },
+        {
+          "number": "17.9",
+          "page": 601,
+          "focus": "Sección 17.3. Básico: obtener temperatura absoluta desde Fahrenheit."
+        },
+        {
+          "number": "17.14",
+          "page": 601,
+          "focus": "Sección 17.3. Intermedio: relacionar dos escalas absolutas con diferente amplitud de unidad."
+        }
+      ]
+    },
+    {
+      "id": "calor-capacidad-equivalente",
+      "title": "Calor, calor específico y equivalente mecánico",
+      "html": "<p>Una cuchara fría puede calentarse en agua caliente; también puede aumentar su temperatura por fricción. El resultado térmico no identifica por sí solo cómo entró la energía. En esta página distinguiremos temperatura, calor y trabajo, y calcularemos cuánto aporte energético requiere un cambio de temperatura.</p>\n<h2>Calor es energía que cruza una frontera</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Un cuerpo almacena energía interna. Calor y trabajo son maneras de transferir energía a través de su frontera.</p><figure class=\"concept-figure\"><img alt=\"El calor que entra aporta energía; el trabajo que realiza el sistema la extrae. Las flechas representan transferencias, no energía almacenada.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/energia.svg\" width=\"600\"/><figcaption>Diagrama propio. El calor que entra aporta energía; el trabajo que realiza el sistema la extrae. Las flechas representan transferencias, no energía almacenada.</figcaption></figure></div>\n<p><strong>Calor</strong> es energía transferida a causa de una diferencia de temperatura. Se representa por <span data-tex=\"Q\">Q</span> y se mide en joules <span data-tex=\"(\\mathrm{J})\">(J)</span>, igual que cualquier energía. No es una sustancia almacenada. Un cuerpo posee energía interna; durante un proceso puede recibir o ceder calor. Adoptaremos <span data-tex=\"Q\">Q</span> positivo cuando entra en el sistema y negativo cuando sale. La temperatura, medida en <span data-tex=\"\\mathrm{K}\">K</span>, caracteriza el estado térmico; no mide una cantidad de energía.</p>\n<p>El trabajo también transfiere energía, pero mediante una interacción mecánica, eléctrica u otra interacción organizada. Agitar un líquido con paletas aumenta su energía interna incluso si el recipiente está aislado. Si el sistema incluye líquido y resistencia eléctrica, la energía que cruza los cables se contabiliza como trabajo eléctrico; si el sistema es solo el líquido, una resistencia exterior a esa frontera puede transferirle calor. Por eso hay que definir la frontera antes de nombrar la transferencia.</p>\n<h2>Capacidad de una muestra y calor específico del material</h2><div class=\"concept-intro\"><p class=\"concept-summary\">La capacidad de una muestra depende de cuánto material hay. El calor específico indica la capacidad por unidad de masa, para un proceso definido.</p><figure class=\"concept-figure\"><img alt=\"Si el calor específico permanece constante en el proceso considerado, el calor sensible es proporcional al cambio de temperatura. La pendiente es la capacidad de la muestra.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/capacidad.svg\" width=\"600\"/><figcaption>Diagrama propio. Si el calor específico permanece constante en el proceso considerado, el calor sensible es proporcional al cambio de temperatura. La pendiente es la capacidad de la muestra.</figcaption></figure></div>\n<p>En un intervalo sin cambio de fase, la energía térmica necesaria suele ser proporcional a la masa y al cambio de temperatura. Para un proceso especificado y calor específico aproximadamente constante:</p>\n<div class=\"equation\" data-tex=\"Q=mc\\Delta T=C_{\\mathrm{muestra}}\\Delta T,\\qquad C_{\\mathrm{muestra}}=mc\">Q = mcΔT = C muestra ΔT; C muestra = mc.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"Q\">Q</span> es calor en <span data-tex=\"\\mathrm{J}\">J</span></li><li><span data-tex=\"m\">m</span>, masa en <span data-tex=\"\\mathrm{kg}\">kg</span></li><li><span data-tex=\"c\">c</span>, calor específico en <span data-tex=\"\\mathrm{J\\,kg^{-1}\\,K^{-1}}\">J/(kg·K)</span></li><li><span data-tex=\"\\Delta T = T_{f} - T_{i}\">ΔT = T_{f} − T_{i}</span>, cambio de temperatura en <span data-tex=\"\\mathrm{K}\">K</span></li><li><span data-tex=\"C_{\\mathrm{muestra}}\">C_{muestra}</span>, capacidad calorífica de toda la muestra en <span data-tex=\"\\mathrm{J\\,K^{-1}}\">J/K</span>. El subíndice «muestra» evita confundir esta capacidad total con una capacidad molar. Un joule equivale exactamente a un <span data-tex=\"\\mathrm{N\\,m}\">N·m</span> y a un <span data-tex=\"\\mathrm{kg\\,m^2\\,s^{-2}}\">kg·m^{2}/s^{2}</span>.</li></ul>\n<p>Duplicar la masa duplica <span data-tex=\"C_{\\mathrm{muestra}}\">C_{muestra}</span>, pero no <span data-tex=\"c\">c</span> si se conserva el material y su estado. Esta ecuación describe calentamiento por calor bajo condiciones definidas, no cualquier proceso arbitrario con trabajo simultáneo. En sólidos y líquidos a presión aproximadamente constante suele utilizarse <span data-tex=\"c\">c</span> a presión constante y despreciarse el pequeño trabajo de expansión en balances de energía interna. En gases hay que distinguir <span data-tex=\"c_{p}\">c_{p}</span> de <span data-tex=\"c_{V}\">c_{V}</span>: calentar permitiendo expansión exige otra cantidad de calor que calentar a volumen fijo.</p>\n<table><caption>Valores aproximados para los ejemplos, no constantes universales</caption><thead><tr><th scope=\"col\">Material y fase</th><th scope=\"col\"><span data-tex=\"c\">c</span> en <span data-tex=\"\\mathrm{J\\,kg^{-1}\\,K^{-1}}\">J/(kg·K)</span></th><th scope=\"col\">Condición o límite</th></tr></thead><tbody><tr><th scope=\"row\">Agua líquida</th><td><span data-tex=\"4190\">4190</span></td><td>Aproximación en el intervalo líquido usual, presión cercana a la atmosférica</td></tr><tr><th scope=\"row\">Hielo</th><td><span data-tex=\"2100\">2100</span></td><td>Cerca de <span data-tex=\"0 {}^\\circ\\mathrm C\">0 °C</span></td></tr><tr><th scope=\"row\">Aluminio sólido</th><td><span data-tex=\"910\">910</span></td><td>Valor tabulado aproximado a presión constante</td></tr><tr><th scope=\"row\">Cobre sólido</th><td><span data-tex=\"390\">390</span></td><td>Valor tabulado aproximado a presión constante</td></tr></tbody></table>\n<p>Si <span data-tex=\"c\">c</span> varía significativamente, se divide el calentamiento en pequeños intervalos y se acumulan sus aportes:</p>\n<div class=\"equation\" data-tex=\"Q=m\\int_{T_i}^{T_f}c(T)\\,\\mathrm dT\">Q = m ∫ T i T f c(T) dT.</div>\n<ul class=\"symbol-list\"><li>La integral <span data-tex=\"\\int \">∫</span> significa el límite de una suma de aportes muy pequeños entre la temperatura inicial <span data-tex=\"T_{i}\">T_{i}</span> y la final <span data-tex=\"T_{f}\">T_{f}</span>. <span data-tex=\"dT\">dT</span> es un incremento infinitesimal de temperatura en <span data-tex=\"\\mathrm{K}\">K</span></li><li><span data-tex=\"c(T)\">c(T)</span> es el calor específico del proceso a esa temperatura, en <span data-tex=\"\\mathrm{J\\,kg^{-1}\\,K^{-1}}\">J/(kg·K)</span>. El producto integrado tiene unidades <span data-tex=\"\\mathrm{J\\,kg^{-1}}\">J/kg</span> y, al multiplicarlo por <span data-tex=\"m\">m</span> en <span data-tex=\"\\mathrm{kg}\">kg</span>, da <span data-tex=\"\\mathrm{J}\">J</span>. Se mantienen masa y condiciones del proceso</li><li>la integral no atraviesa una transición de fase sin añadir su aporte latente por separado.</li></ul>\n<h2>El equivalente mecánico del calor</h2><div class=\"concept-intro\"><p class=\"concept-summary\">El trabajo también puede aumentar la temperatura. Joule mostró que ese aporte puede compararse con el calentamiento por calor usando una misma unidad de energía.</p><figure class=\"concept-figure\"><img alt=\"Unas paletas realizan trabajo sobre el líquido. Aunque el aislamiento impida recibir calor, su energía interna puede aumentar.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/joule.svg\" width=\"600\"/><figcaption>Diagrama propio. Unas paletas realizan trabajo sobre el líquido. Aunque el aislamiento impida recibir calor, su energía interna puede aumentar.</figcaption></figure></div>\n<p>Los experimentos de Joule relacionaron trabajo mecánico medido con el calentamiento de una muestra. No prueban que el trabajo sea «calor almacenado»: muestran que ambas transferencias se contabilizan en una misma unidad de energía. Al usar joules no hace falta una constante adicional para convertir trabajo en energía térmica.</p>\n<div class=\"equation\" data-tex=\"1\\,\\mathrm{cal}_{\\mathrm{th}}=4{,}184\\,\\mathrm J,\\qquad1\\,\\mathrm{kcal}_{\\mathrm{th}}=1000\\,\\mathrm{cal}_{\\mathrm{th}}=4184\\,\\mathrm J\">1 cal th = 4,184 J; 1 kcal th = 1000 cal th = 4184 J.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"\\mathrm{cal}_{\\mathrm{th}}\">cal_{th}</span> es la caloría termoquímica, definida convencionalmente por esa equivalencia exacta</li><li><span data-tex=\"\\mathrm{kcal}_{\\mathrm{th}}\">kcal_{th}</span> es mil veces esa unidad. Sears, p. 583, emplea aproximadamente <span data-tex=\"4{,}186 \\mathrm{J}\">4,186 J</span> por caloría basada en el calentamiento del agua cerca de <span data-tex=\"15 {}^\\circ\\mathrm C\">15 °C</span>. Son convenciones distintas: hay que indicar cuál se usa. La unidad SI de energía es el <span data-tex=\"\\mathrm{J}\">J</span>.</li></ul>\n<h2>Del aporte elemental al calentamiento finito</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Suma pequeños aportes de energía. Si el calor específico o la potencia cambian, conserva la integral; si son constantes, puedes usar el producto.</p><figure class=\"concept-figure\"><img alt=\"La energía transferida es el área bajo la potencia útil frente al tiempo. Solo con potencia útil constante se reduce a un producto.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/potencia.svg\" width=\"600\"/><figcaption>Diagrama propio. La energía transferida es el área bajo la potencia útil frente al tiempo. Solo con potencia útil constante se reduce a un producto.</figcaption></figure></div><p>Para una muestra de masa fija, la capacidad del proceso es el cociente entre aporte térmico infinitesimal y cambio de temperatura. No es una derivada de un supuesto calor almacenado. Al sumar los aportes entre estados se obtiene la integral ya presentada; solo si el calor específico cambia poco puede salir de ella como constante.</p><div class=\"equation\" data-tex=\"\\delta Q=mc(T)\\,\\mathrm dT,\\qquad c=\\frac1m\\left(\\frac{\\delta Q}{\\mathrm dT}\\right)_{\\mathrm{proceso}}\">Aporte elemental: δQ = mc(T) dT; capacidad por unidad de masa.</div><p>Si el calentador es exterior a la frontera, la integral temporal de su potencia útil da el calor recibido:</p><div class=\"equation\" data-tex=\"Q=\\int_0^\\tau\\eta(t)P(t)\\,\\mathrm dt=\\eta P\\tau\">Q = integral de la potencia útil entre 0 y τ; Q = ηPτ si ambas son constantes.</div><figure class=\"concept-figure\"><svg aria-labelledby=\"calor-fig-1\" role=\"img\" style=\"width:100%;height:auto;max-width:600px;font-family:Arial,sans-serif\" viewbox=\"0 0 600 320\" xmlns=\"http://www.w3.org/2000/svg\"><title id=\"calor-fig-1\">Capacidad calorífica y pendiente</title><rect fill=\"#faf8f4\" height=\"320\" width=\"600\"></rect><line stroke=\"#242424\" stroke-width=\"3\" x1=\"75\" x2=\"540\" y1=\"255\" y2=\"255\"></line><line stroke=\"#242424\" stroke-width=\"3\" x1=\"75\" x2=\"75\" y1=\"255\" y2=\"45\"></line><text fill=\"#242424\" font-size=\"20\" x=\"400\" y=\"312\">T (K)</text><text fill=\"#242424\" font-size=\"20\" x=\"20\" y=\"28\">Q (kJ)</text><path d=\"M 100 245 Q 280 220 500 70\" fill=\"none\" stroke=\"#7e2836\" stroke-width=\"3\"></path><path d=\"M 100 245 L 500 125\" fill=\"none\" stroke=\"#285b70\" stroke-width=\"3\"></path><text fill=\"#242424\" font-size=\"18\" x=\"110\" y=\"78\">Burdeos: c aumenta con T</text><text fill=\"#242424\" font-size=\"18\" x=\"110\" y=\"107\">Azul: c constante</text><text fill=\"#242424\" font-size=\"18\" x=\"110\" y=\"140\">Pendiente = m c(T)</text><text fill=\"#242424\" font-size=\"20\" x=\"92\" y=\"278\">T inicial</text><text fill=\"#242424\" font-size=\"20\" x=\"23\" y=\"254\">0</text></svg><figcaption>Para una misma masa y proceso, la pendiente de calor acumulado frente a temperatura es la capacidad calorífica. Curvas cualitativas sin cambio de fase; el origen de calor se fija en la temperatura inicial.</figcaption></figure><section class=\"derivation\" id=\"fundamento\"><h2>Cómo se obtienen las fórmulas, paso a paso</h2><div class=\"concept-intro\"><p class=\"concept-summary\">El calor específico se define para un proceso especificado. La equivalencia de caloría termoquímica y joule es una convención exacta, no una ley que deba deducirse.</p><figure class=\"concept-figure\"><img alt=\"La energía transferida es el área bajo la potencia útil frente al tiempo. Solo con potencia útil constante se reduce a un producto.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/potencia.svg\" width=\"600\"/><figcaption>Diagrama propio. La energía transferida es el área bajo la potencia útil frente al tiempo. Solo con potencia útil constante se reduce a un producto.</figcaption></figure></div><ol><li><p>Expresa la definición de calor específico como un pequeño aporte de calor.</p><div class=\"equation\" data-tex=\"c(T)=\\frac1m\\frac{\\delta Q}{\\mathrm dT}\\quad\\Longrightarrow\\quad\\delta Q=mc(T)\\,\\mathrm dT\">c(T)=\\frac1m\\frac{\\delta Q}{\\mathrm dT}\\quad\\Longrightarrow\\quad\\delta Q=mc(T)\\,\\mathrm dT</div></li><li><p>Suma todos los aportes entre las temperaturas inicial y final. Si c es constante, sale de la integral.</p><div class=\"equation\" data-tex=\"Q=m\\int_{T_i}^{T_f}c(T)\\,\\mathrm dT=mc(T_f-T_i)=mc\\Delta T\">Q=m\\int_{T_i}^{T_f}c(T)\\,\\mathrm dT=mc(T_f-T_i)=mc\\Delta T</div></li><li><p>La capacidad de la muestra es mc. Para un calentador exterior, suma la potencia útil a lo largo del tiempo.</p><div class=\"equation\" data-tex=\"C_{\\mathrm{muestra}}=mc,\\qquad Q=\\int_0^\\tau\\eta(t)P(t)\\,\\mathrm dt\">C_{\\mathrm{muestra}}=mc,\\qquad Q=\\int_0^\\tau\\eta(t)P(t)\\,\\mathrm dt</div></li><li><p>Con potencia y eficiencia constantes, el área bajo la curva es un rectángulo.</p><div class=\"equation\" data-tex=\"Q=\\eta P\\tau,\\qquad1\\,\\mathrm{cal}_{\\mathrm{th}}=4{,}184\\,\\mathrm J\">Q=\\eta P\\tau,\\qquad1\\,\\mathrm{cal}_{\\mathrm{th}}=4{,}184\\,\\mathrm J</div></li></ol><p class=\"derivation-source\">Desarrollo propio a partir de las definiciones y los principios citados en esta lección. Las condiciones indicadas son parte de cada resultado.</p></section><section class=\"exercise\"><h2>Ejercicio original: calentamiento con una resistencia exterior</h2><p>Una muestra de <span data-tex=\"0{,}300 \\mathrm{kg}\">0,300 kg</span> de agua y su recipiente de aluminio de <span data-tex=\"0{,}120 \\mathrm{kg}\">0,120 kg</span> pasan de <span data-tex=\"22{,}0 {}^\\circ\\mathrm C\">22,0 °C</span> a <span data-tex=\"42{,}0 {}^\\circ\\mathrm C\">42,0 °C</span>. Una resistencia exterior al sistema agua–recipiente consume <span data-tex=\"180\\,\\mathrm{W}\">180 W</span> y transmite al sistema el 80,0 % de esa potencia como calor. Calcula <span data-tex=\"Q\">Q</span> y el tiempo. Se desprecia evaporación y se usan los <span data-tex=\"c\">c</span> de la tabla.</p><div class=\"solution\"><h3>Solución paso a paso</h3><ol><li>El sistema contiene agua y recipiente, ambos a igual temperatura en los estados inicial y final. <span data-tex=\"\\Delta T = 42{,}0 - 22{,}0 = 20{,}0 \\mathrm{K}\">ΔT = 42,0 − 22,0 = 20,0 K</span>.</li><li>Sus capacidades son <span data-tex=\"C_{\\mathrm{agua}} = 0{,}300 \\times  4190 = 1257 \\mathrm{J\\,K^{-1}}\">C_{agua} = 0,300 × 4190 = 1257 J/K</span> y <span data-tex=\"C_{Al} = 0{,}120 \\times  910 = 109{,}2 \\mathrm{J\\,K^{-1}}\">C_{Al} = 0,120 × 910 = 109,2 J/K</span>. La capacidad total es <span data-tex=\"1366{,}2 \\mathrm{J\\,K^{-1}}\">1366,2 J/K</span>.</li><li>El calor recibido es <span data-tex=\"Q = 1366{,}2 \\times  20{,}0 = 27 324 \\mathrm{J} \\approx  27{,}3 \\mathrm{kJ}\">Q = 1366,2 × 20,0 = 27 324 J ≈ 27,3 kJ</span>; es positivo. Ignorar el recipiente subestimaría este aporte.</li><li>La potencia térmica útil es <span data-tex=\"0{,}800 \\times  180 = 144\\,\\mathrm{W}\">0,800 × 180 = 144 W</span>. Una potencia es energía transferida por unidad de tiempo; <span data-tex=\"W\">W</span>, como unidad watt, equivale a <span data-tex=\"\\mathrm{J\\,s^{-1}}\">J/s</span> y no debe confundirse con el símbolo <span data-tex=\"W\">W</span> del trabajo.</li><li>Con potencia útil constante, <span data-tex=\"Q = \\eta P\\tau \">Q = ηPτ</span>: <span data-tex=\"\\eta \">η</span> es la fracción útil sin unidades, P la potencia eléctrica en <span data-tex=\"W\">W</span> y <span data-tex=\"\\tau \">τ</span> el tiempo en <span data-tex=\"s\">s</span>. Por tanto, <span data-tex=\"\\tau  = 27 324/144 = 189{,}75\\,\\mathrm{s} \\approx  190\\,\\mathrm{s}\">τ = 27 324/144 = 189,75 s ≈ 190 s</span>. La eficiencia dada resume las pérdidas externas; no se descuentan una segunda vez.</li><li>Como comparación de unidades, <span data-tex=\"Q /( 4{,}184 \\mathrm{J}/\\mathrm{cal}_{\\mathrm{th}}) \\approx  6531 \\mathrm{cal}_{\\mathrm{th}} = 6{,}53 \\mathrm{kcal}_{\\mathrm{th}}\">Q/(4,184 J/cal_{th}) ≈ 6531 cal_{th} = 6,53 kcal_{th}</span>. Esta conversión no cambia el proceso físico.</li></ol></div></section>\n<details><summary>Autoevaluación: si unas paletas calientan un recipiente aislado, ¿<span data-tex=\"Q\">Q</span> es positivo?</summary><p>No: idealmente <span data-tex=\"Q = 0\">Q = 0</span> porque no cruza energía debida a una diferencia de temperatura. Entra trabajo mecánico. La temperatura puede aumentar sin que entre calor. La primera ley permitirá cuantificar ese aumento.</p></details>\n<p class=\"note\"><strong>Notación al consultar Figueroa:</strong> en p. 199, <span data-tex=\"c\">c</span> designa el calor específico molar y se mide en <span data-tex=\"\\mathrm{J\\,mol^{-1}\\,K^{-1}}\">J/(mol·K)</span>. En este módulo, <span data-tex=\"c\">c</span> es por unidad de masa, en <span data-tex=\"\\mathrm{J\\,kg^{-1}\\,K^{-1}}\">J/(kg·K)</span>, mientras que <span data-tex=\"C_{V}\">C_{V}</span> y <span data-tex=\"C_{p}\">C_{p}</span> son molares. Las unidades permiten distinguir estas magnitudes aunque otro texto utilice letras diferentes.</p>\n<p class=\"note\"><strong>Referencias verificadas:</strong> Sears, volumen 1, 12.ª edición, sección 17.5: calor y experimento de Joule, pp. 582–583; calor específico, pp. 583–585; tabla 17.3 y distinción entre presión y volumen constantes, p. 585. La caloría termoquímica se distingue aquí expresamente de la caloría de <span data-tex=\"15 {}^\\circ\\mathrm C\">15 °C</span> utilizada por el libro.</p>\n<p class=\"note\"><strong>Referencia contrastada con Figueroa:</strong> Douglas Figueroa, <cite>Fluidos y termodinámica</cite>, serie Física para Ciencias e Ingeniería, volumen 4, 3.ª edición, 2008. Capítulo 4, «Calor», p. impresa 196 (PDF 102, izquierda); «Unidad SI de calor», «Equivalente mecánico del calor» y «Calor y trabajo», p. 197 (PDF 102, derecha); «El calor específico» y «Calores específicos de un gas ideal», p. 199 (PDF 103, derecha), con continuación en p. 200 (PDF 104, izquierda). Figueroa emplea la caloría de <span data-tex=\"15 {}^\\circ\\mathrm C\">15 °C</span> y el valor <span data-tex=\"4{,}186 \\mathrm{J}\">4,186 J</span>; no debe atribuirse a esa definición la equivalencia termoquímica de <span data-tex=\"4{,}184 \\mathrm{J}\">4,184 J</span> utilizada aquí para convertir unidades. Se leyeron las secciones del OCR y se cotejaron con las imágenes originales. Los números PDF cuentan desde 1 y se distinguen de la numeración impresa.</p><section><h2>Símbolos y unidades del formulario</h2><ul class=\"symbol-list\"><li><span data-tex=\"Q\">Q</span> — calor neto recibido. Unidad: <span data-tex=\"\\mathrm{J}\">J</span>.</li><li><span data-tex=\"m\">m</span> — masa. Unidad: <span data-tex=\"\\mathrm{kg}\">kg</span>.</li><li><span data-tex=\"c\">c</span> — calor específico del proceso. Unidad: <span data-tex=\"\\mathrm{J\\,kg^{-1}\\,K^{-1}}\">J·kg^-1·K^-1</span>.</li><li><span data-tex=\"T\">T</span> — temperatura absoluta. Unidad: <span data-tex=\"\\mathrm{K}\">K</span>.</li><li><span data-tex=\"C_{\\mathrm{muestra}}\">C_muestra</span> — capacidad calorífica total. Unidad: <span data-tex=\"\\mathrm{J\\,K^{-1}}\">J·K^-1</span>.</li><li>P — potencia eléctrica. Unidad: <span data-tex=\"\\mathrm{W}\">W</span>.</li><li><span data-tex=\"\\eta\">η</span> — fracción de potencia útil. Unidad: 1.</li><li><span data-tex=\"\\tau\">τ</span> — duración. Unidad: <span data-tex=\"\\mathrm{s}\">s</span>.</li></ul><p>Los subíndices i y f indican estado inicial y final; <span data-tex=\"\\Delta \">Δ</span> indica diferencia final menos inicial. Los índices de cuerpos o tramos no añaden dimensiones físicas.</p></section><section class=\"sears-recommendations\"><h2>Ejercicios recomendados de Sears</h2><p>Sears, Zemansky, Young y Freedman, <cite>Física universitaria</cite>, 12.ª edición, volumen 1. Numeración y páginas impresas verificadas en los capítulos 17 y 19. Las orientaciones siguientes son originales; consulta los enunciados en el libro. Las aplicaciones combinadas enlazan esta página con el balance energético o la mecánica.</p><ol><li><strong>17.33</strong> — sección 17.5, p. impresa 602. Básico: sumar capacidades térmicas del agua y su recipiente.</li><li><strong>17.34</strong> — sección 17.5, p. impresa 602. Básico: vincular aporte térmico, potencia y duración.</li><li><strong>17.35</strong> — sección 17.5, p. impresa 602. Intermedio: obtener masa desde el peso y deducir el calor específico.</li><li><strong>17.36</strong> — sección 17.5, p. impresa 602. Intermedio: convertir calentamiento por respiración en energía por hora.</li><li><strong>17.37</strong> — sección 17.5, p. impresa 602. Intermedio: estimar la rapidez de calentamiento con potencia dada.</li><li><strong>17.38</strong> — sección 17.5, p. impresa 602. Aplicación combinada: relacionar pérdida de energía mecánica y calentamiento.</li><li><strong>17.39</strong> — sección 17.5, p. impresa 602. Aplicación combinada: calcular disipación por fricción y cambio térmico.</li><li><strong>17.40</strong> — sección 17.5, p. impresa 602. Aplicación combinada: distribuir la energía de frenado en una masa de aire.</li><li><strong>17.41</strong> — sección 17.5, p. impresa 603. Intermedio: acumular aportes de impactos con una fracción útil.</li><li><strong>17.42</strong> — sección 17.5, p. impresa 603. Intermedio: inferir calor específico y evaluar el sesgo de las pérdidas.</li></ol></section>",
+      "formulas": [
+        {
+          "title": "Calor sensible y capacidad total",
+          "latex": "Q=mc\\Delta T=C_{\\mathrm{muestra}}\\Delta T,\\qquad C_{\\mathrm{muestra}}=mc",
+          "symbols": [
+            {
+              "latex": "Q",
+              "meaning": "calor neto recibido",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "m",
+              "meaning": "masa",
+              "unit": "\\mathrm{kg}"
+            },
+            {
+              "latex": "c",
+              "meaning": "calor específico del proceso",
+              "unit": "\\mathrm{J\\,kg^{-1}\\,K^{-1}}"
+            },
+            {
+              "latex": "T",
+              "meaning": "temperatura absoluta",
+              "unit": "\\mathrm{K}"
+            },
+            {
+              "latex": "C_{\\mathrm{muestra}}",
+              "meaning": "capacidad calorífica total",
+              "unit": "\\mathrm{J\\,K^{-1}}"
+            }
+          ],
+          "conditions": "Masa fija, sin transición de fase, proceso especificado y c constante."
+        },
+        {
+          "title": "Calor con capacidad variable",
+          "latex": "Q=m\\int_{T_i}^{T_f}c(T)\\,\\mathrm dT",
+          "symbols": [
+            {
+              "latex": "Q",
+              "meaning": "calor neto recibido",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "m",
+              "meaning": "masa",
+              "unit": "\\mathrm{kg}"
+            },
+            {
+              "latex": "c",
+              "meaning": "calor específico del proceso",
+              "unit": "\\mathrm{J\\,kg^{-1}\\,K^{-1}}"
+            },
+            {
+              "latex": "T",
+              "meaning": "temperatura absoluta",
+              "unit": "\\mathrm{K}"
+            }
+          ],
+          "conditions": "Integrar a lo largo del proceso especificado, sin cruzar transiciones."
+        },
+        {
+          "title": "Caloría termoquímica",
+          "latex": "1\\,\\mathrm{cal}_{\\mathrm{th}}=4{,}184\\,\\mathrm J,\\qquad1\\,\\mathrm{kcal}_{\\mathrm{th}}=1000\\,\\mathrm{cal}_{\\mathrm{th}}=4184\\,\\mathrm J",
+          "symbols": [
+            {
+              "latex": "Q",
+              "meaning": "calor neto recibido",
+              "unit": "\\mathrm{J}"
+            }
+          ],
+          "conditions": "Conversión exacta de unidades; no confundir con la caloría de 15 grados Celsius."
+        },
+        {
+          "title": "Aporte de un calentador",
+          "latex": "Q=\\int_0^\\tau\\eta(t)P(t)\\,\\mathrm dt=\\eta P\\tau",
+          "symbols": [
+            {
+              "latex": "Q",
+              "meaning": "calor neto recibido",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "P",
+              "meaning": "potencia eléctrica",
+              "unit": "\\mathrm{W}"
+            },
+            {
+              "latex": "\\eta",
+              "meaning": "fracción de potencia útil",
+              "unit": "1"
+            },
+            {
+              "latex": "\\tau",
+              "meaning": "duración",
+              "unit": "\\mathrm{s}"
+            }
+          ],
+          "conditions": "Última igualdad solo con potencia y rendimiento constantes; resistencia exterior al sistema."
+        }
+      ],
+      "recommendations": [
+        {
+          "number": "17.33",
+          "page": 602,
+          "focus": "Sección 17.5. Básico: sumar capacidades térmicas del agua y su recipiente."
+        },
+        {
+          "number": "17.34",
+          "page": 602,
+          "focus": "Sección 17.5. Básico: vincular aporte térmico, potencia y duración."
+        },
+        {
+          "number": "17.35",
+          "page": 602,
+          "focus": "Sección 17.5. Intermedio: obtener masa desde el peso y deducir el calor específico."
+        },
+        {
+          "number": "17.36",
+          "page": 602,
+          "focus": "Sección 17.5. Intermedio: convertir calentamiento por respiración en energía por hora."
+        },
+        {
+          "number": "17.37",
+          "page": 602,
+          "focus": "Sección 17.5. Intermedio: estimar la rapidez de calentamiento con potencia dada."
+        },
+        {
+          "number": "17.38",
+          "page": 602,
+          "focus": "Sección 17.5. Aplicación combinada: relacionar pérdida de energía mecánica y calentamiento."
+        },
+        {
+          "number": "17.39",
+          "page": 602,
+          "focus": "Sección 17.5. Aplicación combinada: calcular disipación por fricción y cambio térmico."
+        },
+        {
+          "number": "17.40",
+          "page": 602,
+          "focus": "Sección 17.5. Aplicación combinada: distribuir la energía de frenado en una masa de aire."
+        },
+        {
+          "number": "17.41",
+          "page": 603,
+          "focus": "Sección 17.5. Intermedio: acumular aportes de impactos con una fracción útil."
+        },
+        {
+          "number": "17.42",
+          "page": 603,
+          "focus": "Sección 17.5. Intermedio: inferir calor específico y evaluar el sesgo de las pérdidas."
+        }
+      ]
+    },
+    {
+      "id": "calorimetria-cambios-fase",
+      "title": "Calorimetría y cambios de fase",
+      "html": "<p>Al mezclar cuerpos, la temperatura final se determina mediante un balance de energía. Si uno puede fundirse o evaporarse, antes de resolver una ecuación hay que decidir qué fases pueden existir al final. Una temperatura calculada que contradiga esas fases indica que el modelo debe revisarse.</p>\n<h2>El balance térmico y el calorímetro</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Dentro de un conjunto aislado, lo que un cuerpo cede lo recibe otro. Escribe los calores con signo e incluye el recipiente.</p><figure class=\"concept-figure\"><img alt=\"Con capacidades constantes y sin transición de fase, el calor ganado por un cuerpo compensa el cedido por el otro. El recipiente también cuenta si su capacidad es apreciable.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/calorimetria.svg\" width=\"600\"/><figcaption>Diagrama propio. Con capacidades constantes y sin transición de fase, el calor ganado por un cuerpo compensa el cedido por el otro. El recipiente también cuenta si su capacidad es apreciable.</figcaption></figure></div>\n<p>Un calorímetro es un dispositivo que permite medir intercambios térmicos, procurando reducir las pérdidas al ambiente. Para cuerpos que intercambian calor entre sí, con aislamiento externo, sin trabajo externo apreciable ni reacciones, la energía cedida por unos es absorbida por otros. No se suman magnitudes positivas: cada <span data-tex=\"Q\">Q</span> lleva el signo de la transferencia correspondiente.</p>\n<div class=\"equation\" data-tex=\"\\sum_{j=1}^{N}Q_j=Q_1+Q_2+\\cdots+Q_N=0\">∑ j=1 N Q j = Q 1 + Q 2 + … + Q N = 0.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"\\sum \">∑</span>, sigma mayúscula, ordena sumar los términos identificados por j, desde 1 hasta <span data-tex=\"N\">N</span></li><li>j es un índice y <span data-tex=\"N\">N</span> el número de cuerpos, ambos sin unidad. <span data-tex=\"Q_{j}\">Q_{j}</span> es el calor neto recibido por el cuerpo j, en <span data-tex=\"\\mathrm{J}\">J</span>. El cero corresponde al intercambio externo despreciable bajo las hipótesis indicadas</li><li>no significa que cada cuerpo reciba cero calor.</li></ul>\n<p>Sin transiciones, para cada cuerpo se usa <span data-tex=\"Q_{j} = m_{j}c_{j}(T_{f} - T_{j,i})\">Q_{j} = m_{j}c_{j}(T_{f} − T_{j,i})</span>: <span data-tex=\"m_{j}\">m_{j}</span> es masa en <span data-tex=\"\\mathrm{kg} ,  c_{j}\">kg, c_{j}</span> calor específico en <span data-tex=\"\\mathrm{J\\,kg^{-1}\\,K^{-1}}\">J/(kg·K)</span> y las temperaturas se restan para obtener <span data-tex=\"\\mathrm{K}\">K</span>. <span data-tex=\"T_{f}\">T_{f}</span> es la temperatura común de equilibrio. El recipiente y el sensor también cuentan. Para un calorímetro de capacidad conocida, <span data-tex=\"Q_{\\mathrm{cal}} = C_{\\mathrm{cal}}(T_{f} - T_{cal,i})\">Q_{cal} = C_{cal}(T_{f} − T_{cal,i})</span>, con <span data-tex=\"C_{\\mathrm{cal}}\">C_{cal}</span> en <span data-tex=\"\\mathrm{J\\,K^{-1}}\">J/K</span>.</p>\n<p class=\"note\">En sólidos y líquidos se suele despreciar el trabajo de expansión. Si hay gases, evaporación con escape de masa, agitación externa o reacciones, este balance simplificado puede ser insuficiente. Un recipiente térmicamente aislado no impide por sí solo que un motor le aporte energía.</p>\n<h2>Calor latente: energía sin aumento de temperatura</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Durante una transición ideal a presión fija, aportar energía puede cambiar la fase sin subir la temperatura.</p><figure class=\"concept-figure\"><img alt=\"A presión fija, la meseta ideal de una sustancia pura corresponde a coexistencia de fases. La energía cambia la cantidad fundida, sin aumentar la temperatura.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/fase.svg\" width=\"600\"/><figcaption>Diagrama propio. A presión fija, la meseta ideal de una sustancia pura corresponde a coexistencia de fases. La energía cambia la cantidad fundida, sin aumentar la temperatura.</figcaption></figure></div>\n<p>Durante la coexistencia en equilibrio de dos fases de una sustancia pura a presión fija, la energía suministrada puede cambiar la proporción de fases sin aumentar la temperatura. El <strong>calor latente específico</strong> mide el aporte energético por kilogramo que cambia de fase. No es un calor específico muy grande: describe una transformación distinta.</p>\n<div class=\"equation\" data-tex=\"Q=\\begin{cases}+m_{\\mathrm{tr}}L&amp;\\text{fusión o vaporización}\\\\-m_{\\mathrm{tr}}L&amp;\\text{solidificación o condensación}\\end{cases}\">Q = +m tr L para fusión o vaporización; Q = −m tr L para solidificación o condensación.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"m_{tr}\">m_{tr}</span> es la masa que realmente se transforma, en <span data-tex=\"\\mathrm{kg}\">kg</span></li><li><span data-tex=\"\\mathrm{L}\">L</span> es el calor latente específico positivo, en <span data-tex=\"\\mathrm{J\\,kg^{-1}}\">J/kg</span></li><li><span data-tex=\"Q\">Q</span> es calor en <span data-tex=\"\\mathrm{J}\">J</span>. Los subíndices f y v de <span data-tex=\"L_{f}\">L_{f}</span> y <span data-tex=\"L_{v}\">L_{v}</span> indican fusión y vaporización. No hay factor <span data-tex=\"\\Delta T\">ΔT</span> en esta expresión.</li></ul>\n<table><caption>Datos aproximados del agua para cálculos cerca de <span data-tex=\"1 \\mathrm{atm}\">1 atm</span></caption><thead><tr><th scope=\"col\">Transición</th><th scope=\"col\">Temperatura de equilibrio aproximada</th><th scope=\"col\">Calor latente específico</th></tr></thead><tbody><tr><th scope=\"row\">Hielo ↔ agua líquida</th><td><span data-tex=\"0 {}^\\circ\\mathrm C = 273{,}15 \\mathrm{K}\">0 °C = 273,15 K</span></td><td><span data-tex=\"L_{f} \\approx  3{,}34 \\times  10^{5} \\mathrm{J\\,kg^{-1}}\">L_{f} ≈ 3,34 × 10^{5} J/kg</span></td></tr><tr><th scope=\"row\">Agua líquida ↔ vapor</th><td><span data-tex=\"100 {}^\\circ\\mathrm C = 373{,}15 \\mathrm{K}\">100 °C = 373,15 K</span></td><td><span data-tex=\"L_{v} \\approx  2{,}256 \\times  10^{6} \\mathrm{J\\,kg^{-1}}\">L_{v} ≈ 2,256 × 10^{6} J/kg</span></td></tr></tbody></table>\n<p>Estas propiedades dependen de presión y sustancia; no son constantes exactas. La evaporación superficial puede ocurrir por debajo de la temperatura de ebullición. En un recipiente rígido cerrado que acumula vapor, la presión puede aumentar: no se debe imponer automáticamente <span data-tex=\"100 {}^\\circ\\mathrm C\">100 °C</span>. Las mesetas ideales tampoco describen sin más una mezcla impura, un líquido sobreenfriado ni un proceso lejos del equilibrio.</p>\n<p>Para pasar de hielo frío a agua tibia hay tres etapas: calentar el hielo hasta la fusión, fundirlo y calentar el agua resultante. Cada etapa tiene su propia ecuación. Si no hay energía suficiente para completar la segunda, la temperatura final permanece en la de fusión y hay que calcular cuánto hielo queda.</p>\n<h2>Derivar la temperatura común y comprobar las fases</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Sin cambios de fase, el balance da una media ponderada por capacidades. Si aparece hielo o vapor, primero decide qué etapas llegan a completarse.</p><figure class=\"concept-figure\"><img alt=\"Con capacidades constantes y sin transición de fase, el calor ganado por un cuerpo compensa el cedido por el otro. El recipiente también cuenta si su capacidad es apreciable.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/calorimetria.svg\" width=\"600\"/><figcaption>Diagrama propio. Con capacidades constantes y sin transición de fase, el calor ganado por un cuerpo compensa el cedido por el otro. El recipiente también cuenta si su capacidad es apreciable.</figcaption></figure></div><p>Al sumar los calores sensibles se agrupan los términos que multiplican la temperatura final. El resultado es un promedio ponderado por capacidades caloríficas: ha de quedar entre las temperaturas iniciales. Esta comprobación es necesaria, pero además se debe verificar que ningún cuerpo atraviese una transición. Si ocurre, se incorporan por separado los aportes latentes y se vuelve a resolver el balance.</p><div class=\"equation\" data-tex=\"T_f=\\frac{\\sum_{j=1}^N m_jc_jT_{j,i}+C_{\\mathrm{cal}}T_{\\mathrm{cal},i}}{\\sum_{j=1}^N m_jc_j+C_{\\mathrm{cal}}}\">Temperatura final = suma de capacidad por temperatura inicial / capacidad total.</div><p>Durante la coexistencia de fases, el aporte elemental transforma una porción de masa. Integrarlo a presión fija y calor latente constante produce el término usado en el balance:</p><div class=\"equation\" data-tex=\"\\delta Q=\\pm L\\,\\mathrm dm_{\\mathrm{tr}},\\qquad Q=\\pm\\int_0^{m_{\\mathrm{tr}}}L\\,\\mathrm dm=\\pm m_{\\mathrm{tr}}L\">δQ = ±L dm transformada; Q = ±m transformada L.</div><figure class=\"concept-figure\"><svg aria-labelledby=\"calor-fig-2\" role=\"img\" style=\"width:100%;height:auto;max-width:600px;font-family:Arial,sans-serif\" viewbox=\"0 0 600 320\" xmlns=\"http://www.w3.org/2000/svg\"><title id=\"calor-fig-2\">Calentamiento y coexistencia de fases</title><rect fill=\"#faf8f4\" height=\"320\" width=\"600\"></rect><line stroke=\"#242424\" stroke-width=\"3\" x1=\"75\" x2=\"540\" y1=\"255\" y2=\"255\"></line><line stroke=\"#242424\" stroke-width=\"3\" x1=\"75\" x2=\"75\" y1=\"255\" y2=\"45\"></line><text fill=\"#242424\" font-size=\"20\" x=\"400\" y=\"312\">Q recibido (kJ)</text><text fill=\"#242424\" font-size=\"20\" x=\"20\" y=\"28\">T (°C)</text><path d=\"M 95 230 L 200 160 L 380 160 L 510 65\" fill=\"none\" stroke=\"#7e2836\" stroke-width=\"3\"></path><line stroke=\"#285b70\" stroke-width=\"3\" x1=\"200\" x2=\"380\" y1=\"160\" y2=\"160\"></line><text fill=\"#242424\" font-size=\"20\" x=\"27\" y=\"165\">0</text><text fill=\"#242424\" font-size=\"18\" x=\"100\" y=\"210\">Hielo</text><text fill=\"#242424\" font-size=\"18\" x=\"210\" y=\"145\">Hielo + agua</text><text fill=\"#242424\" font-size=\"18\" x=\"430\" y=\"80\">Agua</text><text fill=\"#242424\" font-size=\"18\" x=\"210\" y=\"210\">Meseta: Q = m L</text></svg><figcaption>Curva original cualitativa para agua a presión cercana a una atmósfera. Durante la meseta se transforma masa sin elevar la temperatura; sus extremos corresponden al inicio y fin de la fusión.</figcaption></figure><section class=\"derivation\" id=\"fundamento\"><h2>Cómo se obtienen las fórmulas, paso a paso</h2><div class=\"concept-intro\"><p class=\"concept-summary\">La conservación de energía se aplica al conjunto aislado. Se suponen capacidades constantes, ausencia de trabajo externo apreciable y, en el primer despeje, ausencia de cambio de fase.</p><figure class=\"concept-figure\"><img alt=\"Con capacidades constantes y sin transición de fase, el calor ganado por un cuerpo compensa el cedido por el otro. El recipiente también cuenta si su capacidad es apreciable.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/calorimetria.svg\" width=\"600\"/><figcaption>Diagrama propio. Con capacidades constantes y sin transición de fase, el calor ganado por un cuerpo compensa el cedido por el otro. El recipiente también cuenta si su capacidad es apreciable.</figcaption></figure></div><ol><li><p>Escribe el calor de cada cuerpo y del calorímetro con el mismo criterio: capacidad por temperatura final menos inicial.</p><div class=\"equation\" data-tex=\"0=\\sum_jm_jc_j(T_f-T_{j,i})+C_{\\mathrm{cal}}(T_f-T_{\\mathrm{cal},i})\">0=\\sum_jm_jc_j(T_f-T_{j,i})+C_{\\mathrm{cal}}(T_f-T_{\\mathrm{cal},i})</div></li><li><p>Agrupa todos los términos que contienen la temperatura final a un lado.</p><div class=\"equation\" data-tex=\"T_f\\left(\\sum_jm_jc_j+C_{\\mathrm{cal}}\\right)=\\sum_jm_jc_jT_{j,i}+C_{\\mathrm{cal}}T_{\\mathrm{cal},i}\">T_f\\left(\\sum_jm_jc_j+C_{\\mathrm{cal}}\\right)=\\sum_jm_jc_jT_{j,i}+C_{\\mathrm{cal}}T_{\\mathrm{cal},i}</div></li><li><p>Divide por la capacidad total. El resultado debe estar entre las temperaturas iniciales si todas las capacidades son positivas.</p><div class=\"equation\" data-tex=\"T_f=\\frac{\\sum_jm_jc_jT_{j,i}+C_{\\mathrm{cal}}T_{\\mathrm{cal},i}}{\\sum_jm_jc_j+C_{\\mathrm{cal}}}\">T_f=\\frac{\\sum_jm_jc_jT_{j,i}+C_{\\mathrm{cal}}T_{\\mathrm{cal},i}}{\\sum_jm_jc_j+C_{\\mathrm{cal}}}</div></li><li><p>Si cambia una fase, usa la definición de calor latente e integra la masa transformada. Añade ese término al balance antes de resolver.</p><div class=\"equation\" data-tex=\"\\delta Q=\\pm L\\,\\mathrm dm_{\\mathrm{tr}}\\quad\\Longrightarrow\\quad Q=\\pm L\\int_0^{m_{\\mathrm{tr}}}\\mathrm dm=\\pm m_{\\mathrm{tr}}L\">\\delta Q=\\pm L\\,\\mathrm dm_{\\mathrm{tr}}\\quad\\Longrightarrow\\quad Q=\\pm L\\int_0^{m_{\\mathrm{tr}}}\\mathrm dm=\\pm m_{\\mathrm{tr}}L</div></li></ol><p class=\"derivation-source\">Desarrollo propio a partir de las definiciones y los principios citados en esta lección. Las condiciones indicadas son parte de cada resultado.</p></section><section class=\"exercise\"><h2>Ejercicio original: ¿se funde todo el hielo?</h2><p>Un calorímetro de capacidad <span data-tex=\"80{,}0 \\mathrm{J\\,K^{-1}}\">80,0 J/K</span> contiene <span data-tex=\"0{,}250 \\mathrm{kg}\">0,250 kg</span> de agua a <span data-tex=\"30{,}0 {}^\\circ\\mathrm C\">30,0 °C</span>. Se añaden <span data-tex=\"0{,}0800 \\mathrm{kg}\">0,0800 kg</span> de hielo a <span data-tex=\"-10{,}0 {}^\\circ\\mathrm C\">−10,0 °C</span>. El calorímetro comienza también a <span data-tex=\"30{,}0 {}^\\circ\\mathrm C\">30,0 °C</span>. Supón aislamiento externo, presión cercana a <span data-tex=\"1 \\mathrm{atm}\">1 atm</span>, trabajo despreciable, <span data-tex=\"c_{\\mathrm{agua}} = 4190 \\mathrm{J\\,kg^{-1}\\,K^{-1}} ,  c_{\\mathrm{hielo}} = 2100 \\mathrm{J\\,kg^{-1}\\,K^{-1}}\">c_{agua} = 4190 J/(kg·K), c_{hielo} = 2100 J/(kg·K)</span> y <span data-tex=\"L_{f} = 334 000 \\mathrm{J\\,kg^{-1}}\">L_{f} = 334 000 J/kg</span>. Determina el estado final.</p><div class=\"solution\"><h3>Solución paso a paso</h3><ol><li><strong>Prueba de energía disponible.</strong> Al bajar agua y calorímetro hasta <span data-tex=\"0 {}^\\circ\\mathrm C\">0 °C</span> pueden ceder una magnitud <span data-tex=\"(0{,}250 \\times  4190 + 80{,}0) \\times  30{,}0 = 33 825 \\mathrm{J}\">(0,250 × 4190 + 80,0) × 30,0 = 33 825 J</span>.</li><li><strong>Calentar el hielo.</strong> Llevarlo de <span data-tex=\"-10{,}0 {}^\\circ\\mathrm C\">−10,0 °C</span> a <span data-tex=\"0 {}^\\circ\\mathrm C\">0 °C</span> requiere <span data-tex=\"Q_{1} = 0{,}0800 \\times  2100 \\times  10{,}0 = 1680 \\mathrm{J}\">Q_{1} = 0,0800 × 2100 × 10,0 = 1680 J</span>.</li><li><strong>Fundirlo todo.</strong> Requiere <span data-tex=\"Q_{2} = 0{,}0800 \\times  334 000 = 26 720 \\mathrm{J}\">Q_{2} = 0,0800 × 334 000 = 26 720 J</span>. La necesidad total hasta agua a <span data-tex=\"0 {}^\\circ\\mathrm C\">0 °C</span> es <span data-tex=\"28 400 \\mathrm{J}\">28 400 J</span>, menor que los <span data-tex=\"33 825 \\mathrm{J}\">33 825 J</span> disponibles. Todo el hielo se funde.</li><li><strong>Repartir el excedente.</strong> Quedan <span data-tex=\"33 825 - 28 400 = 5425 \\mathrm{J}\">33 825 − 28 400 = 5425 J</span>. Ahora hay <span data-tex=\"0{,}330 \\mathrm{kg}\">0,330 kg</span> de agua y el calorímetro, con capacidad conjunta <span data-tex=\"0{,}330 \\times  4190 + 80{,}0 = 1462{,}7 \\mathrm{J\\,K^{-1}}\">0,330 × 4190 + 80,0 = 1462,7 J/K</span>.</li><li><strong>Temperatura final.</strong> Su ascenso desde <span data-tex=\"0 {}^\\circ\\mathrm C\">0 °C</span> es <span data-tex=\"5425/1462{,}7 = 3{,}709 \\mathrm{K}\">5425/1462,7 = 3,709 K</span>. Por tanto, <span data-tex=\"t_{f} \\approx  3{,}71 {}^\\circ\\mathrm C\">t_{f} ≈ 3,71 °C</span>. El estado final es agua líquida, compatible con la hipótesis de fusión completa.</li><li><strong>Verificación con signos.</strong> Agua original y calorímetro ceden <span data-tex=\"Q \\approx  1127{,}5(3{,}709 - 30{,}0) = -29 643 \\mathrm{J}\">Q ≈ 1127,5(3,709 − 30,0) = −29 643 J</span>. El hielo y el agua procedente de él reciben <span data-tex=\"1680 + 26 720 + 0{,}0800 \\times  4190 \\times  3{,}709 \\approx  +29 643 \\mathrm{J}\">1680 + 26 720 + 0,0800 × 4190 × 3,709 ≈ +29 643 J</span>. La suma es cero dentro del redondeo.</li></ol></div></section>\n<details><summary>Autoevaluación: con los mismos datos, pero <span data-tex=\"0{,}150 \\mathrm{kg}\">0,150 kg</span> de hielo, ¿cuál sería el estado final?</summary><p>Calentar el hielo hasta <span data-tex=\"0 {}^\\circ\\mathrm C\">0 °C</span> exige <span data-tex=\"3150 \\mathrm{J}\">3150 J</span>; quedan <span data-tex=\"33 825 - 3150 = 30 675 \\mathrm{J}\">33 825 − 3150 = 30 675 J</span> para fundirlo. La masa fundida es <span data-tex=\"30 675/334 000 \\approx  0{,}0918 \\mathrm{kg}\">30 675/334 000 ≈ 0,0918 kg</span>, menor que <span data-tex=\"0{,}150 \\mathrm{kg}\">0,150 kg</span>. Quedan aproximadamente <span data-tex=\"0{,}0582 \\mathrm{kg}\">0,0582 kg</span> de hielo y <span data-tex=\"0{,}3418 \\mathrm{kg}\">0,3418 kg</span> de agua líquida a <span data-tex=\"0 {}^\\circ\\mathrm C\">0 °C</span>. No se calienta el agua resultante mientras persista el hielo en este equilibrio a la presión supuesta.</p></details>\n<p class=\"note\"><strong>Comparación de datos:</strong> Figueroa, p. 200, presenta para el agua <span data-tex=\"L_{f} = 333 \\mathrm{kJ}/\\mathrm{kg}\">L_{f} = 333 kJ/kg</span> y <span data-tex=\"L_{v} = 2260 \\mathrm{kJ}/\\mathrm{kg}\">L_{v} = 2260 kJ/kg</span>. Sears, pp. 586–587, utiliza <span data-tex=\"334 \\mathrm{kJ}/\\mathrm{kg}\">334 kJ/kg</span> y <span data-tex=\"2256 \\mathrm{kJ}/\\mathrm{kg}\">2256 kJ/kg</span>. Son valores tabulados aproximados. Los ejercicios de esta página mantienen los datos de Sears declarados en sus enunciados; no se intercambian valores de una tabla por otra a mitad del cálculo.</p>\n<p class=\"note\"><strong>Referencias verificadas:</strong> Sears, volumen 1, 12.ª edición: sección 17.6, pp. 586–591; fusión, p. 586; vaporización y tabla 17.4, p. 587; etapas y límites de equilibrio, p. 588; estrategia calorimétrica, p. 589. Valores de <span data-tex=\"c\">c</span>: sección 17.5, tabla 17.3, p. 585. El ejercicio y sus datos combinados son originales.</p>\n<p class=\"note\"><strong>Referencia contrastada con Figueroa:</strong> Douglas Figueroa, <cite>Fluidos y termodinámica</cite>, serie Física para Ciencias e Ingeniería, volumen 4, 3.ª edición, 2008. Capítulo 4, «Cambio de fase y calor latente», p. impresa 200 (PDF 104, izquierda): relación entre masa transformada y calor, y sentidos de absorción o cesión en las transiciones. Esta referencia respalda el cambio de fase; la estrategia de mezcla y los datos del ejercicio se apoyan en las secciones de Sears citadas arriba. Se leyeron las secciones del OCR y se cotejaron con las imágenes originales. Los números PDF cuentan desde 1 y se distinguen de la numeración impresa.</p><section><h2>Símbolos y unidades del formulario</h2><ul class=\"symbol-list\"><li><span data-tex=\"Q\">Q</span> — calor neto recibido. Unidad: <span data-tex=\"\\mathrm{J}\">J</span>.</li><li>j — índice del cuerpo. Unidad: 1.</li><li><span data-tex=\"N\">N</span> — número de cuerpos. Unidad: 1.</li><li><span data-tex=\"m\">m</span> — masa. Unidad: <span data-tex=\"\\mathrm{kg}\">kg</span>.</li><li><span data-tex=\"\\mathrm{L}\">L</span> — calor latente específico positivo. Unidad: <span data-tex=\"\\mathrm{J\\,kg^{-1}}\">J·kg^-1</span>.</li><li><span data-tex=\"T\">T</span> — temperatura absoluta. Unidad: <span data-tex=\"\\mathrm{K}\">K</span>.</li><li><span data-tex=\"c\">c</span> — calor específico del proceso. Unidad: <span data-tex=\"\\mathrm{J\\,kg^{-1}\\,K^{-1}}\">J·kg^-1·K^-1</span>.</li><li><span data-tex=\"C_{\\mathrm{cal}}\">C_cal</span> — capacidad del calorímetro. Unidad: <span data-tex=\"\\mathrm{J\\,K^{-1}}\">J·K^-1</span>.</li></ul><p>Los subíndices i y f indican estado inicial y final; <span data-tex=\"\\Delta \">Δ</span> indica diferencia final menos inicial. Los índices de cuerpos o tramos no añaden dimensiones físicas.</p></section><section class=\"sears-recommendations\"><h2>Ejercicios recomendados de Sears</h2><p>Sears, Zemansky, Young y Freedman, <cite>Física universitaria</cite>, 12.ª edición, volumen 1. Numeración y páginas impresas verificadas en los capítulos 17 y 19. Las orientaciones siguientes son originales; consulta los enunciados en el libro. Las aplicaciones combinadas enlazan esta página con el balance energético o la mecánica.</p><ol><li><strong>17.44</strong> — sección 17.6, p. impresa 603. Intermedio: interpretar pendientes y meseta de una curva de calentamiento.</li><li><strong>17.45</strong> — sección 17.6, p. impresa 603. Intermedio: determinar calor específico por mezcla y discutir el recipiente.</li><li><strong>17.46</strong> — sección 17.6, p. impresa 603. Básico: calcular la temperatura común de dos cuerpos.</li><li><strong>17.47</strong> — sección 17.6, p. impresa 603. Aplicación combinada: estimar el tiempo de recuperación térmica mediante potencia.</li><li><strong>17.48</strong> — sección 17.6, p. impresa 603. Básico: separar enfriamiento del líquido y solidificación.</li><li><strong>17.49</strong> — sección 17.6, p. impresa 603. Intermedio: sumar aportes sensibles y latentes en varias etapas.</li><li><strong>17.50</strong> — sección 17.6, p. impresa 603. Intermedio: construir una evolución temporal con cambios de fase.</li><li><strong>17.51</strong> — sección 17.6, p. impresa 603. Intermedio: traducir capacidad frigorífica a potencia mediante calor latente.</li><li><strong>17.52</strong> — sección 17.6, p. impresa 603. Conceptual: comparar enfriamiento con y sin condensación previa.</li><li><strong>17.53</strong> — sección 17.6, p. impresa 603. Aplicación combinada: determinar energía mecánica necesaria para alcanzar la fusión.</li></ol></section>",
+      "formulas": [
+        {
+          "title": "Balance calorimétrico",
+          "latex": "\\sum_{j=1}^{N}Q_j=Q_1+Q_2+\\cdots+Q_N=0",
+          "symbols": [
+            {
+              "latex": "Q",
+              "meaning": "calor neto recibido",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "j",
+              "meaning": "índice del cuerpo",
+              "unit": "1"
+            },
+            {
+              "latex": "N",
+              "meaning": "número de cuerpos",
+              "unit": "1"
+            }
+          ],
+          "conditions": "Aislamiento exterior y trabajo despreciable; incluir recipiente y sensor."
+        },
+        {
+          "title": "Transición de fase",
+          "latex": "Q=\\begin{cases}+m_{\\mathrm{tr}}L&\\text{fusión o vaporización}\\\\-m_{\\mathrm{tr}}L&\\text{solidificación o condensación}\\end{cases}",
+          "symbols": [
+            {
+              "latex": "Q",
+              "meaning": "calor neto recibido",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "m",
+              "meaning": "masa",
+              "unit": "\\mathrm{kg}"
+            },
+            {
+              "latex": "L",
+              "meaning": "calor latente específico positivo",
+              "unit": "\\mathrm{J\\,kg^{-1}}"
+            }
+          ],
+          "conditions": "m_tr es solo la masa transformada; sustancia pura en coexistencia a presión fija."
+        },
+        {
+          "title": "Equilibrio sin transiciones",
+          "latex": "T_f=\\frac{\\sum_{j=1}^N m_jc_jT_{j,i}+C_{\\mathrm{cal}}T_{\\mathrm{cal},i}}{\\sum_{j=1}^N m_jc_j+C_{\\mathrm{cal}}}",
+          "symbols": [
+            {
+              "latex": "T",
+              "meaning": "temperatura absoluta",
+              "unit": "\\mathrm{K}"
+            },
+            {
+              "latex": "m",
+              "meaning": "masa",
+              "unit": "\\mathrm{kg}"
+            },
+            {
+              "latex": "c",
+              "meaning": "calor específico del proceso",
+              "unit": "\\mathrm{J\\,kg^{-1}\\,K^{-1}}"
+            },
+            {
+              "latex": "C_{\\mathrm{cal}}",
+              "meaning": "capacidad del calorímetro",
+              "unit": "\\mathrm{J\\,K^{-1}}"
+            },
+            {
+              "latex": "j",
+              "meaning": "índice del cuerpo",
+              "unit": "1"
+            },
+            {
+              "latex": "N",
+              "meaning": "número de cuerpos",
+              "unit": "1"
+            }
+          ],
+          "conditions": "Capacidades constantes y conjunto aislado; comprobar que T_f no cruza una transición."
+        }
+      ],
+      "recommendations": [
+        {
+          "number": "17.44",
+          "page": 603,
+          "focus": "Sección 17.6. Intermedio: interpretar pendientes y meseta de una curva de calentamiento."
+        },
+        {
+          "number": "17.45",
+          "page": 603,
+          "focus": "Sección 17.6. Intermedio: determinar calor específico por mezcla y discutir el recipiente."
+        },
+        {
+          "number": "17.46",
+          "page": 603,
+          "focus": "Sección 17.6. Básico: calcular la temperatura común de dos cuerpos."
+        },
+        {
+          "number": "17.47",
+          "page": 603,
+          "focus": "Sección 17.6. Aplicación combinada: estimar el tiempo de recuperación térmica mediante potencia."
+        },
+        {
+          "number": "17.48",
+          "page": 603,
+          "focus": "Sección 17.6. Básico: separar enfriamiento del líquido y solidificación."
+        },
+        {
+          "number": "17.49",
+          "page": 603,
+          "focus": "Sección 17.6. Intermedio: sumar aportes sensibles y latentes en varias etapas."
+        },
+        {
+          "number": "17.50",
+          "page": 603,
+          "focus": "Sección 17.6. Intermedio: construir una evolución temporal con cambios de fase."
+        },
+        {
+          "number": "17.51",
+          "page": 603,
+          "focus": "Sección 17.6. Intermedio: traducir capacidad frigorífica a potencia mediante calor latente."
+        },
+        {
+          "number": "17.52",
+          "page": 603,
+          "focus": "Sección 17.6. Conceptual: comparar enfriamiento con y sin condensación previa."
+        },
+        {
+          "number": "17.53",
+          "page": 603,
+          "focus": "Sección 17.6. Aplicación combinada: determinar energía mecánica necesaria para alcanzar la fusión."
+        }
+      ]
+    },
+    {
+      "id": "trabajo-pv-trayectoria",
+      "title": "Trabajo pV y dependencia de la trayectoria",
+      "html": "<p>Un gas puede entregar energía levantando un pistón. Para calcular esa transferencia no basta con conocer cuánto cambió su volumen: necesitamos saber contra qué presión ocurrió el movimiento. El diagrama presión–volumen convierte esta información en un área con signo.</p>\n<h2>Frontera, presión y desplazamiento</h2><div class=\"concept-intro\"><p class=\"concept-summary\">El gas realiza trabajo cuando empuja una frontera que se mueve. Fuerza por desplazamiento se convierte en presión por cambio de volumen.</p><figure class=\"concept-figure\"><img alt=\"Al desplazarse un pistón de área A una distancia dx, barre un volumen A dx. Multiplicar la fuerza por dx da el trabajo elemental.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/piston.svg\" width=\"600\"/><figcaption>Diagrama propio. Al desplazarse un pistón de área A una distancia dx, barre un volumen A dx. Multiplicar la fuerza por dx da el trabajo elemental.</figcaption></figure></div>\n<p>Consideremos un sistema cerrado: una cantidad fija de gas, sin entrada ni salida de materia. El pistón pertenece al entorno. Si el gas empuja el pistón hacia fuera, realiza trabajo positivo; si el entorno lo comprime, el trabajo realizado por el gas es negativo. Una presión por sí sola no produce trabajo: debe desplazarse la frontera sobre la que actúa.</p>\n<div class=\"equation\" data-tex=\"F=pA,\\qquad \\mathrm dV=A\\,\\mathrm dx,\\qquad\\delta W=F\\,\\mathrm dx=p\\,\\mathrm dV\">F = pA; dV = A dx; δW = F dx = p dV.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"F\">F</span> es fuerza normal en <span data-tex=\"N\">N</span></li><li><span data-tex=\"p\">p</span> es presión en la cara móvil en <span data-tex=\"\\mathrm{Pa} = \\mathrm{N\\,m^{-2}}\">Pa = N/m^{2}</span></li><li><span data-tex=\"A\">A</span> es área del pistón en <span data-tex=\"\\mathrm{m^2}\">m^{2}</span></li><li><span data-tex=\"dx\">dx</span> es un desplazamiento infinitesimal hacia fuera en <span data-tex=\"m\">m</span></li><li><span data-tex=\"dV\">dV</span> es el incremento infinitesimal de volumen en <span data-tex=\"\\mathrm{m^3}\">m^{3}</span></li><li><span data-tex=\"\\delta W\">δW</span> es un aporte infinitesimal de trabajo en <span data-tex=\"\\mathrm{J}\">J</span>. La letra d indica un incremento infinitesimal de una variable</li><li>δ recuerda aquí que el trabajo transferido depende del camino y no es el cambio de una propiedad almacenada.</li></ul>\n<p>Para representar <span data-tex=\"p\">p</span> como presión uniforme del gas y dibujar estados intermedios de equilibrio, se requiere un proceso <strong>cuasiestático</strong>: suficientemente lento para que el sistema permanezca muy cerca del equilibrio interno. Un pistón sin fricción en equilibrio mecánico casi continuo permite igualar la presión interna y la carga externa, con una diferencia infinitesimal que impulsa el movimiento. Ser lento por sí solo no garantiza reversibilidad si hay fricción u otras disipaciones.</p>\n<h2>La integral como suma de pequeños trabajos</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Suma las pequeñas áreas bajo la curva presión–volumen. La expansión aporta trabajo positivo; la compresión, negativo.</p><figure class=\"concept-figure\"><img alt=\"El trabajo cuasiestático de expansión es el área bajo la trayectoria presión–volumen. En una compresión, los límites se invierten y el trabajo cambia de signo.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/trabajo.svg\" width=\"600\"/><figcaption>Diagrama propio. El trabajo cuasiestático de expansión es el área bajo la trayectoria presión–volumen. En una compresión, los límites se invierten y el trabajo cambia de signo.</figcaption></figure></div>\n<div class=\"equation\" data-tex=\"W=\\int_{V_i}^{V_f}p(V)\\,\\mathrm dV\">W = ∫ V i V f p(V) dV.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"W\">W</span> es trabajo realizado por el sistema en <span data-tex=\"\\mathrm{J}\">J</span></li><li><span data-tex=\"V_{i}\">V_{i}</span> y <span data-tex=\"V_{f}\">V_{f}</span> son volúmenes inicial y final en <span data-tex=\"\\mathrm{m^3}\">m^{3}</span></li><li><span data-tex=\"p(V)\">p(V)</span> es presión en <span data-tex=\"\\mathrm{Pa}\">Pa</span> a lo largo de la trayectoria cuasiestática. La integral <span data-tex=\"\\int \">∫</span> acumula pequeños productos presión × cambio de volumen, como el límite de una suma de rectángulos bajo la curva. Su unidad es <span data-tex=\"\\mathrm{Pa\\,m^3} = \\mathrm{J}\">Pa·m^{3} = J</span>.</li></ul>\n<p>En el gráfico <span data-tex=\"pV\">pV</span>, el volumen ocupa el eje horizontal y la presión el vertical. Una expansión hacia la derecha da trabajo positivo para presión positiva; una compresión hacia la izquierda da negativo. <span data-tex=\"A\">A</span> volumen fijo no hay trabajo de frontera, aunque sí puede haber trabajo de un eje o eléctrico. El área depende de la curva recorrida y no únicamente de sus extremos.</p>\n<div class=\"equation\" data-tex=\"W=p(V_f-V_i)=p\\Delta V\\qquad(p=\\text{constante})\">W = p(V f − V i ) = pΔV, si p es constante.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"\\Delta V\">ΔV</span> significa volumen final menos inicial, en <span data-tex=\"\\mathrm{m^3}\">m^{3}</span>. <span data-tex=\"p\">p</span> se mide en <span data-tex=\"\\mathrm{Pa}\">Pa</span> y <span data-tex=\"W\">W</span> en <span data-tex=\"\\mathrm{J}\">J</span>. Esta reducción de la integral exige presión constante durante todo el cambio</li><li>no vale reemplazar <span data-tex=\"p\">p</span> arbitrariamente por la presión inicial.</li></ul>\n<p class=\"note\">En una expansión irreversible contra una carga exterior especificada se calcula el trabajo contra esa carga con <span data-tex=\"W=\\int_{V_i}^{V_f}p_{\\mathrm{ext}}\\,\\mathrm dV\">W = integral de p externa dV entre V inicial y V final</span>, bajo un modelo que contabilice correctamente la frontera y la energía del pistón. <span data-tex=\"p_{\\mathrm{ext}}\">p_{ext}</span> es presión resistente externa en <span data-tex=\"\\mathrm{Pa}\">Pa</span>. Si el pistón adquiere energía cinética apreciable, esa energía debe incluirse. La presión uniforme interna puede no existir durante el proceso. En una expansión libre hacia el vacío no hay carga resistente: <span data-tex=\"W = 0\">W = 0</span> aunque aumente el volumen ocupado por el gas.</p>\n<h2>Dos caminos entre los mismos estados</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Los mismos estados inicial y final no determinan el trabajo. Expandir a presión alta entrega más trabajo que hacerlo a presión baja.</p><figure class=\"concept-figure\"><img alt=\"Dos rutas entre los mismos estados pueden dar trabajos distintos. La expansión a mayor presión entrega más trabajo para el mismo cambio de volumen.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/rutas.svg\" width=\"600\"/><figcaption>Diagrama propio. Dos rutas entre los mismos estados pueden dar trabajos distintos. La expansión a mayor presión entrega más trabajo para el mismo cambio de volumen.</figcaption></figure></div>\n<p>Un estado es una condición del sistema; un camino es la sucesión de condiciones que lo conecta con otro. Si se aumenta el volumen a presión alta, el gas hace más trabajo que si lo aumenta a presión baja. Volver a la misma presión y volumen no implica que el trabajo acumulado desaparezca: un ciclo puede entregar trabajo neto.</p>\n<h2>Integrar por tramos y cerrar el recorrido</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Calcula el trabajo de cada tramo con sus propios límites y luego suma. En un ciclo queda el área encerrada con signo.</p><figure class=\"concept-figure\"><img alt=\"Un recorrido horario de este ciclo rectangular da trabajo neto positivo. La compresión resta área a la expansión.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/ciclo.svg\" width=\"600\"/><figcaption>Diagrama propio. Un recorrido horario de este ciclo rectangular da trabajo neto positivo. La compresión resta área a la expansión.</figcaption></figure></div><p>Dividir la expansión en pequeños desplazamientos y sumar presión por incremento de volumen conduce a la integral de trabajo. Para una trayectoria por tramos se suman sus integrales con sus propios límites. Al cerrar el recorrido, los tramos de compresión tienen límites invertidos; por eso queda el área encerrada con signo y no la suma de las áreas positivas.</p><div class=\"equation\" data-tex=\"W=\\sum_k\\int_{V_{k,i}}^{V_{k,f}}p_k(V)\\,\\mathrm dV,\\qquad W_{\\mathrm{ciclo}}=\\oint p\\,\\mathrm dV\">Trabajo total = suma de integrales por tramos; ciclo = integral cerrada p dV.</div><figure class=\"concept-figure\"><svg aria-labelledby=\"calor-fig-3\" role=\"img\" style=\"width:100%;height:auto;max-width:600px;font-family:Arial,sans-serif\" viewbox=\"0 0 600 320\" xmlns=\"http://www.w3.org/2000/svg\"><title id=\"calor-fig-3\">Dos rutas entre los mismos estados</title><rect fill=\"#faf8f4\" height=\"320\" width=\"600\"></rect><line stroke=\"#242424\" stroke-width=\"3\" x1=\"75\" x2=\"540\" y1=\"255\" y2=\"255\"></line><line stroke=\"#242424\" stroke-width=\"3\" x1=\"75\" x2=\"75\" y1=\"255\" y2=\"45\"></line><text fill=\"#242424\" font-size=\"20\" x=\"400\" y=\"312\">V (L)</text><text fill=\"#242424\" font-size=\"20\" x=\"20\" y=\"28\">p (kPa)</text><path d=\"M 170 80 L 470 80 L 470 215 L 170 215 Z\" fill=\"#e9eef0\" stroke=\"#285b70\" stroke-width=\"3\"></path><path d=\"M 170 80 L 470 80 L 470 215\" fill=\"none\" stroke=\"#7e2836\" stroke-width=\"3\"></path><text fill=\"#242424\" font-size=\"20\" x=\"130\" y=\"70\">A</text><text fill=\"#242424\" font-size=\"20\" x=\"480\" y=\"220\">B</text><text fill=\"#242424\" font-size=\"20\" x=\"20\" y=\"87\">300</text><text fill=\"#242424\" font-size=\"20\" x=\"20\" y=\"220\">100</text><text fill=\"#242424\" font-size=\"20\" x=\"165\" y=\"280\">2</text><text fill=\"#242424\" font-size=\"20\" x=\"465\" y=\"280\">5</text><text fill=\"#242424\" font-size=\"18\" x=\"207\" y=\"140\">Área del ciclo = 600 J</text><text fill=\"#242424\" font-size=\"18\" x=\"210\" y=\"177\">I: arriba →; II: abajo →</text></svg><figcaption>Diagrama original del ejercicio resuelto: ruta I en burdeos y ruta II en azul. Ambas van de <span data-tex=\"A\">A</span> a B; recorrer I y regresar por II encierra <span data-tex=\"600 \\mathrm{J}\">600 J</span>. Un litro por kilopascal equivale a un joule.</figcaption></figure><section class=\"derivation\" id=\"fundamento\"><h2>Cómo se obtienen las fórmulas, paso a paso</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Se usa la definición mecánica de trabajo sobre un pistón. Para usar la presión uniforme del gas en toda la trayectoria, se supone equilibrio mecánico cuasiestático sin fricción.</p><figure class=\"concept-figure\"><img alt=\"Un recorrido horario de este ciclo rectangular da trabajo neto positivo. La compresión resta área a la expansión.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/ciclo.svg\" width=\"600\"/><figcaption>Diagrama propio. Un recorrido horario de este ciclo rectangular da trabajo neto positivo. La compresión resta área a la expansión.</figcaption></figure></div><ol><li><p>Multiplica la presión por el área para obtener la fuerza y el área por el desplazamiento para obtener el cambio de volumen.</p><div class=\"equation\" data-tex=\"F=pA,\\qquad\\mathrm dV=A\\,\\mathrm dx\">F=pA,\\qquad\\mathrm dV=A\\,\\mathrm dx</div></li><li><p>Sustituye ambas relaciones en fuerza por desplazamiento.</p><div class=\"equation\" data-tex=\"\\delta W=F\\,\\mathrm dx=pA\\,\\mathrm dx=p\\,\\mathrm dV\">\\delta W=F\\,\\mathrm dx=pA\\,\\mathrm dx=p\\,\\mathrm dV</div></li><li><p>Suma los trabajos elementales. Solo si la presión es constante puede salir de la integral.</p><div class=\"equation\" data-tex=\"W=\\int_{V_i}^{V_f}p(V)\\,\\mathrm dV\\quad\\xrightarrow{p\\ \\text{constante}}\\quad W=p(V_f-V_i)\">W=\\int_{V_i}^{V_f}p(V)\\,\\mathrm dV\\quad\\xrightarrow{p\\ \\text{constante}}\\quad W=p(V_f-V_i)</div></li><li><p>Para un ciclo suma los tramos manteniendo el sentido de cada uno. Las compresiones tienen volumen decreciente.</p><div class=\"equation\" data-tex=\"W_{\\mathrm{ciclo}}=\\sum_j\\int_{V_{j,i}}^{V_{j,f}}p_j(V)\\,\\mathrm dV=\\oint p\\,\\mathrm dV\">W_{\\mathrm{ciclo}}=\\sum_j\\int_{V_{j,i}}^{V_{j,f}}p_j(V)\\,\\mathrm dV=\\oint p\\,\\mathrm dV</div></li></ol><p class=\"derivation-source\">Desarrollo propio a partir de las definiciones y los principios citados en esta lección. Las condiciones indicadas son parte de cada resultado.</p></section><section class=\"exercise\"><h2>Ejercicio original: comparar dos rutas</h2><p>Un gas pasa de <span data-tex=\"A\">A</span>, con <span data-tex=\"V_{A} = 2{,}00 \\mathrm{L}\">V_{A} = 2,00 L</span> y <span data-tex=\"p_{A} = 300 \\mathrm{kPa}\">p_{A} = 300 kPa</span>, a B, con <span data-tex=\"V_{B} = 5{,}00 \\mathrm{L}\">V_{B} = 5,00 L</span> y <span data-tex=\"p_{B} = 100 \\mathrm{kPa}\">p_{B} = 100 kPa</span>. La ruta I expande primero a <span data-tex=\"300 \\mathrm{kPa}\">300 kPa</span> y después baja la presión a volumen fijo. La ruta II baja primero la presión a volumen fijo y después expande a <span data-tex=\"100 \\mathrm{kPa}\">100 kPa</span>. Todos los tramos son cuasiestáticos y solo se calcula trabajo <span data-tex=\"pV\">pV</span>.</p><div class=\"solution\"><h3>Solución paso a paso</h3><ol><li><strong>Convertir a SI.</strong> <span data-tex=\"1 \\mathrm{L} = 10^{-3} \\mathrm{m^3}\">1 L = 10^{−3} m^{3}</span> y <span data-tex=\"1 \\mathrm{kPa} = 10^{3} \\mathrm{Pa}\">1 kPa = 10^{3} Pa</span> exactamente por definición de unidades y prefijos. <span data-tex=\"\\Delta V  = ( 5{,}00 - 2{,}00) \\times  10^{-3} = 0{,}00300 \\mathrm{m^3}\">ΔV = (5,00 − 2,00) × 10^{−3} = 0,00300 m^{3}</span>.</li><li><strong>Ruta I.</strong> La expansión entrega <span data-tex=\"W_{I} = 300 000 \\times  0{,}00300 = +900 \\mathrm{J}\">W_{I} = 300 000 × 0,00300 = +900 J</span>. El tramo a volumen fijo aporta cero.</li><li><strong>Ruta II.</strong> El tramo inicial aporta cero y la expansión entrega <span data-tex=\"W_{II} = 100 000 \\times  0{,}00300 = +300 \\mathrm{J}\">W_{II} = 100 000 × 0,00300 = +300 J</span>.</li><li><strong>Comparar.</strong> La diferencia es <span data-tex=\"600 \\mathrm{J}\">600 J</span> aunque los estados inicial y final coinciden. La ruta I tiene mayor área bajo su curva.</li><li><strong>Cerrar un ciclo.</strong> Ir de <span data-tex=\"A\">A</span> a B por I y regresar por II invertida da <span data-tex=\"W_{\\mathrm{ciclo}} = 900 - 300 = +600 \\mathrm{J}\">W_{ciclo} = 900 − 300 = +600 J</span>. Es el área del rectángulo: <span data-tex=\"(300 000 - 100 000) \\mathrm{Pa} \\times  0{,}00300 \\mathrm{m^3}\">(300 000 − 100 000) Pa × 0,00300 m^{3}</span>. La inversión del recorrido cambia el signo.</li></ol><p>Estos cálculos no determinan todavía el calor. Para obtenerlo se necesita el balance de la primera ley y el cambio de energía interna.</p></div></section>\n<details><summary>Autoevaluación: si se conectan <span data-tex=\"A\">A</span> y B con una recta en el gráfico <span data-tex=\"pV\">pV</span>, ¿qué trabajo resulta?</summary><p>La presión cambia linealmente con el volumen. El área es la de un trapecio: <span data-tex=\"W  = [( 300 + 100)/2 ]  \\mathrm{kPa} \\times  3{,}00 \\mathrm{L} = 600 \\mathrm{J}\">W = [(300 + 100)/2] kPa × 3,00 L = 600 J</span>. Aquí se puede usar el promedio de las presiones de los extremos porque la trayectoria es recta, no como regla general para cualquier curva.</p></details>\n<p class=\"note\"><strong>Referencias verificadas:</strong> Sears, volumen 1, 12.ª edición: sección 19.1, pp. 646–647, sistema y signos; sección 19.2, pp. 647–649, deducción y área <span data-tex=\"pV\">pV</span>; sección 19.3, pp. 650–651, trayectorias y expansión libre. La advertencia sobre presión externa explicita las condiciones mecánicas de aplicación.</p>\n<p class=\"note\"><strong>Referencia contrastada con Figueroa:</strong> Douglas Figueroa, <cite>Fluidos y termodinámica</cite>, serie Física para Ciencias e Ingeniería, volumen 4, 3.ª edición, 2008. Capítulo 4, «Procesos termodinámicos», pp. impresas 200–201 (PDF 104, izquierda y derecha): estados cuasiestáticos, trabajo como integral y área <span data-tex=\"pV\">pV</span>, y dependencia de la trayectoria. «Proceso cíclico», p. 203 (PDF 105, derecha): área encerrada y signo del trabajo neto. La afirmación sobre dependencia exclusiva de <span data-tex=\"U\">U</span> respecto de <span data-tex=\"T\">T</span> en p. 201 corresponde al gas ideal tratado allí, no a toda sustancia. Se leyeron las secciones del OCR y se cotejaron con las imágenes originales. Los números PDF cuentan desde 1 y se distinguen de la numeración impresa.</p><section><h2>Símbolos y unidades del formulario</h2><ul class=\"symbol-list\"><li><span data-tex=\"F\">F</span> — fuerza normal. Unidad: <span data-tex=\"\\mathrm{N}\">N</span>.</li><li><span data-tex=\"p\">p</span> — presión absoluta. Unidad: <span data-tex=\"\\mathrm{Pa}\">Pa</span>.</li><li><span data-tex=\"A\">A</span> — área del pistón. Unidad: <span data-tex=\"\\mathrm{m^2}\">m^2</span>.</li><li>x — desplazamiento de la frontera. Unidad: <span data-tex=\"\\mathrm{m}\">m</span>.</li><li><span data-tex=\"V\">V</span> — volumen. Unidad: <span data-tex=\"\\mathrm{m^3}\">m^3</span>.</li><li><span data-tex=\"W\">W</span> — trabajo realizado por el sistema. Unidad: <span data-tex=\"\\mathrm{J}\">J</span>.</li></ul><p>Los subíndices i y f indican estado inicial y final; <span data-tex=\"\\Delta \">Δ</span> indica diferencia final menos inicial. Los índices de cuerpos o tramos no añaden dimensiones físicas.</p></section><section class=\"sears-recommendations\"><h2>Ejercicios recomendados de Sears</h2><p>Sears, Zemansky, Young y Freedman, <cite>Física universitaria</cite>, 12.ª edición, volumen 1. Numeración y páginas impresas verificadas en los capítulos 17 y 19. Las orientaciones siguientes son originales; consulta los enunciados en el libro. Las aplicaciones combinadas enlazan esta página con el balance energético o la mecánica.</p><ol><li><strong>19.1</strong> — sección 19.2–19.3, p. impresa 667. Básico: obtener trabajo isobárico a partir del cambio térmico.</li><li><strong>19.2</strong> — sección 19.2–19.3, p. impresa 667. Básico: invertir el cálculo del trabajo a presión constante.</li><li><strong>19.3</strong> — sección 19.2–19.3, p. impresa 667. Intermedio: representar y calcular una compresión isotérmica.</li><li><strong>19.4</strong> — sección 19.2–19.3, p. impresa 668. Conceptual: reconocer trabajo nulo en un recipiente rígido.</li><li><strong>19.5</strong> — sección 19.2–19.3, p. impresa 668. Intermedio: inferir una presión desde el trabajo isotérmico.</li><li><strong>19.6</strong> — sección 19.2–19.3, p. impresa 668. Intermedio: sumar trabajos de dos tramos diferentes.</li><li><strong>19.7</strong> — sección 19.2–19.3, p. impresa 668. Intermedio: relacionar área encerrada y orientación de un ciclo.</li><li><strong>19.8</strong> — sección 19.4, p. impresa 668. Aplicación combinada: conectar el signo del trabajo de compresión con el calor.</li><li><strong>19.9</strong> — sección 19.4, p. impresa 668. Aplicación combinada: usar el área isobárica dentro del balance energético.</li><li><strong>19.16</strong> — sección 19.4, p. impresa 668. Aplicación combinada: comparar trabajo y calor entre tres trayectorias.</li></ol></section>",
+      "formulas": [
+        {
+          "title": "Trabajo elemental de frontera",
+          "latex": "F=pA,\\qquad \\mathrm dV=A\\,\\mathrm dx,\\qquad\\delta W=F\\,\\mathrm dx=p\\,\\mathrm dV",
+          "symbols": [
+            {
+              "latex": "F",
+              "meaning": "fuerza normal",
+              "unit": "\\mathrm{N}"
+            },
+            {
+              "latex": "p",
+              "meaning": "presión absoluta",
+              "unit": "\\mathrm{Pa}"
+            },
+            {
+              "latex": "A",
+              "meaning": "área del pistón",
+              "unit": "\\mathrm{m^2}"
+            },
+            {
+              "latex": "x",
+              "meaning": "desplazamiento de la frontera",
+              "unit": "\\mathrm{m}"
+            },
+            {
+              "latex": "V",
+              "meaning": "volumen",
+              "unit": "\\mathrm{m^3}"
+            },
+            {
+              "latex": "W",
+              "meaning": "trabajo realizado por el sistema",
+              "unit": "\\mathrm{J}"
+            }
+          ],
+          "conditions": "Pistón plano, presión uniforme, desplazamiento normal cuasiestático."
+        },
+        {
+          "title": "Trabajo en una trayectoria",
+          "latex": "W=\\int_{V_i}^{V_f}p(V)\\,\\mathrm dV",
+          "symbols": [
+            {
+              "latex": "W",
+              "meaning": "trabajo realizado por el sistema",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "p",
+              "meaning": "presión absoluta",
+              "unit": "\\mathrm{Pa}"
+            },
+            {
+              "latex": "V",
+              "meaning": "volumen",
+              "unit": "\\mathrm{m^3}"
+            }
+          ],
+          "conditions": "Proceso cuasiestático; presión del sistema igual a la resistente en el límite."
+        },
+        {
+          "title": "Trabajo isobárico",
+          "latex": "W=p(V_f-V_i)=p\\Delta V\\qquad(p=\\text{constante})",
+          "symbols": [
+            {
+              "latex": "W",
+              "meaning": "trabajo realizado por el sistema",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "p",
+              "meaning": "presión absoluta",
+              "unit": "\\mathrm{Pa}"
+            },
+            {
+              "latex": "V",
+              "meaning": "volumen",
+              "unit": "\\mathrm{m^3}"
+            }
+          ],
+          "conditions": "Presión constante a lo largo de todo el proceso."
+        },
+        {
+          "title": "Trabajo de un ciclo",
+          "latex": "W_{\\mathrm{ciclo}}=\\oint p\\,\\mathrm dV",
+          "symbols": [
+            {
+              "latex": "W",
+              "meaning": "trabajo realizado por el sistema",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "p",
+              "meaning": "presión absoluta",
+              "unit": "\\mathrm{Pa}"
+            },
+            {
+              "latex": "V",
+              "meaning": "volumen",
+              "unit": "\\mathrm{m^3}"
+            }
+          ],
+          "conditions": "Ciclo cuasiestático; positivo para recorrido horario en el plano pV."
+        }
+      ],
+      "recommendations": [
+        {
+          "number": "19.1",
+          "page": 667,
+          "focus": "Sección 19.2–19.3. Básico: obtener trabajo isobárico a partir del cambio térmico."
+        },
+        {
+          "number": "19.2",
+          "page": 667,
+          "focus": "Sección 19.2–19.3. Básico: invertir el cálculo del trabajo a presión constante."
+        },
+        {
+          "number": "19.3",
+          "page": 667,
+          "focus": "Sección 19.2–19.3. Intermedio: representar y calcular una compresión isotérmica."
+        },
+        {
+          "number": "19.4",
+          "page": 668,
+          "focus": "Sección 19.2–19.3. Conceptual: reconocer trabajo nulo en un recipiente rígido."
+        },
+        {
+          "number": "19.5",
+          "page": 668,
+          "focus": "Sección 19.2–19.3. Intermedio: inferir una presión desde el trabajo isotérmico."
+        },
+        {
+          "number": "19.6",
+          "page": 668,
+          "focus": "Sección 19.2–19.3. Intermedio: sumar trabajos de dos tramos diferentes."
+        },
+        {
+          "number": "19.7",
+          "page": 668,
+          "focus": "Sección 19.2–19.3. Intermedio: relacionar área encerrada y orientación de un ciclo."
+        },
+        {
+          "number": "19.8",
+          "page": 668,
+          "focus": "Sección 19.4. Aplicación combinada: conectar el signo del trabajo de compresión con el calor."
+        },
+        {
+          "number": "19.9",
+          "page": 668,
+          "focus": "Sección 19.4. Aplicación combinada: usar el área isobárica dentro del balance energético."
+        },
+        {
+          "number": "19.16",
+          "page": 668,
+          "focus": "Sección 19.4. Aplicación combinada: comparar trabajo y calor entre tres trayectorias."
+        }
+      ]
+    },
+    {
+      "id": "primera-ley-signos",
+      "title": "Primera ley: energía interna y signos",
+      "html": "<p>El mismo sistema puede calentarse por contacto térmico o por trabajo. La primera ley reúne ambos mecanismos en un balance de energía y permite distinguir lo que entra, lo que sale y lo que cambia dentro del sistema. El primer paso siempre es elegir la frontera y mantener una única convención de signos.</p>\n<h2>Energía interna como propiedad del estado</h2><div class=\"concept-intro\"><p class=\"concept-summary\">La energía interna depende del estado. El calor recibido y el trabajo realizado describen cómo se llega a él.</p><figure class=\"concept-figure\"><img alt=\"El calor que entra aporta energía; el trabajo que realiza el sistema la extrae. Las flechas representan transferencias, no energía almacenada.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/energia.svg\" width=\"600\"/><figcaption>Diagrama propio. El calor que entra aporta energía; el trabajo que realiza el sistema la extrae. Las flechas representan transferencias, no energía almacenada.</figcaption></figure></div>\n<p>La energía interna <span data-tex=\"U\">U</span> agrupa las energías microscópicas del sistema, como movimiento molecular e interacciones entre partículas. Excluye la energía cinética del movimiento del sistema como un todo y su energía potencial en campos externos. Elevar un recipiente sin cambiar su estado térmico modifica su energía gravitatoria, no necesariamente <span data-tex=\"U\">U</span>.</p>\n<p><span data-tex=\"U\">U</span> es una <strong>función de estado</strong>: una vez fijados composición, cantidad de materia y estado termodinámico, su valor no depende del camino seguido. Puede elegirse un origen de energía conveniente; lo que calculamos en los balances es su diferencia. <span data-tex=\"Q\">Q</span> y <span data-tex=\"W\">W</span>, en cambio, describen transferencias durante procesos y no propiedades que el sistema «posee».</p>\n<div class=\"equation\" data-tex=\"\\Delta U=U_f-U_i=Q-W\">ΔU = U f − U i = Q − W.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"\\Delta \">Δ</span> significa valor final menos inicial. <span data-tex=\"U\">U</span> y <span data-tex=\"\\Delta U\">ΔU</span> son energía interna y su cambio, en <span data-tex=\"\\mathrm{J}\">J</span></li><li><span data-tex=\"Q\">Q</span> es calor neto recibido, en <span data-tex=\"\\mathrm{J}\">J</span></li><li><span data-tex=\"W\">W</span> es trabajo neto realizado <strong>por</strong> el sistema, en <span data-tex=\"\\mathrm{J}\">J</span>. La ecuación se aplica aquí a un sistema cerrado con cambios despreciables de energía cinética y potencial macroscópicas. <span data-tex=\"W\">W</span> debe incluir todos los tipos de trabajo presentes, no solo el de expansión.</li></ul>\n<table><caption>Convención utilizada en todo el módulo</caption><thead><tr><th scope=\"col\">Situación</th><th scope=\"col\">Signo</th><th scope=\"col\">Efecto energético de esa transferencia</th></tr></thead><tbody><tr><th scope=\"row\">Entra calor</th><td><span data-tex=\"Q &gt; 0\">Q &gt; 0</span></td><td>Aporta energía al sistema</td></tr><tr><th scope=\"row\">Sale calor</th><td><span data-tex=\"Q &lt; 0\">Q &lt; 0</span></td><td>Extrae energía del sistema</td></tr><tr><th scope=\"row\">El sistema realiza trabajo</th><td><span data-tex=\"W &gt; 0\">W &gt; 0</span></td><td>Extrae energía del sistema</td></tr><tr><th scope=\"row\">El entorno realiza trabajo sobre el sistema</th><td><span data-tex=\"W &lt; 0\">W &lt; 0</span></td><td>Aporta energía al sistema</td></tr></tbody></table>\n<p>«Recibe <span data-tex=\"300 \\mathrm{J}\">300 J</span> de trabajo» significa <span data-tex=\"W = -300 \\mathrm{J}\">W = −300 J</span> con nuestra convención. No se cambia el signo de <span data-tex=\"Q\">Q</span> por tratarse de una compresión. Algunas fuentes definen trabajo sobre el sistema; si se usa esa alternativa, debe cambiar también la ecuación:</p>\n<div class=\"equation\" data-tex=\"W_{\\mathrm{sobre}}=-W,\\qquad\\Delta U=Q+W_{\\mathrm{sobre}}\">W sobre = −W; ΔU = Q + W sobre .</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"W_{\\mathrm{sobre}}\">W_{sobre}</span> es trabajo realizado por el entorno sobre el sistema, en <span data-tex=\"\\mathrm{J}\">J</span>. Ambas expresiones describen la misma física. No debe insertarse un trabajo positivo «sobre» el sistema dentro de <span data-tex=\"Q - W\">Q − W</span> sin convertirlo antes.</li></ul>\n<h2>Qué se conserva y qué información falta</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Dos caminos entre los mismos estados tienen el mismo cambio de energía interna. Sus calores y trabajos pueden ser distintos.</p><figure class=\"concept-figure\"><img alt=\"Dos rutas entre los mismos estados pueden dar trabajos distintos. La expansión a mayor presión entrega más trabajo para el mismo cambio de volumen.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/rutas.svg\" width=\"600\"/><figcaption>Diagrama propio. Dos rutas entre los mismos estados pueden dar trabajos distintos. La expansión a mayor presión entrega más trabajo para el mismo cambio de volumen.</figcaption></figure></div>\n<p>El balance completo para un sistema cerrado también puede incluir cambios de energía del movimiento y de la posición:</p>\n<div class=\"equation\" data-tex=\"\\Delta U+\\Delta E_{\\mathrm{cin}}+\\Delta E_{\\mathrm{pot}}=Q-W\">ΔU + ΔE cin + ΔE pot = Q − W.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"E_{\\mathrm{cin}}\">E_{cin}</span> es energía cinética macroscópica y <span data-tex=\"E_{\\mathrm{pot}}\">E_{pot}</span> energía potencial externa, ambas en <span data-tex=\"\\mathrm{J}\">J</span>. Los tres <span data-tex=\"\\Delta \">Δ</span> son diferencias final menos inicial. En un sistema abierto habría además energía transportada por materia que cruza la frontera</li><li>este módulo trabaja con sistemas cerrados.</li></ul>\n<p>Si dos rutas unen los mismos estados, tienen el mismo <span data-tex=\"\\Delta U\">ΔU</span>, aunque <span data-tex=\"Q\">Q</span> y <span data-tex=\"W\">W</span> sean diferentes. En un ciclo completo <span data-tex=\"\\Delta U = 0\">ΔU = 0</span> y <span data-tex=\"Q_{\\mathrm{neto}} = W_{\\mathrm{neto}}\">Q_{neto} = W_{neto}</span>, con ambos netos en <span data-tex=\"\\mathrm{J}\">J</span> y definidos como sumas algebraicas de las transferencias de todos los tramos. Esto no exige que cada tramo tenga <span data-tex=\"\\Delta U = 0\">ΔU = 0</span> ni que el calor neto sea cero. La primera ley establece conservación; por sí sola no determina qué procesos ocurren espontáneamente.</p>\n<p class=\"note\">Un sistema aislado no intercambia materia ni energía. Bajo las condiciones macroscópicas anteriores conserva <span data-tex=\"U\">U</span>. Un sistema solamente adiabático no intercambia calor, pero sí puede recibir o entregar trabajo. Asimismo, conocer <span data-tex=\"\\Delta U\">ΔU</span> no basta para deducir <span data-tex=\"\\Delta T\">ΔT</span> sin un modelo de la sustancia: durante una transición puede cambiar <span data-tex=\"U\">U</span> sin cambiar <span data-tex=\"T\">T</span>.</p>\n<h2>De conservación local a balance finito</h2><div class=\"concept-intro\"><p class=\"concept-summary\">La primera ley es contabilidad de energía: cambio interno igual a lo que entra como calor menos lo que sale como trabajo.</p><figure class=\"concept-figure\"><img alt=\"El calor que entra aporta energía; el trabajo que realiza el sistema la extrae. Las flechas representan transferencias, no energía almacenada.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/energia.svg\" width=\"600\"/><figcaption>Diagrama propio. El calor que entra aporta energía; el trabajo que realiza el sistema la extrae. Las flechas representan transferencias, no energía almacenada.</figcaption></figure></div><p>En cada etapa infinitesimal, la energía interna aumenta por el calor recibido y disminuye por el trabajo realizado. Integrar conserva esa contabilidad, aunque calor y trabajo dependan de la ruta. La diferencial exacta de energía interna solo depende de los extremos.</p><div class=\"equation\" data-tex=\"\\mathrm dU=\\delta Q-\\delta W,\\qquad U_f-U_i=\\int_i^f\\delta Q-\\int_i^f\\delta W\">dU = δQ − δW; U final − U inicial = calor integrado − trabajo integrado.</div><p>En un ciclo la integral de la diferencial exacta se anula; las integrales de las transferencias no tienen por qué anularse.</p><div class=\"equation\" data-tex=\"\\oint\\mathrm dU=0,\\qquad Q_{\\mathrm{neto}}=W_{\\mathrm{neto}}\">Integral cerrada de dU = 0; calor neto = trabajo neto.</div><figure class=\"concept-figure\"><svg aria-labelledby=\"calor-fig-4\" role=\"img\" style=\"width:100%;height:auto;max-width:600px;font-family:Arial,sans-serif\" viewbox=\"0 0 600 320\" xmlns=\"http://www.w3.org/2000/svg\"><title id=\"calor-fig-4\">Balance de energía a través de una frontera</title><rect fill=\"#faf8f4\" height=\"320\" width=\"600\"></rect><rect fill=\"#f3e8e7\" height=\"145\" rx=\"8\" stroke=\"#242424\" stroke-width=\"3\" width=\"220\" x=\"185\" y=\"85\"></rect><text fill=\"#242424\" font-size=\"20\" x=\"230\" y=\"130\">Sistema</text><text fill=\"#242424\" font-size=\"20\" x=\"220\" y=\"170\">ΔU = Q − W</text><path d=\"M 35 155 H 175 M 160 145 L 175 155 L 160 165\" fill=\"none\" stroke=\"#7e2836\" stroke-width=\"3\"></path><path d=\"M 415 155 H 565 M 550 145 L 565 155 L 550 165\" fill=\"none\" stroke=\"#285b70\" stroke-width=\"3\"></path><text fill=\"#242424\" font-size=\"18\" x=\"30\" y=\"120\">Q &gt; 0 (J)</text><text fill=\"#242424\" font-size=\"18\" x=\"425\" y=\"120\">W &gt; 0 (J)</text><text fill=\"#242424\" font-size=\"18\" x=\"100\" y=\"270\">Burdeos: entra calor · Azul: sale trabajo</text><text fill=\"#242424\" font-size=\"18\" x=\"130\" y=\"38\">Frontera cerrada; sin movimiento global</text></svg><figcaption>Esquema original de la convención de signos. Las flechas representan transferencias en joules, no cantidades almacenadas; la energía interna es la propiedad del sistema. La primera ley no establece por sí sola el sentido espontáneo del flujo térmico.</figcaption></figure><section class=\"derivation\" id=\"fundamento\"><h2>Cómo se obtienen las fórmulas, paso a paso</h2><div class=\"concept-intro\"><p class=\"concept-summary\">La primera ley expresa un principio experimental: la conservación de energía. Las ecuaciones siguientes son consecuencias de elegir la frontera y los signos, no una demostración independiente del principio.</p><figure class=\"concept-figure\"><img alt=\"Unas paletas realizan trabajo sobre el líquido. Aunque el aislamiento impida recibir calor, su energía interna puede aumentar.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/joule.svg\" width=\"600\"/><figcaption>Diagrama propio. Unas paletas realizan trabajo sobre el líquido. Aunque el aislamiento impida recibir calor, su energía interna puede aumentar.</figcaption></figure></div><ol><li><p>Define Q positivo hacia dentro y W positivo hacia fuera. Si la energía macroscópica no cambia, todo el balance corresponde a energía interna.</p><div class=\"equation\" data-tex=\"\\Delta U=Q-W\">\\Delta U=Q-W</div></li><li><p>Si otra fuente usa trabajo sobre el sistema, cambia su signo antes de comparar fórmulas.</p><div class=\"equation\" data-tex=\"W_{\\mathrm{sobre}}=-W\\quad\\Longrightarrow\\quad\\Delta U=Q+W_{\\mathrm{sobre}}\">W_{\\mathrm{sobre}}=-W\\quad\\Longrightarrow\\quad\\Delta U=Q+W_{\\mathrm{sobre}}</div></li><li><p>Suma los balances de pequeños pasos. Las diferencias sucesivas de U se cancelan, salvo los estados inicial y final.</p><div class=\"equation\" data-tex=\"\\sum_j(U_{j+1}-U_j)=U_f-U_i=\\sum_jQ_j-\\sum_jW_j\">\\sum_j(U_{j+1}-U_j)=U_f-U_i=\\sum_jQ_j-\\sum_jW_j</div></li><li><p>Al cerrar un ciclo, U final es U inicial. El calor neto y el trabajo neto deben ser iguales.</p><div class=\"equation\" data-tex=\"\\Delta U_{\\mathrm{ciclo}}=0\\quad\\Longrightarrow\\quad Q_{\\mathrm{neto}}=W_{\\mathrm{neto}}\">\\Delta U_{\\mathrm{ciclo}}=0\\quad\\Longrightarrow\\quad Q_{\\mathrm{neto}}=W_{\\mathrm{neto}}</div></li></ol><p class=\"derivation-source\">Desarrollo propio a partir de las definiciones y los principios citados en esta lección. Las condiciones indicadas son parte de cada resultado.</p></section><section class=\"exercise\"><h2>Ejercicio original: una compresión que pierde calor y un regreso</h2><p>En el tramo <span data-tex=\"A\">A</span> → B, un gas cerrado cede <span data-tex=\"240 \\mathrm{J}\">240 J</span> como calor y recibe <span data-tex=\"650 \\mathrm{J}\">650 J</span> de trabajo de compresión. Luego vuelve exactamente al estado <span data-tex=\"A\">A</span> por otra ruta, durante la cual realiza <span data-tex=\"180 \\mathrm{J}\">180 J</span> de trabajo. Se desprecia energía cinética y potencial macroscópica. Calcula los cambios de <span data-tex=\"U\">U</span>, el calor del regreso y los balances del ciclo.</p><div class=\"solution\"><h3>Solución paso a paso</h3><ol><li><strong>Asignar signos antes de operar.</strong> En <span data-tex=\"A\">A</span> → B, <span data-tex=\"Q_{AB} = -240 \\mathrm{J}\">Q_{AB} = −240 J</span> y <span data-tex=\"W_{AB} = -650 \\mathrm{J}\">W_{AB} = −650 J</span>.</li><li><strong>Aplicar conservación.</strong> <span data-tex=\"\\Delta U_{AB} = -240  - ( -650) = +410 \\mathrm{J}\">ΔU_{AB} = −240 − (−650) = +410 J</span>. <span data-tex=\"U\">U</span> aumenta aunque el gas pierda calor, porque recibe más energía por trabajo de la que cede térmicamente.</li><li><strong>Usar que <span data-tex=\"U\">U</span> es función de estado.</strong> Al regresar exactamente a <span data-tex=\"A ,  \\Delta U_{BA} = -410 \\mathrm{J}\">A, ΔU_{BA} = −410 J</span>. No hace falta conocer la ruta detallada para esa diferencia.</li><li><strong>Calor del regreso.</strong> <span data-tex=\"W_{BA} = +180 \\mathrm{J}\">W_{BA} = +180 J</span>. Despejamos <span data-tex=\"Q = \\Delta U + W\">Q = ΔU + W</span>: <span data-tex=\"Q_{BA} = -410 + 180 = -230 \\mathrm{J}\">Q_{BA} = −410 + 180 = −230 J</span>. También se cede calor en este tramo.</li><li><strong>Sumar los tramos.</strong> <span data-tex=\"Q_{\\mathrm{ciclo}} = -240 - 230 = -470 \\mathrm{J}\">Q_{ciclo} = −240 − 230 = −470 J</span>; <span data-tex=\"W_{\\mathrm{ciclo}} = -650 + 180 = -470 \\mathrm{J}\">W_{ciclo} = −650 + 180 = −470 J</span>. La suma significa agregar las transferencias con sus signos, no sus valores absolutos.</li><li><strong>Comprobar.</strong> <span data-tex=\"\\Delta U_{\\mathrm{ciclo}} = 410 - 410 = 0\">ΔU_{ciclo} = 410 − 410 = 0</span> y <span data-tex=\"Q_{\\mathrm{ciclo}} - W_{\\mathrm{ciclo}} = 0\">Q_{ciclo} − W_{ciclo} = 0</span>. El ciclo requiere <span data-tex=\"470 \\mathrm{J}\">470 J</span> netos de trabajo externo y entrega <span data-tex=\"470 \\mathrm{J}\">470 J</span> netos como calor.</li></ol></div></section>\n<h2>Volver al experimento de Joule</h2><div class=\"concept-intro\"><p class=\"concept-summary\">En el experimento de paletas, el aislamiento hace que el calor sea cero. El trabajo de entrada explica el aumento de energía interna.</p><figure class=\"concept-figure\"><img alt=\"Unas paletas realizan trabajo sobre el líquido. Aunque el aislamiento impida recibir calor, su energía interna puede aumentar.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/joule.svg\" width=\"600\"/><figcaption>Diagrama propio. Unas paletas realizan trabajo sobre el líquido. Aunque el aislamiento impida recibir calor, su energía interna puede aumentar.</figcaption></figure></div>\n<p>En un calorímetro aislado y rígido, unas paletas aportan <span data-tex=\"900 \\mathrm{J}\">900 J</span> al conjunto líquido–recipiente. Entonces <span data-tex=\"Q = 0 ,  W = -900 \\mathrm{J}\">Q = 0, W = −900 J</span> y <span data-tex=\"\\Delta U = +900 \\mathrm{J}\">ΔU = +900 J</span>. Si su capacidad térmica efectiva constante es <span data-tex=\"1500 \\mathrm{J\\,K^{-1}}\">1500 J/K</span>, sin transición de fase ni cambios macroscópicos, <span data-tex=\"\\Delta T = 900/1500 = 0{,}600 \\mathrm{K}\">ΔT = 900/1500 = 0,600 K</span>. Se usa aquí la capacidad para relacionar energía interna y temperatura del conjunto prácticamente incompresible: no se ha transferido <span data-tex=\"900 \\mathrm{J}\">900 J</span> de calor a través del aislamiento.</p>\n<details><summary>Autoevaluación: ¿<span data-tex=\"\\Delta U = 0\">ΔU = 0</span> demuestra que <span data-tex=\"Q = 0\">Q = 0</span> y <span data-tex=\"W = 0\">W = 0</span>?</summary><p>No. Solo establece <span data-tex=\"Q = W\">Q = W</span> en las condiciones del balance. Por ejemplo, un sistema que recibe <span data-tex=\"75 \\mathrm{J}\">75 J</span> de calor y realiza <span data-tex=\"75 \\mathrm{J}\">75 J</span> de trabajo tiene <span data-tex=\"\\Delta U = 0\">ΔU = 0</span>. Ambos intercambios son distintos de cero.</p></details>\n<p class=\"note\"><strong>Referencias verificadas:</strong> Sears, volumen 1, 12.ª edición: sección 19.1, p. 647, signos; sección 19.3, pp. 650–651, dependencia de la trayectoria; sección 19.4, pp. 651–653, energía interna, primera ley, ciclos y aislamiento; sección 17.5, p. 582, calentamiento por trabajo.</p>\n<p class=\"note\"><strong>Referencia contrastada con Figueroa:</strong> Douglas Figueroa, <cite>Fluidos y termodinámica</cite>, serie Física para Ciencias e Ingeniería, volumen 4, 3.ª edición, 2008. Capítulo 4, «Primera ley de la termodinámica» y «La energía interna», p. impresa 198 (PDF 103, izquierda); «Proceso cíclico», p. 203 (PDF 105, derecha). La expresión <span data-tex=\"\\Delta U = Q - W\">ΔU = Q − W</span> y los signos de calor absorbido y trabajo realizado por el sistema coinciden con los adoptados en este módulo. Se leyeron las secciones del OCR y se cotejaron con las imágenes originales. Los números PDF cuentan desde 1 y se distinguen de la numeración impresa.</p><section><h2>Símbolos y unidades del formulario</h2><ul class=\"symbol-list\"><li><span data-tex=\"U\">U</span> — energía interna. Unidad: <span data-tex=\"\\mathrm{J}\">J</span>.</li><li><span data-tex=\"Q\">Q</span> — calor neto recibido. Unidad: <span data-tex=\"\\mathrm{J}\">J</span>.</li><li><span data-tex=\"W\">W</span> — trabajo realizado por el sistema. Unidad: <span data-tex=\"\\mathrm{J}\">J</span>.</li><li><span data-tex=\"E_{\\mathrm{cin}}\">E_cin</span> — energía cinética macroscópica. Unidad: <span data-tex=\"\\mathrm J\"> J</span>.</li><li><span data-tex=\"E_{\\mathrm{pot}}\">E_pot</span> — energía potencial macroscópica. Unidad: <span data-tex=\"\\mathrm J\"> J</span>.</li></ul><p>Los subíndices i y f indican estado inicial y final; <span data-tex=\"\\Delta \">Δ</span> indica diferencia final menos inicial. Los índices de cuerpos o tramos no añaden dimensiones físicas.</p></section><section class=\"sears-recommendations\"><h2>Ejercicios recomendados de Sears</h2><p>Sears, Zemansky, Young y Freedman, <cite>Física universitaria</cite>, 12.ª edición, volumen 1. Numeración y páginas impresas verificadas en los capítulos 17 y 19. Las orientaciones siguientes son originales; consulta los enunciados en el libro. Las aplicaciones combinadas enlazan esta página con el balance energético o la mecánica.</p><ol><li><strong>19.8</strong> — sección 19.4, p. impresa 668. Conceptual: asignar signos en una compresión isotérmica.</li><li><strong>19.9</strong> — sección 19.4, p. impresa 668. Básico: calcular energía interna después de una expansión isobárica.</li><li><strong>19.10</strong> — sección 19.4, p. impresa 668. Intermedio: convertir un balance energético en temperatura final.</li><li><strong>19.11</strong> — sección 19.4, p. impresa 668. Conceptual: interpretar una compresión rápida como aporte de trabajo.</li><li><strong>19.12</strong> — sección 19.4, p. impresa 668. Intermedio: deducir el calor en una compresión con enfriamiento.</li><li><strong>19.13</strong> — sección 19.4, p. impresa 668. Aplicación combinada: expresar energía alimentaria como tiempo o energía cinética.</li><li><strong>19.14</strong> — sección 19.4, p. impresa 668. Conceptual: distinguir trabajo de agitación y transferencia de calor.</li><li><strong>19.15</strong> — sección 19.4, p. impresa 668. Intermedio: inferir trabajo y variación interna en una trayectoria vertical.</li><li><strong>19.16</strong> — sección 19.4, p. impresa 668. Intermedio: conservar el cambio interno al comparar rutas.</li><li><strong>19.17</strong> — sección 19.4, p. impresa 668. Avanzado: razonar signos de trabajo y calor en un ciclo con dos lazos.</li></ol></section>",
+      "formulas": [
+        {
+          "title": "Primera ley",
+          "latex": "\\Delta U=U_f-U_i=Q-W",
+          "symbols": [
+            {
+              "latex": "U",
+              "meaning": "energía interna",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "Q",
+              "meaning": "calor neto recibido",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "W",
+              "meaning": "trabajo realizado por el sistema",
+              "unit": "\\mathrm{J}"
+            }
+          ],
+          "conditions": "Sistema cerrado, cambios cinéticos y potenciales macroscópicos despreciables."
+        },
+        {
+          "title": "Convención de trabajo sobre el sistema",
+          "latex": "W_{\\mathrm{sobre}}=-W,\\qquad\\Delta U=Q+W_{\\mathrm{sobre}}",
+          "symbols": [
+            {
+              "latex": "U",
+              "meaning": "energía interna",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "Q",
+              "meaning": "calor neto recibido",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "W",
+              "meaning": "trabajo realizado por el sistema",
+              "unit": "\\mathrm{J}"
+            }
+          ],
+          "conditions": "Convertir el signo de trabajo al cambiar de convención."
+        },
+        {
+          "title": "Balance completo",
+          "latex": "\\Delta U+\\Delta E_{\\mathrm{cin}}+\\Delta E_{\\mathrm{pot}}=Q-W",
+          "symbols": [
+            {
+              "latex": "U",
+              "meaning": "energía interna",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "Q",
+              "meaning": "calor neto recibido",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "W",
+              "meaning": "trabajo realizado por el sistema",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "E_{\\mathrm{cin}}",
+              "meaning": "energía cinética macroscópica",
+              "unit": "\\mathrm J"
+            },
+            {
+              "latex": "E_{\\mathrm{pot}}",
+              "meaning": "energía potencial macroscópica",
+              "unit": "\\mathrm J"
+            }
+          ],
+          "conditions": "Sistema cerrado; E_cin y E_pot son energías macroscópicas en joules."
+        },
+        {
+          "title": "Forma diferencial e integral",
+          "latex": "\\mathrm dU=\\delta Q-\\delta W,\\qquad U_f-U_i=\\int_i^f\\delta Q-\\int_i^f\\delta W",
+          "symbols": [
+            {
+              "latex": "U",
+              "meaning": "energía interna",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "Q",
+              "meaning": "calor neto recibido",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "W",
+              "meaning": "trabajo realizado por el sistema",
+              "unit": "\\mathrm{J}"
+            }
+          ],
+          "conditions": "Sin cambios macroscópicos; las integrales de calor y trabajo dependen del camino."
+        },
+        {
+          "title": "Ciclo cerrado",
+          "latex": "\\oint\\mathrm dU=0,\\qquad Q_{\\mathrm{neto}}=W_{\\mathrm{neto}}",
+          "symbols": [
+            {
+              "latex": "U",
+              "meaning": "energía interna",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "Q",
+              "meaning": "calor neto recibido",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "W",
+              "meaning": "trabajo realizado por el sistema",
+              "unit": "\\mathrm{J}"
+            }
+          ],
+          "conditions": "Retorno al mismo estado, con la misma masa y composición."
+        }
+      ],
+      "recommendations": [
+        {
+          "number": "19.8",
+          "page": 668,
+          "focus": "Sección 19.4. Conceptual: asignar signos en una compresión isotérmica."
+        },
+        {
+          "number": "19.9",
+          "page": 668,
+          "focus": "Sección 19.4. Básico: calcular energía interna después de una expansión isobárica."
+        },
+        {
+          "number": "19.10",
+          "page": 668,
+          "focus": "Sección 19.4. Intermedio: convertir un balance energético en temperatura final."
+        },
+        {
+          "number": "19.11",
+          "page": 668,
+          "focus": "Sección 19.4. Conceptual: interpretar una compresión rápida como aporte de trabajo."
+        },
+        {
+          "number": "19.12",
+          "page": 668,
+          "focus": "Sección 19.4. Intermedio: deducir el calor en una compresión con enfriamiento."
+        },
+        {
+          "number": "19.13",
+          "page": 668,
+          "focus": "Sección 19.4. Aplicación combinada: expresar energía alimentaria como tiempo o energía cinética."
+        },
+        {
+          "number": "19.14",
+          "page": 668,
+          "focus": "Sección 19.4. Conceptual: distinguir trabajo de agitación y transferencia de calor."
+        },
+        {
+          "number": "19.15",
+          "page": 668,
+          "focus": "Sección 19.4. Intermedio: inferir trabajo y variación interna en una trayectoria vertical."
+        },
+        {
+          "number": "19.16",
+          "page": 668,
+          "focus": "Sección 19.4. Intermedio: conservar el cambio interno al comparar rutas."
+        },
+        {
+          "number": "19.17",
+          "page": 668,
+          "focus": "Sección 19.4. Avanzado: razonar signos de trabajo y calor en un ciclo con dos lazos."
+        }
+      ]
+    },
+    {
+      "id": "procesos-termodinamicos",
+      "title": "Procesos y aplicación al gas ideal",
+      "html": "<p>Las palabras isocórico, isobárico, isotérmico y adiabático describen restricciones distintas. Identificar cuál se aplica permite simplificar el balance, pero no autoriza a borrar términos que esa restricción no anula. Usaremos el gas ideal como modelo concreto, sin suponer que todos los materiales se comportan igual.</p>\n<h2>Cuatro restricciones, cuatro razonamientos</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Antes de calcular, identifica qué se mantiene fijo o qué intercambio se impide. Cada condición simplifica una parte distinta del balance.</p><figure class=\"concept-figure\"><img alt=\"Isocórico, isobárico, isotérmico y adiabático describen restricciones diferentes. Una temperatura constante no implica ausencia de calor.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/restricciones.svg\" width=\"600\"/><figcaption>Diagrama propio. Isocórico, isobárico, isotérmico y adiabático describen restricciones diferentes. Una temperatura constante no implica ausencia de calor.</figcaption></figure></div>\n<table><caption>Sistema cerrado con únicamente trabajo de expansión o compresión</caption><thead><tr><th scope=\"col\">Proceso</th><th scope=\"col\">Restricción</th><th scope=\"col\">Consecuencia</th><th scope=\"col\">Límite de la conclusión</th></tr></thead><tbody><tr><th scope=\"row\">Isocórico</th><td><span data-tex=\"V\">V</span> constante</td><td><span data-tex=\"W = 0\">W = 0</span>; <span data-tex=\"Q = \\Delta U\">Q = ΔU</span></td><td>Si hay trabajo eléctrico o de paletas, el trabajo total puede no ser cero</td></tr><tr><th scope=\"row\">Isobárico</th><td><span data-tex=\"p\">p</span> constante</td><td><span data-tex=\"W = p\\Delta V\">W = pΔV</span>; <span data-tex=\"Q = \\Delta U + p\\Delta V\">Q = ΔU + pΔV</span></td><td>Se supone equilibrio mecánico para usar <span data-tex=\"p\">p</span> del sistema</td></tr><tr><th scope=\"row\">Isotérmico</th><td><span data-tex=\"T\">T</span> constante</td><td>Para gas ideal de cantidad fija: <span data-tex=\"\\Delta U = 0\">ΔU = 0</span> y <span data-tex=\"Q = W\">Q = W</span></td><td>En una sustancia general, <span data-tex=\"T\">T</span> constante no obliga a <span data-tex=\"U\">U</span> constante</td></tr><tr><th scope=\"row\">Adiabático</th><td>Sin intercambio de calor</td><td><span data-tex=\"Q = 0\">Q = 0</span>; <span data-tex=\"\\Delta U  = - W\">ΔU = −W</span></td><td>La temperatura puede cambiar y el proceso puede ser irreversible</td></tr></tbody></table>\n<ul class=\"symbol-list\"><li><span data-tex=\"V\">V</span> es volumen en <span data-tex=\"\\mathrm{m^3}\">m^{3}</span></li><li><span data-tex=\"p\">p</span>, presión en <span data-tex=\"\\mathrm{Pa}\">Pa</span></li><li><span data-tex=\"T\">T</span>, temperatura absoluta en <span data-tex=\"\\mathrm{K}\">K</span></li><li><span data-tex=\"Q ,  W\">Q, W</span> y <span data-tex=\"\\Delta U\">ΔU</span> son energías en <span data-tex=\"\\mathrm{J}\">J</span>. <span data-tex=\"\\Delta V\">ΔV</span> y <span data-tex=\"\\Delta U\">ΔU</span> significan final menos inicial. El trabajo positivo es realizado por el sistema. «Adiabático» implica ausencia de transferencia térmica durante el proceso, no solo cancelación casual entre calor entrante y saliente.</li></ul>\n<h2>Modelo del gas ideal y capacidades molares</h2><div class=\"concept-intro\"><p class=\"concept-summary\">En un gas ideal, cambiar la temperatura cambia la energía interna. El calor adicional de una isóbara cubre el trabajo de expansión.</p><figure class=\"concept-figure\"><img alt=\"A volumen fijo el calor aumenta la energía interna. A presión fija también debe cubrir el trabajo de expansión; esa contribución adicional da Cp − Cv = R.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/mayer.svg\" width=\"600\"/><figcaption>Diagrama propio. A volumen fijo el calor aumenta la energía interna. A presión fija también debe cubrir el trabajo de expansión; esa contribución adicional da Cp − Cv = R.</figcaption></figure></div>\n<p>En un gas suficientemente diluido, lejos de la condensación, puede aproximarse la relación entre presión, volumen y temperatura mediante:</p>\n<div class=\"equation\" data-tex=\"pV=nRT\">pV = nRT.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"p\">p</span> es presión absoluta en <span data-tex=\"\\mathrm{Pa} ,  V\">Pa, V</span> volumen en <span data-tex=\"\\mathrm{m^3} ,  n\">m^{3}, n</span> cantidad de sustancia en <span data-tex=\"\\mathrm{mol} ,  T\">mol, T</span> temperatura absoluta en <span data-tex=\"\\mathrm{K}\">K</span> y <span data-tex=\"R\">R</span> la constante molar de los gases. Usaremos el valor <strong>redondeado</strong> <span data-tex=\"R \\approx  8{,}314 \\mathrm{J\\,mol^{-1}\\,K^{-1}}\">R ≈ 8,314 J/(mol·K)</span>. El <span data-tex=\"\\mathrm{mol}\">mol</span> es la unidad SI de cantidad de sustancia</li><li><span data-tex=\"n\">n</span> no es masa. El producto <span data-tex=\"nRT\">nRT</span> tiene unidades <span data-tex=\"\\mathrm{J}\">J</span>, iguales a <span data-tex=\"\\mathrm{Pa\\,m^3}\">Pa·m^{3}</span>.</li></ul>\n<p>El modelo añade que, a cantidad y composición fijas, <span data-tex=\"U\">U</span> depende solamente de <span data-tex=\"T\">T</span>. Con capacidad molar a volumen constante aproximadamente constante en el intervalo:</p>\n<div class=\"equation\" data-tex=\"\\Delta U=nC_V(T_f-T_i),\\qquad C_p-C_V=R\">ΔU = nC V (T f − T i ); C p − C V = R.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"C_{V}\">C_{V}</span> y <span data-tex=\"C_{p}\">C_{p}</span> son capacidades caloríficas <strong>molares</strong>, en <span data-tex=\"\\mathrm{J\\,mol^{-1}\\,K^{-1}}\">J/(mol·K)</span>, a volumen y presión constantes. <span data-tex=\"n\">n</span> está en <span data-tex=\"\\mathrm{mol}\">mol</span></li><li><span data-tex=\"\\Delta U\">ΔU</span> en <span data-tex=\"\\mathrm{J}\">J</span></li><li>las temperaturas se restan en <span data-tex=\"\\mathrm{K}\">K</span>. Aquí <span data-tex=\"C\">C</span> no es la capacidad total de una muestra. Para un gas ideal, la fórmula de <span data-tex=\"\\Delta U\">ΔU</span> vale también cuando cambia el volumen. Si <span data-tex=\"C_{V}\">C_{V}</span> depende de <span data-tex=\"T\">T</span>, se reemplaza el producto por <span data-tex=\"n\\int_{T_i}^{T_f}C_V(T)\\,\\mathrm dT\">n integral de C_V(T) dT entre T inicial y T final</span>: la integral suma aportes infinitesimales de energía por <span data-tex=\"\\mathrm{mol}\">mol</span> a lo largo del intervalo.</li></ul>\n<p>La diferencia entre capacidades se entiende con la primera ley. <span data-tex=\"A\">A</span> volumen fijo el calor aumenta <span data-tex=\"U\">U</span>; a presión fija el gas además se expande y entrega trabajo. Para el mismo aumento de <span data-tex=\"T\">T</span>, este trabajo extra es <span data-tex=\"nR\\Delta T\">nRΔT</span>, de modo que el calor isobárico es mayor. Así, <span data-tex=\"Q_{V} = nC_{V}\\Delta T\">Q_{V} = nC_{V}ΔT</span> y <span data-tex=\"Q_{p} = nC_{p}\\Delta T\">Q_{p} = nC_{p}ΔT</span>, en <span data-tex=\"\\mathrm{J}\">J</span>, bajo sus respectivas restricciones, sin otros trabajos y con capacidades constantes. No se utiliza <span data-tex=\"Q = nC_{V}\\Delta T\">Q = nC_{V}ΔT</span> para una trayectoria arbitraria.</p>\n<h2>Isoterma cuasiestática y logaritmo</h2><div class=\"concept-intro\"><p class=\"concept-summary\">A temperatura fija, la presión ideal es proporcional a 1/V. Integrar esa función produce el logaritmo del cociente de volúmenes.</p><figure class=\"concept-figure\"><img alt=\"En una isoterma ideal la presión disminuye al aumentar el volumen. La integral de 1/V produce el logaritmo en la fórmula del trabajo.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/isoterma.svg\" width=\"600\"/><figcaption>Diagrama propio. En una isoterma ideal la presión disminuye al aumentar el volumen. La integral de 1/V produce el logaritmo en la fórmula del trabajo.</figcaption></figure></div>\n<p>Si <span data-tex=\"T\">T</span> y <span data-tex=\"n\">n</span> son constantes, la presión disminuye como <span data-tex=\"p = nRT/V\">p = nRT/V</span>. Al sumar los trabajos <span data-tex=\"p dV\">p dV</span> resulta:</p>\n<div class=\"equation\" data-tex=\"W=nRT\\ln\\frac{V_f}{V_i},\\qquad\\Delta U=0,\\qquad Q=W\">W = nRT ln(V f /V i ); ΔU = 0; Q = W.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"W\">W</span> y <span data-tex=\"Q\">Q</span> están en <span data-tex=\"\\mathrm{J}\">J</span></li><li><span data-tex=\"n\">n</span> en <span data-tex=\"\\mathrm{mol}\">mol</span></li><li><span data-tex=\"R\">R</span> en <span data-tex=\"\\mathrm{J\\,mol^{-1}\\,K^{-1}}\">J/(mol·K)</span></li><li><span data-tex=\"T\">T</span> en <span data-tex=\"\\mathrm{K}\">K</span> y ambos volúmenes en la misma unidad. ln es el logaritmo natural: <span data-tex=\"\\ln(x)\">ln(x)</span> es el número y tal que <span data-tex=\"e^y=x\">e elevado a y = x</span>. La base matemática <span data-tex=\"e \\approx  2{,}71828\">e ≈ 2,71828</span> se muestra redondeada y no es una propiedad material. El argumento <span data-tex=\"V_{f}/V_{i}\">V_{f}/V_{i}</span> es positivo y sin unidades. <span data-tex=\"\\ln(1) = 0\">ln(1) = 0</span></li><li><span data-tex=\"\\ln(x)\">ln(x)</span> es positivo si x &gt; 1 y negativo si 0 &lt; x &lt; 1. Por ello la expansión da <span data-tex=\"W\">W</span> positivo y la compresión negativo.</li></ul>\n<p class=\"note\">Esta expresión exige gas ideal y trayectoria isotérmica cuasiestática con el trabajo mecánico descrito. Una expansión libre aislada de gas ideal tiene <span data-tex=\"Q = W = \\Delta U = 0\">Q = W = ΔU = 0</span> y conserva la temperatura entre sus estados de equilibrio, pero no se calcula con esta expresión logarítmica.</p>\n<h2>Adiabática reversible: una condición adicional</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Adiabático significa calor cero. Para deducir las leyes de potencias también necesitamos reversibilidad, gas ideal y capacidades constantes.</p><figure class=\"concept-figure\"><img alt=\"En una expansión adiabática reversible el gas realiza trabajo a costa de energía interna. La curva dibujada usa un gas monoatómico con capacidades constantes.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/adiabatica.svg\" width=\"600\"/><figcaption>Diagrama propio. En una expansión adiabática reversible el gas realiza trabajo a costa de energía interna. La curva dibujada usa un gas monoatómico con capacidades constantes.</figcaption></figure></div>\n<p>Una expansión adiabática que entrega trabajo reduce <span data-tex=\"U\">U</span>; en el gas ideal eso reduce <span data-tex=\"T\">T</span>. Si además el proceso es reversible y las capacidades molares son constantes, se obtiene:</p>\n<div class=\"equation\" data-tex=\"\\gamma=\\frac{C_p}{C_V},\\qquad p_iV_i^\\gamma=p_fV_f^\\gamma,\\qquad\\frac{T_f}{T_i}=\\left(\\frac{V_i}{V_f}\\right)^{\\gamma-1}\">γ = C p /C V ; p i V i γ = p f V f γ ; T f /T i = (V i /V f ) γ−1 .</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"\\gamma \">γ</span>, gamma, es un cociente sin unidades</li><li>las <span data-tex=\"C\">C</span> se expresan en <span data-tex=\"\\mathrm{J\\,mol^{-1}\\,K^{-1}}\">J/(mol·K)</span>. <span data-tex=\"p\">p</span> se mide en <span data-tex=\"\\mathrm{Pa} ,  V\">Pa, V</span> en <span data-tex=\"\\mathrm{m^3}\">m^{3}</span> y <span data-tex=\"T\">T</span> en <span data-tex=\"\\mathrm{K}\">K</span></li><li>i y f indican los estados inicial y final. La potencia <span data-tex=\"\\gamma \">γ</span> actúa sobre el volumen. En gases reales <span data-tex=\"\\gamma \">γ</span> puede depender del estado</li><li>tomarlo constante es una aproximación. Estas relaciones no se aplican a cualquier proceso sin calor: una expansión libre es un contraejemplo.</li></ul>\n<p>Un modelo monoatómico clásico tiene <span data-tex=\"C_{V}\">C_{V}</span> = 3R/2 y <span data-tex=\"C_{p}\">C_{p}</span> = 5R/2, de donde <span data-tex=\"\\gamma  = 5/3\">γ = 5/3</span>. Esos factores son exactos dentro del modelo, no valores universales de cualquier gas a cualquier temperatura. La explicación microscópica corresponde al bloque de teoría cinética.</p>\n<h2>Deducir las relaciones de proceso</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Sustituye primero las condiciones del proceso en la primera ley. Después integra: así cada fórmula conserva sus hipótesis.</p><figure class=\"concept-figure\"><img alt=\"A volumen fijo el calor aumenta la energía interna. A presión fija también debe cubrir el trabajo de expansión; esa contribución adicional da Cp − Cv = R.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/mayer.svg\" width=\"600\"/><figcaption>Diagrama propio. A volumen fijo el calor aumenta la energía interna. A presión fija también debe cubrir el trabajo de expansión; esa contribución adicional da Cp − Cv = R.</figcaption></figure></div><p>La definición de capacidad a volumen fijo y la dependencia de energía interna solo con temperatura dan su diferencial. Esta puede integrarse también para trayectorias donde el volumen cambia.</p><div class=\"equation\" data-tex=\"\\mathrm dU=nC_V(T)\\,\\mathrm dT,\\qquad\\Delta U=n\\int_{T_i}^{T_f}C_V(T)\\,\\mathrm dT\">dU = n C_V(T) dT; ΔU = n integral de C_V(T) entre temperaturas inicial y final.</div><p>En una isóbara del gas ideal, diferenciar la ecuación de estado da el trabajo elemental. Sustituirlo en la primera ley y comparar el coeficiente del incremento térmico demuestra la relación de Mayer.</p><div class=\"equation\" data-tex=\"p\\,\\mathrm dV=nR\\,\\mathrm dT,\\qquad\\delta Q=n(C_V+R)\\,\\mathrm dT=nC_p\\,\\mathrm dT\">A presión constante: p dV = nR dT; δQ = n(C_V + R)dT = n C_p dT.</div><p>En una isoterma cuasiestática, sustituir la presión del gas ideal en la integral de trabajo produce el logaritmo de un cociente adimensional:</p><div class=\"equation\" data-tex=\"W=\\int_{V_i}^{V_f}\\frac{nRT}{V}\\,\\mathrm dV=nRT\\ln\\frac{V_f}{V_i}\">W = integral de nRT/V dV = nRT ln(V final / V inicial).</div><p>En una adiabática reversible, con capacidades constantes, se impone calor elemental nulo. Separar variables e integrar demuestra la potencia del volumen; combinarla con la ecuación de estado da la relación entre presión y volumen.</p><div class=\"equation\" data-tex=\"nC_V\\,\\mathrm dT=-\\frac{nRT}{V}\\,\\mathrm dV\\;\\Longrightarrow\\;\\ln\\frac{T_f}{T_i}=-(\\gamma-1)\\ln\\frac{V_f}{V_i}\">n C_V dT = −nRT dV/V; ln(T final/T inicial) = −(γ−1) ln(V final/V inicial).</div><p>El trabajo adiabático se obtiene directamente de la disminución de energía interna:</p><div class=\"equation\" data-tex=\"W=nC_V(T_i-T_f)=\\frac{p_iV_i-p_fV_f}{\\gamma-1}\">W = n C_V(T inicial − T final) = (p inicial V inicial − p final V final)/(γ−1).</div><figure class=\"concept-figure\"><svg aria-labelledby=\"calor-fig-5\" role=\"img\" style=\"width:100%;height:auto;max-width:600px;font-family:Arial,sans-serif\" viewbox=\"0 0 600 320\" xmlns=\"http://www.w3.org/2000/svg\"><title id=\"calor-fig-5\">Isoterma y adiabática desde un mismo estado</title><rect fill=\"#faf8f4\" height=\"320\" width=\"600\"></rect><line stroke=\"#242424\" stroke-width=\"3\" x1=\"75\" x2=\"540\" y1=\"255\" y2=\"255\"></line><line stroke=\"#242424\" stroke-width=\"3\" x1=\"75\" x2=\"75\" y1=\"255\" y2=\"45\"></line><text fill=\"#242424\" font-size=\"20\" x=\"400\" y=\"312\">V / V inicial (1)</text><text fill=\"#242424\" font-size=\"20\" x=\"20\" y=\"28\">p / p inicial (1)</text><path d=\"M 120 65 C 180 135 290 190 500 211\" fill=\"none\" stroke=\"#7e2836\" stroke-width=\"3\"></path><path d=\"M 120 65 C 180 170 290 221 500 240\" fill=\"none\" stroke=\"#285b70\" stroke-width=\"3\"></path><text fill=\"#242424\" font-size=\"20\" x=\"115\" y=\"280\">1</text><text fill=\"#242424\" font-size=\"20\" x=\"490\" y=\"280\">4</text><text fill=\"#242424\" font-size=\"20\" x=\"40\" y=\"70\">1</text><text fill=\"#242424\" font-size=\"18\" x=\"265\" y=\"76\">Burdeos: isoterma</text><text fill=\"#242424\" font-size=\"18\" x=\"265\" y=\"105\">Azul: adiabática reversible</text><text fill=\"#242424\" font-size=\"18\" x=\"265\" y=\"134\">Gas ideal; γ = 5/3</text></svg><figcaption>Comparación original cualitativa de dos expansiones: la adiabática reversible enfría el gas y su presión cae más rápido. En ella la entropía se conserva; en la isoterma reversible de expansión aumenta. Los ejes están normalizados y son adimensionales.</figcaption></figure><section class=\"derivation\" id=\"fundamento\"><h2>Cómo se obtienen las fórmulas, paso a paso</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Usamos gas ideal de composición fija, primera ley y únicamente trabajo de volumen. Para las potencias adiabáticas, añadimos reversibilidad y capacidades molares constantes.</p><figure class=\"concept-figure\"><img alt=\"A volumen fijo el calor aumenta la energía interna. A presión fija también debe cubrir el trabajo de expansión; esa contribución adicional da Cp − Cv = R.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/mayer.svg\" width=\"600\"/><figcaption>Diagrama propio. A volumen fijo el calor aumenta la energía interna. A presión fija también debe cubrir el trabajo de expansión; esa contribución adicional da Cp − Cv = R.</figcaption></figure></div><ol><li><p>A volumen fijo no hay trabajo de expansión. A presión fija el trabajo adicional por kelvin y por mol es R.</p><div class=\"equation\" data-tex=\"\\delta Q_V=nC_V\\,\\mathrm dT,\\qquad\\delta Q_p=nC_V\\,\\mathrm dT+p\\,\\mathrm dV=n(C_V+R)\\,\\mathrm dT\">\\delta Q_V=nC_V\\,\\mathrm dT,\\qquad\\delta Q_p=nC_V\\,\\mathrm dT+p\\,\\mathrm dV=n(C_V+R)\\,\\mathrm dT</div></li><li><p>Compara con la definición de Cp para obtener Mayer. En la isoterma, sustituye p = nRT/V dentro de la integral de trabajo.</p><div class=\"equation\" data-tex=\"C_p=C_V+R,\\qquad W=nRT\\int_{V_i}^{V_f}\\frac{\\mathrm dV}{V}=nRT\\ln\\frac{V_f}{V_i}\">C_p=C_V+R,\\qquad W=nRT\\int_{V_i}^{V_f}\\frac{\\mathrm dV}{V}=nRT\\ln\\frac{V_f}{V_i}</div></li><li><p>En una adiabática reversible, δQ = 0. Separa las variables y divide por nT.</p><div class=\"equation\" data-tex=\"nC_V\\,\\mathrm dT=-\\frac{nRT}{V}\\,\\mathrm dV\\quad\\Longrightarrow\\quad\\frac{\\mathrm dT}{T}=-\\frac R{C_V}\\frac{\\mathrm dV}{V}\">nC_V\\,\\mathrm dT=-\\frac{nRT}{V}\\,\\mathrm dV\\quad\\Longrightarrow\\quad\\frac{\\mathrm dT}{T}=-\\frac R{C_V}\\frac{\\mathrm dV}{V}</div></li><li><p>Con capacidades constantes, R/Cv = γ − 1. Integra, exponencia y sustituye la ecuación de estado.</p><div class=\"equation\" data-tex=\"\\ln\\frac{T_f}{T_i}=-(\\gamma-1)\\ln\\frac{V_f}{V_i}\\quad\\Longrightarrow\\quad TV^{\\gamma-1}=\\mathrm{const.},\\quad pV^\\gamma=\\mathrm{const.}\">\\ln\\frac{T_f}{T_i}=-(\\gamma-1)\\ln\\frac{V_f}{V_i}\\quad\\Longrightarrow\\quad TV^{\\gamma-1}=\\mathrm{const.},\\quad pV^\\gamma=\\mathrm{const.}</div></li><li><p>Como no entra calor, el trabajo es la disminución de energía interna.</p><div class=\"equation\" data-tex=\"W=-\\Delta U=nC_V(T_i-T_f)=\\frac{p_iV_i-p_fV_f}{\\gamma-1}\">W=-\\Delta U=nC_V(T_i-T_f)=\\frac{p_iV_i-p_fV_f}{\\gamma-1}</div></li></ol><p class=\"derivation-source\">Desarrollo propio a partir de las definiciones y los principios citados en esta lección. Las condiciones indicadas son parte de cada resultado.</p></section><section class=\"exercise\"><h2>Ejercicio original: calentar y después expandir</h2><p>Una muestra de <span data-tex=\"0{,}400 \\mathrm{mol}\">0,400 mol</span> de gas ideal monoatómico comienza a <span data-tex=\"300 \\mathrm{K}\">300 K</span> y <span data-tex=\"100 \\mathrm{kPa}\">100 kPa</span>. Primero se calienta a volumen constante hasta <span data-tex=\"450 \\mathrm{K}\">450 K</span>. Después se expande isotérmica y cuasiestáticamente a <span data-tex=\"450 \\mathrm{K}\">450 K</span> hasta duplicar el volumen inicial. Supón <span data-tex=\"C_{V}\">C_{V}</span> = 3R/2 constante y solo trabajo <span data-tex=\"pV\">pV</span>. Determina los estados y las transferencias.</p><div class=\"solution\"><h3>Solución paso a paso</h3><ol><li><strong>Estado inicial.</strong> <span data-tex=\"V_{A} = nRT_{A}/p_{A} = 0{,}400 \\times  8{,}314 \\times  300/100 000 = 0{,}0099768 \\mathrm{m^3} \\approx  9{,}98 \\mathrm{L}\">V_{A} = nRT_{A}/p_{A} = 0,400 × 8,314 × 300/100 000 = 0,0099768 m^{3} ≈ 9,98 L</span>. <span data-tex=\"C_{V} = 12{,}471 \\mathrm{J\\,mol^{-1}\\,K^{-1}}\">C_{V} = 12,471 J/(mol·K)</span>.</li><li><strong>Calentamiento <span data-tex=\"A\">A</span> → B.</strong> <span data-tex=\"\\Delta T = 450 - 300 = 150 \\mathrm{K}\">ΔT = 450 − 300 = 150 K</span>. <span data-tex=\"V_{B} = V_{A}\">V_{B} = V_{A}</span>, por lo que <span data-tex=\"W_{AB} = 0\">W_{AB} = 0</span>. <span data-tex=\"\\Delta U_{AB} = 0{,}400 \\times  12{,}471 \\times  150 = 748{,}26 \\mathrm{J}\">ΔU_{AB} = 0,400 × 12,471 × 150 = 748,26 J</span>; <span data-tex=\"Q_{AB} = +748{,}26 \\mathrm{J}\">Q_{AB} = +748,26 J</span>.</li><li><strong>Presión intermedia.</strong> <span data-tex=\"A\">A</span> volumen fijo, <span data-tex=\"p_{B}/p_{A} = T_{B}/T_{A}\">p_{B}/p_{A} = T_{B}/T_{A}</span>, relación entre cocientes sin unidades obtenida de <span data-tex=\"pV = nRT\">pV = nRT</span>. Así <span data-tex=\"p_{B} = 100 \\times  450/300 = 150 \\mathrm{kPa}\">p_{B} = 100 × 450/300 = 150 kPa</span>.</li><li><strong>Expansión B → <span data-tex=\"C\">C</span>.</strong> <span data-tex=\"V_{C}/V_{B} = 2\">V_{C}/V_{B} = 2</span> y <span data-tex=\"\\ln(2) \\approx  0{,}693147\">ln(2) ≈ 0,693147</span>. <span data-tex=\"W_{BC} = 0{,}400 \\times  8{,}314 \\times  450 \\times  \\ln(2) \\approx  +1037{,}3 \\mathrm{J}\">W_{BC} = 0,400 × 8,314 × 450 × ln(2) ≈ +1037,3 J</span>. Como el gas es ideal y <span data-tex=\"T\">T</span> constante, <span data-tex=\"\\Delta U_{BC} = 0\">ΔU_{BC} = 0</span> y <span data-tex=\"Q_{BC} = +1037{,}3 \\mathrm{J}\">Q_{BC} = +1037,3 J</span>.</li><li><strong>Estado final.</strong> <span data-tex=\"V_{C} \\approx  0{,}0199536 \\mathrm{m^3} ,  T_{C} = 450 \\mathrm{K}\">V_{C} ≈ 0,0199536 m^{3}, T_{C} = 450 K</span> y <span data-tex=\"p_{C} = p_{B}/2 = 75{,}0 \\mathrm{kPa}\">p_{C} = p_{B}/2 = 75,0 kPa</span>. El descenso de presión no significa enfriamiento en este tramo.</li><li><strong>Balance de los dos tramos.</strong> <span data-tex=\"Q_{\\mathrm{total}} \\approx  1785{,}6 \\mathrm{J}\">Q_{total} ≈ 1785,6 J</span>; <span data-tex=\"W_{\\mathrm{total}} \\approx  1037{,}3 \\mathrm{J}\">W_{total} ≈ 1037,3 J</span>; <span data-tex=\"\\Delta U_{\\mathrm{total}} = 748{,}26 \\mathrm{J}\">ΔU_{total} = 748,26 J</span>. Al restar <span data-tex=\"Q - W\">Q − W</span> se recupera <span data-tex=\"\\Delta U\">ΔU</span>, dentro del redondeo. No es un ciclo: el estado final difiere del inicial.</li></ol></div></section>\n<details><summary>Autoevaluación: si el segundo tramo fuera adiabático reversible, ¿seguiría a <span data-tex=\"450 \\mathrm{K}\">450 K</span>?</summary><p>No. Con el mismo gas y el mismo volumen final duplicado, <span data-tex=\"\\gamma=\\frac53\">γ = 5/3</span> y <span data-tex=\"T_C=450\\left(\\frac12\\right)^{2/3}\\,\\mathrm K\\approx283{,}5\\,\\mathrm K\">T_C = 450(1/2)^(2/3) K ≈ 283,5 K</span>. <span data-tex=\"Q_{BC}=0\">Q_BC = 0</span>; <span data-tex=\"W_{BC}=nC_V(450-283{,}5)\\,\\mathrm K\\approx831\\,\\mathrm J\">W_BC = n C_V (450 − 283,5) K ≈ 831 J</span>. El trabajo procede de la disminución de energía interna. Este resultado requiere las hipótesis adiabática, reversible, ideal y de capacidades constantes.</p></details>\n<p class=\"note\"><strong>Referencias verificadas:</strong> Sears, volumen 1, 12.ª edición: sección 19.5, pp. 656–658, clasificación; sección 19.6, p. 658, energía interna y expansión libre; sección 19.7, pp. 659–661, capacidades molares; sección 19.2, ejemplo 19.1, p. 649, trabajo isotérmico; sección 19.8, pp. 662–663, relaciones adiabáticas. Estas aplicaciones enlazan el bloque 6 del programa con el bloque 7, sin sustituir el desarrollo de teoría cinética.</p>\n<p class=\"note\"><strong>Referencia contrastada con Figueroa:</strong> Douglas Figueroa, <cite>Fluidos y termodinámica</cite>, serie Física para Ciencias e Ingeniería, volumen 4, 3.ª edición, 2008. Capítulo 4, «Energía interna de un gas ideal», p. impresa 198 (PDF 103, izquierda); «El calor específico» y «Calores específicos de un gas ideal», pp. 199–200 (PDF 103, derecha, y PDF 104, izquierda); «Procesos termodinámicos» y «Proceso isotérmico», pp. 200–201 (PDF 104); «Proceso isocórico», «Proceso isobárico» y «Proceso adiabático», p. 202 (PDF 105, izquierda); «Proceso cíclico», p. 203 (PDF 105, derecha). Las relaciones adiabáticas se usan aquí con las condiciones explícitas de gas ideal, reversibilidad y capacidades constantes. Se leyeron las secciones del OCR y se cotejaron con las imágenes originales. Los números PDF cuentan desde 1 y se distinguen de la numeración impresa.</p><section><h2>Símbolos y unidades del formulario</h2><ul class=\"symbol-list\"><li><span data-tex=\"p\">p</span> — presión absoluta. Unidad: <span data-tex=\"\\mathrm{Pa}\">Pa</span>.</li><li><span data-tex=\"V\">V</span> — volumen. Unidad: <span data-tex=\"\\mathrm{m^3}\">m^3</span>.</li><li><span data-tex=\"n\">n</span> — cantidad de sustancia. Unidad: <span data-tex=\"\\mathrm{mol}\">mol</span>.</li><li><span data-tex=\"R\">R</span> — constante molar de los gases. Unidad: <span data-tex=\"\\mathrm{J\\,mol^{-1}\\,K^{-1}}\">J·mol^-1·K^-1</span>.</li><li><span data-tex=\"T\">T</span> — temperatura absoluta. Unidad: <span data-tex=\"\\mathrm{K}\">K</span>.</li><li><span data-tex=\"U\">U</span> — energía interna. Unidad: <span data-tex=\"\\mathrm{J}\">J</span>.</li><li>C_V — capacidad calorífica molar a volumen constante. Unidad: <span data-tex=\"\\mathrm{J\\,mol^{-1}\\,K^{-1}}\">J·mol^-1·K^-1</span>.</li><li>C_p — capacidad calorífica molar a presión constante. Unidad: <span data-tex=\"\\mathrm{J\\,mol^{-1}\\,K^{-1}}\">J·mol^-1·K^-1</span>.</li><li><span data-tex=\"W\">W</span> — trabajo realizado por el sistema. Unidad: <span data-tex=\"\\mathrm{J}\">J</span>.</li><li><span data-tex=\"Q\">Q</span> — calor neto recibido. Unidad: <span data-tex=\"\\mathrm{J}\">J</span>.</li><li><span data-tex=\"\\gamma\">γ</span> — cociente de capacidades molares. Unidad: 1.</li></ul><p>Los subíndices i y f indican estado inicial y final; <span data-tex=\"\\Delta \">Δ</span> indica diferencia final menos inicial. Los índices de cuerpos o tramos no añaden dimensiones físicas.</p></section><section class=\"sears-recommendations\"><h2>Ejercicios recomendados de Sears</h2><p>Sears, Zemansky, Young y Freedman, <cite>Física universitaria</cite>, 12.ª edición, volumen 1. Numeración y páginas impresas verificadas en los capítulos 17 y 19. Las orientaciones siguientes son originales; consulta los enunciados en el libro. Las aplicaciones combinadas enlazan esta página con el balance energético o la mecánica.</p><ol><li><strong>19.20</strong> — sección 19.5–19.7, p. impresa 669. Básico: cerrar el balance de una compresión isotérmica.</li><li><strong>19.21</strong> — sección 19.5–19.7, p. impresa 669. Intermedio: calcular trabajo, calor y energía interna en una isóbara.</li><li><strong>19.22</strong> — sección 19.5–19.7, p. impresa 669. Intermedio: comparar calentamientos isocórico e isobárico del mismo gas.</li><li><strong>19.23</strong> — sección 19.5–19.7, p. impresa 669. Intermedio: contrastar temperaturas finales con restricciones diferentes.</li><li><strong>19.24</strong> — sección 19.5–19.7, p. impresa 669. Conceptual: justificar la dirección del calor durante expansión isobárica.</li><li><strong>19.25</strong> — sección 19.5–19.7, p. impresa 669. Intermedio: hallar qué fracción del calor se transforma en trabajo.</li><li><strong>19.26</strong> — sección 19.5–19.7, p. impresa 669. Básico: obtener el cambio interno usando presión y volumen.</li><li><strong>19.27</strong> — sección 19.5–19.7, p. impresa 669. Intermedio: comparar cambios térmicos para el mismo aporte de calor.</li><li><strong>19.28</strong> — sección 19.5–19.7, p. impresa 669. Intermedio: completar estados y balance energético de una expansión.</li><li><strong>19.29</strong> — sección 19.5–19.7, p. impresa 669. Intermedio: analizar calor y trabajo en una compresión isotérmica.</li><li><strong>19.33</strong> — sección 19.8, p. impresa 669. Intermedio: aplicar las relaciones adiabáticas y comprobar el calentamiento.</li></ol></section>",
+      "formulas": [
+        {
+          "title": "Ecuación de estado",
+          "latex": "pV=nRT",
+          "symbols": [
+            {
+              "latex": "p",
+              "meaning": "presión absoluta",
+              "unit": "\\mathrm{Pa}"
+            },
+            {
+              "latex": "V",
+              "meaning": "volumen",
+              "unit": "\\mathrm{m^3}"
+            },
+            {
+              "latex": "n",
+              "meaning": "cantidad de sustancia",
+              "unit": "\\mathrm{mol}"
+            },
+            {
+              "latex": "R",
+              "meaning": "constante molar de los gases",
+              "unit": "\\mathrm{J\\,mol^{-1}\\,K^{-1}}"
+            },
+            {
+              "latex": "T",
+              "meaning": "temperatura absoluta",
+              "unit": "\\mathrm{K}"
+            }
+          ],
+          "conditions": "Gas ideal, presión y temperatura absolutas."
+        },
+        {
+          "title": "Energía interna y relación de Mayer",
+          "latex": "\\Delta U=nC_V(T_f-T_i),\\qquad C_p-C_V=R",
+          "symbols": [
+            {
+              "latex": "U",
+              "meaning": "energía interna",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "n",
+              "meaning": "cantidad de sustancia",
+              "unit": "\\mathrm{mol}"
+            },
+            {
+              "latex": "C_V",
+              "meaning": "capacidad calorífica molar a volumen constante",
+              "unit": "\\mathrm{J\\,mol^{-1}\\,K^{-1}}"
+            },
+            {
+              "latex": "C_p",
+              "meaning": "capacidad calorífica molar a presión constante",
+              "unit": "\\mathrm{J\\,mol^{-1}\\,K^{-1}}"
+            },
+            {
+              "latex": "R",
+              "meaning": "constante molar de los gases",
+              "unit": "\\mathrm{J\\,mol^{-1}\\,K^{-1}}"
+            },
+            {
+              "latex": "T",
+              "meaning": "temperatura absoluta",
+              "unit": "\\mathrm{K}"
+            }
+          ],
+          "conditions": "Gas ideal; para el producto en ΔU se requiere C_V constante."
+        },
+        {
+          "title": "Isoterma reversible",
+          "latex": "W=nRT\\ln\\frac{V_f}{V_i},\\qquad\\Delta U=0,\\qquad Q=W",
+          "symbols": [
+            {
+              "latex": "W",
+              "meaning": "trabajo realizado por el sistema",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "Q",
+              "meaning": "calor neto recibido",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "U",
+              "meaning": "energía interna",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "n",
+              "meaning": "cantidad de sustancia",
+              "unit": "\\mathrm{mol}"
+            },
+            {
+              "latex": "R",
+              "meaning": "constante molar de los gases",
+              "unit": "\\mathrm{J\\,mol^{-1}\\,K^{-1}}"
+            },
+            {
+              "latex": "T",
+              "meaning": "temperatura absoluta",
+              "unit": "\\mathrm{K}"
+            },
+            {
+              "latex": "V",
+              "meaning": "volumen",
+              "unit": "\\mathrm{m^3}"
+            }
+          ],
+          "conditions": "Gas ideal de cantidad fija, temperatura constante y trabajo cuasiestático pV."
+        },
+        {
+          "title": "Adiabática reversible",
+          "latex": "\\gamma=\\frac{C_p}{C_V},\\qquad p_iV_i^\\gamma=p_fV_f^\\gamma,\\qquad\\frac{T_f}{T_i}=\\left(\\frac{V_i}{V_f}\\right)^{\\gamma-1}",
+          "symbols": [
+            {
+              "latex": "\\gamma",
+              "meaning": "cociente de capacidades molares",
+              "unit": "1"
+            },
+            {
+              "latex": "C_p",
+              "meaning": "capacidad calorífica molar a presión constante",
+              "unit": "\\mathrm{J\\,mol^{-1}\\,K^{-1}}"
+            },
+            {
+              "latex": "C_V",
+              "meaning": "capacidad calorífica molar a volumen constante",
+              "unit": "\\mathrm{J\\,mol^{-1}\\,K^{-1}}"
+            },
+            {
+              "latex": "p",
+              "meaning": "presión absoluta",
+              "unit": "\\mathrm{Pa}"
+            },
+            {
+              "latex": "V",
+              "meaning": "volumen",
+              "unit": "\\mathrm{m^3}"
+            },
+            {
+              "latex": "T",
+              "meaning": "temperatura absoluta",
+              "unit": "\\mathrm{K}"
+            }
+          ],
+          "conditions": "Gas ideal con capacidades constantes; aislamiento y reversibilidad."
+        },
+        {
+          "title": "Energía interna con capacidad variable",
+          "latex": "\\mathrm dU=nC_V(T)\\,\\mathrm dT,\\qquad\\Delta U=n\\int_{T_i}^{T_f}C_V(T)\\,\\mathrm dT",
+          "symbols": [
+            {
+              "latex": "U",
+              "meaning": "energía interna",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "n",
+              "meaning": "cantidad de sustancia",
+              "unit": "\\mathrm{mol}"
+            },
+            {
+              "latex": "C_V",
+              "meaning": "capacidad calorífica molar a volumen constante",
+              "unit": "\\mathrm{J\\,mol^{-1}\\,K^{-1}}"
+            },
+            {
+              "latex": "T",
+              "meaning": "temperatura absoluta",
+              "unit": "\\mathrm{K}"
+            }
+          ],
+          "conditions": "Gas ideal de composición y cantidad fijas."
+        },
+        {
+          "title": "Calor isocórico e isobárico",
+          "latex": "Q_V=n\\int_{T_i}^{T_f}C_V(T)\\,\\mathrm dT,\\qquad Q_p=n\\int_{T_i}^{T_f}C_p(T)\\,\\mathrm dT",
+          "symbols": [
+            {
+              "latex": "Q",
+              "meaning": "calor neto recibido",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "n",
+              "meaning": "cantidad de sustancia",
+              "unit": "\\mathrm{mol}"
+            },
+            {
+              "latex": "C_V",
+              "meaning": "capacidad calorífica molar a volumen constante",
+              "unit": "\\mathrm{J\\,mol^{-1}\\,K^{-1}}"
+            },
+            {
+              "latex": "C_p",
+              "meaning": "capacidad calorífica molar a presión constante",
+              "unit": "\\mathrm{J\\,mol^{-1}\\,K^{-1}}"
+            },
+            {
+              "latex": "T",
+              "meaning": "temperatura absoluta",
+              "unit": "\\mathrm{K}"
+            }
+          ],
+          "conditions": "Gas ideal cerrado; solo trabajo pV. Con capacidades constantes se reduce a nCΔT."
+        },
+        {
+          "title": "Trabajo adiabático",
+          "latex": "W=nC_V(T_i-T_f)=\\frac{p_iV_i-p_fV_f}{\\gamma-1}",
+          "symbols": [
+            {
+              "latex": "W",
+              "meaning": "trabajo realizado por el sistema",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "n",
+              "meaning": "cantidad de sustancia",
+              "unit": "\\mathrm{mol}"
+            },
+            {
+              "latex": "C_V",
+              "meaning": "capacidad calorífica molar a volumen constante",
+              "unit": "\\mathrm{J\\,mol^{-1}\\,K^{-1}}"
+            },
+            {
+              "latex": "T",
+              "meaning": "temperatura absoluta",
+              "unit": "\\mathrm{K}"
+            },
+            {
+              "latex": "p",
+              "meaning": "presión absoluta",
+              "unit": "\\mathrm{Pa}"
+            },
+            {
+              "latex": "V",
+              "meaning": "volumen",
+              "unit": "\\mathrm{m^3}"
+            },
+            {
+              "latex": "\\gamma",
+              "meaning": "cociente de capacidades molares",
+              "unit": "1"
+            }
+          ],
+          "conditions": "Primera igualdad: gas ideal adiabático con C_V constante. Segunda: γ distinto de 1 y relación de Mayer."
+        }
+      ],
+      "recommendations": [
+        {
+          "number": "19.20",
+          "page": 669,
+          "focus": "Sección 19.5–19.7. Básico: cerrar el balance de una compresión isotérmica."
+        },
+        {
+          "number": "19.21",
+          "page": 669,
+          "focus": "Sección 19.5–19.7. Intermedio: calcular trabajo, calor y energía interna en una isóbara."
+        },
+        {
+          "number": "19.22",
+          "page": 669,
+          "focus": "Sección 19.5–19.7. Intermedio: comparar calentamientos isocórico e isobárico del mismo gas."
+        },
+        {
+          "number": "19.23",
+          "page": 669,
+          "focus": "Sección 19.5–19.7. Intermedio: contrastar temperaturas finales con restricciones diferentes."
+        },
+        {
+          "number": "19.24",
+          "page": 669,
+          "focus": "Sección 19.5–19.7. Conceptual: justificar la dirección del calor durante expansión isobárica."
+        },
+        {
+          "number": "19.25",
+          "page": 669,
+          "focus": "Sección 19.5–19.7. Intermedio: hallar qué fracción del calor se transforma en trabajo."
+        },
+        {
+          "number": "19.26",
+          "page": 669,
+          "focus": "Sección 19.5–19.7. Básico: obtener el cambio interno usando presión y volumen."
+        },
+        {
+          "number": "19.27",
+          "page": 669,
+          "focus": "Sección 19.5–19.7. Intermedio: comparar cambios térmicos para el mismo aporte de calor."
+        },
+        {
+          "number": "19.28",
+          "page": 669,
+          "focus": "Sección 19.5–19.7. Intermedio: completar estados y balance energético de una expansión."
+        },
+        {
+          "number": "19.29",
+          "page": 669,
+          "focus": "Sección 19.5–19.7. Intermedio: analizar calor y trabajo en una compresión isotérmica."
+        },
+        {
+          "number": "19.33",
+          "page": 669,
+          "focus": "Sección 19.8. Intermedio: aplicar las relaciones adiabáticas y comprobar el calentamiento."
+        }
+      ]
+    }
+  ]
+}

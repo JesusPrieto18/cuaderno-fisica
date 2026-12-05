@@ -1,0 +1,386 @@
+Transcripción automática o manual de YouTube. Sin revisión editorial.
+Tiempos relativos al video; VTT original conservado.
+
+[00:00:06.900] no es exactamente la misma pregunta es
+[00:00:09.780] la misma respuesta
+[00:00:11.640] y me preguntan una cosa que tiene esa
+[00:00:16.049] respuesta es la misma que
+[00:00:22.590] ok
+[00:00:24.230] vamos a hacer para terminar
+[00:00:27.430] otro problema
+[00:00:31.440] que requiere un poco más de ingenio
+[00:00:50.610] total
+[00:00:52.829] y
+[00:01:15.440] esto también es un ejemplo de un parcial
+[00:01:18.280] pero es menos convencional
+[00:01:24.220] dice así se tiene una caja totalmente a
+[00:01:28.360] diabética
+[00:01:33.800] quiere decir que acá no entra ni sale
+[00:01:36.710] calor
+[00:01:38.310] y se tiene
+[00:01:40.420] un pistón también a diabético
+[00:01:52.990] que puede correr
+[00:01:55.540] a la derecha oa la izquierda
+[00:01:58.150] aquí se tienen n moles
+[00:02:01.610] de un gas
+[00:02:04.240] a una cierta presión
+[00:02:07.400] a un cierto volumen inicial y a una
+[00:02:10.970] cierta temperatura inicial y acá del
+[00:02:14.420] otro lado también se tienen n moles
+[00:02:18.640] a la misma presión igual volumen igual
+[00:02:23.260] temperatura
+[00:02:25.360] el volumen total del recinto es dos
+[00:02:29.860] veces cero
+[00:02:32.580] acá hay un gas en equilibrio térmico y
+[00:02:35.070] acá hay un gas en equilibrio térmico
+[00:02:38.090] entonces aquí a través d
+[00:02:43.280] esta resistencia eléctrica
+[00:02:49.180] se calienta este gas
+[00:02:52.080] se le mete calor a este gas a través de
+[00:02:54.960] un dispositivo aunque es una resistencia
+[00:02:57.660] eléctrica y entonces este gas se dilata
+[00:03:01.770] se dilata y el pistón se corre y dice
+[00:03:05.460] que la dilatación
+[00:03:11.810] dice que
+[00:03:17.480] se entra calor se calienta y se dilata
+[00:03:20.690] hasta que
+[00:03:22.830] la presión en el lado derecho
+[00:03:28.610] va de 0 a
+[00:03:35.310] veintisiete octavos
+[00:03:41.890] de cero
+[00:03:44.450] yo no voy a hacer el problema
+[00:03:48.849] numéricamente
+[00:03:53.620] entonces pregunta
+[00:03:57.470] pregunta
+[00:03:59.569] cuanto vale
+[00:04:02.410] la temperatura final en b
+[00:04:10.720] pregunta el trabajo realizado sobre be
+[00:04:19.150] la temperatura final de a
+[00:04:28.560] la cantidad de calor que entra en la
+[00:04:38.260] y la variación de entropía del gas
+[00:04:51.030] ese es el problema
+[00:04:53.699] entonces
+[00:04:57.740] recinto a
+[00:05:01.210] recinto b
+[00:05:05.380] entonces que tengo que pensar
+[00:05:08.140] evidentemente aquí se incorpora a calor
+[00:05:10.940] solo acá
+[00:05:13.510] esto
+[00:05:15.600] se dilata comprime el gas de la derecha
+[00:05:19.770] hasta que la presión de la derecha llega
+[00:05:22.500] a este valor
+[00:05:24.090] entonces lo primero que tengo que pensar
+[00:05:26.190] es que bueno él dice que la evolución es
+[00:05:29.820] lenta y que los sistemas inician y
+[00:05:32.820] finalizan ese es el estado final en un
+[00:05:36.449] estado de equilibrio
+[00:05:38.740] tengo que pensar que cuando finaliza la
+[00:05:42.310] expansión de la presión a ambos lados en
+[00:05:46.240] la misma se equilibra puesto que vuelve
+[00:05:49.810] a ser un estado de equilibrio este se
+[00:05:52.539] dilata comprime a este gas y la presión
+[00:05:56.410] a ambos lados del pistón es la misma de
+[00:05:58.720] lo contrario
+[00:06:00.260] se estaría desplazando a la derecha oa
+[00:06:02.570] la izquierda
+[00:06:03.639] muy bien entonces pasamos con la
+[00:06:06.669] evolución de fe
+[00:06:09.110] qué tipo de evolución va a ser ve
+[00:06:13.830] digan algo
+[00:06:20.060] oigo ofertas
+[00:06:27.889] perdón
+[00:06:35.000] no lo comprime el volumen se reduce
+[00:06:44.969] va a ser a diabética también lo que dice
+[00:06:47.849] no sé quién por qué porque no le entra
+[00:06:50.610] calor til para esas diabéticas
+[00:06:54.650] no le entra calor lo comprime sin meter
+[00:06:58.759] calor
+[00:07:00.190] y una compresión a diabética ve entonces
+[00:07:03.970] lo que puedo decir es que peso cero por
+[00:07:07.690] b sub zero a la gama
+[00:07:11.569] es igual a la voy a llamar
+[00:07:18.000] pese hubo uno a la presión final está
+[00:07:25.820] esta que es mayor b sub 1 por de sub 1 a
+[00:07:31.700] la gama
+[00:07:33.700] bueno
+[00:07:35.649] entonces
+[00:07:40.720] qué puedo decir puedo decir qué
+[00:07:50.409] esta es conocida entonces me queda que
+[00:07:53.319] peso 0 de subsidio a la gama es igual a
+[00:07:59.550] 27 octavos
+[00:08:02.660] dp sub zero por de su vino a la gama
+[00:08:09.009] o sea que de sub 1 a la gama
+[00:08:14.529] es
+[00:08:15.860] 8 de 27
+[00:08:20.930] por b sub zero a la gama
+[00:08:28.220] o sea que
+[00:08:33.440] este
+[00:08:37.590] esto me queda una
+[00:08:39.900] y tomé que es un exponencial porque
+[00:08:50.290] gamma
+[00:08:52.020] por el logaritmo
+[00:08:54.940] debes ubu no es igual
+[00:08:58.769] a logaritmo
+[00:09:02.290] de 8 sobre 27
+[00:09:07.089] más
+[00:09:09.240] gamma
+[00:09:12.050] el logaritmo desde su cero
+[00:09:15.260] quiere decir que el logaritmo de b sub
+[00:09:19.280] uno es
+[00:09:22.070] 1 sobre gamma
+[00:09:24.990] logaritmo de 8 sobre 27
+[00:09:31.550] este más el logaritmo
+[00:09:35.340] debes 10 quiere decir que de su 1 es
+[00:09:41.400] igual a el elevado a la logaritmo de b
+[00:09:47.610] sub zero más uno sobre gamma logaritmo
+[00:09:52.460] de 8 sobre 27
+[00:10:00.460] 8 sobre 27
+[00:10:05.220] qué
+[00:10:09.840] es dos tercios al curso pero
+[00:10:17.400] pero no sé si me sirve de mucho
+[00:10:20.790] de todas maneras no me voy a preocupar
+[00:10:23.240] demasiado en invertir esta relación
+[00:10:28.220] me queda una ecuación exponencial
+[00:10:33.279] en su forma reducir el sect
+[00:10:37.960] para sacar este gamma lo bajo con los
+[00:10:41.050] logaritmos y me va a quedar que la
+[00:10:43.450] inversa del logaritmo es un exponencial
+[00:10:46.890] que se hace en un 3 por 4 con una
+[00:10:49.870] calculadora
+[00:10:51.390] pero yo puedo calcular el volumen final
+[00:10:55.320] qué tiene esto
+[00:10:57.590] debido a la compresión isotérmica a
+[00:11:00.800] partir del dato de la presión final de
+[00:11:04.280] la cámara 1
+[00:11:06.140] conocido el volumen final de esta de
+[00:11:10.620] esta cámara puedo calcular el volumen
+[00:11:14.010] final de esta porque bueno por qué
+[00:11:21.690] esto sería de su mundo que en realidad
+[00:11:30.730] cuál sería el volumen final de la cámara
+[00:11:33.630] bueno el volumen final de la cámara de
+[00:11:37.360] su 1a
+[00:11:39.580] va a ser 90
+[00:11:43.850] menos de 1 b
+[00:11:47.990] verdad b sub zero el volumen de esta el
+[00:11:51.770] volumen de ésta
+[00:11:53.520] si este me queda con un volumen b 1 b
+[00:11:57.570] quiere decir que esta ocupa todo lo que
+[00:12:00.030] hay menos lo que ocupa la otra
+[00:12:03.190] o sea que yo puedo inferir el volumen de
+[00:12:06.430] la primera cámara
+[00:12:08.700] si conozco el volumen de la primera
+[00:12:10.830] cámara y la presión de la primera cámara
+[00:12:16.390] entonces como la presión de la primera
+[00:12:20.720] cámara peso 1a tiene que ser igual a la
+[00:12:25.790] presión pesó 1 que es igual a 27 octavos
+[00:12:34.940] p 0
+[00:12:37.610] con estos dos valores yo puedo calcular
+[00:12:40.490] la temperatura que alcanzó
+[00:12:45.760] puedo calcular la temperatura que
+[00:12:48.340] alcanzó el gas que en la cámara 1 fue
+[00:12:51.670] calentado por la resistencia porque de
+[00:12:54.580] sub 1 a fortes su 1a
+[00:13:00.050] es el número de moles
+[00:13:05.560] n
+[00:13:07.250] por r por de 1a
+[00:13:15.540] o sea yo puedo calcular el estado
+[00:13:18.480] termodinámico final
+[00:13:22.310] del gas en el estado a con lo cual ya
+[00:13:25.820] hace mucho se hace que aquí entró calor
+[00:13:29.060] el gas hizo trabajo etcétera etcétera
+[00:13:32.080] muy bien entonces la temperatura final
+[00:13:35.930] del gas en el compartimento de la
+[00:13:40.490] primera pregunta bueno como conozco en
+[00:13:45.080] realidad me olvidé disculpen
+[00:13:47.769] porque a partir de este dato
+[00:13:51.720] de la
+[00:13:53.520] presión final debe y el volumen final
+[00:13:57.180] debe podemos hacer exactamente lo mismo
+[00:13:59.910] que hice allí la presión
+[00:14:04.350] 1 en b
+[00:14:07.649] que este sub 12
+[00:14:10.279] por el volumen
+[00:14:13.080] 1 en b es igual a nr por la temperatura
+[00:14:20.130] de 1 en b y puedo calcular
+[00:14:25.630] la temperatura 1b
+[00:14:31.050] la temperatura a la que alcanza este gas
+[00:14:34.470] t 1 b
+[00:14:39.180] y de 1b
+[00:14:43.560] o sea al cabo del ingreso de calor puedo
+[00:14:46.830] calcular cuáles son las variables
+[00:14:48.630] termodinámicas en a y en be y de hecho
+[00:14:52.830] ya lo tengo casi todo listo porque ahora
+[00:14:55.529] conozco las variables termodinámicas
+[00:14:57.360] finales entonces ahora puede empezar a
+[00:15:00.120] ver cómo son las evoluciones
+[00:15:06.460] qué trabajo se hizo
+[00:15:09.480] esto la temperatura final en vez ya está
+[00:15:13.470] lo que yo sea mete uno ve
+[00:15:15.960] qué trabajo se hizo sobre be
+[00:15:20.940] como hago para calcular eso
+[00:15:27.420] como se trabajó sobre be
+[00:15:32.970] cómo
+[00:15:35.270] y no digo bien
+[00:15:37.930] sí
+[00:15:39.690] sí pero quiero saber cuánto trabajo se
+[00:15:43.560] le hizo
+[00:15:47.170] evidentemente entro trabajo lo hizo este
+[00:15:50.269] gas dilatándose se comprimió no cabe
+[00:15:53.000] duda
+[00:15:54.120] y fue una compresión diabética
+[00:16:00.250] no no la formula nada la formula
+[00:16:03.520] fórmulas son malas amigas de uno lo que
+[00:16:06.580] son buenos son los conceptos no las
+[00:16:08.320] fórmulas
+[00:16:12.780] conceptualizamos qué le pasó
+[00:16:16.080] entro trabajo no entro calor
+[00:16:22.620] se calentó
+[00:16:25.850] entonces
+[00:16:28.889] si se calentó
+[00:16:31.400] sin que entrara trabajo sin que entrara
+[00:16:34.460] calor fue porque entró trabajo que dice
+[00:16:37.760] el primer principio de la termodinámica
+[00:16:39.880] dice que la energía térmica que ingresa
+[00:16:43.400] en un sistema sirve para aumentar la
+[00:16:47.510] energía interna
+[00:16:49.920] y para que el sistema realice trabajo
+[00:16:53.820] 70
+[00:16:58.050] y sobre el sistema entro trabajo
+[00:17:02.100] esto negativo quien sí que esto tiene
+[00:17:05.309] que ser positivo lógico lo comprimirá se
+[00:17:08.250] calentó aumentó la temperatura hasta que
+[00:17:11.610] valor hasta este lo conozco entonces
+[00:17:15.510] cuánto vale el trabajo que ingresó el
+[00:17:18.569] aumento de energía interna
+[00:17:23.060] entonces w
+[00:17:27.459] más el aumento de energía interna de la
+[00:17:31.419] parte
+[00:17:33.059] ve
+[00:17:35.330] tiene que ser cero muy bien entonces el
+[00:17:40.010] aumento de energía interna en la parte
+[00:17:43.250] de vale el número de moles por la
+[00:17:47.480] capacidad molar a volumen constante por
+[00:17:52.100] la temperatura de uno menos la
+[00:17:56.019] temperatura de cero
+[00:18:02.740] está el acabo de calcular porque hice la
+[00:18:06.130] compresión a diabética calculé la el
+[00:18:09.370] volumen final con el volumen final y la
+[00:18:12.070] presión final calculé la temperatura
+[00:18:14.140] final perfecto
+[00:18:15.970] este es el aumento de energía de energía
+[00:18:18.429] interna debe bueno esto es igual a menos
+[00:18:25.140] el trabajo que entro
+[00:18:28.460] el trabajo que entró en negativo x este
+[00:18:32.840] menos me da ese más que es el aumento de
+[00:18:36.440] energía interna
+[00:18:37.840] muy bien entonces contexto el trabajo
+[00:18:42.159] que se hizo sobre la temperatura final
+[00:18:45.909] de a
+[00:18:48.440] bueno yo me entusiasmé con el problema y
+[00:18:51.020] se lo había calculado
+[00:18:53.309] porque como calculé el volumen final de
+[00:18:57.690] a partir del que había menos el final de
+[00:19:01.110] b
+[00:19:02.340] con el volumen y con la presión final
+[00:19:05.309] que es la misma en ambas partes calculé
+[00:19:07.860] la temperatura final de nada
+[00:19:13.630] ahora
+[00:19:15.100] cuánto calor entro en a
+[00:19:20.330] esa es una buena pregunta
+[00:19:23.389] cuánto calor ingreso en a
+[00:19:27.299] qué hace
+[00:19:29.760] bueno
+[00:19:31.750] le ingresa calor
+[00:19:37.590] se calienta
+[00:19:40.060] y realiza trabajo
+[00:19:43.380] entonces
+[00:19:45.940] el calor que ingresa en a
+[00:19:49.430] va a ser
+[00:19:51.630] en cd
+[00:19:55.309] por la temperatura final de a
+[00:19:59.330] menos de cero
+[00:20:05.810] el calor que ingresa una parte
+[00:20:09.900] aumenta la energía interna del sector y
+[00:20:14.580] puesto que se calienta con una
+[00:20:16.720] temperatura final que sea la cálculo más
+[00:20:20.950] que ese gas hace trabajo sobre ve cuanto
+[00:20:27.060] ese pero acá es positivo
+[00:20:30.980] porque es trabajo realizado por el gas
+[00:20:33.669] entonces cuánto es el trabajo realizado
+[00:20:37.490] por el gas
+[00:20:39.290] bueno ese trabajo realizado por el gas
+[00:20:41.600] va a aumentar la energía interna debe
+[00:20:44.059] bueno eso es lo que hace parte del calor
+[00:20:47.120] que ingresa en la entonces es n se ve
+[00:20:53.010] x
+[00:20:55.840] p
+[00:20:57.580] 1 - tercero
+[00:21:00.999] y en términos energéticos se entiende
+[00:21:03.339] muy bien el calor que entrena se usa en
+[00:21:07.239] aumentar la energía interna de a más
+[00:21:10.629] trabajar sobre ve siempre el trabajo que
+[00:21:14.169] se hace sobre be sólo se usa en aumentar
+[00:21:18.699] la energía interna debe
+[00:21:20.870] o sea en calentar
+[00:21:24.429] no tanto tanto como en calentar lo bueno
+[00:21:28.330] se calienta y se comprime
+[00:21:31.350] aquí está el balance bueno y qué falta
+[00:21:36.330] el cambio de entropía
+[00:21:40.450] el cambio de entropía de a
+[00:21:43.130] el cambio de entropía de a lo puedo
+[00:21:46.790] calcular
+[00:21:48.830] a partir de acá
+[00:21:52.900] delta s de y va a ser la integral
+[00:22:02.080] delta q
+[00:22:05.190] / t
+[00:22:29.309] que será igual
+[00:22:34.040] a la integral de n
+[00:22:38.169] se ve
+[00:22:40.029] dt sobre tech
+[00:22:43.180] desde cero
+[00:22:49.120] hasta de 1a
+[00:22:52.390] más
+[00:22:55.080] en ese de
+[00:22:57.750] diferencial t
+[00:23:00.960] sobre té
+[00:23:03.290] desde 30 hasta te uno ve o sea ese calor
+[00:23:10.220] que ingresa
+[00:23:12.390] va a dar lugar al incremento de energía
+[00:23:16.050] en allende a través de un calor que
+[00:23:19.770] entra en a
+[00:23:22.249] aumentando la energía interna
+[00:23:29.159] realizando trabajo pero el trabajo que
+[00:23:32.320] ingresa que realiza
+[00:23:34.940] es el aumento de energía interna debe
+[00:23:37.730] entonces por eso me aparece en estas dos
+[00:23:40.250] integrales porque este en el tacu este
+[00:23:44.270] delta q es
+[00:23:47.670] es el
+[00:23:49.430] de un
+[00:23:51.370] de a
+[00:23:53.470] más el w de a 7 w
+[00:23:59.920] de w
+[00:24:02.460] es el de un bebé
+[00:24:08.730] entonces sale con esta doble integral
+[00:24:11.280] que se decide hacer son dos logaritmos
+[00:24:14.179] desde 3º ate 1 b y desde el tercero a t
+[00:24:18.450] 1 el aumento de entropía del gas
+[00:24:29.639] antes de terminar
+[00:24:33.020] les quiero recordar
+[00:24:35.950] que a lo largo de que el miércoles
+[00:24:39.960] vamos a tener examen
+[00:24:43.850] y quiero que todos tengamos un
+[00:24:46.190] reconocimiento con el amigo jorge
+[00:24:56.750] jorge
+[00:24:58.900] jorge se merece el aplauso estuvo todo
+[00:25:02.590] el curso a la hora que comenzaba se iba
+[00:25:06.700] cuando terminaba no hizo ruido no
+[00:25:10.210] interrumpió hizo bien su trabajo así que
+[00:25:14.290] la verdad que le estamos francamente
+[00:25:16.680] reconocidos los estudiantes y sobre todo
+[00:25:19.420] porque los futuros estudiantes es es muy
+[00:25:22.930] agradable que en la universidad se
+[00:25:25.810] puedan aunar esfuerzos de gente que
+[00:25:28.870] proviene de distintas formaciones con
+[00:25:31.990] distintas experiencias y con distintos
+[00:25:35.140] objetivos muchísimas gracias jorge

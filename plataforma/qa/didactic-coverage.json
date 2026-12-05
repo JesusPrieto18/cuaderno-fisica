@@ -1,0 +1,146 @@
+[
+  {
+    "page": "cinetica-gas-ideal-mol-avogadro",
+    "concept_sections": 5,
+    "new_figures": 6,
+    "derivation_steps": 4
+  },
+  {
+    "page": "cinetica-modelo-molecular-presion",
+    "concept_sections": 5,
+    "new_figures": 6,
+    "derivation_steps": 4
+  },
+  {
+    "page": "cinetica-temperatura-rapidez-rms",
+    "concept_sections": 5,
+    "new_figures": 6,
+    "derivation_steps": 5
+  },
+  {
+    "page": "cinetica-equiparticion-grados-libertad",
+    "concept_sections": 4,
+    "new_figures": 5,
+    "derivation_steps": 4
+  },
+  {
+    "page": "cinetica-capacidades-calorificas",
+    "concept_sections": 4,
+    "new_figures": 5,
+    "derivation_steps": 4
+  },
+  {
+    "page": "cinetica-limites-y-aplicaciones",
+    "concept_sections": 5,
+    "new_figures": 6,
+    "derivation_steps": 4
+  },
+  {
+    "page": "hidrostatica-fluidos-y-densidad",
+    "concept_sections": 4,
+    "new_figures": 5,
+    "derivation_steps": 3
+  },
+  {
+    "page": "hidrostatica-presion-y-equilibrio-hidrostatico",
+    "concept_sections": 4,
+    "new_figures": 5,
+    "derivation_steps": 4
+  },
+  {
+    "page": "hidrostatica-manometros",
+    "concept_sections": 4,
+    "new_figures": 5,
+    "derivation_steps": 3
+  },
+  {
+    "page": "hidrostatica-pascal-y-prensa-hidraulica",
+    "concept_sections": 5,
+    "new_figures": 6,
+    "derivation_steps": 4
+  },
+  {
+    "page": "hidrostatica-arquimedes-y-peso-aparente",
+    "concept_sections": 4,
+    "new_figures": 5,
+    "derivation_steps": 4
+  },
+  {
+    "page": "hidrostatica-flotacion-y-carga",
+    "concept_sections": 4,
+    "new_figures": 5,
+    "derivation_steps": 4
+  },
+  {
+    "page": "calor-temperatura-equilibrio-escalas",
+    "concept_sections": 5,
+    "new_figures": 5,
+    "derivation_steps": 0
+  },
+  {
+    "page": "calor-calor-capacidad-equivalente",
+    "concept_sections": 4,
+    "new_figures": 5,
+    "derivation_steps": 4
+  },
+  {
+    "page": "calor-calorimetria-cambios-fase",
+    "concept_sections": 3,
+    "new_figures": 4,
+    "derivation_steps": 4
+  },
+  {
+    "page": "calor-trabajo-pv-trayectoria",
+    "concept_sections": 4,
+    "new_figures": 5,
+    "derivation_steps": 4
+  },
+  {
+    "page": "calor-primera-ley-signos",
+    "concept_sections": 4,
+    "new_figures": 5,
+    "derivation_steps": 4
+  },
+  {
+    "page": "calor-procesos-termodinamicos",
+    "concept_sections": 5,
+    "new_figures": 6,
+    "derivation_steps": 5
+  },
+  {
+    "page": "entropia-direccion-y-reversibilidad",
+    "concept_sections": 4,
+    "new_figures": 5,
+    "derivation_steps": 3
+  },
+  {
+    "page": "entropia-enunciados-y-maquinas",
+    "concept_sections": 4,
+    "new_figures": 5,
+    "derivation_steps": 3
+  },
+  {
+    "page": "entropia-refrigeradores-y-bombas",
+    "concept_sections": 3,
+    "new_figures": 4,
+    "derivation_steps": 3
+  },
+  {
+    "page": "entropia-carnot-y-limites",
+    "concept_sections": 3,
+    "new_figures": 4,
+    "derivation_steps": 4
+  },
+  {
+    "page": "entropia-calcular-entropia",
+    "concept_sections": 4,
+    "new_figures": 5,
+    "derivation_steps": 4
+  },
+  {
+    "page": "entropia-balances-y-desigualdad",
+    "concept_sections": 6,
+    "new_figures": 7,
+    "derivation_steps": 4
+  }
+]

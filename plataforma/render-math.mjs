@@ -1,0 +1,37 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {parseHTML} from 'linkedom';
+import katex from 'katex';
+const root=path.dirname(fileURLToPath(import.meta.url)), dist=path.join(root,'dist');
+const checkOnly=process.argv.includes('--check');
+const errors=[], counts={pages:0,expressions:0,display:0,inline:0};
+for(const name of fs.readdirSync(dist).filter(x=>x.endsWith('.html'))){
+ const file=path.join(dist,name),source=fs.readFileSync(file,'utf8');
+ const {document}=parseHTML(source);
+ for(const el of document.querySelectorAll('[data-tex]')){
+  const tex=el.getAttribute('data-tex');
+  const display=el.classList.contains('equation')||el.getAttribute('data-display')==='true';
+  try{
+   const rendered=katex.renderToString(tex,{displayMode:display,throwOnError:true,strict:'error',trust:false,output:'htmlAndMathml',maxExpand:1000});
+   el.innerHTML=rendered;el.setAttribute('data-math-rendered','true');counts.expressions++;counts[display?'display':'inline']++;
+  }catch(e){errors.push({page:name,tex,error:e.message});}
+ }
+ if(!document.querySelector('link[data-katex]')){
+  const link=document.createElement('link');link.rel='stylesheet';link.href='assets/katex/katex.min.css';link.setAttribute('data-katex','');document.head.append(link);
+ }
+ if(!document.querySelector('link[href="math-layout.css"]')){const link=document.createElement('link');link.rel='stylesheet';link.href='math-layout.css';document.head.append(link);}
+ const prior=document.querySelector('link[href="reading.css"]');if(prior)prior.remove();const reading=document.createElement('link');reading.rel='stylesheet';reading.href='reading.css';document.head.append(reading);
+ const oldCourse=document.querySelector('link[href="course.css"]');if(oldCourse)oldCourse.remove();const courseStyle=document.createElement('link');courseStyle.rel='stylesheet';courseStyle.href='course.css';document.head.append(courseStyle);
+ if(!checkOnly)fs.writeFileSync(file,document.toString());
+ counts.pages++;
+}
+fs.mkdirSync(path.join(root,'qa'),{recursive:true});
+fs.writeFileSync(path.join(root,'qa/math-report.json'),JSON.stringify({version:katex.version,...counts,errors},null,2));
+if(errors.length){console.error(JSON.stringify(errors,null,2));process.exitCode=1}else console.log(JSON.stringify({version:katex.version,...counts,errors:0}));
+if(!checkOnly){
+ const target=path.join(dist,'assets/katex');fs.mkdirSync(target,{recursive:true});
+ fs.copyFileSync(path.join(root,'node_modules/katex/dist/katex.min.css'),path.join(target,'katex.min.css'));
+ fs.cpSync(path.join(root,'node_modules/katex/dist/fonts'),path.join(target,'fonts'),{recursive:true});
+ fs.copyFileSync(path.join(root,'node_modules/katex/LICENSE'),path.join(target,'LICENSE'));
+}

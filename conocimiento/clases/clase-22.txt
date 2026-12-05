@@ -1,0 +1,84 @@
+CLASE 22: Capacidades caloríficas y primera ley
+
+BASE DE CONOCIMIENTO DEPURADA
+Edición conceptual de los subtítulos: no es una cita literal ni una transcripción palabra por palabra.
+5/5 partes con subtítulos. Se conservan el enfoque, las demostraciones y los ejemplos identificados.
+La notación se normaliza y las correcciones se distinguen del dictado original.
+
+1. GRADOS DE LIBERTAD Y CAPACIDADES MOLARES
+
+En el régimen clásico, cada grado de libertad cuadrático activo aporta (1/2)k_B T por molécula. Para f grados activos, el modelo da U = (f/2)nRT y C_V,m = (f/2)R.
+
+Un gas ideal monoatómico tiene tres grados traslacionales: U = (3/2)nRT y C_V,m = (3/2)R. Para una molécula diatómica lineal, en el intervalo donde son activas la traslación y dos rotaciones pero no la vibración, f ≈ 5 y C_V,m ≈ (5/2)R. Las capacidades pueden cambiar con la temperatura al activarse otros modos; los valores no se aplican a todo régimen ni a sólidos y líquidos por simple analogía.
+
+C_V,m y C_p,m se expresan en J/(mol K). El calor específico por masa se expresa en J/(kg K). Para evitar la ambigüedad oral entre C y c, aquí los subíndices identifican también la base molar.
+
+Referencias de la clase:
+- Parte 1, 16:00–30:10: https://www.youtube.com/watch?v=dX8yJO3ySYI&t=960s
+- Parte 2, 00:00–11:00: https://www.youtube.com/watch?v=2ZUxWgl1yuU&t=0s
+
+2. PRIMERA LEY Y CONVENCIÓN DE SIGNOS
+
+Se adopta la convención de la clase: Q > 0 si entra calor al sistema y W > 0 si el sistema realiza trabajo sobre el entorno. Entonces:
+
+  Q = Delta U + W; equivalentemente, Delta U = Q - W.
+
+U es función de estado: su diferencia depende de los estados inicial y final. Q y W dependen del proceso. No son propiedades almacenadas en un estado. Dos caminos entre los mismos estados tienen el mismo Delta U y pueden tener distintos Q y W.
+
+En un ciclo, Delta U = 0, por lo que Q_neto = W_neto. El área encerrada en el plano p–V representa el trabajo neto cuando el recorrido corresponde a estados y presiones de frontera bien definidos.
+
+Para un gas ideal, dU = n C_V,m(T)dT. Si C_V,m es constante, Delta U = n C_V,m(T_f-T_i). Escribir U = n C_V,m T presupone además una elección de referencia; la relación físicamente necesaria para los ejercicios es la de diferencias de energía.
+
+Referencias de la clase:
+- Parte 2, 11:00–25:00: https://www.youtube.com/watch?v=2ZUxWgl1yuU&t=660s
+- Parte 4, 00:00–10:00: https://www.youtube.com/watch?v=wNxbdohj65M&t=0s
+
+3. EXPANSIÓN LIBRE FRENTE A ISOTÉRMICA REVERSIBLE
+
+En una expansión libre hacia el vacío dentro de un recipiente aislado, p_exterior = 0 y no se realiza trabajo de frontera: W = 0. Como Q = 0, la primera ley da Delta U = 0. Para un gas ideal, la temperatura final coincide con la inicial.
+
+Eso no convierte al proceso en una isoterma reversible. Durante la expansión no tiene por qué existir una presión uniforme del gas ni una sucesión de estados de equilibrio. Solo se comparan los estados inicial y final.
+
+Una expansión isotérmica reversible entre los mismos volúmenes tiene W = nRT ln(V_f/V_i) y Q = W. Ambas pueden conectar los mismos estados del gas ideal, pero intercambian cantidades diferentes de calor y trabajo.
+
+Referencias de la clase:
+- Parte 2, 25:00–29:59: https://www.youtube.com/watch?v=2ZUxWgl1yuU&t=1500s
+- Parte 3, 00:00–02:49: https://www.youtube.com/watch?v=IAvvTAm-IEY&t=0s
+- Parte 4, 00:00–04:00: https://www.youtube.com/watch?v=wNxbdohj65M&t=0s
+
+4. EJEMPLO DE DOS CAMINOS ENTRE I Y F
+
+Por el camino I–A–F entran 50 cal y el gas realiza 20 cal de trabajo. Así, U_F-U_I = 30 cal.
+
+Por I–B–F entran 36 cal. Como los extremos son los mismos, W_IBF = 36-30 = 6 cal. Para volver de F a I por la trayectoria curva se da W_FI = -13 cal, de modo que Q_FI = -30-13 = -43 cal: el sistema entrega 43 cal al entorno.
+
+El ejercicio también da U_I = 10 cal y U_B = 22 cal. Entonces U_F = 40 cal. Como B–F ocurre a volumen constante, todo el trabajo de 6 cal del camino I–B–F corresponde a I–B. Resulta Q_IB = (22-10)+6 = 18 cal y Q_BF = 40-22 = 18 cal.
+
+La solución se obtiene combinando datos del proceso con diferencias de una función de estado. No hace falta inventar coordenadas numéricas del diagrama que no se hayan suministrado.
+
+Referencias de la clase:
+- Parte 4, 10:00–26:00: https://www.youtube.com/watch?v=wNxbdohj65M&t=600s
+
+5. PROCESOS Y DEDUCCIÓN DE LA ADIABÁTICA REVERSIBLE
+
+Isócoro: V constante, W = 0 y Q = Delta U. Isobárico cuasiestático: p constante, W = p(V_f-V_i). Isotérmico para gas ideal: T constante, Delta U = 0. Adiabático: Q = 0; si el gas realiza trabajo, disminuye su energía interna.
+
+Para un gas ideal en una adiabática reversible con capacidades molares constantes:
+
+  0 = n C_V,m dT + p dV.
+  p dV + V dp = nR dT, a partir de pV = nRT.
+  C_V,m V dp + (C_V,m + R)p dV = 0.
+  dp/p = -gamma dV/V, con gamma = (C_V,m + R)/C_V,m.
+  pV^gamma = constante.
+
+También TV^(gamma-1) = constante. Con C_p,m - C_V,m = R, gamma = C_p,m/C_V,m. Estas leyes de potencia no se deducen para cualquier proceso adiabático irreversible. En particular, la expansión libre aislada no sigue esa curva.
+
+Referencias de la clase:
+- Parte 4, 26:00–30:20: https://www.youtube.com/watch?v=wNxbdohj65M&t=1560s
+- Parte 5, 00:00–12:08: https://www.youtube.com/watch?v=yk9dRsYytGU&t=0s
+
+CRITERIO DE USO
+
+Usar esta edición como fuente pedagógica principal del curso. Los libros apoyan la comprobación física.
+Las notas personales del usuario aún no se han incorporado. Los huecos no equivalen a temas que el profesor haya omitido.
+Consultar el registro de correcciones y cobertura antes de convertir un fragmento en una explicación o un ejercicio web.

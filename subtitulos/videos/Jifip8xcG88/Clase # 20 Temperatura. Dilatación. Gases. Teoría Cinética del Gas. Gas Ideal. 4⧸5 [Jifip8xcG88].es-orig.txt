@@ -1,0 +1,480 @@
+Transcripción automática o manual de YouTube. Sin revisión editorial.
+Tiempos relativos al video; VTT original conservado.
+
+[00:00:01.000] como la masa de esa molécula relativa a
+[00:00:04.759] la doceava parte de la que corresponde
+[00:00:09.200] al átomo de carbono
+[00:00:11.400] 12 Entonces el número de moles de
+[00:00:15.080] sustancia que es la masa sobre el peso
+[00:00:20.880] molecular se asocia con frecuencia a
+[00:00:25.680] otro
+[00:00:28.960] número que es el número de
+[00:00:33.360] abogadro así como el número de moles es
+[00:00:36.680] la masa de una cantidad de sustancia
+[00:00:39.239] sobre su peso molecular es igual al
+[00:00:42.480] número de elementos individuales que
+[00:00:44.960] tiene sobre el número de abogadro donde
+[00:00:48.840] el número de
+[00:00:51.320] abogadro es 6 por 10 a la
+[00:00:56.840] 23 es un número
+[00:01:01.399] 6,6 habitualmente conocido como la
+[00:01:04.600] docena de los químicos los químicos en
+[00:01:07.479] lugar de comprar las cosas por docena eh
+[00:01:10.560] una docena de huevos una docena de de de
+[00:01:14.040] naranjas una docena de manzana para
+[00:01:16.840] ellos la unidad la docena es el número
+[00:01:19.799] de abogadro Qué es el número de abogadro
+[00:01:22.759] 6 por 10 a la
+[00:01:24.759] 23 y el número de
+[00:01:28.920] abogado partícul siempre es un mol o
+[00:01:34.280] sea Qué es un mol de fósforos 6 por 10 a
+[00:01:39.240] la 23 fósforos Qué es un mol de perros 6
+[00:01:44.280] por 10 a la 23 perros Qué es un mol de
+[00:01:48.280] vacas 6 por 10 a la 23
+[00:01:52.399] vacas resulta que es el número de
+[00:01:55.799] partículas
+[00:02:00.119] hay cuando esto es un es el número de
+[00:02:03.560] partículas que hay en una cantidad de
+[00:02:06.240] masa que es tantos gramos como su peso
+[00:02:10.560] molecular cuando tengo 4 gr de helio
+[00:02:16.319] cuyo peso molecular es
+[00:02:19.239] 4 tengo un mol de helio que es 6 por 10
+[00:02:23.400] a la
+[00:02:25.239] 23 moléculas de helio de helio 2
+[00:02:29.959] Muy bien Entonces eso para recordarles
+[00:02:33.319] De dónde viene el número de moles el
+[00:02:35.360] número de moles es un número Ah el
+[00:02:38.959] número de moles es 1 mol o 2 moles o 2,7
+[00:02:42.519] moles y cada mol tiene 6 por 10 a la 23
+[00:02:47.400] elementos de esos que
+[00:02:51.680] componen mi cantidad de gas encerrada
+[00:02:55.920] acá muy bien este r es una constante
+[00:02:59.920] llamada La constante de los gases Ah y n
+[00:03:04.720] es el número de moles de gas encerrado
+[00:03:09.040] ahí adentro es el número de
+[00:03:16.519] veces el
+[00:03:18.440] número de es el número de
+[00:03:23.239] veces multiplicado por 6 * 10 a la 23
+[00:03:27.239] que me da el número de partículas que
+[00:03:28.680] tengo ahí adentro
+[00:03:31.640] Okay volvamos a mi
+[00:03:35.599] ejemplo cuánto trabajo le puedo sacar a
+[00:03:39.560] un
+[00:03:40.599] gas supongamos que yo tengo un gas que
+[00:03:43.319] evoluciona y que se
+[00:03:48.040] dilata si el gas se
+[00:03:50.879] dilata y
+[00:03:54.480] aumenta en diferencial x
+[00:04:02.799] Eso quiere decir que yo voy a
+[00:04:07.599] tener que el gas ha hecho un cierto
+[00:04:13.159] trabajo Por qué bueno
+[00:04:17.040] porque ha realizado una
+[00:04:21.240] fuerza a lo largo de una cierta
+[00:04:26.880] distancia qué fuerza
+[00:04:29.919] y la fuerza que está
+[00:04:32.639] siempre en contacto con el pistón que
+[00:04:36.560] vale
+[00:04:37.560] Cuánto
+[00:04:40.400] vale la presión por el área del
+[00:04:45.880] pistón quiere decir que si las el pistón
+[00:04:49.840] se dilata o se corre o se desplaza una
+[00:04:54.880] cantidad diferencial x este gas ha
+[00:04:58.479] realizado un cierto trabajo sobre esta
+[00:05:01.440] tapa que es la fuerza que ha hecho a lo
+[00:05:04.720] largo de la distancia que se ha
+[00:05:06.880] desplazado Y esa fuerza es el producto
+[00:05:10.039] de la presión por el
+[00:05:12.479] área quiere
+[00:05:17.080] decir que el diferencial de trabajo que
+[00:05:20.160] ha
+[00:05:21.759] hecho es igual a la
+[00:05:26.280] presión por
+[00:05:30.400] el diferencial de volumen que ha
+[00:05:35.919] aumentado ese gas en el
+[00:05:43.759] recinto Entonces cuál es el trabajo
+[00:05:46.639] Total que
+[00:05:47.919] realiza cuando va desde una situación
+[00:05:51.560] inicial a una situación final el trabajo
+[00:05:55.680] Total que
+[00:05:57.319] realiza será igual
+[00:06:00.800] a la
+[00:06:01.840] integral de la presión por el cambio de
+[00:06:04.840] volumen desde la situación 1 a la
+[00:06:07.960] situación dos ya vamos a ver en qué
+[00:06:11.199] variables voy a expresar ese estado
+[00:06:14.599] termodinámico 1 y
+[00:06:18.440] 2 entonces el cambio de trabajo
+[00:06:23.599] realizado de 1 a
+[00:06:26.479] 2 esta integral
+[00:06:29.960] tiene que ser igual a la integral de p
+[00:06:33.919] por el cambio de presión pero en cada
+[00:06:36.120] estado de
+[00:06:37.880] equilibrio la presión es igual a
+[00:06:41.919] nrt ent
+[00:06:51.440] b donde n es el número de moles de gas
+[00:06:54.919] encerrado r la constante de los gases t
+[00:06:58.919] es la atura a la que se encuentra el
+[00:07:01.360] recinto y b es el volumen
+[00:07:05.639] encerrado desde el volumen B sub1 hasta
+[00:07:09.840] el volumen b
+[00:07:12.319] sub2
+[00:07:13.840] y si la expansión es
+[00:07:19.120] isotérmica O sea si esta temperatura no
+[00:07:24.080] cambia en la expansión
+[00:07:29.879] si se cumple esta condición si la
+[00:07:33.599] expansión es
+[00:07:35.160] isotérmica
+[00:07:37.560] Entonces esto me va a quedar nr por T T
+[00:07:42.120] sale fuera el número de moles es siempre
+[00:07:44.919] el mismo la constante de los gases como
+[00:07:47.479] su nombre lo indica es constante eso
+[00:07:50.280] queda igual a la integral de diferencial
+[00:07:52.560] B sobre B entre v sub1 y b sub2
+[00:08:00.759] quiere decir que el trabajo realizado
+[00:08:03.080] por el gas es igual a n * r por t por el
+[00:08:09.879] logaritmo del
+[00:08:12.840] volumen entre V sub 1 y b sub2 o lo que
+[00:08:17.639] es lo
+[00:08:18.720] mismo Delta
+[00:08:23.199] W igual a n por r * t por
+[00:08:29.960] logaritmo del volumen final sobre el
+[00:08:33.839] volumen
+[00:08:36.880] inicial y llego a una expresión
+[00:08:40.519] analítica que me permite
+[00:08:45.399] relacionar la temperatura a la cual se
+[00:08:49.160] se produjo la
+[00:08:51.040] evolución el volumen final el volumen
+[00:08:56.760] inicial trabajo realizado por la
+[00:08:59.720] expansión isotérmica del gas O sea el
+[00:09:03.160] gas se ha dilatado a temperatura
+[00:09:06.839] constante se ha
+[00:09:09.160] dilatado y realiza un trabajo que
+[00:09:13.079] depende de Cuánto vale la temperatura y
+[00:09:15.600] los
+[00:09:16.480] extremos de volumen fíjense que si la
+[00:09:20.360] temperatura es
+[00:09:26.040] constante si la temperatura es constante
+[00:09:29.959] yo puedo expresar hacer un
+[00:09:32.120] gráfico de cómo va la
+[00:09:36.480] presión por el
+[00:09:53.800] volumen ecuación general de estado de
+[00:09:56.519] los
+[00:09:57.399] gases Cómo se obtiene esto
+[00:10:00.399] experimentalmente Solo es
+[00:10:03.600] válida para los gases llamados ideales
+[00:10:07.440] que son los que siguen esta
+[00:10:09.839] forma
+[00:10:13.079] muchos en un cierto Rango de volumenes y
+[00:10:16.760] temperaturas si la temperatura es
+[00:10:20.160] constante fíjense que la presión por el
+[00:10:23.079] volumen es una constante quiere decir
+[00:10:26.839] que es una curva así
+[00:10:33.519] el producto de estas dos cosas es
+[00:10:35.399] constante cuando aumenta el volumen
+[00:10:37.880] disminuye la presión quiere decir que si
+[00:10:41.519] pasa del volumen
+[00:10:44.320] un al volumen
+[00:10:48.680] 2s Esta es la
+[00:10:51.279] línea
+[00:10:53.720] de de Estados ocupados por el gas
+[00:11:00.720] constante esto se llama una
+[00:11:05.320] isoterma porque el gas evoluciona a
+[00:11:08.120] temperatura constante es obligado que lo
+[00:11:11.320] haga Así no puede evolucionar a
+[00:11:14.680] temperatura constante o con temperatura
+[00:11:16.880] variable pero en este caso particular se
+[00:11:20.360] dice que el sistema evoluciona a
+[00:11:22.839] temperatura constante
+[00:11:25.440] entonces la evolución del gas desde est
+[00:11:29.360] presión
+[00:11:30.920] inicial a esta presión
+[00:11:35.200] final el gas
+[00:11:38.399] disminuye la
+[00:11:40.240] presión aumenta el volumen el gas se
+[00:11:43.720] expande la temperatura es siempre la
+[00:11:46.760] misma y realiza un trabajo
+[00:11:50.600] mecánico que está dado por esta
+[00:11:53.279] expresión tanto mayor cuanto mayor sea
+[00:11:57.120] la diferencia de volúmenes tanto mayor
+[00:11:59.920] cuanto mayor sea la temperatura
+[00:12:01.680] constante del gas entonces prestemos
+[00:12:04.600] atención a esto porque el gas
+[00:12:07.440] trabaja se expande y me da trabajo si yo
+[00:12:11.519] soy capaz de canalizar esa
+[00:12:15.120] expansión en la obtención de energía
+[00:12:19.360] mecánica
+[00:12:21.279] esta voy bien porque le estoy sacando
+[00:12:28.160] trabajo a una masa de gas que está
+[00:12:31.680] encerrada en un cilindro pues vamos a
+[00:12:34.079] ver cómo voy a hacer para hacerlo y
+[00:12:37.320] hacerlo de manera repetitiva Cuánto vale
+[00:12:40.480] el
+[00:12:41.399] trabajo el trabajo
+[00:12:45.959] vale la
+[00:12:48.240] integral de p diferencial B O sea vale
+[00:12:54.760] el área
+[00:13:02.920] no perdón porque no basta
+[00:13:08.040] allí basta
+[00:13:11.959] acá
+[00:13:14.680] vale el área bajo la
+[00:13:22.160] curva Esta es la cantidad de trabajo
+[00:13:31.360] Esa es la cantidad de trabajo
+[00:13:39.720] realizada muy
+[00:13:44.639] bien esta Entonces es la
+[00:13:48.399] visión
+[00:13:50.920] experimental
+[00:13:55.079] de la
+[00:13:58.040] termodinámica
+[00:13:59.560] fenomenológica
+[00:14:01.639] en expresada en términos de variables de
+[00:14:08.279] estado es lo que se llama la
+[00:14:10.800] termodinámica
+[00:14:12.639] clásica que a través de estas variables
+[00:14:15.600] de estado que las tomas de la
+[00:14:18.000] experiencia predice y permite calcular
+[00:14:21.959] cuánto vale por
+[00:14:24.759] ejemplo el trabajo que puedo obtener de
+[00:14:27.800] la expansión de un gas
+[00:14:32.639] Ahora hay otra manera de hacer las
+[00:14:36.120] cosas hay una manera que recurre a
+[00:14:40.639] conceptos de la
+[00:14:42.480] mecánica de la mecánica
+[00:14:45.040] elemental no tanto a estas llamadas
+[00:14:47.839] variables de estado que son
+[00:14:50.720] macroscópicas que son generales la
+[00:14:53.480] presión de todo el gas el volumen la
+[00:14:55.880] temperatura sino una visión del gas
+[00:15:00.959] como un conjunto de
+[00:15:04.399] partículas que con distintas
+[00:15:07.199] velocidades
+[00:15:08.880] interactúan con el
+[00:15:12.120] recinto esa otra visión se
+[00:15:15.920] llama la visión estadística
+[00:15:48.120] a través de variables de
+[00:15:54.360] estado Yo llego a la conclusión
+[00:15:56.759] experimentalmente de es
+[00:16:03.160] entre las variables así
+[00:16:05.160] definidas Pero hay una visión
+[00:16:20.560] estadística que ve el gas desde otro
+[00:16:24.079] punto de
+[00:16:26.880] vista y extraordinariamente
+[00:16:30.800] rica y Esa visión estadística se llama
+[00:16:36.040] la
+[00:16:38.759] teoría
+[00:16:44.399] cinética del
+[00:16:50.680] gas la teoría cinética lo describe de la
+[00:16:54.000] siguiente manera
+[00:16:59.720] es el es un extraordinario
+[00:17:03.240] ejemplo de cómo se
+[00:17:06.160] hace un modelo físico aproximado para
+[00:17:10.720] empezar
+[00:17:12.760] pero que va a tener consecuencias
+[00:17:15.880] extraordinarias y va a ser
+[00:17:17.760] extraordinariamente
+[00:17:22.000] predictivo toma en
+[00:17:25.199] cuenta que el gas ideal me tengo que
+[00:17:27.880] copiar una serie de hipótesis que
+[00:17:32.120] hace que se trata de Un gas
+[00:17:41.840] ideal tal
+[00:17:47.320] que es un sistema de
+[00:17:57.440] partículas y y ese sistema de partículas
+[00:18:00.480] se las va a considerar con ciertas
+[00:18:03.600] hipótesis para
+[00:18:06.480] empezar las hipótesis
+[00:18:09.159] son
+[00:18:11.159] primero se trata de moléculas
+[00:18:19.880] iguales O sea no esan permitidas todavía
+[00:18:24.159] las mezclas eh de nitrógeno con
+[00:18:27.799] hidrógeno vamos a suponer que tengo un
+[00:18:29.640] gas de partículas que son todas
+[00:18:33.480] iguales vamos a esperar que estos
+[00:18:35.600] señores que se tienen que ir se
+[00:18:40.919] vayan para que haya menos
+[00:18:49.600] ruido yo les he pedido que en general se
+[00:18:52.240] sienten en los extremos per algunos de
+[00:18:54.480] ustedes no lo quieren entender
+[00:19:04.400] Okay muchas
+[00:19:06.280] gracias todas moléculas
+[00:19:11.520] iguales se mueven al
+[00:19:22.440] azar o sea son todas
+[00:19:27.400] independientes y y se mueven totalmente
+[00:19:29.559] al
+[00:19:34.679] azar hay un número
+[00:19:40.840] grande de
+[00:19:48.360] moléculas no son ni una docena ni una
+[00:19:52.039] centena son del orden de potencias de
+[00:19:55.679] 10 número de abogadro la mitad número de
+[00:19:59.120] abogadro que sigue siendo enorme eh un
+[00:20:02.000] décimo del número de abogadro en lugar
+[00:20:04.640] de ser 10 a la 23 10 a la 22 un
+[00:20:07.840] centésimo 10 a la 21 sigue siendo un
+[00:20:10.520] número enorme hay
+[00:20:15.559] muchas el volumen de las
+[00:20:22.320] moléculas es mucho menor que el volumen
+[00:20:26.760] del gas O se están encerradas en un
+[00:20:31.720] recipiente muy muy muy muy muy grande
+[00:20:34.720] respecto a sus
+[00:20:36.919] dimensiones Recuerden que ellas tienen
+[00:20:39.159] del orden
+[00:20:40.880] de 10 a la men 15
+[00:20:44.120] Met más o
+[00:20:47.280] menos y cuando hay
+[00:20:53.280] colisiones las colisiones son elásticas
+[00:20:59.200] Recuerden que las colisiones elásticas
+[00:21:01.240] eran colisiones que
+[00:21:07.159] implicaban conservación de momento y
+[00:21:10.640] energía cinética o sea las colisiones
+[00:21:14.760] van a dar lugar a que se
+[00:21:17.919] conserve el momento y la energía
+[00:21:20.400] cinética en la
+[00:21:23.480] colisión Entonces mi argumento va a ser
+[00:21:26.120] el siguiente
+[00:21:29.279] vamos a suponer que tengo una caja que
+[00:21:32.679] encierra esas
+[00:21:34.840] moléculas de longitud
+[00:21:38.039] l empecemos por una caja
+[00:21:41.799] cúbica Y
+[00:21:43.960] entonces una
+[00:21:46.760] molécula que tiene momento
+[00:21:50.240] p choca contra la
+[00:21:53.120] pared y sale con un momento menos p
+[00:21:59.320] esto es si p es el momento
+[00:22:08.679] inicial el momento
+[00:22:12.000] final es menos
+[00:22:15.600] mv en
+[00:22:18.600] I la colisión de una molécula con un
+[00:22:22.159] objeto que tiene una masa muchísimo
+[00:22:24.120] mayor implica con conservación de
+[00:22:27.400] energía cinética y con conservación de
+[00:22:29.240] momento la reflexión de la molécula en
+[00:22:32.120] la dirección en la que venía quiere
+[00:22:34.880] decir que el cambio de
+[00:22:37.919] momento para esa
+[00:22:40.960] colisión es dos
+[00:22:44.600] veces
+[00:22:46.360] m menos dos veces
+[00:22:50.440] m
+[00:22:53.360] V en la dirección
+[00:22:56.640] y muy bien
+[00:22:59.880] vamos a suponer que la molécula Estaba
+[00:23:02.080] inicialmente
+[00:23:03.600] acá va y
+[00:23:08.159] vuelve cuánto tiempo tarde en ir y
+[00:23:12.000] volver bueno el tiempo que tarda en ir y
+[00:23:17.720] volver
+[00:23:23.000] será dos veces la longitud de la caja
+[00:23:29.039] l + l es
+[00:23:34.240] 2l dividida la
+[00:23:37.400] velocidad a la cual se
+[00:23:42.559] mueve Ese es el tiempo que tarda una
+[00:23:45.679] molécula en ir y
+[00:23:47.200] volver si estaba aquí recorre l + l 2 l
+[00:23:53.480] con una velocidad d va a ganar va a
+[00:23:57.440] recorrer 2 l y va a tardar un tiempo
+[00:24:00.720] Delta
+[00:24:03.640] t quiere decir que el cambio de
+[00:24:08.120] momento voy a sacar el sombrero de
+[00:24:11.080] vector por unidad de
+[00:24:14.640] tiempo va a ser
+[00:24:17.480] 2 m
+[00:24:22.080] V sobre
+[00:24:24.559] 2l * B cu
+[00:24:30.120] cambio de momento por unidad de tiempo
+[00:24:33.200] para una molécula que estaba acá pega
+[00:24:35.399] contra la pared rebota y
+[00:24:38.200] vuelve Y
+[00:24:42.120] eso
+[00:24:44.640] es recuerden
+[00:24:56.000] esto el cambio de momento por unidad de
+[00:24:59.799] tiempo es la fuerza
+[00:25:05.360] neta que actuó sobre una molécula que
+[00:25:09.399] efectuó una colisión contra la
+[00:25:15.200] pared si a esa
+[00:25:20.440] fuerza la divido por el área de la
+[00:25:24.840] pared me va a dar la presión que ejerció
+[00:25:28.880] esa colisión molecular con la
+[00:25:31.720] pared Acá empieza la astucia del
+[00:25:36.039] argumento estoy queriendo decir que si
+[00:25:39.240] hay un estado de presión en ese recinto
+[00:25:42.240] es porque las moléculas están haciendo
+[00:25:44.520] esto están golpeando permanentemente la
+[00:25:47.840] pared Empecé con una ya voy a ir con el
+[00:25:51.399] resto entonces la digan que no estoy por
+[00:25:54.320] favor que estoy
+[00:25:56.360] ocupado yo hice lo mismo
+[00:25:59.960] entonces la presión a la que da lugar la
+[00:26:03.720] colisión esa única
+[00:26:06.279] colisión será
+[00:26:08.360] igual
+[00:26:11.840] a
+[00:26:14.480] 2m V
+[00:26:18.279] cuadrado sobre 2
+[00:26:20.919] l
+[00:26:25.640] dividido el cuadrado
+[00:26:29.520] l cuadrado que es el
+[00:26:33.399] área o
+[00:26:35.440] sea
+[00:26:37.840] m b cuadrado vamos a llamarlo Delta p
+[00:26:43.440] esto MB
+[00:26:46.200] cu sobre l
+[00:26:49.720] cu quiere decir que la presión total va
+[00:26:54.159] a ser la
+[00:26:55.960] suma de todas esas presiones
+[00:26:59.760] elementales producidas por colisiones
+[00:27:02.320] contra la
+[00:27:03.320] pared quiere decir que la presión total
+[00:27:06.399] sobre la pared
+[00:27:08.559] será la masa de Cada molécula sobre el
+[00:27:14.159] cubo de la dimensión del recinto que las
+[00:27:18.279] almacena por la suma de los cuadrados de
+[00:27:21.960] las velocidades
+[00:27:24.159] moleculares y entonces pasa una cosa
+[00:27:26.880] extraordinaria
+[00:27:28.919] y al mismo tiempo
+[00:27:31.159] maravillosa soy capaz de relacionar una
+[00:27:35.159] variable
+[00:27:42.120] macroscópica con una
+[00:27:47.480] variable
+[00:27:50.440] propia de cada uno de los
+[00:27:53.840] elementos que componen ese Enjambre de
+[00:27:56.919] partículas que tengo ahí encerrados o
+[00:27:59.840] sea hago el puente entre una cosa que se
+[00:28:04.480] mide de fuera la presión en las
+[00:28:07.960] paredes la
+[00:28:11.360] relaciono con el cuadrado de una
+[00:28:15.080] velocidad con que las partículas chocan
+[00:28:18.240] contra la pared el resultado de la
+[00:28:21.679] presión son los choques de las
+[00:28:23.960] partículas contra la pared que yo estoy
+[00:28:26.360] considerando que son elásticos
+[00:28:28.679] muy bien ahora todas las partículas
+[00:28:32.880] tienen la misma velocidad no algunas
+[00:28:36.480] tendrán más otras tendrán menos
+[00:28:40.480] pero yo puedo
+[00:28:43.279] pensar que el módulo al cuadrado de la
+[00:28:48.519] velocidad será la suma de los módulos de
+[00:28:52.200] la suma de los cuadrados de las
+[00:28:54.720] componentes
+[00:28:58.679] de la velocidad de cada
+[00:29:02.120] partícula entonces yo voy a decir bueno
+[00:29:04.640] habrá una distribución de
+[00:29:10.399] velocidades de esa distribución de
+[00:29:12.840] velocidades yo voy a tomar como
+[00:29:14.880] significativa la velocidad
+[00:29:18.000] media o
+[00:29:19.840] sea esta velocidad al cuadrado Yo la voy
+[00:29:24.440] a reemplazar por la velocidad cuadrática
+[00:29:27.240] media
+[00:29:29.200] y como no tengo razón para pensar que la
+[00:29:32.960] velocidad según x es más importante que
+[00:29:36.279] según y o menos importante que según Z
+[00:29:40.320] porque se mueven al
+[00:29:43.799] azar el valor
+[00:29:47.600] medio del cuadrado de la velocidad tiene
+[00:29:51.720] que ser igual a la suma de los valores
+[00:29:55.240] medios de cada una de estas
+[00:30:08.559] y cada una de estas tiene que ser
+[00:30:10.399] iguales entre
+[00:30:13.799] sí quiere decir que aquí que yo tenía la
+[00:30:17.760] componente x Me olvidé de
+[00:30:22.039] esto Disculpen

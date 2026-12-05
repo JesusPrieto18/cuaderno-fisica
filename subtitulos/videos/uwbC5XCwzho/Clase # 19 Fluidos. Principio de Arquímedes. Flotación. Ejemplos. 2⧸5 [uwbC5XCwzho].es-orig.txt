@@ -1,0 +1,517 @@
+Transcripción automática o manual de YouTube. Sin revisión editorial.
+Tiempos relativos al video; VTT original conservado.
+
+[00:00:00.700] ¿Cuándo voy a tener una condición de
+[00:00:03.300] flotación?
+[00:00:11.300] Bueno, cuando el empuje
+[00:00:14.800] sea igual al peso.
+[00:00:17.700] Ajá.
+[00:00:18.700] ¿Qué es el empuje? Es el peso del
+[00:00:21.700] líquido desalojado.
+[00:00:23.900] Díganselo, repítanselo,
+[00:00:26.400] insistan en eso.
+[00:00:28.600] Recenlo por la noche. Es el peso del
+[00:00:32.000] líquido desalojado, no el peso del
+[00:00:35.000] cuerpo. El empuje no depende de lo que
+[00:00:37.900] yo meta,
+[00:00:40.200] si es pesado o si es liviano. El empuje
+[00:00:42.600] depende del líquido que yo desalojo al
+[00:00:46.400] meter algo.
+[00:00:48.900] Ese líquido que yo desalojo pesaba
+[00:00:52.700] y estas fuerzas lo tenían en equilibrio.
+[00:00:55.800] Siguen estando y miden, todas juntas, el
+[00:01:00.200] peso
+[00:01:01.500] del líquido que estaba allí, que ya no
+[00:01:03.200] está más. Hay otra cosa, pero esas
+[00:01:05.800] fuerzas siguen sumando el peso del
+[00:01:08.500] líquido desalojado.
+[00:01:10.600] La condición de flotación se da cuando
+[00:01:12.600] el empuje equilibra el peso de la cosa
+[00:01:15.600] que he metido.
+[00:01:17.200] ¿Cuánto vale el empuje? Vale el peso del
+[00:01:20.100] líquido desalojado, o sea, la densidad
+[00:01:23.500] del líquido,
+[00:01:25.500] que la voy a llamar delta,
+[00:01:28.800] por G,
+[00:01:30.400] por el volumen desalojado o, si ustedes
+[00:01:33.600] quieren, el volumen de cuerpo hundido.
+[00:01:38.700] Está bien llamarlo desalojado porque es
+[00:01:41.600] el volumen que antes ocupaba el líquido
+[00:01:44.600] y ya no lo ocupa más porque lo sacaron
+[00:01:47.000] para fuera.
+[00:01:48.700] Eso tiene que ser igual al peso del
+[00:01:50.700] cuerpo.
+[00:01:52.500] Pero el peso del cuerpo lo puedo
+[00:01:54.400] escribir como la densidad del cuerpo
+[00:01:59.300] por el volumen cuerpo por g.
+[00:02:05.892] Sí, acá.
+[00:02:07.592] Quiere decir que la condición de
+[00:02:09.292] flotación es que
+[00:02:12.592] la densidad del líquido por el volumen
+[00:02:15.392] desalojado
+[00:02:17.292] o sumergido sea igual a la densidad del
+[00:02:20.792] cuerpo
+[00:02:22.092] por el volumen del cuerpo.
+[00:02:26.692] Norma Un segundo, normalmente
+[00:02:30.392] el volumen del cuerpo va a ser, si está
+[00:02:34.392] flotando, mayor que el volumen
+[00:02:37.292] desalojado.
+[00:02:38.792] Luego esta condición
+[00:02:42.592] se va a dar
+[00:02:47.392] cuando
+[00:02:48.492] la densidad del cuerpo
+[00:02:51.092] sobre, un segundo, la densidad del
+[00:02:53.792] líquido
+[00:02:55.092] sea igual
+[00:02:57.392] al volumen del cuerpo
+[00:02:59.792] sobre
+[00:03:01.392] el volumen desalojado.
+[00:03:04.192] Y vamos a analizar brevemente qué quiere
+[00:03:06.392] decir esto.
+[00:03:07.692] El volumen del cuerpo va a ser mayor
+[00:03:10.692] que el volumen desalojado.
+[00:03:13.592] Luego
+[00:03:15.392] la densidad del cuerpo tiene que ser
+[00:03:18.092] menor que la densidad del líquido,
+[00:03:21.292] cosa que ocurre
+[00:03:23.992] para un cuerpo en flotación.
+[00:03:34.392] ¿Qué cosa flota? Una cosa cuya densidad
+[00:03:37.892] sea menor que la densidad del líquido.
+[00:03:45.392] ¿Perdón?
+[00:03:49.492] Esto es
+[00:03:50.692] la densidad del líquido por el volumen
+[00:03:52.592] desalojado, la densidad del cuerpo por
+[00:03:55.292] el volumen del cuerpo. Luego d por el
+[00:03:58.892] volumen desalojado tiene que ser la
+[00:04:01.692] densidad del cuerpo por el volumen del
+[00:04:03.994] cuerpo. G se va. O sea, que la densidad
+[00:04:07.294] del cuerpo sobre delta,
+[00:04:09.894] la densidad del cuerpo sobre delta es al
+[00:04:12.694] revés,
+[00:04:13.794] disculpen, es el Gracias, sí. Es
+[00:04:18.594] el volumen desalojado sobre el volumen
+[00:04:21.894] del cuerpo.
+[00:04:23.994] Cuando esto Lo que pasa es que cuando
+[00:04:25.594] uno ya tiene
+[00:04:27.594] la idea de lo que va a ocurrir, lo dice
+[00:04:30.294] casi sin mirar.
+[00:04:32.494] El cuerpo tendrá un volumen o dará lugar
+[00:04:36.094] a un volumen desalojado
+[00:04:38.894] que cuando flota
+[00:04:41.194] es menor o igual que el volumen del
+[00:04:43.394] cuerpo.
+[00:04:44.494] Luego la densidad del cuerpo tiene que
+[00:04:46.694] ser menor o igual que la densidad del
+[00:04:49.494] líquido, ¿hm?
+[00:04:51.894] La condición de flotación es que el
+[00:04:54.194] volumen desalojado sea menor o igual
+[00:04:58.894] que el volumen del cuerpo.
+[00:05:01.094] ¿Cuándo el volumen desalojado es igual
+[00:05:03.394] al volumen del cuerpo? Y bueno, en esta
+[00:05:05.894] condición
+[00:05:07.194] que flote
+[00:05:09.094] en esta condición.
+[00:05:13.694] Coincide el volumen desalojado con el
+[00:05:15.794] volumen del cuerpo.
+[00:05:17.694] La condición de flotación
+[00:05:21.094] donde una parte del cuerpo está por
+[00:05:23.594] arriba del nivel de líquido,
+[00:05:34.794] esta
+[00:05:35.994] es que el volumen del cuerpo es mayor
+[00:05:38.794] que el volumen desalojado.
+[00:05:40.794] Entonces, eso ocurre cuando la densidad
+[00:05:43.494] del cuerpo es menor que la densidad del
+[00:05:45.194] líquido.
+[00:05:47.094] Entonces,
+[00:05:48.694] ¿qué cosas van a flotar en agua?
+[00:05:51.294] Todo lo que tenga una densidad menor que
+[00:05:53.294] la del agua, que es
+[00:05:55.694] 1 g por centímetro cúbico,
+[00:06:00.594] 1 kg cada
+[00:06:02.494] 1 kg por litro
+[00:06:05.194] o 1 t por metro cúbico, esa es la
+[00:06:07.695] densidad del agua.
+[00:06:09.895] ¿Ah? Cualquier cosa que tenga una
+[00:06:11.495] densidad menor, la madera,
+[00:06:14.895] el hielo,
+[00:06:16.595] el aceite,
+[00:06:18.695] ¿qué va a hacer? Va a flotar
+[00:06:21.295] en agua precisamente porque
+[00:06:25.295] el empuje
+[00:06:27.995] equilibra al peso sumergido,
+[00:06:31.395] perdón, el empuje es mayor que el peso
+[00:06:33.495] sumergido, de modo que el cuerpo asoma a
+[00:06:37.095] la superficie
+[00:06:38.995] y el empuje equilibra
+[00:06:42.295] el peso con solo una parte
+[00:06:45.395] de líquido desalojado.
+[00:06:48.595] Y esa es la condición de flotación.
+[00:06:56.395] Que deriva
+[00:06:57.695] del llamado principio de Arquímedes.
+[00:07:04.595] Arquímedes no sabía nada de Newton
+[00:07:07.595] ni de la suma de las fuerzas aplicadas
+[00:07:10.295] ni de que el equilibrio se da cuando la
+[00:07:12.295] fuerza neta es cero, etcétera, etcétera.
+[00:07:15.795] Okay, entonces vamos a hacer algunos
+[00:07:17.895] ejemplos.
+[00:08:09.395] Un un segundo. Te Enseguida te voy a
+[00:08:11.597] escuchar.
+[00:08:22.797] Ajá, te escucho. ¿Cómo? ¿Que si puedo
+[00:08:24.497] repetir qué?
+[00:08:34.297] El empuje
+[00:08:36.997] es el peso
+[00:08:38.797] del líquido desalojado.
+[00:08:41.597] ¿De qué depende? De la densidad del
+[00:08:44.297] líquido
+[00:08:45.597] y del volumen hundido.
+[00:08:47.997] El volumen desalojado es el volumen de
+[00:08:50.897] lo que yo metí dentro. Meto una cosa, el
+[00:08:53.297] líquido se corre, ¿verdad? Entonces, el
+[00:08:55.897] empuje es el peso
+[00:09:00.897] del líquido
+[00:09:03.897] desalojado.
+[00:09:09.497] Okay.
+[00:09:10.697] Entonces,
+[00:09:25.797] tengo un cuerpo
+[00:09:28.197] de densidad
+[00:09:30.397] delta C de cuerpo
+[00:09:33.297] metido en un líquido de densidad
+[00:09:38.697] delta.
+[00:09:44.797] ¿Cuál es Podemos hacerlo como un
+[00:09:47.097] ejemplo.
+[00:09:48.697] ¿Cuál es el volumen
+[00:09:54.997] hundido?
+[00:09:59.497] Vamos a hacerlo como un ejemplo.
+[00:10:07.097] Supónganse, para fijar ideas, que esto
+[00:10:09.097] es un cubo,
+[00:10:11.098] de un material que tiene esta densidad
+[00:10:15.498] y que flota en un líquido
+[00:10:19.098] de densidad delta.
+[00:10:21.398] Yo pregunto, ¿cuál es el volumen
+[00:10:25.398] hundido?
+[00:10:27.198] Bueno, vamos a ver. Si está flotando, el
+[00:10:30.898] peso
+[00:10:35.398] está equilibrado
+[00:10:38.098] por el empuje.
+[00:10:43.198] Muy bien.
+[00:10:44.998] Si flota, el peso está equilibrado
+[00:10:48.898] por el empuje, o lo que es lo mismo, el
+[00:10:51.398] empuje menos el peso igual a cero.
+[00:10:54.298] Muy bien. ¿Cuánto es el peso? Es
+[00:10:57.898] la masa
+[00:10:59.598] por la gravedad. Y el empuje ¿qué es?
+[00:11:03.098] Es
+[00:11:04.498] el peso del líquido desalojado.
+[00:11:09.098] Okay.
+[00:11:10.698] O sea, la densidad del líquido
+[00:11:14.498] por G
+[00:11:16.398] por el volumen desalojado.
+[00:11:21.098] Muy bien.
+[00:11:23.498] ¿Y MG a qué es igual?
+[00:11:26.398] Es la densidad del cuerpo por G
+[00:11:30.498] por el volumen del cuerpo.
+[00:11:33.798] Y esto es igual a la densidad del
+[00:11:36.598] líquido
+[00:11:37.998] por G
+[00:11:41.898] por el volumen desalojado.
+[00:11:44.398] Muy bien, G se va.
+[00:11:48.498] ¿Ustedes se dan cuenta que como el
+[00:11:50.798] volumen del cuerpo es mayor que el
+[00:11:54.098] volumen desalojado,
+[00:11:57.598] la densidad del líquido tiene que ser
+[00:12:00.098] mayor que la densidad del cuerpo para
+[00:12:02.598] que esto pueda ocurrir?
+[00:12:05.898] Entonces,
+[00:12:07.498] vamos a calcular el problema. ¿Cuánto
+[00:12:10.498] vale el volumen hundido?
+[00:12:13.299] Bueno, de aquí yo puedo escribir que
+[00:12:17.799] la densidad del cuerpo
+[00:12:29.999] del cuerpo por el volumen del cuerpo
+[00:12:34.099] sobre la densidad del líquido es igual
+[00:12:39.099] al volumen desalojado que es igual al
+[00:12:41.399] volumen hundido.
+[00:12:47.399] Si me hubieran preguntado cuánto vale
+[00:12:49.699] esta cantidad,
+[00:12:55.899] cuánto vale este x,
+[00:12:58.699] tengo que hacer otra cuenta.
+[00:13:01.299] Tengo que decir, bueno, vamos a ver.
+[00:13:04.999] La densidad del cuerpo por el volumen
+[00:13:07.199] del cuerpo El volumen del cuerpo
+[00:13:10.299] em
+[00:13:12.799] vale el área
+[00:13:16.599] por
+[00:13:21.899] Digamos que el cuerpo es un es un
+[00:13:24.099] paralelepípedo
+[00:13:25.799] de área A.
+[00:13:28.099] El área de esta parte Vamos a suponer
+[00:13:30.199] que el cuerpo es una cosa así.
+[00:13:40.799] Que esto
+[00:13:42.699] es A
+[00:13:44.499] y que esto es H.
+[00:13:46.799] Entonces el volumen del cuerpo vale la
+[00:13:49.299] superficie de esta cara A por H,
+[00:13:53.299] ¿verdad? Entonces eso es A por H
+[00:13:57.799] sobre
+[00:13:59.899] la densidad del líquido. Y el volumen
+[00:14:02.399] desalojado
+[00:14:03.999] vale A.
+[00:14:06.299] El volumen desalojado es el volumen de
+[00:14:08.799] esta lámina de cuerpo que es el área A
+[00:14:12.599] por el el X.
+[00:14:16.599] Esto se va con esto y entonces
+[00:14:19.501] la parte hundida X es igual
+[00:14:25.801] a la densidad del cuerpo
+[00:14:28.901] por H
+[00:14:30.501] sobre
+[00:14:32.601] la densidad del líquido.
+[00:14:36.201] Esto es la porción hundida.
+[00:14:40.901] Eh, alguien me hace una pregunta. No no
+[00:14:43.401] sé si estoy repitiendo porque me olvidé
+[00:14:45.301] exactamente qué querías que repitiera.
+[00:14:55.101] Eh, el volumen desalojado
+[00:14:57.601] es el volumen de cuerpo hundido.
+[00:15:00.901] Es esto es el volumen desalojado.
+[00:15:04.401] Entró el Recuerda que el líquido es
+[00:15:06.701] incompresible.
+[00:15:08.701] Escuchen.
+[00:15:11.601] Recuerda, el líquido es incompresible.
+[00:15:13.601] Si yo meto un cuerpo en un líquido, ahí
+[00:15:16.201] donde el cuerpo entra, el líquido se va.
+[00:15:19.301] Porque no lo puedo comprimir. Se va y
+[00:15:21.801] obviamente sube el nivel de líquido.
+[00:15:24.601] ¿Ah?
+[00:15:26.901] Este volumen que entró
+[00:15:29.301] de cuerpo es volumen de líquido
+[00:15:31.601] desalojado.
+[00:15:34.001] Si está el cuerpo, no puede estar el
+[00:15:35.401] líquido.
+[00:15:37.501] ¿Ah?
+[00:15:40.201] Bien.
+[00:15:45.601] Vamos con otro ejemplo parecido a este.
+[00:15:57.401] ¿Qué parte
+[00:16:05.101] de
+[00:16:07.201] un iceberg
+[00:16:16.101] está
+[00:16:18.401] fuera del agua.
+[00:16:30.302] Iceberg, ustedes saben qué es un
+[00:16:32.102] iceberg.
+[00:16:34.602] Es una montaña de hielo, de ahí viene el
+[00:16:36.402] nombre.
+[00:16:38.402] Berg en alemán quiere decir colina,
+[00:16:41.302] montaña,
+[00:16:43.302] ¿eh? Iceberg, montaña de hielo.
+[00:16:47.502] Okay,
+[00:16:48.602] para hacer eso necesito saber las
+[00:16:50.502] densidades.
+[00:17:00.102] Esperen un momento.
+[00:17:03.102] Para hacer eso necesito saber
+[00:17:07.302] las densidades del hielo
+[00:17:12.102] y del agua de mar.
+[00:17:15.102] Ajá.
+[00:17:28.702] Esto es 0,92
+[00:17:33.802] gramos
+[00:17:35.702] por centímetro cúbico.
+[00:17:38.702] Es menor que la del agua.
+[00:17:42.702] Y la densidad del agua de mar,
+[00:17:47.702] la voy a llamar M de agua de mar,
+[00:17:51.402] es igual, es un poco mayor que la del
+[00:17:54.502] agua destilada.
+[00:18:09.602] El agua es, a pesar de ser tan común,
+[00:18:13.102] es paradójica porque
+[00:18:16.202] su estado condensado, el hielo,
+[00:18:20.402] ¿ah? El hielo es agua condensada.
+[00:18:25.003] Este,
+[00:18:27.303] su estado condensado
+[00:18:29.703] tiene una densidad menor
+[00:18:33.703] que la densidad del estado líquido.
+[00:18:37.403] ¿Ah?
+[00:18:38.603] El estado agua sólida tiene una densidad
+[00:18:41.403] menor que el líquido.
+[00:18:44.303] En general no es así.
+[00:18:46.903] Y el agua de mar tiene una densidad
+[00:18:48.903] ligeramente superior a la del agua
+[00:18:50.903] destilada.
+[00:18:52.403] ¿Eh? Esa es la razón por la cual en el
+[00:18:55.103] Mar Muerto todo el mundo flota mucho,
+[00:18:57.803] porque tiene alto contenido de sal y la
+[00:18:59.703] densidad es mucho mayor que esta.
+[00:19:03.203] Okay.
+[00:19:06.103] Entonces, vamos a imaginar que tengo un
+[00:19:08.103] iceberg
+[00:19:14.903] y quiero saber qué parte
+[00:19:17.403] está dentro del agua, qué parte está
+[00:19:20.003] fuera.
+[00:19:21.603] Bueno, vamos a ver, el iceberg flota
+[00:19:24.603] en el agua.
+[00:19:26.503] Quiere decir que el peso del iceberg
+[00:19:29.403] es igual al empuje.
+[00:19:31.603] Se da la situación de flotación.
+[00:19:34.503] ¿Y cuánto vale el peso del iceberg? El
+[00:19:36.803] peso del iceberg es
+[00:19:39.803] la masa
+[00:19:43.303] eh perdón, la densidad
+[00:19:45.903] del iceberg, que es hielo,
+[00:19:48.503] por g
+[00:19:50.603] por el volumen del iceberg.
+[00:19:53.803] Y el empuje,
+[00:19:56.303] el empuje
+[00:19:57.903] es la el peso de la cantidad de agua que
+[00:20:02.003] había ahí
+[00:20:04.103] y que no hay más, porque el iceberg al
+[00:20:06.403] meterse la quitó.
+[00:20:09.203] Entonces,
+[00:20:11.203] este empuje es
+[00:20:13.703] la densidad
+[00:20:17.303] del agua de mar, la voy a llamar M,
+[00:20:20.903] por g
+[00:20:24.005] por
+[00:20:25.505] ¿qué volumen? Este volumen.
+[00:20:28.905] El volumen sumergido
+[00:20:32.905] o volúmenes alojado, como lo quieran
+[00:20:35.605] llamar.
+[00:20:36.905] Es lo mismo, volumen sumergido o volumen
+[00:20:40.005] de agua desalojada.
+[00:20:42.305] Ajá. Entonces resulta
+[00:20:45.605] que g se va
+[00:20:48.705] y
+[00:20:51.405] el volumen sumergido
+[00:20:55.405] dividido
+[00:20:57.905] el volumen
+[00:21:00.705] este de hielo
+[00:21:04.905] es igual
+[00:21:09.605] a la densidad del hielo
+[00:21:15.005] sobre
+[00:21:18.105] la densidad del agua de mar.
+[00:21:22.105] Y esto es
+[00:21:25.305] 0,92
+[00:21:31.405] sobre
+[00:21:32.805] 1,
+[00:21:37.005] 03.
+[00:21:39.005] ¿Alguien puede hacer esa cuenta?
+[00:21:41.605] ¿Tienen ahí una máquina
+[00:21:44.305] para hacer esa cuenta?
+[00:21:46.405] Si no me la copio de acá.
+[00:21:49.505] Da 0,89.
+[00:22:02.405] Eso quiere decir
+[00:22:04.905] que el volumen sumergido
+[00:22:07.505] es igual a 0,89
+[00:22:13.405] por el volumen
+[00:22:15.405] total del iceberg.
+[00:22:17.505] Esto lo paso para acá.
+[00:22:20.205] Quiere decir que esto es aproximadamente
+[00:22:24.605] 0,9
+[00:22:26.505] del volumen del iceberg.
+[00:22:29.606] Quiere decir que el volumen sumergido es
+[00:22:32.506] el 90% del volumen total.
+[00:22:36.206] Quiere decir que el volumen que emerge
+[00:22:39.006] es el 10%
+[00:22:41.406] del volumen total.
+[00:22:44.206] O sea, el 90% del volumen está por
+[00:22:47.806] debajo del agua.
+[00:22:55.606] Bueno.
+[00:23:00.306] Eh, vamos a hacer otro ejemplo.
+[00:23:51.906] Eh, mi otro ejemplo dice que
+[00:23:55.306] un bloque
+[00:23:58.106] Por ahora no dice qué.
+[00:24:02.806] Flota en agua
+[00:24:05.106] con dos terceras partes de su volumen
+[00:24:07.706] sumergidas.
+[00:24:21.106] ¿Ah?
+[00:24:26.906] Un bloque flota en agua con dos tercios
+[00:24:29.307] de su volumen sumergido.
+[00:24:32.908] Esto es agua.
+[00:24:38.408] Y el mismo bloque
+[00:24:42.707] flota en aceite
+[00:24:45.408] con 0,90 de su volumen
+[00:24:49.007] sumergido.
+[00:25:07.707] Okay, entonces dice
+[00:25:10.807] eh
+[00:25:17.207] el bloque es de madera.
+[00:25:20.207] Entonces calcule
+[00:25:24.408] la densidad de la madera
+[00:25:29.607] y calcule la densidad del aceite.
+[00:25:38.408] La aceite es menos denso que el agua,
+[00:25:41.307] ¿hm? Por eso flota en agua.
+[00:25:45.307] Ajá.
+[00:25:46.207] Bueno, vamos a ver esta primera
+[00:25:48.307] condición.
+[00:25:58.507] Si flota
+[00:26:00.408] es porque está en equilibrio.
+[00:26:02.908] Si está en equilibrio
+[00:26:05.408] es porque el peso
+[00:26:07.408] de esta cosa se ha equilibrado con el
+[00:26:10.007] empuje. ¿Qué es el empuje?
+[00:26:13.107] El peso de líquido desalojado.
+[00:26:16.007] Okay. Entonces el peso de este cuerpo
+[00:26:22.807] se ha equilibrado con el empuje,
+[00:26:25.707] que es el peso del líquido desalojado.
+[00:26:29.007] El líquido desalojado pesa lo que la
+[00:26:32.609] densidad del líquido,
+[00:26:35.709] que es agua, no le voy a poner ningún
+[00:26:38.309] subíndice,
+[00:26:40.109] por G
+[00:26:42.109] por el volumen sumergido
+[00:26:44.809] o volumen desalojado.
+[00:26:49.609] Muy bien.
+[00:26:52.009] Quiere decir que la masa del cuerpo
+[00:26:56.209] por eh G
+[00:27:00.909] es igual
+[00:27:02.309] a la densidad del líquido por G
+[00:27:05.609] por el volumen desalojado.
+[00:27:09.709] Pero este cuerpo
+[00:27:13.109] que tiene una masa M
+[00:27:15.909] tiene una densidad
+[00:27:20.809] que es la densidad de la madera, porque
+[00:27:22.809] me dicen que es madera,
+[00:27:25.309] por G
+[00:27:27.209] por el volumen
+[00:27:29.009] que tiene ese bloque,
+[00:27:32.509] por el volumen de la madera.
+[00:27:36.509] Eso tiene que ser igual a la densidad
+[00:27:38.409] del líquido por G por el volumen
+[00:27:40.809] desalojado.
+[00:27:42.309] Bueno, pero el volumen
+[00:27:45.109] desalojado es 2/3 del volumen total,
+[00:27:49.609] dice el problema.
+[00:27:51.309] O sea, que esto es la densidad del
+[00:27:53.209] líquido por 2/3
+[00:27:56.709] del volumen total del cuerpo,
+[00:28:03.109] que lo llamé B de la madera.
+[00:28:06.109] Bueno, entonces ya está.
+[00:28:09.009] Entonces ya está, porque el volumen de
+[00:28:11.509] la madera se va y entonces la densidad
+[00:28:15.009] de la madera
+[00:28:16.809] es igual a 2/3
+[00:28:22.109] de la densidad del líquido.
+[00:28:25.009] Obviamente menor
+[00:28:27.109] que la densidad del líquido.
+[00:28:32.309] Ehm,
+[00:28:34.309] repito el argumento con el aceite.
+[00:28:37.310] Es el mismo.
+[00:28:39.010] El peso del cuerpo
+[00:28:43.010] es igual al empuje en aceite, pero el
+[00:28:47.110] empuje en aceite será
+[00:28:50.510] el peso del líquido desalojado, la
+[00:28:53.510] densidad del líquido,
+[00:28:57.910] que es la densidad del aceite
+[00:29:00.910] por G por el volumen desalojado.
+[00:29:07.210] Pero el peso del cuerpo
+[00:29:09.310] es la densidad de la madera por G
+[00:29:13.510] por el volumen de la madera
+[00:29:16.010] igual
+[00:29:17.610] a la densidad del aceite
+[00:29:21.810] eh por G
+[00:29:25.110] por el volumen desalojado, que en este
+[00:29:28.110] caso era
+[00:29:30.610] 0,9
+[00:29:34.810] por el volumen de la madera.
+[00:29:37.510] Bueno, G y G se va, el volumen de la
+[00:29:39.910] madera se va y entonces resulta
+[00:29:43.710] que la densidad de la madera
+[00:29:46.610] es igual a 0,9
+[00:29:51.110] la densidad del aceite.
+[00:29:53.810] Si quiero calcular la densidad del
+[00:29:55.910] aceite,
+[00:29:57.810] tengo que tener en cuenta que la
+[00:29:59.910] relativa a la del agua, que esto es lo
+[00:30:02.810] mismo que 0,

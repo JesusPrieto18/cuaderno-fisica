@@ -1,0 +1,192 @@
+Transcripción automática o manual de YouTube. Sin revisión editorial.
+Tiempos relativos al video; VTT original conservado.
+
+[00:00:00.040] positivo. Ese trabajo es igual a un
+[00:00:04.080] delta u que va a ser negativo.
+[00:00:08.480] Entonces, el delta U negativo
+[00:00:11.000] multiplicado por este menos me va a dar
+[00:00:12.880] el trabajo positivo. ¿Qué quiere decir?
+[00:00:15.960] Que el sistema trabaja a expensas de
+[00:00:19.439] energía interna. Entonces, ¿qué va a
+[00:00:21.840] pasar? Se va a enfriar.
+[00:00:25.080] se va a enfriar porque el trabajo que va
+[00:00:27.560] a hacer este término viene de acá y su
+[00:00:32.040] suma es cero. Si esto es positivo, esto
+[00:00:35.160] es negativo. Entonces, el sistema se va
+[00:00:37.719] a enfriar y va a dar lugar a una
+[00:00:40.280] evolución que se llama
+[00:00:44.840] una adiabática.
+[00:00:49.800] va a pasar de un estado térmico a un
+[00:00:52.719] estado térmico por el cual pasa
+[00:00:57.199] un isoterma con una temperatura menor. Y
+[00:01:00.199] entonces ahora lo que voy a hacer es
+[00:01:02.120] integrar el camino de las adiabáticas.
+[00:01:05.519] Voy a encontrar la ecuación
+[00:01:08.960] que relaciona
+[00:01:11.560] las variables de estado para
+[00:01:16.400] una diabática.
+[00:01:29.720] Okay,
+[00:01:32.840] pasamos de un estado
+[00:01:35.560] uno
+[00:01:39.040] a un estado dos
+[00:01:45.280] a través de
+[00:01:47.640] una evolución en la cual no hay ingreso
+[00:01:49.840] de calor.
+[00:01:51.640] Entonces, si no hay ingreso de calor,
+[00:02:04.799] yo voy a escribir esto ahora en forma
+[00:02:06.880] diferencial.
+[00:02:09.119] cero porque no hay ingreso de calor,
+[00:02:13.000] tiene que ser igual al cambio
+[00:02:15.480] diferencial de la energía interna más el
+[00:02:19.120] cambio diferencial del trabajo
+[00:02:21.760] realizado.
+[00:02:24.239] ¿Okay? ¿Cuál es el cambio diferencial de
+[00:02:26.800] la energía interna? es el número de
+[00:02:29.560] moles por la
+[00:02:33.280] por el
+[00:02:35.400] calor molar a volumen constante
+[00:02:39.720] por el cambio diferencial de
+[00:02:41.640] temperatura.
+[00:02:44.319] Candar.
+[00:02:46.840] Molar. Eh, casi siempre voy a usar el
+[00:02:49.959] molar con los gases porque es el que
+[00:02:52.640] está directamente relacionado con la
+[00:02:55.120] energía interna. Sí. Molar. Y este es el
+[00:02:57.920] número de moles. Entonces, esto es la
+[00:03:01.239] ecuación para la energía interna,
+[00:03:05.159] que es función de estado
+[00:03:07.760] más
+[00:03:09.319] p
+[00:03:10.920] diferencial B.
+[00:03:13.760] Okay.
+[00:03:16.080] Ahora bien,
+[00:03:20.599] P y B van a cambiar la presión y el
+[00:03:23.799] volumen y la temperatura también.
+[00:03:27.239] Pero como son estados de equilibrio,
+[00:03:31.159] P * B es igual a NRT.
+[00:03:36.080] En cada uno de esos estados se cumple el
+[00:03:39.640] enganche, el vínculo entre las tres
+[00:03:42.319] variables termodinámicas.
+[00:03:44.400] Yo voy a diferenciar esto. Voy a tomar
+[00:03:47.280] el diferencial de esta expresión.
+[00:03:49.920] Entonces, P* diferencial de B + V por
+[00:03:54.519] diferencial de P es igual a NR
+[00:03:59.760] por diferencial de T.
+[00:04:06.030] [Música]
+[00:04:09.680] Okay.
+[00:04:11.400] Entonces, voy a reemplazar ese
+[00:04:13.120] diferencial de T aquí y me va a quedar
+[00:04:17.239] NCB.
+[00:04:30.360] NCB
+[00:04:31.960] por dividido
+[00:04:36.000] en R
+[00:04:41.280] por
+[00:04:43.600] eh
+[00:04:45.320] P diferencial B.
+[00:04:48.759] más v diferencial de P
+[00:04:54.400] + P diferencial de B igual a este cer.
+[00:05:03.400] Entonces me va a quedar
+[00:05:15.800] que 0
+[00:05:18.080] es igual
+[00:05:21.319] a P diferencial B por 1
+[00:05:27.400] más
+[00:05:30.520] CB B sobre R
+[00:05:39.000] más
+[00:05:42.680] P diferencial B,
+[00:05:51.720] ¿no? V diferencial de P, perdón.
+[00:06:25.160] Okay. O sea, que
+[00:06:30.360] a este número lo voy a llamar alfa
+[00:06:33.960] y a este número
+[00:06:37.240] lo voy a llamar beta.
+[00:06:40.360] Entonces me queda que P
+[00:06:43.440] diferencial de B por alfa es igual a -
+[00:06:49.039] beta por V diferencial de P.
+[00:06:54.199] O sea, que diferencial de B sobre
+[00:06:57.680] bifencial
+[00:07:10.360] de P sobre P.
+[00:07:15.160] P* B a la gama.
+[00:07:21.639] Eh, P * B a la gama.
+[00:07:27.759] P * B a la gama.
+[00:07:31.000] Y entonces voy a escribir que
+[00:07:32.840] diferencial de P sobre P
+[00:07:36.520] es igual
+[00:07:38.800] a menos
+[00:07:41.000] alfa sobre beta
+[00:07:44.039] por diferencial de B sobre b. Y a este
+[00:07:47.400] número
+[00:07:52.680] lo voy a llamar gama.
+[00:07:56.039] Después le voy a dar un significado a
+[00:07:57.720] esos números.
+[00:08:00.400] Y esta es la ecuación diferencial
+[00:08:05.400] de esta trayectoria.
+[00:08:09.879] Ahora lo que hay que hacer es
+[00:08:10.919] integrarla.
+[00:08:13.440] Hay que resolver esa ecuación
+[00:08:14.720] diferencial. que es muy fácil.
+[00:08:19.400] Digo que es una ecuación diferencial
+[00:08:21.159] porque se dan cuenta que aparecen las
+[00:08:23.639] derivadas o los diferenciales
+[00:08:26.080] involucrados en este
+[00:08:32.200] en la en la expresión.
+[00:08:36.120] Entonces
+[00:08:38.120] yo puedo escribir
+[00:08:40.320] que
+[00:08:42.039] al integrar esta expresión
+[00:08:45.399] que el logaritmo
+[00:08:49.600] de p
+[00:08:51.880] el final
+[00:08:53.720] sobre el inicial p sub 1 porque la
+[00:08:57.800] integral de esto es el logaritmo de p
+[00:09:01.079] sub2 sobre p sub1, llamemos p el final
+[00:09:04.519] sobre P sub 1 es igual a - gama por el
+[00:09:08.680] logaritmo
+[00:09:11.279] de
+[00:09:15.480] v
+[00:09:17.320] sobre v sub 1.
+[00:09:20.920] O sea, que el logaritmo de p
+[00:09:25.200] sobre p sub1 es igual
+[00:09:28.880] al logaritmo
+[00:09:31.079] de v sobre b sub 1 a la menos gama.
+[00:09:38.920] Entonces, p sobre p sub 1 resulta igual
+[00:09:45.240] a b sobre b sub 1
+[00:09:49.240] a la menos gama.
+[00:09:51.079] Y ese es el resultado,
+[00:09:53.640] esa es la expresión
+[00:09:55.839] de
+[00:09:58.320] la evolución adiabática entre P sub 1, B
+[00:10:02.279] sub1 y P final y B final. Es una
+[00:10:06.079] expresión de este tipo.
+[00:10:11.640] Va a ser igual a
+[00:10:14.880] esto es lo mismo que B sub1 sobre B.
+[00:10:20.720] a la gama. Eh, puede invertir. Entonces,
+[00:10:25.000] P * V a la gama,
+[00:10:29.079] P * V elevado a gama H es igual
+[00:10:34.680] a
+[00:10:37.720] P sub 1 por B sub 1 elevado a la gama.
+[00:10:43.720] Esa gama es una función,
+[00:10:47.639] es un cociente de alfa y beta, es una
+[00:10:50.320] función de CB y R, que no tengo tiempo
+[00:10:55.880] ahora para mostrarles que tiene una
+[00:10:58.639] forma muy compacta
+[00:11:01.519] a través del otro calor específico que
+[00:11:03.880] es CP, que lo voy a hacer la próxima
+[00:11:06.240] clase. Entonces, ¿cuál es la evolución
+[00:11:09.360] de las adiabáticas?
+[00:11:11.399] Bueno, esa P * B a la gama
+[00:11:17.800] igual una constante que es igual
+[00:11:22.560] a P sub1 * B sub1 elevado a la gama,
+[00:11:26.360] donde gama es una constante que depende
+[00:11:29.680] del calor específico molar a presión a
+[00:11:33.600] volumen constante y de R,
+[00:11:36.880] que en la próxima clase le voy a dar
+[00:11:38.680] otra forma con otro calor específico.
+[00:11:42.480] Muy bien. Entonces, con esto, con la
+[00:11:45.600] evolución adiabática
+[00:11:48.000] y la presentación de hoy, hemos
+[00:11:49.839] terminado con el primer principio de la
+[00:11:52.040] termodinámica.
+[00:11:53.639] Hay que hacer todavía algunos problemas,
+[00:11:55.839] muchos de los cuales los voy a hacer el
+[00:11:58.600] lunes en la tarde
+[00:12:00.800] y el viernes voy a comenzar con el
+[00:12:03.920] segundo principio de la termodinámica.

@@ -1,0 +1,140 @@
+CLASE 21: Temperatura microscópica, calor y cambios de fase
+
+BASE DE CONOCIMIENTO DEPURADA
+Edición conceptual de los subtítulos: no es una cita literal ni una transcripción palabra por palabra.
+4/5 partes con subtítulos. Se conservan el enfoque, las demostraciones y los ejemplos identificados.
+La notación se normaliza y las correcciones se distinguen del dictado original.
+
+COBERTURA INCOMPLETA:
+- Parte 2: https://www.youtube.com/watch?v=Pom4WCH4LGs
+
+Los apéndices rotulados como reconstrucción aportan continuidad didáctica; no recuperan los subtítulos ausentes.
+
+1. REPASO DE DILATACIÓN Y GAS IDEAL
+
+En el intervalo en que el coeficiente lineal alpha puede tomarse constante, una longitud inicial L_0 cambia según Delta L ≈ alpha L_0 Delta T, o L ≈ L_0(1 + alpha Delta T). Es una aproximación para variaciones moderadas, no una regla universal independiente del material o del estado.
+
+Para un gas ideal con cantidad de sustancia fija se usa pV = nRT. Su buen funcionamiento es un modelo experimental aproximado, especialmente cuando la densidad es baja y se está lejos de la condensación. No todos los gases reales cumplen la relación con la misma precisión en cualquier situación.
+
+El SI exige coherencia: p en Pa, V en m³, n en mol y T en K si se utiliza R en J/(mol K). Usar cm³ sin conversión altera el resultado por un factor de un millón.
+
+Referencias de la clase:
+- Parte 1, 03:00–12:00: https://www.youtube.com/watch?v=5ACMDGu_b7k&t=180s
+
+2. ISOTERMAS, PRESIÓN Y TRABAJO
+
+Para T constante, pV = constante y la curva p(V) es una hipérbola. Para el mismo volumen, una isoterma de temperatura mayor tiene presión mayor. El gas puede realizar trabajo al desplazar un pistón, y el signo depende de si se expande o se comprime.
+
+Una expansión isotérmica que realiza trabajo requiere intercambio de energía para mantener la temperatura del gas ideal. El montaje de la clase incluye contacto con una fuente térmica. Aislar por completo el sistema no garantiza una expansión isotérmica.
+
+La parte 2/5 no tiene subtítulos recuperados. El apéndice enlaza el trabajo con el modelo molecular y añade una comparación isobárica como complemento editorial, sin atribuirla a ese video. Las clases 22 y 25 sí proporcionan referencias recuperadas para procesos isobáricos.
+
+Referencias de la clase:
+- Parte 1, 12:00–30:03: https://www.youtube.com/watch?v=5ACMDGu_b7k&t=720s
+
+3. INTERPRETACIÓN CINÉTICA DE LA TEMPERATURA
+
+Combinar pV = (N m_0/3)<v²> con pV = N k_B T permite interpretar la temperatura del gas ideal:
+
+  <K_traslacional> = (1/2)m_0<v²> = (3/2)k_B T.
+  K_traslacional,total = (3/2)nRT.
+  v_rms = sqrt(<v²>) = sqrt(3RT/M).
+
+A igual temperatura, moléculas de distinta masa tienen la misma energía cinética media traslacional; las más ligeras tienen mayor rapidez cuadrática media. No todas las moléculas tienen la misma rapidez.
+
+La igualdad U = (3/2)nRT para la energía interna total corresponde al modelo de gas ideal monoatómico con solo traslación activa. Un gas con rotación o vibración tiene otros modos de almacenamiento de energía. La temperatura no es sinónimo de la energía interna total de cualquier cuerpo.
+
+Referencias de la clase:
+- Parte 3, 00:00–02:27: https://www.youtube.com/watch?v=aunTeAHOekg&t=0s
+- Parte 4, 00:00–09:00: https://www.youtube.com/watch?v=f0c_x9KP0ng&t=0s
+
+4. CALOR Y EQUIVALENTE MECÁNICO
+
+El calor es transferencia de energía debida a una diferencia de temperatura. No es una sustancia que el cuerpo almacene. El cuerpo posee energía interna y puede cambiarla por calor o por trabajo.
+
+La experiencia de agitación de Joule relaciona trabajo mecánico con calentamiento. Debe conservarse la distinción: agitar un líquido transfiere energía mediante trabajo, aunque el efecto observable sea un aumento de temperatura.
+
+El curso usa aproximadamente 1 cal ≈ 4,18 J. Como convención editorial para las conversiones de los ejemplos se toma la caloría termoquímica: 1 cal = 4,184 J. No se mezclan ambas precisiones dentro de una misma cuenta.
+
+Para una masa m, sin cambio de fase y bajo condiciones especificadas, Q = m c Delta T si c es aproximadamente constante. La capacidad calorífica del cuerpo es C = mc; la capacidad calorífica molar C_m satisface Q = n C_m Delta T y C_m = M c. En gases debe indicarse si el proceso mantiene presión o volumen constantes.
+
+Referencias de la clase:
+- Parte 4, 09:00–20:00: https://www.youtube.com/watch?v=f0c_x9KP0ng&t=540s
+
+5. CALOR LATENTE Y SEPARACIÓN DE ETAPAS
+
+Durante una transición de fase de una sustancia pura en equilibrio a presión fija, puede entrar energía sin aumentar la temperatura. Para fundir una masa m se usa Q = m L_f; para vaporizarla, Q = m L_v. En los cambios inversos, el sistema cede esa energía.
+
+Datos aproximados dictados en la clase: L_f del hielo ≈ 79,6 cal/g y L_v del agua ≈ 539 cal/g, en las condiciones correspondientes al cambio de fase. Usando 4,184 J/cal, equivalen a unos 333 J/g y 2255 J/g. La cifra oral “320 J” para la fusión es un redondeo demasiado impreciso y no se reutiliza como dato de cálculo.
+
+Se distingue 273,15 K, aproximación habitual para la fusión del hielo a presión atmosférica, de los 273,16 K del punto triple. No se identifica el punto triple con 0 °C.
+
+Para un problema que combina calentamiento y cambio de fase, separar etapas: calentar dentro de la fase inicial, completar la transición y después calentar la fase final. No debe aplicarse Q = mc Delta T al tramo de transición ni usar L para una variación ordinaria de temperatura.
+
+Referencias de la clase:
+- Parte 4, 20:00–29:00: https://www.youtube.com/watch?v=f0c_x9KP0ng&t=1200s
+
+======================================================================
+APÉNDICE: RECONSTRUCCIÓN DIDÁCTICA INFERIDA — NO TRANSCRIPCIÓN
+
+RECONSTRUCCIÓN DIDÁCTICA INFERIDA — NO TRANSCRIPCIÓN
+CLASE 21 — PARTE 2
+Trabajo del gas y enlace con la presión molecular
+Video sin subtítulos: https://www.youtube.com/watch?v=Pom4WCH4LGs
+
+CONFIANZA: Alta para el enlace entre trabajo isotérmico y presión molecular; menor para incluir un desarrollo isobárico en esta parte concreta.
+
+EVIDENCIA DISPONIBLE
+- 5ACMDGu_b7k (24:13–30:03): La parte 1 plantea trabajo en una expansión isotérmica con pistón y fuente térmica.
+  https://www.youtube.com/watch?v=5ACMDGu_b7k
+- aunTeAHOekg (00:17–02:27): La parte 3 retoma la presión del modelo molecular y la compara con pV = nRT.
+  https://www.youtube.com/watch?v=aunTeAHOekg
+- Jifip8xcG88 (04:00–14:00): La clase 20 ya desarrolla el trabajo isotérmico: respalda el método, no el contenido literal del video ausente.
+  https://www.youtube.com/watch?v=Jifip8xcG88
+
+Los tiempos anteriores pertenecen a videos disponibles, no al tramo ausente.
+
+ALCANCE
+El inicio y el final del hueco están delimitados por las partes conservadas: trabajo de expansión y modelo cinético. Las deducciones siguientes construyen ese enlace. No se recuperan las intervenciones, ejercicios ni el orden exacto del profesor.
+
+1. TRABAJO DE FRONTERA
+Adoptamos W > 0 para trabajo realizado por el gas. Un pistón de área A se desplaza dx: dV = A dx. Contra una presión exterior resistente p_ext, la fuerza es p_ext A y el trabajo es delta W = p_ext A dx = p_ext dV. Si la evolución es cuasiestática y hay equilibrio mecánico en el límite, se puede usar la presión p del gas:
+
+  W = integral de V_i a V_f de p dV.
+
+La integral es el área con signo bajo la trayectoria p–V. Expandirse produce trabajo positivo; comprimirse, negativo. Los estados inicial y final no bastan para determinar W: hace falta la trayectoria. En expansión libre contra vacío p_ext = 0 y W = 0, aunque el volumen aumente.
+
+2. EXPANSIÓN ISOTÉRMICA DE UN GAS IDEAL
+Con n y T constantes, p = nRT/V. Sustituir en la integral anterior permite sacar nRT fuera de ella:
+
+  W = nRT integral de V_i a V_f de dV/V
+    = nRT ln(V_f/V_i).
+
+El cociente dentro del logaritmo es adimensional. La expresión requiere las condiciones mecánicas anteriores. Como la energía interna del gas ideal depende solo de T, Delta U = 0. Usando Delta U = Q - W se obtiene Q = W: durante la expansión isotérmica entra el calor que compensa el trabajo realizado. Esta última conexión con la primera ley es una aclaración editorial; no demuestra que se formulara aquí con esta notación.
+
+3. COMPARACIÓN CON PRESIÓN CONSTANTE
+Como complemento didáctico, si p es constante y puede usarse como presión de frontera:
+
+  W = p(V_f - V_i) = nR(T_f - T_i).
+
+La segunda igualdad usa el gas ideal con n fijo. En el gráfico p–V el área es un rectángulo. No se aplica la fórmula logarítmica de la isoterma, porque la temperatura ahora puede variar. El tema es compatible con la descripción general de la clase, pero los extremos conservados no prueban que esta deducción estuviera en la parte 2.
+
+4. DE LOS CHOQUES A LA PRESIÓN
+Se consideran N moléculas de masa m_0 en una caja cúbica de lado L: volumen molecular despreciable, choques elásticos y movimiento sin dirección privilegiada. Una molécula con componente v_x entrega a una pared un impulso de módulo 2m_0|v_x|. Entre dos impactos con esa misma pared transcurre 2L/|v_x|. Dividir impulso entre tiempo da una fuerza media m_0 v_x²/L. Al sumar las moléculas y dividir entre el área L²:
+
+  p = (m_0/V) suma(v_x²) = (N m_0/V)<v_x²>.
+
+Por isotropía, las medias de v_x², v_y² y v_z² son iguales. Como v² = v_x² + v_y² + v_z², cada media vale <v²>/3. Con rho = N m_0/V:
+
+  p = (N m_0/3V)<v²> = (rho/3)<v²>.
+
+Esta es la expresión que retoma la parte 3. Compararla con pV = N k_B T conduce a (1/2)m_0<v²> = (3/2)k_B T, desarrollada en la continuación. Se trata de energía cinética media traslacional: no equivale necesariamente a toda la energía interna de una molécula.
+
+LO QUE NO PUEDE RESTITUIRSE
+No conocemos los datos ni las soluciones de eventuales ejercicios intermedios. Estas demostraciones estándar enlazan los contenidos observados, sin asignarles tiempos dentro de la parte ausente.
+
+CRITERIO DE USO
+
+Usar esta edición como fuente pedagógica principal del curso. Los libros apoyan la comprobación física.
+Las notas personales del usuario aún no se han incorporado. Los huecos no equivalen a temas que el profesor haya omitido.
+Consultar el registro de correcciones y cobertura antes de convertir un fragmento en una explicación o un ejercicio web.

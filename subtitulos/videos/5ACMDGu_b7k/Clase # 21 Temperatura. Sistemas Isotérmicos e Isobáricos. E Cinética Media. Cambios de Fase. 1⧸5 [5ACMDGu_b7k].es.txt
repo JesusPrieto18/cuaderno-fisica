@@ -1,0 +1,481 @@
+Transcripción automática o manual de YouTube. Sin revisión editorial.
+Tiempos relativos al video; VTT original conservado.
+
+[00:00:00.400] a
+[00:00:03.870] lamento él
+[00:00:06.810] no haber podido
+[00:00:10.330] lamento no haber podido estar con
+[00:00:12.309] ustedes el día miércoles tuve un
+[00:00:14.889] imprevisto que me impidió dar clases de
+[00:00:19.180] todas maneras los contenidos necesarios
+[00:00:21.700] los vamos a cubrir
+[00:00:24.390] este
+[00:00:26.660] yo voy a necesitar que para esta parte
+[00:00:31.199] de la asignatura donde
+[00:00:35.150] hay una
+[00:00:37.380] como les diría una enorme cantidad de
+[00:00:41.160] situaciones físicas que aparecen como
+[00:00:44.430] ejemplos de los conceptos que vamos a
+[00:00:47.070] manejar aquí este sería muy conveniente
+[00:00:50.040] que ustedes además de venir a clase
+[00:00:54.390] le serán o estudiarán en realidad con la
+[00:00:57.780] atención los capítulos
+[00:01:05.470] 17
+[00:01:08.109] 18 y 19 del libro
+[00:01:25.180] que es el texto de la de la asignatura y
+[00:01:29.020] que es el que yo he seguido para armar o
+[00:01:33.790] para configurar las clases que les estoy
+[00:01:36.460] dando es decir hay toda una serie de
+[00:01:39.100] ejemplos que yo no puedo dar y toda una
+[00:01:40.990] experiencia ciones presentadas con
+[00:01:45.070] buenos dibujos con buenos con una buena
+[00:01:49.090] argumentación inicial con frecuencia
+[00:01:52.000] intuitiva que yo no tengo tiempo de edad
+[00:01:53.979] así que a ustedes les va a completar
+[00:01:56.080] mucho el panorama capítulo 17 18 y 19
+[00:02:05.200] más el 20
+[00:02:08.810] sí sí estamos en la última parte que es
+[00:02:14.300] el primero y el segundo principio de la
+[00:02:16.819] termodinámica que para todos ustedes es
+[00:02:20.209] importante
+[00:02:22.640] científicos o ingenieros porque es el
+[00:02:25.200] que maneja las máquinas térmicas
+[00:02:27.740] máquinas una caldera un motor explosión
+[00:02:32.160] un reactor nuclear una máquina
+[00:02:35.250] bioquímica como somos tú y yo entonces
+[00:02:38.880] son son dos principios tan generales de
+[00:02:42.120] un comportamiento tan tan tan general
+[00:02:44.420] que son tan vastos que están tan llenos
+[00:02:48.570] de ejemplos que no se pueden dar aquí
+[00:02:50.070] que conviene que se vean en un texto
+[00:02:52.770] organizado
+[00:02:54.870] o sea que lo que nos queda de la
+[00:02:57.209] asignatura es
+[00:02:59.230] lo que se llama el primero y segundo
+[00:03:01.569] principio de la termodinámica y
+[00:03:04.590] este algo de la teoría cinética de los
+[00:03:07.590] gases que lo he dado yo acá que es la
+[00:03:10.110] visión cinética de la temperatura sobre
+[00:03:12.569] la cual hoy voy a volver a insistir
+[00:03:15.200] bueno
+[00:03:17.710] recuerden me antes de terminar la clase
+[00:03:20.120] que tengo alguien me pidió y yo hice la
+[00:03:25.760] selección de problemas del capítulo 19
+[00:03:30.280] en esta parte de la materia este
+[00:03:34.470] hay que tener cuidado con los problemas
+[00:03:37.830] sugeridos porque conviene que estén que
+[00:03:43.170] los problemas que ustedes van a hacer
+[00:03:44.610] estén bien relacionados con los
+[00:03:47.490] contenidos teóricos
+[00:03:49.450] entonces se habíamos visto en la clase
+[00:03:51.670] anterior que la temperatura
+[00:03:55.120] en la medida
+[00:03:59.460] del estado térmico
+[00:04:12.600] esto aparece una redundancia
+[00:04:15.710] hay un primer principio de lógica que
+[00:04:18.760] dice que no se puede definir con la
+[00:04:21.110] palabra definida
+[00:04:23.360] no es del todo redundante hay un estado
+[00:04:29.569] que se va a caracterizar por un número y
+[00:04:33.110] ese número lo determina un sistema
+[00:04:35.779] físico que se llama el termómetro vamos
+[00:04:39.979] a utilizar como termómetro habitual los
+[00:04:43.789] llamados termómetros de gas que cuando
+[00:04:46.729] tienen pequeña cantidad de sustancias
+[00:04:51.550] termométricas miden todos lo mismo y
+[00:04:54.969] establecen para el punto triple
+[00:05:03.689] del agua
+[00:05:06.420] o sea el estado en el cual no existe en
+[00:05:09.090] el equilibrio las tres fases del agua la
+[00:05:12.390] sólida líquida y la fase de vapor el
+[00:05:15.690] valor de 273 16 grados queme
+[00:05:23.169] a
+[00:05:25.480] vimos que el aumento de temperatura da
+[00:05:29.380] lugar en los sólidos
+[00:05:37.320] a un aumento de longitud es mejor dicho
+[00:05:41.490] a un aumento de las dimensiones de un
+[00:05:43.890] sólido un sólido calentado aumenta sus
+[00:05:47.280] dimensiones todas sus dimensiones por
+[00:05:51.390] ejemplo si es una lámina que tiene un
+[00:05:53.400] hueco al calentarse la lámina aumenta
+[00:05:57.840] sus dimensiones y el hueco también o sea
+[00:06:01.170] todo aumenta sus dimensiones y cada una
+[00:06:05.490] de sus dimensiones sigue aproximadamente
+[00:06:08.730] esta ley
+[00:06:15.129] donde esta es la longitud a la
+[00:06:18.249] temperatura inicial
+[00:06:19.989] este es el coeficiente lineal de
+[00:06:21.729] dilatación y delta t es el incremento de
+[00:06:25.449] temperatura
+[00:06:27.430] de menos de 60
+[00:06:31.370] esto es propio de los sólidos en general
+[00:06:34.160] los coeficientes de dilatación son
+[00:06:36.470] relativamente pequeños mientras que para
+[00:06:39.290] los gases para los líquidos también
+[00:06:41.020] mientras que para los gases van a ser
+[00:06:43.750] muy importantes ahí vamos a tener por
+[00:06:47.690] una diferencia clarísima entre el
+[00:06:51.979] comportamiento de materia condensada
+[00:06:54.280] sólidos y líquidos y los gases los gases
+[00:06:58.340] van a ser altamente comprensibles
+[00:07:00.970] mientras que los sólidos y los líquidos
+[00:07:03.470] no
+[00:07:04.840] no obedecen
+[00:07:07.030] a grandes modificaciones de dimensiones
+[00:07:10.210] con la temperatura ni con la presión y
+[00:07:14.710] eso sí va a ocurrir en el caso de los
+[00:07:19.490] gases para el caso de los gases
+[00:07:25.320] nuestra ecuación básica para el
+[00:07:27.750] comportamiento de los gases será que el
+[00:07:30.960] producto de la presión por el volumen es
+[00:07:34.740] igual al número de moles por la
+[00:07:37.290] constante de los gases por la
+[00:07:40.740] temperatura absoluta
+[00:07:44.200] estoy pensando en gases que están
+[00:07:47.560] contenidos en cilindros
+[00:07:52.789] cerrados con una tapa que se puede mover
+[00:07:56.360] como si fuera un pistón de modo que el
+[00:08:00.000] volumen
+[00:08:01.880] la temperatura y la presión del gas
+[00:08:07.030] contenido
+[00:08:09.180] en es el número de moles de gas asociado
+[00:08:12.509] al número de moléculas son lo que se
+[00:08:15.180] llaman las variables
+[00:08:21.480] de estado
+[00:08:28.880] experimentalmente se muestra
+[00:08:33.039] qué
+[00:08:35.570] las variables de estado están
+[00:08:38.330] enganchadas o relacionadas si ustedes
+[00:08:40.880] quieren a través de esta ley
+[00:08:45.250] esta ley es aproximada
+[00:08:48.020] o muy buena aproximación en ciertos
+[00:08:50.600] casos
+[00:08:52.240] es aproximada al caso de gases que
+[00:08:56.890] tienen presiones relativamente bajas y
+[00:09:00.970] temperaturas relativamente altas
+[00:09:05.750] no es válido con total exactitud
+[00:09:10.870] hay digamos apartamientos de esta ley
+[00:09:15.670] general de los gases lo cierto es que
+[00:09:18.850] este comportamiento general de los gases
+[00:09:21.220] que es en una única ecuación colocar dos
+[00:09:26.320] leyes experimentales que son la de boyle
+[00:09:28.720] mariot y la de guild usac enganchada
+[00:09:32.440] juntas son leyes experimentales dan como
+[00:09:34.900] resultado este comportamiento
+[00:09:37.950] ojo con el comportamiento r es la
+[00:09:42.150] constante de los gases
+[00:09:46.630] que tiene un valor numérico
+[00:09:51.170] ahora no me acuerdo
+[00:09:56.050] creo que es algo así como según las
+[00:09:58.570] unidades que uno use
+[00:10:01.540] 83 jules sobre mol por grados kelvin
+[00:10:18.060] todo
+[00:10:20.499] las presiones medidas en el sistema
+[00:10:26.089] este ms los volúmenes centímetros
+[00:10:30.410] cúbicos o metros cúbicos ojos sólo es
+[00:10:34.160] válida esta expresión para temperaturas
+[00:10:36.740] en grados acá no se les ocurre a usar la
+[00:10:40.579] escala centígrados porque le quede un
+[00:10:42.170] disparate porque entonces un gas a cero
+[00:10:46.459] centígrados quiere decir que no tiene
+[00:10:48.980] presión o no tiene volumen lo cual es un
+[00:10:51.559] disparate
+[00:10:52.790] esto sólo es válido en la escala
+[00:10:58.230] absoluta de temperatura
+[00:11:01.840] como no es totalmente válida para todo
+[00:11:06.610] el rango de presiones volúmenes y
+[00:11:09.370] temperaturas los cuales se puede tener
+[00:11:11.260] un gas a los gases que siguen esa ley en
+[00:11:16.750] un rango dado se lo llama gases ideales
+[00:11:28.470] son los gases que cumplen con ese
+[00:11:31.560] comportamiento la mayor parte de los
+[00:11:33.870] gases tiene un rango de presiones y de
+[00:11:38.520] temperaturas en la cual se comporta como
+[00:11:41.970] ideal me parece que alguien me quería
+[00:11:44.220] hacer una pregunta me olvidé quién era y
+[00:11:46.770] me olvidé lo dejé pasar
+[00:11:49.459] bueno ya se acordará entonces recuerden
+[00:11:52.550] los gases ideales es una idealización
+[00:11:55.339] del comportamiento
+[00:11:58.040] de los gases
+[00:12:00.000] muy buena en los rangos de presión y
+[00:12:03.600] temperatura que nosotros vamos a usar
+[00:12:12.830] la particularidad que tienen los gases
+[00:12:16.360] es que pueden realizar trabajo
+[00:12:21.570] van a ser el objetivo central de mi
+[00:12:24.990] análisis termodinámica no voy a
+[00:12:27.810] considerar prácticamente para nada los
+[00:12:30.420] líquidos ni los sólidos
+[00:12:33.670] pero me voy a referir casi siempre a los
+[00:12:37.810] gases y con mucha frecuencia los gases
+[00:12:40.870] ideales porque son importantes los gases
+[00:12:44.170] los gases son importantes porque son un
+[00:12:46.600] sistema termodinámico al cual yo le voy
+[00:12:49.030] a poder sacar trabajo
+[00:12:51.190] o sea yo voy a poder lograr que este gas
+[00:12:55.360] encerrado en este cilindro con una tapa
+[00:12:58.690] móvil desplace esa tapa y realice un
+[00:13:03.040] trabajo
+[00:13:05.320] esa es la base del motor explosión como
+[00:13:09.040] el motor explosión me rinde el servicio
+[00:13:11.650] de generar trabajo mecánico en lugar de
+[00:13:15.850] tener que hacerlo yo o el burro entonces
+[00:13:19.450] vamos a prestarle atención porque aquí
+[00:13:22.000] está la base el germen de la máquina de
+[00:13:26.230] vapor
+[00:13:27.540] y el motor explosión
+[00:13:30.019] porque digo que los gases pueden hacer
+[00:13:33.709] trabajo bueno los gases pueden hacer
+[00:13:36.860] trabajo porque
+[00:13:41.440] un determinado estado de presión
+[00:13:46.010] en un cierto volumen
+[00:13:49.080] a una temperatura
+[00:13:53.640] en un recipiente donde hay n moles de
+[00:13:56.790] presión perdón de disculpen n moles de
+[00:14:01.140] sustancias recuerden que el número de
+[00:14:03.660] moles es el número de veces
+[00:14:11.779] que el número de avogadro en partículas
+[00:14:15.019] está contenido
+[00:14:16.840] en la masa de gas ósea
+[00:14:21.150] el número de moles
+[00:14:24.060] tanto se puede escribir recuerden esto
+[00:14:26.810] como el número de moléculas que tengo
+[00:14:30.240] dividido el número de avogadro 6 por 10
+[00:14:34.620] a la 23 como
+[00:14:38.070] la masa que tengo dividida la masa
+[00:14:43.740] molecular
+[00:14:45.720] es lo mismo entendiendo por masa
+[00:14:48.420] molecular
+[00:14:50.070] la masa de un molde de sustancia que es
+[00:14:54.540] distinto para cada una de las moléculas
+[00:14:56.250] para el oxígeno 2 era 32 para el
+[00:14:59.870] hidrógeno a 2 era 2 etcétera etcétera
+[00:15:03.480] entonces si yo tengo acá en el moles de
+[00:15:07.170] gas
+[00:15:08.440] si tengo un molde quiere decir que tengo
+[00:15:10.900] 6 x 10 a la 23
+[00:15:14.160] unidades moleculares sí tengo dos moles
+[00:15:18.959] voy a tener seis por 10 a la 23 por 2
+[00:15:22.240] si tengo un money medio voy a tener 1.5
+[00:15:25.660] por 6 por 10 a la 23 esas unidades
+[00:15:29.459] moleculares
+[00:15:32.200] perdón es esa esas moléculas encerradas
+[00:15:35.200] en el recinto pueden dilatarse
+[00:15:41.340] y realizar
+[00:15:43.649] un cierto trabajo
+[00:15:46.370] que lo voy a escribir así
+[00:15:49.329] el trabajo que realiza el gas al
+[00:15:52.660] dilatarse una cierta cantidad
+[00:15:59.910] diferencial x sera
+[00:16:04.310] la fuerza que realiza por
+[00:16:10.279] el desplazamiento
+[00:16:13.250] o sea la vieja definición de trabajo
+[00:16:15.260] mecánico
+[00:16:18.350] una pequeña un desplazamiento
+[00:16:21.070] diferencial va a dar lugar a un trabajo
+[00:16:25.330] diferencial
+[00:16:27.880] por esa fuerza que realiza el gas
+[00:16:31.670] sobre todas las paredes del recipiente
+[00:16:34.190] pero solo hay una que se puede desplazar
+[00:16:38.200] yo acá la dibujé la de arriba la tapa
+[00:16:43.510] esa fuerza la puedo escribir como la
+[00:16:46.030] presión multiplicada por el área del
+[00:16:50.320] pistón
+[00:16:51.800] por diferencia al x
+[00:16:55.640] es el área de esta superficie
+[00:17:01.320] pero esto
+[00:17:03.379] a por diferencial x sera
+[00:17:07.310] el cambio de volumen
+[00:17:12.449] qué resulta
+[00:17:14.860] del desplazamiento de la tapa del pistón
+[00:17:17.799] desde una posición a otra perdón a otra
+[00:17:23.309] que está una cantidad diferencial x
+[00:17:28.110] por encima
+[00:17:30.300] al dilatarse
+[00:17:33.169] hay un aumento de volumen en el gas que
+[00:17:36.739] es el producto del área del pistón por
+[00:17:39.799] su desplazamiento quiere decir que esto
+[00:17:42.889] es lo mismo que la presión por el cambio
+[00:17:45.769] de volumen
+[00:17:49.450] en el gas
+[00:17:51.630] quiere decir que el trabajo que va a
+[00:17:55.290] realizar o absorber o tomar un gas
+[00:18:00.290] depende
+[00:18:02.500] de dos variables termodinámicas p y ven
+[00:18:06.670] a través de esta expresión
+[00:18:22.909] veamos un poco más de cerca
+[00:18:27.340] como es la ley
+[00:18:36.519] que relaciona los estados de equilibrio
+[00:18:40.059] de un gas ideal
+[00:18:50.720] con frecuencia se utilizan diagramas
+[00:18:55.650] presión volumen para describir la
+[00:18:59.250] evolución del gas fíjense que si la
+[00:19:03.000] temperatura es constante
+[00:19:06.770] todo esto es una constante o sea si el
+[00:19:10.010] ga va a evolucionar se va a dilatar se
+[00:19:13.190] va a contraer sin que cambie su
+[00:19:15.770] temperatura todo esto es una constante
+[00:19:18.170] quiere decir que el producto de la
+[00:19:20.150] presión por el volumen es una constante
+[00:19:22.370] quiere decir que la presión es
+[00:19:24.200] inversamente proporcional al volumen y
+[00:19:27.560] eso da entonces curvas de este tipo
+[00:19:37.410] donde las variables son inversamente
+[00:19:41.480] proporcionales a estas curvas en las
+[00:19:45.030] llamas isotermas porque porque a lo
+[00:19:49.890] largo de estas curvas el producto
+[00:19:53.520] presión por volumen se mantiene
+[00:19:55.610] constante entonces ésta será la isoterma
+[00:20:00.180] a temperatura de 0 esto será la isoterma
+[00:20:05.360] temperatura de 1 a temperaturas de 2 a
+[00:20:09.300] temperaturas de 3 hay todo un continuo
+[00:20:12.770] donde
+[00:20:15.370] tercero es menor que t 1 que es menor
+[00:20:18.160] que t 2 que es menor que 3 que menor de
+[00:20:20.980] 4
+[00:20:22.790] dicho en otros términos
+[00:20:25.920] si me muevo sobre una isoterma hizo
+[00:20:30.530] terma quiere decir que la temperatura no
+[00:20:33.450] cambia
+[00:20:34.850] quiere decir que al aumentar el volumen
+[00:20:39.400] tiene que disminuir la presión porque el
+[00:20:43.190] producto de la presión por el volumen es
+[00:20:46.300] constante a lo largo de un isoterma
+[00:20:50.860] verdad la presión va como en rt sobre ve
+[00:20:57.480] como esto es constante a lo largo de un
+[00:21:00.850] isoterma cuando aumenta el volumen
+[00:21:03.820] disminuye la presión aquí tienen esas
+[00:21:06.220] curvas porque tengo muchas bueno porque
+[00:21:08.950] eso esto es una familia de curvas donde
+[00:21:12.640] la temperatura actúa como un parámetro
+[00:21:15.100] que va cambiando
+[00:21:17.549] por otra parte si en un estado dado de
+[00:21:22.860] presión y volumen
+[00:21:30.669] se aumenta la temperatura
+[00:21:36.179] si aumentó la temperatura para una dada
+[00:21:39.629] presión y un dado volumen si mantengo
+[00:21:43.230] constante el volumen tiene que aumentar
+[00:21:45.570] la presión verdad
+[00:21:48.690] si mantengo constante el volumen
+[00:21:56.860] y aumentó la temperatura
+[00:22:00.659] si esto es constante tiene que aumentar
+[00:22:02.940] la presión claro que sí
+[00:22:07.770] quiere decir que pasó de un estado a un
+[00:22:12.030] estado de temperatura mayor y presión
+[00:22:15.570] mayor que es lo que me permite
+[00:22:17.460] visualizar a mí que esta temperatura la
+[00:22:21.690] de éste hizo terna en mayor que esta que
+[00:22:23.700] mayor que esta que más de 80 y mayor que
+[00:22:27.650] ese es un diagrama general de isotermas
+[00:22:35.559] que pueden representar evoluciones de un
+[00:22:38.350] gas o no luego vamos a ver esto con
+[00:22:42.309] mucho más detalle si yo paso
+[00:22:45.539] en este punto
+[00:22:47.810] a este a lo largo de un isoterma la
+[00:22:52.820] temperatura se va a mantener constante
+[00:22:55.760] estoy aumentando el volumen
+[00:23:01.220] paso desde este volumen inicial a este
+[00:23:04.789] volumen final disminuye la presión como
+[00:23:08.840] dice la ecuación general de estado y
+[00:23:11.720] mantengo constante la temperatura toda
+[00:23:14.419] evolución a lo largo de un isoterma esa
+[00:23:17.179] temperatura constante es obligado no
+[00:23:20.480] puedo ir por así puedo ir
+[00:23:23.840] a este punto por este camino
+[00:23:29.610] puedo ir a este punto por este camino
+[00:23:34.750] y volver por este etcétera etcétera
+[00:23:38.160] sobre eso vamos
+[00:23:40.720] a trabajar mucho y va a haber muchos
+[00:23:42.940] problemas en los cuales yo voy a
+[00:23:45.580] visualizar el paso de un estado
+[00:23:49.360] termodinámico a otro en un diagrama
+[00:23:52.120] presión volumen es un diagrama muy
+[00:23:55.390] habitual por eso lo presento ahora
+[00:23:57.640] porque lo vamos a usar mucho
+[00:24:00.140] las isotermas aparecen como
+[00:24:05.250] dando lugar a una familia de hiper bolas
+[00:24:07.980] sobre las cuales el producto de presión
+[00:24:10.710] por volumen se mantiene constante
+[00:24:13.100] ya que acabamos de definir el trabajo
+[00:24:18.710] vamos a calcular qué trabajo hace el gas
+[00:24:31.460] a que trabajo realiza el gas
+[00:24:35.620] en una
+[00:24:40.130] expansión
+[00:24:47.190] hizo térmica
+[00:24:55.480] quiere decir que el garrafa
+[00:24:58.450] desde una presión desde un volumen de 0
+[00:25:04.909] a un volumen
+[00:25:07.610] b sub 1
+[00:25:13.350] permanece su temperatura constante
+[00:25:19.230] en un valor de 0 supongan que el gas
+[00:25:22.500] arranca aquí en este estado
+[00:25:26.950] p 0 0 y a lo largo de la expansión
+[00:25:31.889] isotérmica alcanza un volumen mayor o
+[00:25:36.010] sea que hace esto
+[00:25:45.049] el gas va por ese camino
+[00:25:49.940] evoluciona a lo largo de una isoterma la
+[00:25:55.020] temperatura constante ok
+[00:26:06.160] la situación física está acá
+[00:26:10.970] es un gas que
+[00:26:21.830] mantenido en el recipiente
+[00:26:25.730] en el cual yo puedo aprovechar que el
+[00:26:29.720] trabajo que es como dije antes el gas
+[00:26:34.400] contenido en un cilindro
+[00:26:37.040] cuyas paredes se pueden mover perdón
+[00:26:41.080] cuya una pared se puede mover si se
+[00:26:45.530] mueve entonces es más difícil calcular
+[00:26:47.390] cuál es el trabajo suponer que una sola
+[00:26:50.450] pared se puede mover la tapa puede
+[00:26:53.150] deslizar y sin fricción enseguida
+[00:26:56.050] entonces se mantiene a temperatura
+[00:26:59.630] constante y se dilata
+[00:27:03.820] y realiza un trabajo para mantener la
+[00:27:07.030] temperatura constante tengo que
+[00:27:09.640] garantizar que estas paredes
+[00:27:14.429] sean tales que no permita
+[00:27:18.360] que ingrese energía térmica y aquí abajo
+[00:27:23.130] lo tengo que tener contacto con un
+[00:27:25.680] reservorio en el cual la temperatura
+[00:27:28.580] siempre es la misma la llame de subsidio
+[00:27:32.580] de cero
+[00:27:50.080] yo estoy hablando yo estoy hablando del
+[00:27:52.960] trabajo que hace el gas
+[00:27:56.230] para mí iba a ser el personaje
+[00:27:59.640] cuando el gas se dilata como acá hay un
+[00:28:03.390] estado de presión
+[00:28:05.389] hace una fuerza distribuida sobre esta
+[00:28:10.190] superficie
+[00:28:12.290] que se desplaza y entonces el gas
+[00:28:15.560] trabaja
+[00:28:19.680] ese trabajo puede ser positivo o no
+[00:28:24.720] porque 7 desplazamiento es en el sentido
+[00:28:28.740] opuesto lo que tengo es una compresión y
+[00:28:31.799] entonces al contraerse se está
+[00:28:34.850] trabajando sobre el gas
+[00:28:38.330] o sea el trabajo realizado por el gas
+[00:28:40.820] sería negativo cosa que va a ocurrir a
+[00:28:44.510] veces el gas se expande y me da trabajo
+[00:28:46.929] y a veces hay que comprimir lo y el
+[00:28:49.610] trabajo se lo entrego yo
+[00:28:52.050] o se ha dicho en otros términos este
+[00:28:54.840] diferencial puede ser positivo o
+[00:28:56.370] negativo
+[00:29:01.710] el peso del pistón determina junto con
+[00:29:06.720] las condiciones internas del gas cuál es
+[00:29:09.539] la presión
+[00:29:13.270] que es la misma en todo el seno del gas
+[00:29:15.390] porque porque la densidad del gas es
+[00:29:18.040] baja y aquí el teorema general de la
+[00:29:21.190] hidrostática
+[00:29:23.299] con densidades tan bajas la diferencia
+[00:29:26.360] de presión en un tamaño de centímetros o
+[00:29:30.259] de metros es absolutamente despreciable
+[00:29:32.629] el gas no es un líquido
+[00:29:35.850] o sea yo puedo considerar que la presión
+[00:29:38.340] está uniformemente distribuida entonces
+[00:29:41.309] el peso
+[00:29:43.000] del pistón contribuye con las
+[00:29:45.820] condiciones internas del gas a un estado
+[00:29:48.400] de presión que es uniforme
+[00:29:56.350] en cuanto vale la presión
+[00:30:00.550] en todo caso

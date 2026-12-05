@@ -1,0 +1,566 @@
+Transcripción automática o manual de YouTube. Sin revisión editorial.
+Tiempos relativos al video; VTT original conservado.
+
+[00:00:03.080] sorpresivo ni
+[00:00:06.560] inculto de el día lunes donde yo tenía
+[00:00:11.799] previsto terminar con los contenidos de
+[00:00:14.280] la asignatura que nos en realidad nos
+[00:00:18.279] boicote doble porque teníamos previsto
+[00:00:20.880] para el lunes dos sesiones bueno el
+[00:00:24.320] examen se va a correr al día
+[00:00:26.960] miércoles sea del lunes
+[00:00:31.679] lunes 4 del lunes 11 verdad Esta
+[00:00:35.680] previsto para el el lunes 11 se corre al
+[00:00:40.879] miércoles 13 Sí
+[00:00:45.600] este
+[00:00:48.879] y y
+[00:00:51.640] eh yo les voy a ofrecer una sesión
+[00:00:56.840] especial la que íbamos a hacer el lunes
+[00:01:00.559] pasado en la tarde para el viernes
+[00:01:03.199] próximo en la tarde de viernes próximo
+[00:01:07.479] en la tarde o sea pasado mañana de 3:30
+[00:01:12.000] a 5:30 hora en la cual en principio
+[00:01:15.560] muchos de ustedes pueden como digamos
+[00:01:19.200] una clase extra aquí yo la tengo que
+[00:01:22.799] pedir hoy el salón de clase para que el
+[00:01:26.200] viernes les aviso de ya de 3:30 5 media
+[00:01:31.000] tenemos una clase
+[00:01:33.520] extra
+[00:01:36.280] bien entonces
+[00:01:39.360] Ah
+[00:01:41.159] vimos el primer
+[00:01:50.680] principio de la
+[00:01:54.520] termodinámica básicamente
+[00:01:58.399] es la
+[00:02:04.799] forma matemáticamente
+[00:02:08.239] explícita de decir que la energía se
+[00:02:12.239] conserva la cantidad de calor que
+[00:02:14.800] ingresa en un sistema es igual al
+[00:02:18.560] aumento de su energía interna más el
+[00:02:22.200] trabajo que
+[00:02:24.040] realiza el sistema la energía interna
+[00:02:28.160] para el caso de los gases ideales
+[00:02:31.760] siempre es el número de moles por la
+[00:02:34.920] capacidad calorífica molar a volumen
+[00:02:38.080] constante por
+[00:02:41.480] este Perdón la voy a expresar en forma
+[00:02:44.239] incremental por el incremento de
+[00:02:49.519] temperatura solo para el caso de un gas
+[00:02:53.480] ideal ahora
+[00:02:56.480] bien vimos algunos ejemplos vimos los
+[00:03:00.640] casos cíclicos Recuerden que u es
+[00:03:05.239] función de
+[00:03:13.840] estado quiere decir que solo depende del
+[00:03:16.799] Estado termodinámico del lugar y no del
+[00:03:20.760] camino que se recorrió para llegar allí
+[00:03:24.360] mientras que ni q ni W son funciones de
+[00:03:28.519] estado
+[00:03:30.040] el calor por favor por favor Podemos
+[00:03:33.200] hacer de manera que yo de clase porque
+[00:03:35.519] ya empezó la
+[00:03:39.519] clase tanto el calor como el trabajo
+[00:03:43.360] realizado si son funciones de camino
+[00:03:47.000] Depende cómo llego allí para
+[00:03:51.000] calcular el calor que ingresó O salió
+[00:03:54.319] del sistema para calcular el trabajo que
+[00:03:58.560] se realizó o se realizó sobre el sistema
+[00:04:02.040] u sin embargo tiene la característica de
+[00:04:05.680] función de estado eso es decir función
+[00:04:08.840] de estado termodinámico solo depende de
+[00:04:11.959] las variables
+[00:04:13.720] termodinámicas
+[00:04:16.079] consideradas muy bien a este primer
+[00:04:19.120] principio de la
+[00:04:20.680] termodinámica se le agrega para una
+[00:04:23.720] adecuada
+[00:04:25.520] descripción de los procesos físicos el
+[00:04:28.720] segundo
+[00:04:30.240] principio de la
+[00:04:37.919] termodinámica el segundo principio de la
+[00:04:41.440] termodinámica tiene
+[00:04:46.160] una un multi
+[00:04:49.840] enunciado si se puede decir se puede
+[00:04:53.240] enunciar de muchas
+[00:04:55.280] maneras y todas son consecuentes entre
+[00:04:58.440] sí
+[00:04:59.960] a lo largo de la clase de hoy yo les voy
+[00:05:01.680] a mostrar las diversas maneras a través
+[00:05:05.120] del cual se enuncia el segundo principio
+[00:05:07.759] de la
+[00:05:10.680] termodinámica una de
+[00:05:12.880] ellas es la más elemental Si se quiere
+[00:05:17.120] la menos
+[00:05:18.400] cuantitativa es que el segundo principio
+[00:05:21.440] de la termodinámica tiene que ver con
+[00:05:23.560] que hay procesos que ocurren y otros que
+[00:05:27.680] no ocurren
+[00:05:30.039] por
+[00:05:30.759] ejemplo
+[00:05:33.680] ocurre que si yo tengo un cuerpo a una
+[00:05:36.680] temperatura t1 y que tengo un cuerpo a
+[00:05:40.800] una temperatura T2 esos cuerpos pueden
+[00:05:44.240] ser líquidos a distinta temperatura Y si
+[00:05:47.319] yo los asocio de manera que haya
+[00:05:50.160] contacto térmico entre ellos ellos
+[00:05:53.280] llegan a una temperatura final
+[00:05:56.039] supongamos que t1 es mayor que t2
+[00:06:00.319] que este está más caliente que este si
+[00:06:02.319] yo los pongo en contacto térmico y
+[00:06:04.960] espero esto llega a una temperatura
+[00:06:08.120] final
+[00:06:09.280] t es fácil demostrar que esa temperatura
+[00:06:13.160] final t es el número de moles que tiene
+[00:06:16.720] el cuerpo uno por su capacidad
+[00:06:19.120] calorífica molar por la temperatura t1
+[00:06:22.720] más el número de moles del otro por la
+[00:06:25.960] capacidad calorífica que tiene el otro
+[00:06:31.400] por la temperatura inicial del otro
+[00:06:34.440] sobre n1 c1 + n1 n2
+[00:06:39.080] C2 es muy fácil demostrarlo Cómo con el
+[00:06:42.720] primer principio la cantidad de calor
+[00:06:46.160] que va a entrar al cuerpo más frío
+[00:06:49.039] proveniente de contacto térmico con el
+[00:06:52.039] cuerpo más caliente tiene que ser igual
+[00:06:55.080] a la cantidad de calor que sale del
+[00:06:57.000] cuerpo más caliente O sea no voy a
+[00:06:59.599] perder energía en el proceso Entonces el
+[00:07:02.680] primer principio me permite calcular
+[00:07:05.080] Cuánto vale la temperatura final
+[00:07:07.080] Entonces yo tengo un cuerpo caliente un
+[00:07:09.240] cuerpo en un estado energético menor más
+[00:07:12.160] frío los junto y alcanzan Una
+[00:07:14.960] temperatura de equilibrio eso
+[00:07:17.759] ocurre lo que no
+[00:07:20.039] ocurre es que estos cuerpos si yo los
+[00:07:24.080] separo este retome su temperatura
+[00:07:28.000] inicial y este retome su temperatura
+[00:07:30.400] inicial eso no ocurre y yo puedo esperar
+[00:07:33.599] sentado que ocurra y no va a
+[00:07:35.560] ocurrir porque no ocurre naturalmente
+[00:07:38.599] hay cosas que en la naturaleza no
+[00:07:41.440] ocurren yo puedo transformar todo el
+[00:07:44.400] trabajo mecánico en calor por ejemplo
+[00:07:47.280] frotando y mientras siga frotando y haya
+[00:07:50.479] fricción voy a generar más calor más
+[00:07:52.960] calor más calor y más trabajo entrego
+[00:07:55.759] más calor voy a generar pero la
+[00:08:00.440] recíproca que es transformar energía
+[00:08:03.759] térmica calor en trabajo nunca se puede
+[00:08:08.039] hacer
+[00:08:10.919] totalmente Entonces esta flecha que hay
+[00:08:15.039] para la evolución natural de las cosas
+[00:08:18.039] tiene que ver con el segundo principio
+[00:08:19.879] de la
+[00:08:20.639] termodinámica que tiene digamos dos
+[00:08:23.720] variantes una
+[00:08:26.159] técnica tecnológica importantísima
+[00:08:29.599] porque va a tener que ver con la
+[00:08:32.200] capacidad de energía mecánica que yo
+[00:08:35.320] puedo extraer de un sistema con energía
+[00:08:38.719] térmica eso se llama un motor o sea
+[00:08:42.800] parte técnica tecnológica etcétera
+[00:08:45.920] etcétera y va a tener que ver con algo
+[00:08:48.880] fundamental de la naturaleza que es por
+[00:08:51.720] qué ciertas cosas ocurren en una
+[00:08:54.240] dirección y no en
+[00:08:57.000] otra el segundo principio de la
+[00:08:59.880] termodinámica es extraordinariamente
+[00:09:02.320] vasto y
+[00:09:04.120] general se aplica a las soluciones
+[00:09:07.640] químicas a las cristalizaciones a partir
+[00:09:10.560] de una solución al al así como al
+[00:09:14.519] funcionamiento de máquinas y
+[00:09:17.240] motores yo me voy a lo voy
+[00:09:21.880] a
+[00:09:24.480] ejemplificar casi
+[00:09:26.519] siempre con sistemas gaseosos ideales
+[00:09:30.240] con las poquitas clases que me quedan es
+[00:09:32.120] lo que puedo hacer muy bien el segundo
+[00:09:35.920] principio de la termodinámica que como
+[00:09:37.959] les digo tiene que ver con la dirección
+[00:09:40.399] con la cual ocurren los
+[00:09:45.000] sucesos está íntimamente asociado a los
+[00:09:53.040] procesos reversibles
+[00:10:03.000] e
+[00:10:16.800] irreversibles
+[00:10:19.640] supongamos que yo hago
+[00:10:25.640] una expansión
+[00:10:38.760] eh supongamos que yo comienzo con
+[00:10:43.680] una rápida compresión
+[00:10:50.160] isotérmica o con una
+[00:10:52.560] expansión isotérmica
+[00:10:59.800] tengo un gas en un cierto estado inicial
+[00:11:04.720] y
+[00:11:06.519] deriva hacia un estado final que tiene
+[00:11:10.160] la misma temperatura una expansión
+[00:11:13.279] isotérmica natural la temperatura no
+[00:11:15.800] cambia el gas se expande a una
+[00:11:19.000] temperatura constante
+[00:11:21.839] rápidamente pero si el gas se expande
+[00:11:25.880] rápidamente esta ecuación
+[00:11:30.839] no es válida en los puntos
+[00:11:34.320] intermedios porque la rápida expansión
+[00:11:36.920] del gas hace que en un momento dado la
+[00:11:40.680] presión no esté definida porque ciertas
+[00:11:43.639] zonas del gas van a estar a una presión
+[00:11:45.959] y ciertas zonas van a estar a otra más
+[00:11:49.000] aún ni siquiera el volumen está definido
+[00:11:51.959] Porque si la expansión es muy grande muy
+[00:11:54.920] rápida el gas no tiene tiempo de llenar
+[00:11:59.240] con su movimiento molecular
+[00:12:02.160] natural el volumen el nuevo volumen que
+[00:12:05.600] se le deja para
+[00:12:07.079] ocuparlo entonces yo no puedo
+[00:12:10.000] representar esto a través de un isoterma
+[00:12:14.680] porque en realidad el gas no sé por
+[00:12:17.680] dónde va porque no tiene a lo largo del
+[00:12:20.800] camino variables termodinámicas
+[00:12:23.760] determinadas Entonces
+[00:12:26.160] esto deja de ser válido por qué deja de
+[00:12:29.680] ser válido porque no hay presión
+[00:12:31.440] definida ni volumen definido es probable
+[00:12:34.079] que la temperatura pueda permanecer
+[00:12:35.959] constante si estoy diciendo que la
+[00:12:38.160] expansión es
+[00:12:39.720] isotérmica Pero entonces ese caso cuando
+[00:12:43.360] los procesos son
+[00:12:45.360] rápidos y las variables termodinámicas
+[00:12:48.199] dejan de estar definidas son claramente
+[00:12:51.160] irreversibles Qué quiere decir que si
+[00:12:53.399] reversible y que yo no puedo volver por
+[00:12:55.959] el mismo camino por qué no y porque el
+[00:12:58.800] camino de ida no está definido Enton al
+[00:13:01.920] no estar definido el camino de ida no
+[00:13:03.839] hay un camino para ir de un estado
+[00:13:06.560] inicial a un estado final caso
+[00:13:10.760] Irreversible mientras
+[00:13:13.120] que si yo tomo la muestra de
+[00:13:17.240] gas encerrado como hacemos siempre con
+[00:13:21.399] un pistón de modo que yo pueda recoger
+[00:13:23.839] el trabajo que hace el gas y lo pongo en
+[00:13:28.199] contacto con una fuente térmica que está
+[00:13:31.320] a la temperatura t él tiene en el estado
+[00:13:34.959] inicial un estado de equilibrio
+[00:13:38.120] eh
+[00:13:39.959] temperatura 1 presión 1 volumen 1 parte
+[00:13:46.240] de este estado de
+[00:13:49.959] equilibrio B sub 1 p sub
+[00:13:55.720] 1 isoterma t1
+[00:13:59.800] si yo ahora le
+[00:14:03.040] aumento ligeramente pero
+[00:14:05.920] diferencialmente la
+[00:14:09.560] temperatura diferencialmente la
+[00:14:12.120] temperatura digamos que ha un
+[00:14:14.240] experimento pensado y lo pongo en
+[00:14:16.839] contacto con una fuente térmica a
+[00:14:20.680] temperatura t1 má
+[00:14:23.880] dt1 el gas lo que va a hacer es aumentar
+[00:14:29.240] momentáneamente su
+[00:14:32.639] temperatura aumenta momentáneamente su
+[00:14:36.079] energía interna la convierte en
+[00:14:39.279] trabajo y al cabo de un cierto tiempo
+[00:14:43.000] tengo una presión
+[00:14:47.480] menor un volumen mayor
+[00:14:52.079] y al
+[00:14:55.279] aumento diferencial de temperatura
+[00:14:59.240] le sigue una conversión en trabajo de
+[00:15:03.680] modo que al cabo de un cierto tiempo si
+[00:15:06.600] yo soy
+[00:15:07.959] paciente el sistema
+[00:15:10.759] vuelve a la
+[00:15:14.000] temperatura
+[00:15:17.360] inicial después de haber convertido
+[00:15:21.160] Ah el calor que entró en trabajo
+[00:15:25.480] mecánico entonces entró una pequeña
+[00:15:29.160] cantidad de calor y realizó una pequeña
+[00:15:33.079] cantidad de
+[00:15:36.000] trabajo Ese es el mecanismo pensado eh
+[00:15:40.040] recuerden los experimentos pensados de
+[00:15:42.920] Einstein para que yo pueda hacer una
+[00:15:45.639] expansión
+[00:15:46.720] isotérmica en la cual en todo momento el
+[00:15:50.519] gas tiene presión volumen y temperatura
+[00:15:53.480] definida entra un poco de calor de la
+[00:15:57.279] Fuente supongamos que la fuente en
+[00:16:01.240] realidad No debí hacer esto No debí
+[00:16:05.399] ponerlo es real pero no debí ponerlo se
+[00:16:08.920] supone que esta cosa que está acá abajo
+[00:16:11.240] es lo que se llama una fuente térmica Ah
+[00:16:15.040] Es como como si
+[00:16:17.279] fuera un gran volumen de agua yo le
+[00:16:20.839] puedo sacar calor pero es tanto el
+[00:16:23.800] volumen del agua un
+[00:16:25.519] lago que la temperatura no va a
+[00:16:27.920] disminuir entonces una pequeña cantidad
+[00:16:31.360] de calor ingresa en el sistema se
+[00:16:34.440] convierte en
+[00:16:36.040] trabajo entra calor muy poquito se
+[00:16:39.920] convierte en trabajo esta variable
+[00:16:42.880] termodinámica no cambia no cambia la
+[00:16:45.120] energía cinética media de las moléculas
+[00:16:47.959] y el gas sí cambia su presión y su
+[00:16:51.120] volumen si yo soy cuidadoso como para
+[00:16:54.639] dejar que el calor entre a temperatura
+[00:16:58.240] constante de manera paulatina como para
+[00:17:01.600] que no me aparezcan lo que llaman
+[00:17:03.079] gradientes de temperatura O sea que esté
+[00:17:05.520] más caliente abajo que arriba o Burbujas
+[00:17:08.520] de cavitación lugares donde el gas
+[00:17:11.600] todavía no ha llegado a ocupar porque
+[00:17:14.559] fue muy rápido Entonces yo puedo pasar
+[00:17:18.319] desde esta presión y volumen inicial a
+[00:17:22.039] una presión y volumen final a
+[00:17:24.839] temperatura constante
+[00:17:27.840] dibujando con latia con seguridad y con
+[00:17:31.000] tranquilidad esa curva de evolución
+[00:17:33.919] porque el gas realmente va a ocupar
+[00:17:37.960] paulatinamente todos estos
+[00:17:41.320] estados que una máquina térmica no hace
+[00:17:44.600] eso y que eso no sirve porque puede ser
+[00:17:47.679] muy lento eso es otro problema Yo
+[00:17:49.960] necesito un marco conceptual donde ver
+[00:17:54.160] la posibilidad o imposibilidad de
+[00:17:57.000] ciertos fenómenos si uno es paciente es
+[00:18:00.320] posible entregar calor lentamente a un
+[00:18:04.039] sistema para que el sistema evolucione
+[00:18:07.280] va a hacer trabajo Obviamente el gas se
+[00:18:10.200] va a expandir Perdón va a haber un
+[00:18:13.240] trabajo
+[00:18:15.039] realizado el calor que entró se va a
+[00:18:17.559] convertir en trabajo la temperatura no
+[00:18:20.200] ha cambiado es una evolución isotérmica
+[00:18:22.960] la velocidad cuadrática media de las
+[00:18:25.280] moléculas es la misma la energía
+[00:18:27.000] cinética media de las es lo mismo lo que
+[00:18:30.039] entró es igual a lo que salió
+[00:18:32.919] pero fui a través de Estados de
+[00:18:36.200] equilibrio muy bien ahora a mí se me
+[00:18:39.720] ocurre
+[00:18:41.360] volver Qué tengo que hacer para volver
+[00:18:44.960] revertir el
+[00:18:47.080] proceso permitir que el gas se
+[00:18:51.880] comprima o sea comprimirlo muy
+[00:18:55.799] lentamente entregarle trabajo
+[00:18:59.640] ese trabajo va a entrar energéticamente
+[00:19:02.480] al sistema en la medida que esté
+[00:19:05.440] permanentemente en contacto con una
+[00:19:07.919] fuente térmica que le puede entrar todo
+[00:19:09.880] el calor del mundo que ella no va a
+[00:19:11.840] aumentar su temperatura algo que tenga
+[00:19:14.159] muchísima masa Entonces el sistema
+[00:19:17.600] paulatinamente va a ir pasando por los
+[00:19:20.520] estados anteriores Y va a volver al
+[00:19:23.080] Estado
+[00:19:25.240] inicial eso se
+[00:19:27.720] llama un proceso
+[00:19:32.039] reversible y son de una importancia
+[00:19:36.480] fundamental los procesos
+[00:19:39.200] reversibles son procesos que se hacen
+[00:19:42.520] lentamente con control
+[00:19:46.400] eh permanente del estado de equilibrio y
+[00:19:50.600] de los valores definidos de las
+[00:19:52.880] variables termodinámicas como para poder
+[00:19:55.559] dibujar su trayectoria sí entonces
+[00:19:59.159] permiten ir y volver yo lo lo mencioné
+[00:20:04.280] para una expansión
+[00:20:05.880] isotérmica puedo considerar una
+[00:20:08.600] expansión isobárica y una compresión
+[00:20:11.600] isocórica reversible puedo ir por este
+[00:20:15.600] camino eh puedo ir por este y volver por
+[00:20:19.559] este mismo etcétera etcétera etcétera lo
+[00:20:22.559] característico de los procesos
+[00:20:24.520] reversibles como su nombre lo indica es
+[00:20:27.520] ir y por y volver por el mismo camino
+[00:20:32.120] pero para ir volver por el mismo camino
+[00:20:34.400] el camino tiene que estar definido si el
+[00:20:36.919] camino se borra o si no existe la
+[00:20:40.600] condición de reversibilidad
+[00:20:43.880] desaparece ahora bien acá aparece un
+[00:20:46.559] tema muy
+[00:20:48.039] delicado y es que ustedes asimilen el
+[00:20:54.159] concepto según el cual reversibilidad es
+[00:21:01.120] despacito Es verdad que en los procesos
+[00:21:05.000] reversibles se va despacito entre
+[00:21:09.039] comillas que quiere decir estados
+[00:21:11.360] termodinámicos definidos desde una
+[00:21:14.799] situación a la siguiente Pero eso no es
+[00:21:17.440] Perdón disculpa pero eso no es sinónimo
+[00:21:20.240] de reversibilidad
+[00:21:21.880] hay evoluciones como la expansión
+[00:21:26.480] libre que es
+[00:21:30.320] Irreversible vamos a
+[00:21:32.720] revisarla supongan que tenemos
+[00:21:35.600] acá un gas esto es
+[00:21:40.679] adiabático quiere decir que no va a
+[00:21:42.720] entrar ni salir calor del sistema Acá
+[00:21:46.440] tengo un gas con presión inicial p sub 1
+[00:21:50.120] volumen inicial B sub 1 y temperatura
+[00:21:53.880] inicial t sub 1 y aquí tengo una válvula
+[00:21:59.760] que la puedo abrir o cerrar la voy a
+[00:22:02.840] dibujar de una manera muy muy muy
+[00:22:05.600] precaria como si fuera la llave de un de
+[00:22:08.440] una bureta química Entonces yo tengo
+[00:22:11.480] encerrado aquí el gas que feo ese dibujo
+[00:22:14.760] las paredes son
+[00:22:21.640] adiabáticas vamos a enfatizar eso así el
+[00:22:25.600] sistema está térmicamente aislado
+[00:22:29.919] Acá tengo un gas n moles de un gas con
+[00:22:33.799] estas condiciones termodinámicas aquí no
+[00:22:36.159] tengo nada metí una bomba de vacío y
+[00:22:39.159] saqué todas las moléculas Esto está
+[00:22:42.039] vacío dentro de lo que se
+[00:22:45.080] puede muy bien todas las paredes están a
+[00:22:48.440] temperatura
+[00:22:50.480] t1 supongamos que este volumen es igual
+[00:22:53.200] a s para simplificar que esté vacío
+[00:22:56.440] quiere decir que acá
+[00:22:58.919] no hay nada vacío quiere decir que no
+[00:23:00.919] hay nada si no hay nada no va a haber
+[00:23:03.279] moléculas que choquen contra la pared
+[00:23:05.559] luego no va a haber moléculas que
+[00:23:07.080] cambien de momento luego acá va a haber
+[00:23:10.400] presión nula es una idealización uno
+[00:23:14.960] nunca logra sacar todas las moléculas de
+[00:23:17.760] un
+[00:23:19.120] recinto pero con una bomba de vacío
+[00:23:21.760] prácticamente lo vacía ahora Yo abro
+[00:23:25.279] esta llave y el gas confinado í adentro
+[00:23:29.360] hace y
+[00:23:31.880] invade bueno el ruido lo puse yo no es
+[00:23:35.600] no es necesario que el gas el gas invade
+[00:23:39.600] el otro
+[00:23:41.559] recinto no importa cuánto tiempo le
+[00:23:44.120] lleva eso es un fenómeno que se llama la
+[00:23:47.000] difusión Pero no importa el tiempo que
+[00:23:49.360] le lleva al cabo de un
+[00:23:52.240] rato yo
+[00:23:54.679] tengo este
+[00:23:56.600] recinto a la misma presión que este
+[00:23:59.520] recinto las presiones se equilibran el
+[00:24:02.520] volumen del gas aumentó pasó de ocupar
+[00:24:05.640] este B1 ocupar el doble y se constata se
+[00:24:10.360] mide si meto acá un termómetro se mide
+[00:24:14.480] que la temperatura no
+[00:24:16.840] cambia y entonces eso se llama una
+[00:24:19.600] expansión libre que conceptualmente es
+[00:24:22.080] un fenómeno muy
+[00:24:24.120] importante si yo quiero volver
+[00:24:28.640] a la situación inicial puedo esperar
+[00:24:32.000] sentado toda la vida porque el gas no se
+[00:24:34.399] vuelve a meter
+[00:24:37.440] ahí entonces yo digo bueno está este
+[00:24:40.440] proceso es
+[00:24:41.919] Irreversible Bueno está bien es
+[00:24:44.039] Irreversible porque en el medio hubo
+[00:24:47.120] estados de no Equilibrio es verdad
+[00:24:50.000] cuando el gas empieza a invadir este
+[00:24:53.000] recinto la presión aquí no está
+[00:24:56.360] uniformemente definida porque el gas no
+[00:24:59.200] ha ocupado todo el volumen y tampoco el
+[00:25:02.440] volumen está definido porque el gas está
+[00:25:05.120] entrando no puedo pensar en que el
+[00:25:07.159] volumen esté definido entonces uno dice
+[00:25:10.399] Bueno efectivamente esta expansión que
+[00:25:12.760] se llama expansión
+[00:25:14.559] libre es una expansión libre
+[00:25:17.840] Irreversible Qué dice el primer
+[00:25:19.919] principio el primer principio dice que q
+[00:25:22.919] es
+[00:25:25.440] cer dice que W es oer
+[00:25:29.320] el sistema ni le entró ni le salió
+[00:25:31.559] trabajo ni entró ni salió calor el
+[00:25:35.000] primer principio dice que el incremento
+[00:25:37.440] de energía interna es nulo y
+[00:25:41.880] efectivamente la velocidad cuadrática
+[00:25:44.440] media de las partículas es la misma
+[00:25:46.559] dicho en otros términos la temperatura
+[00:25:48.600] no
+[00:25:50.520] cambió sin embargo la situación
+[00:25:53.320] claramente no es la misma fui desde una
+[00:25:56.320] situación
+[00:25:59.480] fui desde esta
+[00:26:02.520] situación a
+[00:26:06.880] esta p sub
+[00:26:09.279] 1 d sub
+[00:26:14.279] 1 a2 B1 porque dije que el
+[00:26:18.679] volumen se duplicaba fue de esa
+[00:26:21.799] situación a esa situación la temperatura
+[00:26:25.279] inicial es igual a la temperatura final
+[00:26:29.559] pero yo no puedo decir que haya ido a lo
+[00:26:31.480] largo de un isoterma Por qué Porque en
+[00:26:34.720] el camino no tengo ni presión ni volumen
+[00:26:37.279] definido bien Entonces ustedes me pueden
+[00:26:40.559] decir Bueno claro lo que pasa es que eso
+[00:26:43.480] eso es Irreversible porque no hubo
+[00:26:46.039] estados de equilibrio
+[00:26:47.840] intermedio Qué hubiera pasado si yo
+[00:26:50.399] hubiera logrado
+[00:26:52.159] realizar esta
+[00:26:55.720] evolución lentamente
+[00:26:58.600] Cómo podría haber hecho Bueno se puede
+[00:27:01.919] hacer se puede hacer supongan que yo
+[00:27:06.559] este
+[00:27:10.520] recinto
+[00:27:11.890] [Música]
+[00:27:14.120] lo bueno o
+[00:27:20.640] bien Vamos a simplificarlo Supongo que
+[00:27:23.679] yo tengo control sobre esta
+[00:27:25.720] llave y que yo la abro un instante muy
+[00:27:29.320] corto la abro y la cierro entonces son
+[00:27:32.320] muy pocas las moléculas que tienen
+[00:27:34.039] tiempo de
+[00:27:35.320] entrar yo espero que la cosa se calme y
+[00:27:40.320] tendré aquí una presión menor porque
+[00:27:43.240] hubo moles que se pasaron para el otro
+[00:27:45.039] lado poquitos poquitas moléculas Y esa
+[00:27:49.039] molécula se me yo les doy tiempo para
+[00:27:50.840] que se me distribuyan
+[00:27:52.519] aquí Entonces paso de un estado de
+[00:27:55.360] equilibrio a otro
+[00:27:58.840] tengo una mezcla en un lado tengo una
+[00:28:01.960] presión el otro lado tengo otra presión
+[00:28:04.480] y sigo con ese
+[00:28:06.640] procedimiento un poquito más de gas un
+[00:28:09.799] poquito más de gas pasa de aquí aquí y
+[00:28:12.320] un poquito más de gas pasa de aquí aquí
+[00:28:14.600] de modo
+[00:28:15.720] que durante todo el proceso yo puedo
+[00:28:19.200] pensar que la presión y el volumen Aquí
+[00:28:22.679] está definida porque son muy pocos los
+[00:28:26.919] elementos de materia que que están
+[00:28:28.519] ingresando como para hacer cambiar muy
+[00:28:31.799] lentamente la
+[00:28:34.039] presión en este
+[00:28:36.279] recinto al cabo de un cierto tiempo si
+[00:28:39.000] soy paciente voy a tener este gas que
+[00:28:43.519] ocupa este recinto y el otro recinto y
+[00:28:46.640] lo hice muy lentamente con condiciones
+[00:28:50.320] de equilibrio en cada uno de los pasos
+[00:28:54.320] bien
+[00:28:56.480] Ahora yo le do a la llave o sea invierto
+[00:28:59.799] lo que hacía que era darle a la llave
+[00:29:02.159] para que entrara gas yo ahora le doy a
+[00:29:05.159] la llave y qué pasa nada Y le vuelvo a
+[00:29:09.519] dar y no pasa nada o sea el gas no se
+[00:29:13.399] vuelve a meter ahí haga lo que haga
+[00:29:17.720] quiere decir que en este proceso hay
+[00:29:20.320] algo
+[00:29:21.399] intrínsecamente
+[00:29:23.080] Irreversible el problema no es que los
+[00:29:26.600] estados intermedios no sean de
+[00:29:28.880] equilibrio Esta es una evolución
+[00:29:32.600] intrínsecamente Irreversible puedo hacer
+[00:29:35.640] lo que quiera puedo agitarlo puedo
+[00:29:39.399] rezarle pero las moléculas no se van a
+[00:29:43.000] volver a meter acá dentro y eso tiene
+[00:29:45.919] una profunda significación para lo que
+[00:29:49.399] vamos a ver ha habido un aumento de
+[00:29:52.440] desorden del
+[00:29:54.240] sistema el sistema estaba aquí Bueno con
+[00:29:57.399] ese ambre de partículas el desorden
+[00:30:00.559] ahora es mayor porque hay un volumen
+[00:30:02.919] mayor donde se pueden distribuir y yo no
+[00:30:06.120] logro que este gas que lo tenía en este
+[00:30:09.399] volumen ahora lo tengo en un volumen
+[00:30:11.240] mayor poder meterlo ahí jugando con la
+[00:30:14.600] llave irreversibilidad intrínseca

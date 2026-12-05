@@ -1,0 +1,13 @@
+{
+  "name": "cuaderno-fisica",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "build": "python3 build.py",
+    "test:math": "node render-math.mjs --check"
+  },
+  "dependencies": {
+    "katex": "0.19.1",
+    "linkedom": "0.18.15"
+  }
+}

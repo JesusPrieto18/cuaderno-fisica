@@ -1,0 +1,13 @@
+{
+  "lessons": 24,
+  "formulas": 121,
+  "figuresAlongsideExplanations": 125,
+  "localFigures": 59,
+  "filterChecks": "passed",
+  "figureCoverage": "passed",
+  "uniqueIds": "passed",
+  "browserLayout": "unverified: Chrome launch blocked by sandbox socket permissions",
+  "publication": "not performed in this revision",
+  "scope": "24 reference topics; class coverage tested separately",
+  "transcriptsRetrieved": 35
+}

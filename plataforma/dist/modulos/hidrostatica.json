@@ -1,0 +1,1075 @@
+{
+  "id": "hidrostatica",
+  "title": "Hidrostática",
+  "intro": "Módulo de la unidad 5 de FS-1112: fluidos en equilibrio, densidad, presión absoluta y manométrica, ecuación hidrostática, manómetros, Pascal, prensa hidráulica, Arquímedes y flotación. Seis páginas con desarrollo desde los conceptos básicos, hipótesis explícitas, unidades SI, ejercicios originales resueltos y autoevaluación. Lectura base: Sears, Zemansky, Young y Freedman, Física universitaria, volumen 1, 12.ª edición, secciones 14.1–14.3, páginas impresas 456–465. Se adopta g ≈ 9,81 m/s² como aproximación local; las densidades dependen del estado. Contraste complementario: Douglas Figueroa, Fluidos y termodinámica, volumen 4, 3.ª edición (2008), capítulo 1, páginas impresas 2–7, leídas en OCR y cotejadas con las imágenes del escaneo (páginas PDF 5–7).",
+  "pages": [
+    {
+      "id": "fluidos-y-densidad",
+      "title": "1. Fluidos, densidad y modelos",
+      "html": "<p>El agua de un depósito y el aire de una habitación son fluidos. Para entender cómo sostienen cargas y ejercen fuerzas necesitamos separar tres ideas: cuánta materia hay, qué volumen ocupa y cómo se distribuye. Esta página construye el vocabulario que usaremos en todo el módulo.</p>\n<h2>¿Qué caracteriza a un fluido?</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Un fluido sigue deformándose si intentas deslizar una capa sobre otra. En reposo, empuja las paredes de forma perpendicular.</p><figure class=\"concept-figure\"><img alt=\"Un esfuerzo tangencial sostenido deforma un fluido. En reposo, la fuerza de contacto es perpendicular a la pared.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/fluido.svg\" width=\"600\"/><figcaption>Diagrama propio. Un esfuerzo tangencial sostenido deforma un fluido. En reposo, la fuerza de contacto es perpendicular a la pared.</figcaption></figure></div>\n<p>Un fluido se deforma continuamente cuando se le aplica un esfuerzo tangencial sostenido, aunque sea pequeño. Un esfuerzo tangencial intenta deslizar una capa sobre otra. Un sólido puede resistirlo mediante una deformación estática; un fluido ordinario no mantiene ese tipo de esfuerzo en reposo. Por ello, la fuerza de un fluido estático sobre una pared es perpendicular a la pared. Tanto líquidos como gases son fluidos: un líquido suele conservar aproximadamente su volumen y presentar una superficie libre; un gas ocupa el volumen disponible y se comprime con mayor facilidad.</p>\n<p>La <strong>hidrostática</strong> estudia fluidos en equilibrio macroscópico. Sus moléculas siguen moviéndose, pero no hay movimiento colectivo del fluido. Usaremos un sistema de referencia sin aceleración y gravedad vertical aproximadamente uniforme. Un recipiente acelerado o giratorio exige modificar este modelo; un líquido que circula por una tubería pertenece al estudio de la dinámica de fluidos.</p>\n<h2>Masa, volumen y densidad</h2><div class=\"concept-intro\"><p class=\"concept-summary\">La densidad indica cuánta masa hay en cada unidad de volumen. El peso es otra cosa: una fuerza debida a la gravedad.</p><figure class=\"concept-figure\"><img alt=\"Duplicar una muestra homogénea duplica masa y volumen; la densidad permanece igual.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/densidad.svg\" width=\"600\"/><figcaption>Diagrama propio. Duplicar una muestra homogénea duplica masa y volumen; la densidad permanece igual.</figcaption></figure></div>\n<div class=\"equation\" data-tex=\"\\rho=\\frac{m}{V},\\qquad m=\\rho V\">ρ = m / V; por tanto, m = ρV.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"\\rho\">ρ</span> (letra griega rho) es la densidad, en kilogramos por metro cúbico (<span data-tex=\"\\mathrm{kg}/\\mathrm{m}^{3}\">kg/m^3</span>)</li><li><span data-tex=\"m\">m</span> es la masa, en kilogramos (<span data-tex=\"\\mathrm{kg}\">kg</span>)</li><li><span data-tex=\"V\">V</span> es el volumen, en metros cúbicos (<span data-tex=\"\\mathrm{m}^{3}\">m^3</span>). Para una sustancia homogénea, <span data-tex=\"\\rho\">ρ</span> es la misma en todas sus partes. Para un cuerpo heterogéneo, el cociente entre su masa total y su volumen total define su densidad media.</li></ul>\n<p>La densidad no es la masa: duplicar una muestra de un mismo líquido duplica su masa y su volumen, pero conserva su cociente. Tampoco es el peso. La masa mide una propiedad del cuerpo, mientras que el peso es la fuerza gravitatoria sobre él.</p>\n<div class=\"equation\" data-tex=\"P=mg\">P = mg.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"P\">P</span> es la magnitud del peso, en newtons (<span data-tex=\"\\mathrm{N}\">N</span>)</li><li><span data-tex=\"m\">m</span> es la masa, en <span data-tex=\"\\mathrm{kg}\">kg</span></li><li><span data-tex=\"g\">g</span> es la magnitud de la aceleración gravitatoria, en <span data-tex=\"\\mathrm{m}/\\mathrm{s}^{2}\">m/s^2</span>. El newton satisface exactamente <span data-tex=\"1 \\mathrm{N} = 1 \\mathrm{kg}\\cdot \\mathrm{m}/\\mathrm{s}^{2}\">1 N = 1 kg·m/s^2</span>. La dirección del peso es hacia abajo.</li></ul>\n<p>En un objeto hueco, la densidad del material de sus paredes no coincide con su densidad media. Para estudiar un flotador cerrado interesa su masa completa y el volumen exterior que impide ocupar al agua. Si el agua entra por una abertura, debe reconsiderarse qué volumen realmente desplaza el objeto.</p>\n<h2>Unidades y naturaleza de los datos</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Convierte primero las unidades. En áreas y volúmenes, el factor de longitud también se eleva al cuadrado o al cubo.</p><figure class=\"concept-figure\"><img alt=\"Para convertir un volumen, eleva al cubo el factor de longitud. Un centímetro cúbico equivale a una millonésima de metro cúbico.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/unidades.svg\" width=\"600\"/><figcaption>Diagrama propio. Para convertir un volumen, eleva al cubo el factor de longitud. Un centímetro cúbico equivale a una millonésima de metro cúbico.</figcaption></figure></div>\n<table><caption>Conversiones y valores de referencia del módulo</caption><thead><tr><th scope=\"col\">Magnitud</th><th scope=\"col\">Valor</th><th scope=\"col\">Naturaleza y uso</th></tr></thead><tbody>\n<tr><th scope=\"row\">Litro</th><td><span data-tex=\"1 \\mathrm{L} = 10^{-3} \\mathrm{m}^{3}\">1 L = 10^−3 m^3</span></td><td>Conversión exacta; el litro no es la unidad SI de volumen.</td></tr>\n<tr><th scope=\"row\">Centímetro cúbico</th><td><span data-tex=\"1 \\mathrm{cm}^{3} = 10^{-6} \\mathrm{m}^{3}\">1 cm^3 = 10^−6 m^3</span></td><td>Conversión exacta: se eleva al cubo el factor de longitud.</td></tr>\n<tr><th scope=\"row\">Densidad</th><td><span data-tex=\"1 \\mathrm{g}/\\mathrm{cm}^{3} = 1000 \\mathrm{kg}/\\mathrm{m}^{3}\">1 g/cm^3 = 1000 kg/m^3</span></td><td>Conversión exacta de unidades.</td></tr>\n<tr><th scope=\"row\">Agua</th><td><span data-tex=\"\\rho  \\approx  1000 \\mathrm{kg}/\\mathrm{m}^{3}\">ρ ≈ 1000 kg/m^3</span></td><td>Aproximación habitual; depende de temperatura, presión y composición.</td></tr>\n<tr><th scope=\"row\">Aire</th><td><span data-tex=\"\\rho  \\approx  1{,}20 \\mathrm{kg}/\\mathrm{m}^{3}\">ρ ≈ 1,20 kg/m^3</span></td><td>Valor aproximado a <span data-tex=\"20\\,{}^\\circ\\mathrm{C}\">20 °C</span> y <span data-tex=\"1 \\mathrm{atm}\">1 atm</span>, según la tabla 14.1 de Sears; no es universal.</td></tr>\n<tr><th scope=\"row\">Gravedad de los ejercicios</th><td><span data-tex=\"g \\approx  9{,}81 \\mathrm{m}/\\mathrm{s}^{2}\">g ≈ 9,81 m/s^2</span></td><td>Aproximación terrestre local adoptada, no una constante exacta.</td></tr>\n</tbody></table>\n<p class=\"note\">Todas las densidades numéricas de los ejercicios son datos aproximados del estado supuesto, aunque se escriban sin el signo ≈ en las sustituciones. Los factores de conversión definidos son exactos. Se conservan cifras intermedias y se redondea el resultado final de acuerdo con los datos.</p>\n<section class=\"derivation\" id=\"fundamento\"><h2>Cómo se obtienen las fórmulas, paso a paso</h2><div class=\"concept-intro\"><p class=\"concept-summary\">La densidad es una definición: masa por volumen. El peso procede de la fuerza gravitatoria local, no de la definición de densidad.</p><figure class=\"concept-figure\"><img alt=\"Duplicar una muestra homogénea duplica masa y volumen; la densidad permanece igual.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/densidad.svg\" width=\"600\"/><figcaption>Diagrama propio. Duplicar una muestra homogénea duplica masa y volumen; la densidad permanece igual.</figcaption></figure></div><ol><li><p>Divide el cuerpo en porciones de volumen pequeño. La masa de cada porción es su densidad por su volumen.</p><div class=\"equation\" data-tex=\"\\Delta m_j\\simeq\\rho_j\\Delta V_j\">\\Delta m_j\\simeq\\rho_j\\Delta V_j</div></li><li><p>Suma las masas y toma el límite continuo. Si la densidad es uniforme, puede salir de la integral.</p><div class=\"equation\" data-tex=\"m=\\int_V\\rho\\,\\mathrm dV\\quad\\xrightarrow{\\rho\\ \\text{constante}}\\quad m=\\rho V\">m=\\int_V\\rho\\,\\mathrm dV\\quad\\xrightarrow{\\rho\\ \\text{constante}}\\quad m=\\rho V</div></li><li><p>Divide por el volumen para obtener la densidad media. Después calcula el peso usando la gravedad local.</p><div class=\"equation\" data-tex=\"\\bar\\rho=\\frac mV,\\qquad P=mg\">\\bar\\rho=\\frac mV,\\qquad P=mg</div></li></ol><p class=\"derivation-source\">Desarrollo propio a partir de las definiciones y los principios citados en esta lección. Las condiciones indicadas son parte de cada resultado.</p></section><h2>Ejercicio original: identificar una muestra sin confundir masa y peso</h2>\n<section class=\"exercise\"><h3>Enunciado</h3><p>Una botella vacía tiene masa <span data-tex=\"0{,}180 \\mathrm{kg}\">0,180 kg</span>. Con <span data-tex=\"750 \\mathrm{mL}\">750 mL</span> de un líquido homogéneo su masa es <span data-tex=\"0{,}795 \\mathrm{kg}\">0,795 kg</span>. Determina la densidad del líquido, la masa de <span data-tex=\"2{,}40 \\mathrm{L}\">2,40 L</span> del mismo líquido y el peso de esa segunda cantidad. La temperatura permanece constante; usa <span data-tex=\"g = 9{,}81 \\mathrm{m}/\\mathrm{s}^{2}\">g = 9,81 m/s^2</span>.</p>\n<div class=\"solution\"><h3>Solución paso a paso</h3><ol>\n<li><strong>Separar recipiente y contenido.</strong> La masa del líquido es <span data-tex=\"m = 0{,}795 - 0{,}180 = 0{,}615 \\mathrm{kg}\">m = 0,795 − 0,180 = 0,615 kg</span>. Incluir la botella produciría una densidad falsa.</li>\n<li><strong>Convertir el volumen.</strong> <span data-tex=\"750 \\mathrm{mL} = 0{,}750 \\mathrm{L} = 7{,}50 \\times  10^{-4} \\mathrm{m}^{3}\">750 mL = 0,750 L = 7,50 × 10^−4 m^3</span>. El prefijo mili significa una milésima de la unidad.</li>\n<li><strong>Calcular la densidad.</strong> <span data-tex=\"\\rho  = 0{,}615 / (7{,}50 \\times  10^{-4}) = 820 \\mathrm{kg}/\\mathrm{m}^{3}\">ρ = 0,615 / (7,50 × 10^−4) = 820 kg/m^3</span>, o <span data-tex=\"8{,}20 \\times  10^{2} \\mathrm{kg}/\\mathrm{m}^{3}\">8,20 × 10^2 kg/m^3</span> con tres cifras significativas.</li>\n<li><strong>Escalar a otro volumen.</strong> Para <span data-tex=\"V = 2{,}40 \\times  10^{-3} \\mathrm{m}^{3}, m = \\rho V = 820 \\times  0{,}00240 = 1{,}968 \\mathrm{kg} \\approx  1{,}97 \\mathrm{kg}\">V = 2,40 × 10^−3 m^3, m = ρV = 820 × 0,00240 = 1,968 kg ≈ 1,97 kg</span>.</li>\n<li><strong>Obtener la fuerza gravitatoria.</strong> <span data-tex=\"P = mg = 1{,}968 \\times  9{,}81 = 19{,}30608 \\mathrm{N} \\approx  19{,}3 \\mathrm{N}\">P = mg = 1,968 × 9,81 = 19,30608 N ≈ 19,3 N</span>. No debe expresarse este peso en <span data-tex=\"\\mathrm{kg}\">kg</span>.</li>\n<li><strong>Comprobar el modelo.</strong> Un litro de este líquido tiene menos masa que un litro de agua. La conclusión es coherente con una densidad de <span data-tex=\"820 \\mathrm{kg}/\\mathrm{m}^{3}\">820 kg/m^3</span>, pero no identifica por sí sola una sustancia química.</li>\n</ol></div></section>\n<details><summary>Autoevaluación: si divides la muestra en dos partes iguales, ¿se reduce su densidad a la mitad?</summary><p>No. Cada parte tiene la mitad de la masa y la mitad del volumen, por lo que el cociente <span data-tex=\"\\mathrm{m}/V\">m/V</span> permanece igual. Esto requiere que la muestra sea homogénea y conserve su estado. La masa y el peso de cada parte sí se reducen a la mitad.</p></details>\n<h2>Lectura y alcance</h2><p>Referencia: Sears, Zemansky, Young y Freedman, <cite>Física universitaria</cite>, volumen 1, 12.ª edición, introducción del capítulo 14 y sección 14.1, pp. impresas 456–457; tabla 14.1, <span data-tex=\"p\">p</span>. 457. El programa FS-1112, vigente desde abril de 2017, incluye definición de fluido, presión y densidad en la unidad 5, «Hidrostática» (segunda página del archivo del programa, sin folio impreso). Las explicaciones y los ejercicios de este módulo son de elaboración propia.</p>\n<p><strong>Contraste con Figueroa.</strong> Douglas Figueroa, <cite>Fluidos y termodinámica</cite>, serie Física para Ciencias e Ingeniería, volumen 4, 3.ª edición, 2008, capítulo 1, «Estática de fluidos»: «¿Qué es un fluido?» y «Densidad», <span data-tex=\"p\">p</span>. impresa 2 (PDF 5, mitad izquierda). El cociente masa/volumen y las unidades se cotejaron con el original; el módulo distingue además densidad media y estado del material. Numeración impresa y contenido comprobados en las imágenes originales, con el OCR como apoyo; las páginas PDF se cuentan desde 1.</p><section class=\"derivation\"><h2>Del balance local al modelo simple</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Divide el cuerpo en porciones pequeñas, calcula la masa de cada una y súmalas. Si la densidad es uniforme, esa suma se reduce a masa igual a densidad por volumen.</p><figure class=\"concept-figure\"><img alt=\"Duplicar una muestra homogénea duplica masa y volumen; la densidad permanece igual.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/densidad.svg\" width=\"600\"/><figcaption>Diagrama propio. Duplicar una muestra homogénea duplica masa y volumen; la densidad permanece igual.</figcaption></figure></div><p>La densidad local se define tomando una pequeña porción aún grande frente a la escala molecular. Al sumar sus masas se obtiene la integral sobre el cuerpo; dividir la masa total por el volumen da la densidad media. Si la densidad es constante puede salir de la integral, y se recupera el cociente usado arriba. En una pieza hueca hay que especificar si se integra sobre el material o sobre el volumen exterior, incluyendo la densidad de su contenido.</p><h3>Densidad local y masa de un cuerpo</h3><div class=\"equation\" data-tex=\"\\rho=\\frac{dm}{dV},\\qquad m=\\int_V\\rho(\\mathbf r)\\,dV,\\qquad\\bar\\rho=\\frac{m}{V}\">ρ=(dm)/(dV),;  m=∫_Vρ(\\mathbf r) dV,; media ρ=(m)/(V)</div><ul class=\"symbol-list\"><li><span data-tex=\"\\rho\">ρ</span>: Densidad local del material; unidad: <span data-tex=\"\\mathrm{kg}/\\mathrm{m}^3\">kg/m^3</span>.</li><li><span data-tex=\"m\">m</span>: Masa; unidad: <span data-tex=\"\\mathrm{kg}\">kg</span>.</li><li><span data-tex=\"V\">V</span>: Volumen; unidad: <span data-tex=\"\\mathrm{m}^3\">m^3</span>.</li><li><span data-tex=\"\\mathbf r\">\\mathbf r</span>: Posición dentro del cuerpo; unidad: <span data-tex=\"\\mathrm{m}\">m</span>.</li><li><span data-tex=\"\\bar\\rho\">media ρ</span>: Densidad media; unidad: <span data-tex=\"\\mathrm{kg}/\\mathrm{m}^3\">kg/m^3</span>.</li></ul><p>Modelo continuo; si la densidad es uniforme, <span data-tex=\"m = \\rho V\">m = ρ V</span>. La media usa el mismo volumen que la integral.</p></section><figure class=\"concept-figure\"><svg aria-labelledby=\"hidro-fig-1-title hidro-fig-1-desc\" fill=\"#242424\" font-family=\"sans-serif\" font-size=\"20\" role=\"img\" style=\"width:100%;height:auto;max-width:600px\" viewbox=\"0 0 600 320\" xmlns=\"http://www.w3.org/2000/svg\"><title id=\"hidro-fig-1-title\">Masa frente a volumen para líquidos homogéneos</title><desc id=\"hidro-fig-1-desc\">La pendiente representa densidad. Los valores ilustrativos comparan agua y un líquido menos denso; ambas masas crecen proporcionalmente al volumen.</desc><rect fill=\"#faf8f4\" height=\"320\" width=\"600\"></rect><line stroke=\"#242424\" stroke-width=\"3\" x1=\"85\" x2=\"550\" y1=\"245\" y2=\"245\"></line><polygon fill=\"#242424\" points=\"550,245 540.0,240.0 540.0,250.0\"></polygon><line stroke=\"#242424\" stroke-width=\"3\" x1=\"85\" x2=\"85\" y1=\"245\" y2=\"45\"></line><polygon fill=\"#242424\" points=\"85,45 80.0,55.0 90.0,55.0\"></polygon><text fill=\"#242424\" text-anchor=\"start\" x=\"20\" y=\"30\">m (kg)</text><text fill=\"#242424\" text-anchor=\"start\" x=\"450\" y=\"285\">V (L)</text><text fill=\"#242424\" text-anchor=\"start\" x=\"64\" y=\"270\">0</text><line stroke=\"#242424\" stroke-width=\"2\" x1=\"265\" x2=\"265\" y1=\"240\" y2=\"250\"></line><text fill=\"#242424\" text-anchor=\"middle\" x=\"265\" y=\"273\">1</text><line stroke=\"#242424\" stroke-width=\"2\" x1=\"445\" x2=\"445\" y1=\"240\" y2=\"250\"></line><text fill=\"#242424\" text-anchor=\"middle\" x=\"445\" y=\"273\">2</text><line stroke=\"#242424\" stroke-width=\"2\" x1=\"80\" x2=\"90\" y1=\"165\" y2=\"165\"></line><text fill=\"#242424\" text-anchor=\"end\" x=\"65\" y=\"172\">1</text><line stroke=\"#242424\" stroke-width=\"2\" x1=\"80\" x2=\"90\" y1=\"85\" y2=\"85\"></line><text fill=\"#242424\" text-anchor=\"end\" x=\"65\" y=\"92\">2</text><line stroke=\"#285b70\" stroke-width=\"4\" x1=\"85\" x2=\"445\" y1=\"245\" y2=\"85\"></line><line stroke=\"#7e2836\" stroke-width=\"4\" x1=\"85\" x2=\"445\" y1=\"245\" y2=\"117\"></line><text fill=\"#242424\" text-anchor=\"start\" x=\"260\" y=\"40\">Pendiente = densidad</text><text fill=\"#285b70\" text-anchor=\"start\" x=\"330\" y=\"72\">Agua: 1 kg/L</text><text fill=\"#7e2836\" text-anchor=\"start\" x=\"300\" y=\"155\">Líquido: 0,8 kg/L</text></svg><figcaption>La pendiente representa densidad. Los valores ilustrativos comparan agua y un líquido menos denso; ambas masas crecen proporcionalmente al volumen.</figcaption></figure><section class=\"sears-recommendations\"><h2>Ejercicios recomendados de Sears</h2><p>Sears, Zemansky, Young y Freedman, <cite>Física universitaria</cite>, 12.ª edición, volumen 1. Numeración y ubicación verificadas en el capítulo 14; las orientaciones siguientes son originales. Los ejercicios compartidos se indican como repaso o aplicación combinada.</p><ol><li><strong>14.1</strong> — sección 14.1, <span data-tex=\"p\">p</span>. impresa 478. Aplicación directa. Básico: Relacionar el volumen cilíndrico de una varilla con su masa y su peso.</li><li><strong>14.2</strong> — sección 14.1, <span data-tex=\"p\">p</span>. impresa 479. Aplicación directa. Básico: Transformar un rendimiento por volumen de combustible en rendimiento por masa.</li><li><strong>14.3</strong> — sección 14.1, <span data-tex=\"p\">p</span>. impresa 479. Aplicación directa. Básico: Contrastar una identificación de metal mediante su densidad media.</li><li><strong>14.4</strong> — sección 14.1, <span data-tex=\"p\">p</span>. impresa 479. Aplicación directa. Básico: Encadenar conversión de masa y volumen para dimensionar un cubo de oro.</li><li><strong>14.5</strong> — sección 14.1, <span data-tex=\"p\">p</span>. impresa 479. Aplicación directa. Básico: Obtener una razón de radios a partir de masas iguales y densidades distintas.</li><li><strong>14.6</strong> — sección 14.1, <span data-tex=\"p\">p</span>. impresa 479. Aplicación directa. Intermedio: Comparar densidades medias astronómicas y el efecto del radio sobre el volumen.</li><li><strong>14.7</strong> — sección 14.1, <span data-tex=\"p\">p</span>. impresa 479. Aplicación directa. Básico: Calcular el peso de un tubo descontando el hueco interior.</li><li><strong>14.27</strong> — sección 14.3, <span data-tex=\"p\">p</span>. impresa 480. Aplicación combinada. Intermedio: Inferir volumen y densidad de un mineral con dos lecturas de fuerza. Usar la densidad media como enlace con la flotación.</li><li><strong>14.29</strong> — sección 14.3, <span data-tex=\"p\">p</span>. impresa 480. Aplicación combinada. Intermedio: Deducir la fracción emergida mediante densidad media y comprobar casos límite. Usar la densidad media como enlace con la flotación.</li><li><strong>14.32</strong> — sección 14.3, <span data-tex=\"p\">p</span>. impresa 480. Aplicación combinada. Básico: Usar la densidad del aluminio para calcular volumen y tensión bajo el agua. Usar la densidad media como enlace con la flotación.</li></ol></section>",
+      "formulas": [
+        {
+          "title": "Densidad local y masa de un cuerpo",
+          "latex": "\\rho=\\frac{dm}{dV},\\qquad m=\\int_V\\rho(\\mathbf r)\\,dV,\\qquad\\bar\\rho=\\frac{m}{V}",
+          "symbols": [
+            {
+              "latex": "\\rho",
+              "meaning": "Densidad local del material",
+              "unit": "\\mathrm{kg}/\\mathrm{m}^3"
+            },
+            {
+              "latex": "m",
+              "meaning": "Masa",
+              "unit": "\\mathrm{kg}"
+            },
+            {
+              "latex": "V",
+              "meaning": "Volumen",
+              "unit": "\\mathrm{m}^3"
+            },
+            {
+              "latex": "\\mathbf r",
+              "meaning": "Posición dentro del cuerpo",
+              "unit": "\\mathrm{m}"
+            },
+            {
+              "latex": "\\bar\\rho",
+              "meaning": "Densidad media",
+              "unit": "\\mathrm{kg}/\\mathrm{m}^3"
+            }
+          ],
+          "conditions": "Modelo continuo; si la densidad es uniforme, m = ρV. La media usa el mismo volumen que la integral."
+        },
+        {
+          "title": "Peso",
+          "latex": "P=mg",
+          "symbols": [
+            {
+              "latex": "P",
+              "meaning": "Magnitud del peso",
+              "unit": "\\mathrm{N}"
+            },
+            {
+              "latex": "m",
+              "meaning": "Masa",
+              "unit": "\\mathrm{kg}"
+            },
+            {
+              "latex": "g",
+              "meaning": "Magnitud de la gravedad",
+              "unit": "\\mathrm{m}/\\mathrm{s}^2"
+            }
+          ],
+          "conditions": "Gravedad uniforme sobre el cuerpo."
+        }
+      ],
+      "recommendations": [
+        {
+          "number": "14.1",
+          "page": 478,
+          "focus": "Aplicación directa. Básico: Relacionar el volumen cilíndrico de una varilla con su masa y su peso."
+        },
+        {
+          "number": "14.2",
+          "page": 479,
+          "focus": "Aplicación directa. Básico: Transformar un rendimiento por volumen de combustible en rendimiento por masa."
+        },
+        {
+          "number": "14.3",
+          "page": 479,
+          "focus": "Aplicación directa. Básico: Contrastar una identificación de metal mediante su densidad media."
+        },
+        {
+          "number": "14.4",
+          "page": 479,
+          "focus": "Aplicación directa. Básico: Encadenar conversión de masa y volumen para dimensionar un cubo de oro."
+        },
+        {
+          "number": "14.5",
+          "page": 479,
+          "focus": "Aplicación directa. Básico: Obtener una razón de radios a partir de masas iguales y densidades distintas."
+        },
+        {
+          "number": "14.6",
+          "page": 479,
+          "focus": "Aplicación directa. Intermedio: Comparar densidades medias astronómicas y el efecto del radio sobre el volumen."
+        },
+        {
+          "number": "14.7",
+          "page": 479,
+          "focus": "Aplicación directa. Básico: Calcular el peso de un tubo descontando el hueco interior."
+        },
+        {
+          "number": "14.27",
+          "page": 480,
+          "focus": "Aplicación combinada. Intermedio: Inferir volumen y densidad de un mineral con dos lecturas de fuerza. Usar la densidad media como enlace con la flotación."
+        },
+        {
+          "number": "14.29",
+          "page": 480,
+          "focus": "Aplicación combinada. Intermedio: Deducir la fracción emergida mediante densidad media y comprobar casos límite. Usar la densidad media como enlace con la flotación."
+        },
+        {
+          "number": "14.32",
+          "page": 480,
+          "focus": "Aplicación combinada. Básico: Usar la densidad del aluminio para calcular volumen y tensión bajo el agua. Usar la densidad media como enlace con la flotación."
+        }
+      ]
+    },
+    {
+      "id": "presion-y-equilibrio-hidrostatico",
+      "title": "2. Presión y ecuación hidrostática",
+      "html": "<p>Al bajar en una piscina aumenta la presión, pero la presión no es una fuerza con dirección propia. Aprenderemos a convertirla en fuerzas, a distinguir sus referencias y a obtener su variación con la altura a partir del equilibrio de una pequeña columna de fluido.</p>\n<h2>Presión: fuerza normal por unidad de área</h2><div class=\"concept-intro\"><p class=\"concept-summary\">La presión reparte una fuerza sobre un área. Si el área aumenta y la presión se mantiene, la fuerza total también aumenta.</p><figure class=\"concept-figure\"><img alt=\"Con la misma presión uniforme, la fuerza normal crece en proporción al área; no hay que confundir presión con fuerza.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/presion.svg\" width=\"600\"/><figcaption>Diagrama propio. Con la misma presión uniforme, la fuerza normal crece en proporción al área; no hay que confundir presión con fuerza.</figcaption></figure></div>\n<div class=\"equation\" data-tex=\"p=\\frac{F_n}{A},\\qquad F_n=pA\">p = F<sub>n</sub> / A; equivalentemente, F<sub>n</sub> = pA.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"p\">p</span> es la presión uniforme sobre una superficie plana, en pascales (<span data-tex=\"\\mathrm{Pa}\">Pa</span>)</li><li><span data-tex=\"F_{\\mathrm{n}}\">F_n</span> es la magnitud de la fuerza normal ejercida por un lado, en <span data-tex=\"\\mathrm{N}\">N</span></li><li><span data-tex=\"A\">A</span> es el área, en <span data-tex=\"\\mathrm{m}^{2}\">m^2</span>. Exactamente, <span data-tex=\"1 \\mathrm{Pa} = 1 \\mathrm{N}/\\mathrm{m}^{2}\">1 Pa = 1 N/m^2</span> y <span data-tex=\"1 \\mathrm{kPa} = 1000 \\mathrm{Pa}\">1 kPa = 1000 Pa</span>. Si la presión varía sobre la superficie, este cociente define su valor medio, no su valor en cada punto.</li></ul>\n<p>La presión en un punto de un fluido ordinario en reposo es la misma para todas las orientaciones de una superficie pequeña. Es un escalar. La fuerza resultante sobre una pared sí tiene dirección: es perpendicular a ella y empuja desde el fluido hacia la pared. Dos caras sometidas a presión producen fuerzas opuestas; para calcular la fuerza neta necesitamos ambas.</p>\n<h2>Presión absoluta y manométrica</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Una lectura manométrica de cero significa que la presión coincide con la atmosférica; no significa vacío.</p><figure class=\"concept-figure\"><img alt=\"La presión absoluta parte del vacío. La manométrica mide la diferencia entre el sistema y la atmósfera local.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/referencias.svg\" width=\"600\"/><figcaption>Diagrama propio. La presión absoluta parte del vacío. La manométrica mide la diferencia entre el sistema y la atmósfera local.</figcaption></figure></div>\n<div class=\"equation\" data-tex=\"p_{\\mathrm{man}}=p_{\\mathrm{abs}}-p_{\\mathrm{atm}},\\qquad p_{\\mathrm{abs}}=p_{\\mathrm{atm}}+p_{\\mathrm{man}}\">p<sub>man</sub> = p<sub>abs</sub> − p<sub>atm</sub>; p<sub>abs</sub> = p<sub>atm</sub> + p<sub>man</sub>.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"p_{\\mathrm{abs}}\">p_abs</span> es la presión absoluta, referida al vacío; unidad: <span data-tex=\"\\mathrm{Pa}\">Pa</span>.</li><li><span data-tex=\"p_{\\mathrm{atm}}\">p_atm</span> es la presión atmosférica local; unidad: <span data-tex=\"\\mathrm{Pa}\">Pa</span>.</li><li><span data-tex=\"p_{\\mathrm{man}}\">p_man</span> es la presión manométrica respecto de esa atmósfera. Todas se expresan en <span data-tex=\"\\mathrm{Pa}\">Pa</span>. Los subíndices identifican la referencia de cada presión.</li></ul>\n<p>Una lectura manométrica de cero significa igualdad con la atmósfera, no ausencia de presión. Una lectura negativa indica presión inferior a la atmosférica. En los estados ordinarios considerados aquí, la presión absoluta no es negativa. La atmósfera estándar es una referencia convencional definida exactamente como <span data-tex=\"1 \\mathrm{atm} = 101325 \\mathrm{Pa}\">1 atm = 101325 Pa</span>; la atmósfera real cambia con la altitud y el tiempo y no tiene por qué coincidir con ella.</p>\n<h2>Deducir la ecuación de equilibrio</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Imagina una rebanada de líquido en reposo. La presión inferior debe sostener tanto la presión superior como el peso de esa rebanada.</p><figure class=\"concept-figure\"><img alt=\"Elemento de fluido y sus fuerzas: presión inferior hacia arriba, presión superior y peso hacia abajo.\" decoding=\"async\" height=\"800\" loading=\"lazy\" src=\"assets/figuras-sears/equilibrio-14-5.png\" width=\"480\"/><figcaption>Figura 14.5 de Sears–Zemansky, Física universitaria, vol. 1, 12.ª ed., p. 459 (PDF 482). El libro llama y a la altura; aquí usamos z. Su símbolo dw representa el peso de la lámina.</figcaption></figure></div>\n<p>Tomemos una columna vertical de sección <span data-tex=\"A\">A</span> entre las alturas <span data-tex=\"z_{1}\">z_1</span> y <span data-tex=\"z_{2}\">z_2</span>, con el eje <span data-tex=\"z\">z</span> positivo hacia arriba. Su densidad <span data-tex=\"\\rho\">ρ</span> y la gravedad <span data-tex=\"g\">g</span> se consideran uniformes. La presión inferior <span data-tex=\"p_{1}\">p_1</span> empuja hacia arriba; la superior <span data-tex=\"p_{2}\">p_2</span> y el peso empujan hacia abajo.</p>\n<div class=\"equation\" data-tex=\"p_1A-p_2A-\\rho gA(z_2-z_1)=0\">p<sub>1</sub>A − p<sub>2</sub>A − ρgA(z<sub>2</sub> − z<sub>1</sub>) = 0.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"p_{1}\">p_1</span> y <span data-tex=\"p_{2}\">p_2</span> son presiones en <span data-tex=\"\\mathrm{Pa}\">Pa</span></li><li><span data-tex=\"A\">A</span> es el área en <span data-tex=\"\\mathrm{m}^{2}\">m^2</span></li><li><span data-tex=\"\\rho\">ρ</span> es la densidad en <span data-tex=\"\\mathrm{kg}/\\mathrm{m}^{3}\">kg/m^3</span></li><li><span data-tex=\"g\">g</span> es la aceleración gravitatoria en <span data-tex=\"\\mathrm{m}/\\mathrm{s}^{2}\">m/s^2</span></li><li><span data-tex=\"z_{1}\">z_1</span> y <span data-tex=\"z_{2}\">z_2</span> son alturas en <span data-tex=\"m\">m</span>. Cada término representa una fuerza en <span data-tex=\"\\mathrm{N}\">N</span>. El cero expresa equilibrio vertical.</li></ul>\n<div class=\"equation\" data-tex=\"\\Delta p=p_2-p_1=-\\rho g(z_2-z_1)=-\\rho g\\Delta z\">Δp = p<sub>2</sub> − p<sub>1</sub> = −ρg(z<sub>2</sub> − z<sub>1</sub>) = −ρgΔz.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"\\Delta\">Δ</span> (delta mayúscula) indica una diferencia, valor final menos inicial: <span data-tex=\"\\Delta p\">Δp</span> es la diferencia de presión en <span data-tex=\"\\mathrm{Pa}\">Pa</span> y <span data-tex=\"\\Delta z\">Δz</span> la diferencia de altura en <span data-tex=\"m\">m</span>. Los demás símbolos conservan las unidades anteriores. Subir hace <span data-tex=\"\\Delta z\">Δz</span> positivo y <span data-tex=\"\\Delta p\">Δp</span> negativo; bajar hace aumentar la presión.</li></ul>\n<p>Para una densidad que varía suavemente, la versión local es:</p>\n<div class=\"equation\" data-tex=\"\\frac{dp}{dz}=-\\rho g\">dp/dz = −ρg.</div>\n<p class=\"symbols\"><span data-tex=\"dp/dz\">dp/dz</span> es la derivada de la presión respecto de la altura: la tasa local de cambio de <span data-tex=\"p\">p</span> al subir, en <span data-tex=\"\\mathrm{Pa}/\\mathrm{m}\">Pa/m</span>. Los símbolos <span data-tex=\"dp\">dp</span> y <span data-tex=\"dz\">dz</span> representan cambios infinitesimales. <span data-tex=\"\\rho\">ρ</span> es la densidad local en <span data-tex=\"\\mathrm{kg}/\\mathrm{m}^{3}\">kg/m^3</span> y <span data-tex=\"g\">g</span> la gravedad local en <span data-tex=\"\\mathrm{m}/\\mathrm{s}^{2}\">m/s^2</span>. Su producto tiene unidades <span data-tex=\"\\mathrm{Pa}/\\mathrm{m}\">Pa/m</span>. La forma local no autoriza a usar una única densidad en una columna extensa si esta cambia apreciablemente.</p>\n<p>Si la superficie de referencia tiene presión <span data-tex=\"p_{0}\">p_0</span> y descendemos una profundidad <span data-tex=\"h\">h</span>, con densidad y gravedad uniformes:</p>\n<div class=\"equation\" data-tex=\"p=p_0+\\rho gh\">p = p<sub>0</sub> + ρgh.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"p\">p</span> y <span data-tex=\"p_{0}\">p_0</span> son presiones medidas con la misma referencia, en <span data-tex=\"\\mathrm{Pa}\">Pa</span></li><li><span data-tex=\"h\">h</span> es la profundidad vertical positiva, en <span data-tex=\"m\">m</span></li><li><span data-tex=\"\\rho\">ρ</span> y <span data-tex=\"g\">g</span> tienen las unidades anteriores. En un depósito abierto <span data-tex=\"p_{0} = p_{\\mathrm{atm}}\">p_0 = p_atm</span> para presiones absolutas. En un depósito cerrado hay que conocer la presión sobre el líquido. Densidad: <span data-tex=\"\\mathrm{kg}/\\mathrm{m}^3\">kg/m³</span>. Gravedad: <span data-tex=\"\\mathrm{m}/\\mathrm{s}^2\">m/s²</span>.</li></ul>\n<p class=\"note\">La forma del recipiente no aparece: en un mismo líquido conectado y en reposo, los puntos de igual altura tienen igual presión. Esto no permite igualar presiones entre recipientes aislados ni entre fluidos diferentes a la misma altura sin estudiar su conexión. Tampoco permite ignorar la compresibilidad en una gran columna de gas.</p>\n<section class=\"derivation\" id=\"fundamento\"><h2>Cómo se obtienen las fórmulas, paso a paso</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Partimos del equilibrio de fuerzas y de la definición de presión. El eje z apunta hacia arriba; g es la magnitud positiva de la gravedad.</p><figure class=\"concept-figure\"><img alt=\"En un líquido de densidad uniforme, presión y altura se relacionan mediante una recta descendente. El eje vertical de presión es esquemático.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/profundidad.svg\" width=\"600\"/><figcaption>Diagrama propio. En un líquido de densidad uniforme, presión y altura se relacionan mediante una recta descendente. El eje vertical de presión es esquemático.</figcaption></figure></div><ol><li><p>Sobre una lámina de área A y espesor dz actúan dos fuerzas de presión y su peso. La presión de arriba es p + dp.</p><div class=\"equation\" data-tex=\"pA-(p+\\mathrm dp)A-\\rho gA\\,\\mathrm dz=0\">pA-(p+\\mathrm dp)A-\\rho gA\\,\\mathrm dz=0</div></li><li><p>Cancela pA, divide por A dz e integra entre dos alturas.</p><div class=\"equation\" data-tex=\"\\frac{\\mathrm dp}{\\mathrm dz}=-\\rho g,\\qquad p_2-p_1=-\\int_{z_1}^{z_2}\\rho g\\,\\mathrm dz\">\\frac{\\mathrm dp}{\\mathrm dz}=-\\rho g,\\qquad p_2-p_1=-\\int_{z_1}^{z_2}\\rho g\\,\\mathrm dz</div></li><li><p>Si densidad y gravedad son constantes y el punto está h por debajo de la referencia, z₂ − z₁ = −h.</p><div class=\"equation\" data-tex=\"p-p_0=-\\rho g(-h)=\\rho gh\">p-p_0=-\\rho g(-h)=\\rho gh</div></li><li><p>Una cara recibe fuerzas desde ambos lados. Solo con presión neta uniforme se reduce la integral a un producto.</p><div class=\"equation\" data-tex=\"F_{\\mathrm{neta}}=\\int_A(p_{\\mathrm{int}}-p_{\\mathrm{ext}})\\,\\mathrm dA=(p_{\\mathrm{int}}-p_{\\mathrm{ext}})A\">F_{\\mathrm{neta}}=\\int_A(p_{\\mathrm{int}}-p_{\\mathrm{ext}})\\,\\mathrm dA=(p_{\\mathrm{int}}-p_{\\mathrm{ext}})A</div></li></ol><p class=\"derivation-source\">Desarrollo propio a partir de las definiciones y los principios citados en esta lección. Las condiciones indicadas son parte de cada resultado.</p></section><h2>Ejercicio original: depósito cerrado y tapa inferior</h2>\n<section class=\"exercise\"><h3>Enunciado</h3><p>Un depósito contiene agua de densidad aproximada <span data-tex=\"1000 \\mathrm{kg}/\\mathrm{m}^{3}\">1000 kg/m^3</span>. El gas sobre ella tiene presión absoluta <span data-tex=\"145 \\mathrm{kPa}\">145 kPa</span>. Una tapa horizontal de área <span data-tex=\"0{,}0120 \\mathrm{m}^{2}\">0,0120 m^2</span> está a <span data-tex=\"2{,}80\\,\\mathrm{m}\">2,80 m</span> bajo la superficie; su cara exterior está expuesta a una atmósfera local de <span data-tex=\"96{,}0 \\mathrm{kPa}\">96,0 kPa</span>. Calcula la presión interior absoluta, su valor manométrico y la fuerza neta de presión sobre la tapa. Desprecia su espesor y usa <span data-tex=\"g = 9{,}81 \\mathrm{m}/\\mathrm{s}^{2}\">g = 9,81 m/s^2</span>.</p>\n<div class=\"solution\"><h3>Solución paso a paso</h3><ol>\n<li><strong>Fijar la condición superior.</strong> <span data-tex=\"p_{0} = 145000 \\mathrm{Pa}\">p_0 = 145000 Pa</span>, no <span data-tex=\"96000 \\mathrm{Pa}\">96000 Pa</span>: el depósito está cerrado y presurizado.</li>\n<li><strong>Calcular el aumento al bajar.</strong> <span data-tex=\"\\rho gh = 1000 \\times  9{,}81 \\times  2{,}80 = 27468 \\mathrm{Pa} \\approx  27{,}5 \\mathrm{kPa}\">ρgh = 1000 × 9,81 × 2,80 = 27468 Pa ≈ 27,5 kPa</span>.</li>\n<li><strong>Obtener presión absoluta.</strong> <span data-tex=\"p_{\\mathrm{abs}} = 145000 + 27468 = 172468 \\mathrm{Pa} \\approx  172 \\mathrm{kPa}\">p_abs = 145000 + 27468 = 172468 Pa ≈ 172 kPa</span>.</li>\n<li><strong>Cambiar de referencia.</strong> <span data-tex=\"p_{\\mathrm{man}} = 172468 - 96000 = 76468 \\mathrm{Pa} \\approx  76{,}5 \\mathrm{kPa}\">p_man = 172468 − 96000 = 76468 Pa ≈ 76,5 kPa</span>. No es solamente <span data-tex=\"\\rho gh\">ρgh</span>: el gas superior ya está por encima de la atmósfera local.</li>\n<li><strong>Combinar las fuerzas de ambas caras.</strong><div class=\"equation\" data-tex=\"F_{\\mathrm{neta}}=(p_{\\mathrm{abs}}-p_{\\mathrm{atm}})A=76468\\cdot0{,}0120\\,\\mathrm{N}=917{,}616\\,\\mathrm{N}\\approx918\\,\\mathrm{N}\">F<sub>neta</sub> = (p<sub>abs</sub> − p<sub>atm</sub>)A = 76468 × 0,0120 = 917,616 N ≈ 918 N.</div><ul class=\"symbol-list\"><li><span data-tex=\"F_{\\mathrm{neta}}\">F_neta</span> es la magnitud de la fuerza neta debida únicamente a las presiones, en <span data-tex=\"\\mathrm{N}\">N</span></li><li>las presiones están en <span data-tex=\"\\mathrm{Pa}\">Pa</span> y <span data-tex=\"A\">A</span> en <span data-tex=\"\\mathrm{m}^{2}\">m^2</span>. Actúa hacia abajo, desde el interior hacia el exterior.</li></ul></li>\n<li><strong>Interpretar.</strong> Los apoyos de la tapa deben equilibrar esta fuerza y, además, su peso si no es despreciable. La presión es uniforme en la tapa porque es horizontal y está a una sola profundidad.</li>\n</ol></div></section>\n<details><summary>Autoevaluación: ¿es correcto usar la presión del borde inferior multiplicada por el área de una compuerta vertical?</summary><p>No. La profundidad cambia a lo largo de la compuerta y también cambia la presión. Para un líquido homogéneo, una superficie plana y una presión exterior uniforme, la fuerza neta puede calcularse con la diferencia de presiones evaluada a la profundidad del centroide del área, multiplicada por el área. La línea de acción necesita un análisis adicional; no debe suponerse que pasa por el centroide.</p></details>\n<h2>Referencia comprobada</h2><p>Sears et al., <cite>Física universitaria</cite>, vol. 1, 12.ª ed., sección 14.2: presión y unidades, <span data-tex=\"p\">p</span>. impresa 458; deducción del equilibrio, <span data-tex=\"p\">p</span>. 459, ecuación (14.4); relación entre alturas y profundidad, <span data-tex=\"p\">p</span>. 460, ecuaciones (14.5)–(14.6); presión absoluta y manométrica, pp. 460–461.</p>\n<p><strong>Contraste con Figueroa.</strong> Douglas Figueroa, <cite>Fluidos y termodinámica</cite>, serie Física para Ciencias e Ingeniería, volumen 4, 3.ª edición, 2008, capítulo 1, «Estática de fluidos»: «Presión en un fluido», pp. impresas 2–3 (PDF 5); «Fluidos en reposo (hidrostática)», <span data-tex=\"p\">p</span>. 3 (PDF 5, derecha); «Presión y profundidad», pp. 3–4 (PDF 5, derecha, y PDF 6, izquierda); «Presión absoluta y manométrica», pp. 5–6 (PDF 6, derecha, y PDF 7, izquierda). Se verificaron los signos de la ecuación hidrostática y la distinción entre presión absoluta y diferencia respecto de la atmósfera. Numeración impresa y contenido comprobados en las imágenes originales, con el OCR como apoyo; las páginas PDF se cuentan desde 1.</p><section class=\"derivation\"><h2>Del balance local al modelo simple</h2><div class=\"concept-intro\"><p class=\"concept-summary\">La ecuación local dice cómo cambia la presión al subir. Integrarla suma esos cambios entre dos alturas; la fórmula lineal exige densidad y gravedad constantes.</p><figure class=\"concept-figure\"><img alt=\"En un líquido de densidad uniforme, presión y altura se relacionan mediante una recta descendente. El eje vertical de presión es esquemático.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/profundidad.svg\" width=\"600\"/><figcaption>Diagrama propio. En un líquido de densidad uniforme, presión y altura se relacionan mediante una recta descendente. El eje vertical de presión es esquemático.</figcaption></figure></div><p>En una lámina horizontal infinitesimal, la diferencia de fuerzas de presión equilibra el peso. Dividir por su área y espesor y tomar el límite produce la ecuación diferencial. Integrarla entre dos alturas incorpora la condición de frontera; solo con densidad y gravedad constantes se obtiene la ley lineal. Para fuerzas sobre superficies, se suman fuerzas normales elementales: la normal exterior al cuerpo fija el signo negativo. Una presión uniforme puede extraerse de la integral de una cara plana; en una compuerta vertical debe conservarse su variación.</p><h3>Presión local y fuerza de contacto</h3><div class=\"equation\" data-tex=\"p=\\frac{dF_n}{dA},\\qquad\\mathbf F=-\\int_Sp\\,\\mathbf n\\,dA\">p=(dF_n)/(dA),; \\mathbf F=-∫_Sp \\mathbf n dA</div><ul class=\"symbol-list\"><li><span data-tex=\"p\">p</span>: Presión; unidad: <span data-tex=\"\\mathrm{Pa}\">Pa</span>.</li><li><span data-tex=\"F_n\">F_n</span>: Magnitud de fuerza normal elemental o uniforme; unidad: <span data-tex=\"\\mathrm{N}\">N</span>.</li><li><span data-tex=\"A\">A</span>: Área; unidad: <span data-tex=\"\\mathrm{m}^2\">m^2</span>.</li><li><span data-tex=\"\\mathbf F\">\\mathbf F</span>: Fuerza del fluido sobre el cuerpo; unidad: <span data-tex=\"\\mathrm{N}\">N</span>.</li><li><span data-tex=\"\\mathbf n\">\\mathbf n</span>: Normal unitaria exterior al cuerpo; unidad: <span data-tex=\"1\">1</span>.</li><li><span data-tex=\"S\">S</span>: Superficie mojada de integración; unidad: <span data-tex=\"\\mathrm{m}^2\">m^2</span>.</li></ul><p>Fluido estático sin esfuerzos tangenciales. En una cara plana con presión uniforme, <span data-tex=\"F_n = pA\">F_n = pA</span>.</p><h3>Equilibrio hidrostático local e integrado</h3><div class=\"equation\" data-tex=\"\\frac{dp}{dz}=-\\rho(z)g(z),\\qquad p(z_2)-p(z_1)=-\\int_{z_1}^{z_2}\\rho(z)g(z)\\,dz\">(dp)/(dz)=-ρ(z)g(z),;  p(z_2)-p(z_1)=-∫_z_1^z_2ρ(z)g(z) dz</div><ul class=\"symbol-list\"><li><span data-tex=\"p\">p</span>: Presión; unidad: <span data-tex=\"\\mathrm{Pa}\">Pa</span>.</li><li><span data-tex=\"\\rho\">ρ</span>: Densidad local del material; unidad: <span data-tex=\"\\mathrm{kg}/\\mathrm{m}^3\">kg/m^3</span>.</li><li><span data-tex=\"g\">g</span>: Magnitud de la gravedad; unidad: <span data-tex=\"\\mathrm{m}/\\mathrm{s}^2\">m/s^2</span>.</li><li><span data-tex=\"z,z_1,z_2\">z,z_1,z_2</span>: Alturas positivas hacia arriba; unidad: <span data-tex=\"\\mathrm{m}\">m</span>.</li></ul><p>Equilibrio en gravedad vertical. La integral permite densidad y gravedad variables.</p><h3>Fuerza neta sobre una cara plana</h3><div class=\"equation\" data-tex=\"F_{\\mathrm{neta}}=\\int_A(p_{\\mathrm{int}}-p_{\\mathrm{ext}})\\,dA=(p_{\\mathrm{int}}-p_{\\mathrm{ext}})A\">F_neta=∫_A(p_int-p_ext) dA=(p_int-p_ext)A</div><ul class=\"symbol-list\"><li><span data-tex=\"F_{\\mathrm{neta}}\">F_neta</span>: Componente normal neta hacia el exterior; unidad: <span data-tex=\"\\mathrm{N}\">N</span>.</li><li><span data-tex=\"p_{\\mathrm{int}},p_{\\mathrm{ext}}\">p_int,p_ext</span>: Presiones interior y exterior; unidad: <span data-tex=\"\\mathrm{Pa}\">Pa</span>.</li><li><span data-tex=\"A\">A</span>: Área; unidad: <span data-tex=\"\\mathrm{m}^2\">m^2</span>.</li></ul><p>La última igualdad exige diferencia de presión uniforme; el signo determina el sentido.</p></section><figure class=\"concept-figure\"><svg aria-labelledby=\"hidro-fig-2-title hidro-fig-2-desc\" fill=\"#242424\" font-family=\"sans-serif\" font-size=\"20\" role=\"img\" style=\"width:100%;height:auto;max-width:600px\" viewbox=\"0 0 600 320\" xmlns=\"http://www.w3.org/2000/svg\"><title id=\"hidro-fig-2-title\">Incremento de presión con la profundidad</title><desc id=\"hidro-fig-2-desc\">En agua uniforme el incremento de presión es lineal con la profundidad. El gráfico usa presión relativa a la superficie; el valor absoluto se obtiene añadiendo la presión de frontera.</desc><rect fill=\"#faf8f4\" height=\"320\" width=\"600\"></rect><line stroke=\"#242424\" stroke-width=\"3\" x1=\"90\" x2=\"550\" y1=\"245\" y2=\"245\"></line><polygon fill=\"#242424\" points=\"550,245 540.0,240.0 540.0,250.0\"></polygon><line stroke=\"#242424\" stroke-width=\"3\" x1=\"90\" x2=\"90\" y1=\"245\" y2=\"45\"></line><polygon fill=\"#242424\" points=\"90,45 85.0,55.0 95.0,55.0\"></polygon><text fill=\"#242424\" text-anchor=\"start\" x=\"20\" y=\"30\">p − p₀ (kPa)</text><text fill=\"#242424\" text-anchor=\"start\" x=\"460\" y=\"283\">h (m)</text><text fill=\"#242424\" text-anchor=\"start\" x=\"72\" y=\"269\">0</text><line stroke=\"#242424\" stroke-width=\"2\" x1=\"220\" x2=\"220\" y1=\"240\" y2=\"250\"></line><text fill=\"#242424\" text-anchor=\"middle\" x=\"220\" y=\"271\">1</text><line stroke=\"#242424\" stroke-width=\"2\" x1=\"350\" x2=\"350\" y1=\"240\" y2=\"250\"></line><text fill=\"#242424\" text-anchor=\"middle\" x=\"350\" y=\"271\">2</text><line stroke=\"#242424\" stroke-width=\"2\" x1=\"480\" x2=\"480\" y1=\"240\" y2=\"250\"></line><text fill=\"#242424\" text-anchor=\"middle\" x=\"480\" y=\"271\">3</text><text fill=\"#242424\" text-anchor=\"end\" x=\"76\" y=\"192\">10</text><line stroke=\"#242424\" stroke-width=\"2\" x1=\"85\" x2=\"95\" y1=\"185\" y2=\"185\"></line><text fill=\"#242424\" text-anchor=\"end\" x=\"76\" y=\"132\">20</text><line stroke=\"#242424\" stroke-width=\"2\" x1=\"85\" x2=\"95\" y1=\"125\" y2=\"125\"></line><text fill=\"#242424\" text-anchor=\"end\" x=\"76\" y=\"72\">30</text><line stroke=\"#242424\" stroke-width=\"2\" x1=\"85\" x2=\"95\" y1=\"65\" y2=\"65\"></line><line stroke=\"#285b70\" stroke-width=\"4\" x1=\"90\" x2=\"480\" y1=\"245\" y2=\"68.42\"></line><text fill=\"#242424\" text-anchor=\"start\" x=\"260\" y=\"44\">Agua: ρ = 1000 kg/m³</text><text fill=\"#242424\" text-anchor=\"start\" x=\"300\" y=\"155\">g = 9,81 m/s²</text><text fill=\"#285b70\" text-anchor=\"start\" x=\"240\" y=\"185\">Pendiente = ρg</text></svg><figcaption>En agua uniforme el incremento de presión es lineal con la profundidad. El gráfico usa presión relativa a la superficie; el valor absoluto se obtiene añadiendo la presión de frontera.</figcaption></figure><section class=\"sears-recommendations\"><h2>Ejercicios recomendados de Sears</h2><p>Sears, Zemansky, Young y Freedman, <cite>Física universitaria</cite>, 12.ª edición, volumen 1. Numeración y ubicación verificadas en el capítulo 14; las orientaciones siguientes son originales. Los ejercicios compartidos se indican como repaso o aplicación combinada.</p><ol><li><strong>14.8</strong> — sección 14.2, <span data-tex=\"p\">p</span>. impresa 479. Aplicación directa. Básico: Estimar presión a gran profundidad y examinar la hipótesis de densidad constante.</li><li><strong>14.9</strong> — sección 14.2, <span data-tex=\"p\">p</span>. impresa 479. Aplicación directa. Intermedio: Comparar columnas equivalentes cuando cambia la gravedad planetaria.</li><li><strong>14.10</strong> — sección 14.2, <span data-tex=\"p\">p</span>. impresa 479. Aplicación directa. Intermedio: Traducir diferencias de altura en diferencias de presión y fuerza sobre un vaso.</li><li><strong>14.11</strong> — sección 14.2, <span data-tex=\"p\">p</span>. impresa 479. Aplicación directa. Básico: Determinar la altura mínima que vence una presión manométrica dada.</li><li><strong>14.12</strong> — sección 14.2, <span data-tex=\"p\">p</span>. impresa 479. Aplicación directa. Intermedio: Acumular presiones por capas de aceite y agua, distinguiendo la interfaz del fondo.</li><li><strong>14.13</strong> — sección 14.2, <span data-tex=\"p\">p</span>. impresa 479. Aplicación directa. Intermedio: Separar presión absoluta y manométrica y relacionar carga con área de contacto.</li><li><strong>14.14</strong> — sección 14.2, <span data-tex=\"p\">p</span>. impresa 479. Aplicación directa. Intermedio: Combinar profundidad y diferencia de presiones para hallar la fuerza en una ventana.</li><li><strong>14.15</strong> — sección 14.2, <span data-tex=\"p\">p</span>. impresa 479. Aplicación directa. Básico: Convertir un desnivel geográfico en presión manométrica de bombeo.</li><li><strong>14.20</strong> — sección 14.2, <span data-tex=\"p\">p</span>. impresa 479. Aplicación directa. Intermedio: Separar el incremento impuesto por un gas del cambio debido al nivel del agua.</li><li><strong>14.21</strong> — sección 14.2, <span data-tex=\"p\">p</span>. impresa 479. Aplicación directa. Intermedio: Construir el balance de fuerzas de una escotilla incluyendo su peso y ambas presiones.</li></ol></section>",
+      "formulas": [
+        {
+          "title": "Presión local y fuerza de contacto",
+          "latex": "p=\\frac{dF_n}{dA},\\qquad\\mathbf F=-\\int_Sp\\,\\mathbf n\\,dA",
+          "symbols": [
+            {
+              "latex": "p",
+              "meaning": "Presión",
+              "unit": "\\mathrm{Pa}"
+            },
+            {
+              "latex": "F_n",
+              "meaning": "Magnitud de fuerza normal elemental o uniforme",
+              "unit": "\\mathrm{N}"
+            },
+            {
+              "latex": "A",
+              "meaning": "Área",
+              "unit": "\\mathrm{m}^2"
+            },
+            {
+              "latex": "\\mathbf F",
+              "meaning": "Fuerza del fluido sobre el cuerpo",
+              "unit": "\\mathrm{N}"
+            },
+            {
+              "latex": "\\mathbf n",
+              "meaning": "Normal unitaria exterior al cuerpo",
+              "unit": "1"
+            },
+            {
+              "latex": "S",
+              "meaning": "Superficie mojada de integración",
+              "unit": "\\mathrm{m}^2"
+            }
+          ],
+          "conditions": "Fluido estático sin esfuerzos tangenciales. En una cara plana con presión uniforme, Fn = pA."
+        },
+        {
+          "title": "Equilibrio hidrostático local e integrado",
+          "latex": "\\frac{dp}{dz}=-\\rho(z)g(z),\\qquad p(z_2)-p(z_1)=-\\int_{z_1}^{z_2}\\rho(z)g(z)\\,dz",
+          "symbols": [
+            {
+              "latex": "p",
+              "meaning": "Presión",
+              "unit": "\\mathrm{Pa}"
+            },
+            {
+              "latex": "\\rho",
+              "meaning": "Densidad local del material",
+              "unit": "\\mathrm{kg}/\\mathrm{m}^3"
+            },
+            {
+              "latex": "g",
+              "meaning": "Magnitud de la gravedad",
+              "unit": "\\mathrm{m}/\\mathrm{s}^2"
+            },
+            {
+              "latex": "z,z_1,z_2",
+              "meaning": "Alturas positivas hacia arriba",
+              "unit": "\\mathrm{m}"
+            }
+          ],
+          "conditions": "Equilibrio en gravedad vertical. La integral permite densidad y gravedad variables."
+        },
+        {
+          "title": "Presión a profundidad uniforme",
+          "latex": "p=p_0+\\rho gh",
+          "symbols": [
+            {
+              "latex": "p",
+              "meaning": "Presión",
+              "unit": "\\mathrm{Pa}"
+            },
+            {
+              "latex": "p_0",
+              "meaning": "Presión en la superficie de referencia",
+              "unit": "\\mathrm{Pa}"
+            },
+            {
+              "latex": "\\rho",
+              "meaning": "Densidad local del material",
+              "unit": "\\mathrm{kg}/\\mathrm{m}^3"
+            },
+            {
+              "latex": "g",
+              "meaning": "Magnitud de la gravedad",
+              "unit": "\\mathrm{m}/\\mathrm{s}^2"
+            },
+            {
+              "latex": "h",
+              "meaning": "Profundidad bajo la superficie",
+              "unit": "\\mathrm{m}"
+            }
+          ],
+          "conditions": "Densidad y gravedad constantes; todas las presiones usan la misma referencia."
+        },
+        {
+          "title": "Presión manométrica",
+          "latex": "p_{\\mathrm{man}}=p_{\\mathrm{abs}}-p_{\\mathrm{atm}},\\qquad p_{\\mathrm{abs}}=p_{\\mathrm{atm}}+p_{\\mathrm{man}}",
+          "symbols": [
+            {
+              "latex": "p_{\\mathrm{abs}}",
+              "meaning": "Presión absoluta",
+              "unit": "\\mathrm{Pa}"
+            },
+            {
+              "latex": "p_{\\mathrm{atm}}",
+              "meaning": "Presión atmosférica local",
+              "unit": "\\mathrm{Pa}"
+            },
+            {
+              "latex": "p_{\\mathrm{man}}",
+              "meaning": "Presión respecto de la atmósfera",
+              "unit": "\\mathrm{Pa}"
+            }
+          ],
+          "conditions": "La referencia atmosférica debe ser la del lugar."
+        },
+        {
+          "title": "Fuerza neta sobre una cara plana",
+          "latex": "F_{\\mathrm{neta}}=\\int_A(p_{\\mathrm{int}}-p_{\\mathrm{ext}})\\,dA=(p_{\\mathrm{int}}-p_{\\mathrm{ext}})A",
+          "symbols": [
+            {
+              "latex": "F_{\\mathrm{neta}}",
+              "meaning": "Componente normal neta hacia el exterior",
+              "unit": "\\mathrm{N}"
+            },
+            {
+              "latex": "p_{\\mathrm{int}},p_{\\mathrm{ext}}",
+              "meaning": "Presiones interior y exterior",
+              "unit": "\\mathrm{Pa}"
+            },
+            {
+              "latex": "A",
+              "meaning": "Área",
+              "unit": "\\mathrm{m}^2"
+            }
+          ],
+          "conditions": "La última igualdad exige diferencia de presión uniforme; el signo determina el sentido."
+        }
+      ],
+      "recommendations": [
+        {
+          "number": "14.8",
+          "page": 479,
+          "focus": "Aplicación directa. Básico: Estimar presión a gran profundidad y examinar la hipótesis de densidad constante."
+        },
+        {
+          "number": "14.9",
+          "page": 479,
+          "focus": "Aplicación directa. Intermedio: Comparar columnas equivalentes cuando cambia la gravedad planetaria."
+        },
+        {
+          "number": "14.10",
+          "page": 479,
+          "focus": "Aplicación directa. Intermedio: Traducir diferencias de altura en diferencias de presión y fuerza sobre un vaso."
+        },
+        {
+          "number": "14.11",
+          "page": 479,
+          "focus": "Aplicación directa. Básico: Determinar la altura mínima que vence una presión manométrica dada."
+        },
+        {
+          "number": "14.12",
+          "page": 479,
+          "focus": "Aplicación directa. Intermedio: Acumular presiones por capas de aceite y agua, distinguiendo la interfaz del fondo."
+        },
+        {
+          "number": "14.13",
+          "page": 479,
+          "focus": "Aplicación directa. Intermedio: Separar presión absoluta y manométrica y relacionar carga con área de contacto."
+        },
+        {
+          "number": "14.14",
+          "page": 479,
+          "focus": "Aplicación directa. Intermedio: Combinar profundidad y diferencia de presiones para hallar la fuerza en una ventana."
+        },
+        {
+          "number": "14.15",
+          "page": 479,
+          "focus": "Aplicación directa. Básico: Convertir un desnivel geográfico en presión manométrica de bombeo."
+        },
+        {
+          "number": "14.20",
+          "page": 479,
+          "focus": "Aplicación directa. Intermedio: Separar el incremento impuesto por un gas del cambio debido al nivel del agua."
+        },
+        {
+          "number": "14.21",
+          "page": 479,
+          "focus": "Aplicación directa. Intermedio: Construir el balance de fuerzas de una escotilla incluyendo su peso y ambas presiones."
+        }
+      ]
+    },
+    {
+      "id": "manometros",
+      "title": "3. Manómetros y recorridos de presión",
+      "html": "<p>Un manómetro convierte una diferencia de presión en una diferencia de alturas. Su lectura no exige memorizar un dibujo: basta recorrer el fluido desde una presión conocida hasta la incógnita, aumentando la presión al bajar y disminuyéndola al subir.</p>\n<h2>El tubo abierto y el signo de la lectura</h2><div class=\"concept-intro\"><p class=\"concept-summary\">El líquido sube del lado que recibe menos presión. La diferencia vertical entre superficies permite calcular la diferencia de presión.</p><figure class=\"concept-figure\"><img alt=\"En esta U el gas ejerce más presión que la atmósfera. La lectura es la diferencia vertical entre las dos superficies, no la longitud del tubo.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/manometro.svg\" width=\"600\"/><figcaption>Diagrama propio. En esta U el gas ejerce más presión que la atmósfera. La lectura es la diferencia vertical entre las dos superficies, no la longitud del tubo.</figcaption></figure></div>\n<p>Imagina un tubo en U con un único líquido manométrico. El brazo izquierdo está conectado a un gas y el derecho está abierto a la atmósfera. Si el gas empuja más que la atmósfera, baja la superficie izquierda y sube la derecha. La altura relevante es la <strong>diferencia vertical entre superficies</strong>, no la longitud curva del tubo ni el desplazamiento de una sola superficie respecto de su posición inicial.</p>\n<div class=\"equation\" data-tex=\"p_{\\mathrm{gas}}-p_{\\mathrm{atm}}=\\rho_{\\mathrm{m}}g(z_{\\mathrm{d}}-z_{\\mathrm{i}})\">p<sub>gas</sub> − p<sub>atm</sub> = ρ<sub>m</sub>g(z<sub>d</sub> − z<sub>i</sub>).</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"p_{\\mathrm{gas}}\">p_gas</span> y <span data-tex=\"p_{\\mathrm{atm}}\">p_atm</span> son presiones absolutas en <span data-tex=\"\\mathrm{Pa}\">Pa</span></li><li><span data-tex=\"\\rho _{\\mathrm{m}}\">ρ_m</span> es la densidad del líquido manométrico en <span data-tex=\"\\mathrm{kg}/\\mathrm{m}^{3}\">kg/m^3</span></li><li><span data-tex=\"g\">g</span> es la gravedad en <span data-tex=\"\\mathrm{m}/\\mathrm{s}^{2}\">m/s^2</span></li><li><span data-tex=\"z_{\\mathrm{d}}\">z_d</span> y <span data-tex=\"z_{\\mathrm{i}}\">z_i</span> son las alturas de las superficies derecha e izquierda, en <span data-tex=\"m\">m</span>, medidas desde el mismo origen y positivas hacia arriba. La diferencia de alturas es un número con signo. Se desprecia la variación de presión en las pequeñas columnas de gas.</li></ul>\n<p>Si la superficie izquierda queda más alta, el miembro derecho es negativo: el gas está por debajo de la presión atmosférica. No hay contradicción; se trata de una presión manométrica negativa. Si ambos brazos tienen la misma sección y cada superficie se desplaza <span data-tex=\"3 \\mathrm{cm}\">3 cm</span> en sentidos opuestos, la diferencia final es <span data-tex=\"6 \\mathrm{cm}\">6 cm</span>.</p>\n<h2>Una receta que también funciona con varios líquidos</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Recorre el tubo desde una presión conocida: suma al bajar, resta al subir y cambia de densidad al cambiar de líquido.</p><figure class=\"concept-figure\"><img alt=\"Recorre cada capa con su propia densidad. La presión es continua en la interfaz cuando se desprecia la tensión superficial.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/capas.svg\" width=\"600\"/><figcaption>Diagrama propio. Recorre cada capa con su propia densidad. La presión es continua en la interfaz cuando se desprecia la tensión superficial.</figcaption></figure></div>\n<table><caption>Reglas para un recorrido hidrostático</caption><thead><tr><th scope=\"col\">Paso</th><th scope=\"col\">Cambio de presión</th><th scope=\"col\">Condición</th></tr></thead><tbody>\n<tr><th scope=\"row\">Bajar una altura <span data-tex=\"h\">h</span></th><td>Añadir <span data-tex=\"\\rho gh\">ρgh</span></td><td>Usar la densidad del líquido atravesado.</td></tr>\n<tr><th scope=\"row\">Subir una altura <span data-tex=\"h\">h</span></th><td>Restar <span data-tex=\"\\rho gh\">ρgh</span></td><td><span data-tex=\"h\">h</span> es la magnitud positiva del desplazamiento vertical.</td></tr>\n<tr><th scope=\"row\">Moverse horizontalmente</th><td>Ningún cambio</td><td>Mismo fluido conectado y en reposo.</td></tr>\n<tr><th scope=\"row\">Cruzar una interfaz</th><td>Presión continua</td><td>Despreciar el salto por tensión superficial.</td></tr>\n</tbody></table>\n<ul class=\"symbol-list\"><li>En la tabla, <span data-tex=\"h\">h</span> se mide en <span data-tex=\"m, \\rho\">m, ρ</span> en <span data-tex=\"\\mathrm{kg}/\\mathrm{m}^{3}\">kg/m^3</span> y <span data-tex=\"g\">g</span> en <span data-tex=\"\\mathrm{m}/\\mathrm{s}^{2}\">m/s^2</span></li><li>el producto <span data-tex=\"\\rho gh\">ρgh</span> es una presión en <span data-tex=\"\\mathrm{Pa}\">Pa</span>. La densidad cambia al atravesar una interfaz, aunque la presión sea continua bajo la hipótesis indicada.</li></ul>\n<p>Conviene etiquetar las interfaces, anotar la altura de cada una y escoger un único recorrido. Al llegar a la incógnita, se despeja. No se puede reemplazar una columna de agua y otra de aceite por una sola columna con densidad arbitraria. En tubos muy estrechos, la curvatura de los meniscos y la tensión superficial pueden introducir correcciones; aquí suponemos diámetros suficientes para despreciarlas.</p>\n<section class=\"derivation\" id=\"fundamento\"><h2>Cómo se obtienen las fórmulas, paso a paso</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Usamos la ecuación hidrostática. Despreciamos capilaridad y tomamos densidad constante dentro de cada tramo.</p><figure class=\"concept-figure\"><img alt=\"Recorre cada capa con su propia densidad. La presión es continua en la interfaz cuando se desprecia la tensión superficial.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/capas.svg\" width=\"600\"/><figcaption>Diagrama propio. Recorre cada capa con su propia densidad. La presión es continua en la interfaz cuando se desprecia la tensión superficial.</figcaption></figure></div><ol><li><p>Escoge un punto a la altura de la superficie del brazo izquierdo. Al bajar desde la superficie derecha, la presión aumenta.</p><div class=\"equation\" data-tex=\"p_{\\mathrm{izq}}=p_{\\mathrm{atm}}+\\rho g(z_{\\mathrm{der}}-z_{\\mathrm{izq}})\">p_{\\mathrm{izq}}=p_{\\mathrm{atm}}+\\rho g(z_{\\mathrm{der}}-z_{\\mathrm{izq}})</div></li><li><p>En el mismo líquido conectado y a la misma altura, esa presión coincide con la aplicada por el gas.</p><div class=\"equation\" data-tex=\"p_{\\mathrm{gas}}-p_{\\mathrm{atm}}=\\rho g(z_{\\mathrm{der}}-z_{\\mathrm{izq}})\">p_{\\mathrm{gas}}-p_{\\mathrm{atm}}=\\rho g(z_{\\mathrm{der}}-z_{\\mathrm{izq}})</div></li><li><p>Con varios líquidos se suman los cambios de cada tramo. En un barómetro se cambia la presión de la referencia superior.</p><div class=\"equation\" data-tex=\"p_B-p_A=-\\sum_j\\rho_jg\\,\\Delta z_j,\\qquad p_{\\mathrm{atm}}=p_{\\mathrm{sup}}+\\rho gh\">p_B-p_A=-\\sum_j\\rho_jg\\,\\Delta z_j,\\qquad p_{\\mathrm{atm}}=p_{\\mathrm{sup}}+\\rho gh</div></li></ol><p class=\"derivation-source\">Desarrollo propio a partir de las definiciones y los principios citados en esta lección. Las condiciones indicadas son parte de cada resultado.</p></section><h2>Ejercicio original: un gas, una capa de aceite y una U con agua</h2>\n<section class=\"exercise\"><h3>Enunciado</h3><p>El brazo izquierdo contiene una capa de aceite de <span data-tex=\"0{,}240\\,\\mathrm{m}\">0,240 m</span> de altura y densidad <span data-tex=\"820 \\mathrm{kg}/\\mathrm{m}^{3}\">820 kg/m^3</span> sobre agua. El gas desconocido está en contacto con la superficie superior del aceite. El brazo derecho contiene agua y está abierto a una atmósfera de <span data-tex=\"94{,}0 \\mathrm{kPa}\">94,0 kPa</span>. Su superficie libre está <span data-tex=\"0{,}310\\,\\mathrm{m}\">0,310 m</span> por encima de la interfaz aceite–agua izquierda. Calcula las presiones manométrica y absoluta del gas. Usa <span data-tex=\"\\rho _{\\mathrm{agua}} = 1000 \\mathrm{kg}/\\mathrm{m}^{3}\">ρ_agua = 1000 kg/m^3</span> y <span data-tex=\"g = 9{,}81 \\mathrm{m}/\\mathrm{s}^{2}\">g = 9,81 m/s^2</span>; considera líquidos inmiscibles y en equilibrio.</p>\n<div class=\"solution\"><h3>Solución paso a paso</h3><ol>\n<li><strong>Elegir origen y recorrido.</strong> Situamos la interfaz izquierda a altura cero. Partimos de la superficie derecha, cuya presión es <span data-tex=\"94000 \\mathrm{Pa}\">94000 Pa</span>; bajamos <span data-tex=\"0{,}310\\,\\mathrm{m}\">0,310 m</span> por el agua y después subimos <span data-tex=\"0{,}240\\,\\mathrm{m}\">0,240 m</span> por el aceite.</li>\n<li><strong>Obtener la presión de la interfaz.</strong> La presión al nivel cero del agua es <span data-tex=\"94000 + 1000 \\times  9{,}81 \\times  0{,}310 = 97041{,}1 \\mathrm{Pa}\">94000 + 1000 × 9,81 × 0,310 = 97041,1 Pa</span>. La interfaz izquierda tiene ese mismo valor porque comunica con el agua del otro brazo.</li>\n<li><strong>Subir por el aceite.</strong> La reducción es <span data-tex=\"820 \\times  9{,}81 \\times  0{,}240 = 1930{,}608 \\mathrm{Pa}\">820 × 9,81 × 0,240 = 1930,608 Pa</span>.</li>\n<li><strong>Calcular la presión del gas.</strong><div class=\"equation\" data-tex=\"p_{\\mathrm{gas}}=p_{\\mathrm{atm}}+\\rho_{\\mathrm{agua}}gh_{\\mathrm{agua}}-\\rho_{\\mathrm{aceite}}gh_{\\mathrm{aceite}}\">p<sub>gas</sub> = p<sub>atm</sub> + ρ<sub>agua</sub>gh<sub>agua</sub> − ρ<sub>aceite</sub>gh<sub>aceite</sub>.</div><p class=\"symbols\">Las <span data-tex=\"p\">p</span> son presiones absolutas en <span data-tex=\"\\mathrm{Pa}\">Pa</span>, las <span data-tex=\"\\rho\">ρ</span> son densidades en <span data-tex=\"\\mathrm{kg}/\\mathrm{m}^{3}\">kg/m^3</span>, las <span data-tex=\"h\">h</span> son las alturas positivas de agua y aceite recorridas en <span data-tex=\"m\">m</span>, y <span data-tex=\"g\">g</span> está en <span data-tex=\"\\mathrm{m}/\\mathrm{s}^{2}\">m/s^2</span>. Así, <span data-tex=\"p_{\\mathrm{gas}} = 97041{,}1 - 1930{,}608 = 95110{,}492 \\mathrm{Pa} \\approx  95{,}1 \\mathrm{kPa}\">p_gas = 97041,1 − 1930,608 = 95110,492 Pa ≈ 95,1 kPa</span>.</p></li>\n<li><strong>Obtener la lectura manométrica.</strong> <span data-tex=\"p_{\\mathrm{gas}} - p_{\\mathrm{atm}} = 1110{,}492 \\mathrm{Pa} \\approx  1{,}11 \\mathrm{kPa}\">p_gas − p_atm = 1110,492 Pa ≈ 1,11 kPa</span>. El gas tiene mayor presión que la atmósfera.</li>\n<li><strong>Comprobar.</strong> El agua aporta una columna equivalente a <span data-tex=\"0{,}310\\,\\mathrm{m}\">0,310 m</span> de agua; el aceite aporta solo <span data-tex=\"0{,}1968\\,\\mathrm{m}\">0,1968 m</span> de agua. La diferencia positiva explica el signo. No bastaría con restar <span data-tex=\"0{,}310 - 0{,}240\\,\\mathrm{m}\">0,310 − 0,240 m</span> y multiplicar por la densidad del agua.</li>\n</ol></div></section>\n<h2>Barómetro: la referencia superior cambia</h2><div class=\"concept-intro\"><p class=\"concept-summary\">La presión atmosférica sostiene la columna frente a la presión que hay arriba. Conserva esa presión superior si no es despreciable.</p><figure class=\"concept-figure\"><img alt=\"La columna sostiene una diferencia de presión. Solo si la presión superior es despreciable puede omitirse del balance.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/barometro.svg\" width=\"600\"/><figcaption>Diagrama propio. La columna sostiene una diferencia de presión. Solo si la presión superior es despreciable puede omitirse del balance.</figcaption></figure></div>\n<p>En un barómetro, un tubo cerrado e invertido sostiene una columna de líquido sobre un depósito abierto al aire. El espacio superior contiene vapor y, si el aparato no está bien preparado, también gas residual.</p>\n<div class=\"equation\" data-tex=\"p_{\\mathrm{atm}}=p_{\\mathrm{sup}}+\\rho gh\">p<sub>atm</sub> = p<sub>sup</sub> + ρgh.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"p_{\\mathrm{atm}}\">p_atm</span> es la presión atmosférica absoluta y <span data-tex=\"p_{\\mathrm{sup}}\">p_sup</span> la presión absoluta sobre la columna, ambas en <span data-tex=\"\\mathrm{Pa}\">Pa</span></li><li><span data-tex=\"\\rho\">ρ</span> es la densidad del líquido en <span data-tex=\"\\mathrm{kg}/\\mathrm{m}^{3}\">kg/m^3</span></li><li><span data-tex=\"g\">g</span> está en <span data-tex=\"\\mathrm{m}/\\mathrm{s}^{2}\">m/s^2</span></li><li><span data-tex=\"h\">h</span> es la altura vertical de la columna sobre el nivel del depósito, en <span data-tex=\"m\">m</span>. Solo cuando <span data-tex=\"p_{\\mathrm{sup}}\">p_sup</span> es despreciable se aproxima <span data-tex=\"p_{\\mathrm{atm}}\">p_atm</span> por <span data-tex=\"\\rho gh\">ρgh</span>.</li></ul>\n<p class=\"note\">Una altura en milímetros no es, por sí sola, una presión: la conversión física requiere la densidad y la gravedad. En este módulo trabajamos en <span data-tex=\"\\mathrm{Pa}\">Pa</span> para evitar confundir alturas reales de columnas con unidades convencionales de presión. Las densidades cambian con el estado y <span data-tex=\"g\">g</span> con el lugar.</p>\n<details><summary>Autoevaluación: en una U abierta con agua, el nivel del lado del gas queda <span data-tex=\"0{,}180\\,\\mathrm{m}\">0,180 m</span> por encima del abierto. ¿Cuál es su presión manométrica?</summary><p>Es negativa: <span data-tex=\"z_{\\mathrm{d}} - z_{\\mathrm{i}} = -0{,}180\\,\\mathrm{m}\">z_d − z_i = −0,180 m</span>. Con <span data-tex=\"\\rho  = 1000 \\mathrm{kg}/\\mathrm{m}^{3}\">ρ = 1000 kg/m^3</span> y <span data-tex=\"g = 9{,}81 \\mathrm{m}/\\mathrm{s}^{2}\">g = 9,81 m/s^2</span>, la presión manométrica es −<span data-tex=\"1765{,}8 \\mathrm{Pa}\">1765,8 Pa</span> ≈ −<span data-tex=\"1{,}77 \\mathrm{kPa}\">1,77 kPa</span>. Para obtener la presión absoluta se suma la presión atmosférica local; no se cambia el signo para hacer positiva la lectura.</p></details>\n<h2>Referencia comprobada</h2><p>Sears et al., <cite>Física universitaria</cite>, vol. 1, 12.ª ed., sección 14.2: manómetro abierto, pp. impresas 461–462, ecuación (14.8); barómetro, <span data-tex=\"p\">p</span>. 462, ecuación (14.9); columnas de dos fluidos, ejemplo 14.4, pp. 462–463. El ejercicio anterior utiliza datos y una configuración propios.</p>\n<p><strong>Contraste con Figueroa.</strong> Douglas Figueroa, <cite>Fluidos y termodinámica</cite>, serie Física para Ciencias e Ingeniería, volumen 4, 3.ª edición, 2008, capítulo 1, «Estática de fluidos»: «Cómo se mide la presión», <span data-tex=\"p\">p</span>. impresa 5 (PDF 6, derecha); «Presión absoluta y manométrica», pp. 5–6 (PDF 6, derecha, y PDF 7, izquierda); «El barómetro», <span data-tex=\"p\">p</span>. 6 (PDF 7, izquierda). La representación de vacío superior se usa aquí como aproximación: se conserva la presión superior cuando no es despreciable. Los valores redondeados del texto no sustituyen la definición exacta de atmósfera estándar. El ejercicio de dos líquidos es de elaboración propia. Numeración impresa y contenido comprobados en las imágenes originales, con el OCR como apoyo; las páginas PDF se cuentan desde 1.</p><section class=\"derivation\"><h2>Del balance local al modelo simple</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Cada tramo añade su propio cambio de presión. Al sumar los tramos, las presiones de los puntos intermedios se cancelan.</p><figure class=\"concept-figure\"><img alt=\"Recorre cada capa con su propia densidad. La presión es continua en la interfaz cuando se desprecia la tensión superficial.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/capas.svg\" width=\"600\"/><figcaption>Diagrama propio. Recorre cada capa con su propia densidad. La presión es continua en la interfaz cuando se desprecia la tensión superficial.</figcaption></figure></div><p>Cada tramo del recorrido obedece a la ecuación diferencial hidrostática. Al integrar por separado y sumar, las presiones intermedias se cancelan. Los límites son alturas con signo, positivas hacia arriba: descender hace negativa la integral de altura y positiva la ganancia de presión. Para capas uniformes la integral se reduce al producto densidad por gravedad por diferencia de altura. La continuidad de presión en la interfaz requiere despreciar tensión superficial; no exige densidades iguales.</p><h3>Recorrido de presión por tramos</h3><div class=\"equation\" data-tex=\"p_B-p_A=-\\sum_{j=1}^{N}\\int_{z_{j,\\mathrm{i}}}^{z_{j,\\mathrm{f}}}\\rho_j(z)g(z)\\,dz\">p_B-p_A=-Σ_j=1^N∫_z_j,i^z_j,fρ_j(z)g(z) dz</div><ul class=\"symbol-list\"><li><span data-tex=\"p_A,p_B\">p_A,p_B</span>: Presiones inicial y final; unidad: <span data-tex=\"\\mathrm{Pa}\">Pa</span>.</li><li><span data-tex=\"\\rho_j\">ρ_j</span>: Densidad del tramo j; unidad: <span data-tex=\"\\mathrm{kg}/\\mathrm{m}^3\">kg/m^3</span>.</li><li><span data-tex=\"g\">g</span>: Magnitud de la gravedad; unidad: <span data-tex=\"\\mathrm{m}/\\mathrm{s}^2\">m/s^2</span>.</li><li><span data-tex=\"z_{j,\\mathrm{i}},z_{j,\\mathrm{f}}\">z_j,i,z_j,f</span>: Alturas inicial y final de cada tramo; unidad: <span data-tex=\"\\mathrm{m}\">m</span>.</li><li><span data-tex=\"j,N\">j,N</span>: Índice y número de tramos; unidad: <span data-tex=\"1\">1</span>.</li></ul><p>Fluidos conectados en reposo; interfaces sin salto capilar. Cada tramo uniforme aporta <span data-tex=\"-\\rho g\\Delta z\">-ρ gΔ z</span>.</p></section><figure class=\"concept-figure\"><svg aria-labelledby=\"hidro-fig-3-title hidro-fig-3-desc\" fill=\"#242424\" font-family=\"sans-serif\" font-size=\"20\" role=\"img\" style=\"width:100%;height:auto;max-width:600px\" viewbox=\"0 0 600 320\" xmlns=\"http://www.w3.org/2000/svg\"><title id=\"hidro-fig-3-title\">Lectura de un manómetro abierto</title><desc id=\"hidro-fig-3-desc\">El gas de mayor presión deprime la superficie izquierda. La altura con signo es la diferencia vertical entre superficies; no se mide a lo largo del tubo. Diagrama conceptual sin escala.</desc><rect fill=\"#faf8f4\" height=\"320\" width=\"600\"></rect><path d=\"M150 75 V220 Q150 260 190 260 H370 Q410 260 410 220 V75\" fill=\"none\" stroke=\"#242424\" stroke-width=\"48\"></path><path d=\"M150 150 V220 Q150 260 190 260 H370 Q410 260 410 220 V105\" fill=\"none\" stroke=\"#dceaf0\" stroke-width=\"42\"></path><line stroke=\"#285b70\" stroke-width=\"4\" x1=\"129\" x2=\"171\" y1=\"150\" y2=\"150\"></line><line stroke=\"#285b70\" stroke-width=\"4\" x1=\"389\" x2=\"431\" y1=\"105\" y2=\"105\"></line><text fill=\"#7e2836\" text-anchor=\"start\" x=\"95\" y=\"45\">Gas: p &gt; p_atm</text><text fill=\"#242424\" text-anchor=\"start\" x=\"360\" y=\"45\">Atmósfera</text><line stroke=\"#242424\" stroke-width=\"3\" x1=\"70\" x2=\"70\" y1=\"250\" y2=\"90\"></line><polygon fill=\"#242424\" points=\"70,90 65.0,100.0 75.0,100.0\"></polygon><text fill=\"#242424\" text-anchor=\"start\" x=\"20\" y=\"75\">z (m)</text><line stroke=\"#7e2836\" stroke-width=\"2\" x1=\"180\" x2=\"350\" y1=\"150\" y2=\"150\"></line><line stroke=\"#7e2836\" stroke-width=\"2\" x1=\"220\" x2=\"380\" y1=\"105\" y2=\"105\"></line><line stroke=\"#7e2836\" stroke-width=\"3\" x1=\"285\" x2=\"285\" y1=\"150\" y2=\"105\"></line><polygon fill=\"#7e2836\" points=\"285,105 280.0,115.0 290.0,115.0\"></polygon><text fill=\"#7e2836\" text-anchor=\"start\" x=\"300\" y=\"135\">Δz &gt; 0</text><text fill=\"#242424\" text-anchor=\"start\" x=\"190\" y=\"296\">Azul: líquido de densidad ρ</text></svg><figcaption>El gas de mayor presión deprime la superficie izquierda. La altura con signo es la diferencia vertical entre superficies; no se mide a lo largo del tubo. Diagrama conceptual sin escala.</figcaption></figure><section class=\"sears-recommendations\"><h2>Ejercicios recomendados de Sears</h2><p>Sears, Zemansky, Young y Freedman, <cite>Física universitaria</cite>, 12.ª edición, volumen 1. Numeración y ubicación verificadas en el capítulo 14; las orientaciones siguientes son originales. Los ejercicios compartidos se indican como repaso o aplicación combinada.</p><ol><li><strong>14.16</strong> — sección 14.2, <span data-tex=\"p\">p</span>. impresa 479. Aplicación directa. Intermedio: Recorrer un manómetro de mercurio y distinguir lecturas absolutas de relativas.</li><li><strong>14.12</strong> — sección 14.2, <span data-tex=\"p\">p</span>. impresa 479. Aplicación combinada. Intermedio: Acumular presiones por capas de aceite y agua, distinguiendo la interfaz del fondo. Repasar el balance de columnas que fundamenta la lectura manométrica.</li><li><strong>14.18</strong> — sección 14.2, <span data-tex=\"p\">p</span>. impresa 479. Aplicación combinada. Intermedio: Sumar contribuciones de dos líquidos y convertir la altura añadida en volumen. Repasar el balance de columnas que fundamenta la lectura manométrica.</li><li><strong>14.20</strong> — sección 14.2, <span data-tex=\"p\">p</span>. impresa 479. Aplicación combinada. Intermedio: Separar el incremento impuesto por un gas del cambio debido al nivel del agua. Repasar el balance de columnas que fundamenta la lectura manométrica.</li><li><strong>14.11</strong> — sección 14.2, <span data-tex=\"p\">p</span>. impresa 479. Aplicación combinada. Básico: Determinar la altura mínima que vence una presión manométrica dada. Repasar el balance de columnas que fundamenta la lectura manométrica.</li><li><strong>14.15</strong> — sección 14.2, <span data-tex=\"p\">p</span>. impresa 479. Aplicación combinada. Básico: Convertir un desnivel geográfico en presión manométrica de bombeo. Repasar el balance de columnas que fundamenta la lectura manométrica.</li><li><strong>14.8</strong> — sección 14.2, <span data-tex=\"p\">p</span>. impresa 479. Aplicación combinada. Básico: Estimar presión a gran profundidad y examinar la hipótesis de densidad constante. Repasar el balance de columnas que fundamenta la lectura manométrica.</li><li><strong>14.9</strong> — sección 14.2, <span data-tex=\"p\">p</span>. impresa 479. Aplicación combinada. Intermedio: Comparar columnas equivalentes cuando cambia la gravedad planetaria. Repasar el balance de columnas que fundamenta la lectura manométrica.</li><li><strong>14.19</strong> — sección 14.2, <span data-tex=\"p\">p</span>. impresa 479. Aplicación combinada. Intermedio: Incorporar la carga de una cubierta de hielo en el balance de presión del lago. Repasar el balance de columnas que fundamenta la lectura manométrica.</li><li><strong>14.22</strong> — sección 14.2, <span data-tex=\"p\">p</span>. impresa 480. Aplicación combinada. Intermedio: Separar fuerzas de presión interiores y exteriores en un tanque en otro planeta. Repasar el balance de columnas que fundamenta la lectura manométrica.</li></ol></section>",
+      "formulas": [
+        {
+          "title": "Recorrido de presión por tramos",
+          "latex": "p_B-p_A=-\\sum_{j=1}^{N}\\int_{z_{j,\\mathrm{i}}}^{z_{j,\\mathrm{f}}}\\rho_j(z)g(z)\\,dz",
+          "symbols": [
+            {
+              "latex": "p_A,p_B",
+              "meaning": "Presiones inicial y final",
+              "unit": "\\mathrm{Pa}"
+            },
+            {
+              "latex": "\\rho_j",
+              "meaning": "Densidad del tramo j",
+              "unit": "\\mathrm{kg}/\\mathrm{m}^3"
+            },
+            {
+              "latex": "g",
+              "meaning": "Magnitud de la gravedad",
+              "unit": "\\mathrm{m}/\\mathrm{s}^2"
+            },
+            {
+              "latex": "z_{j,\\mathrm{i}},z_{j,\\mathrm{f}}",
+              "meaning": "Alturas inicial y final de cada tramo",
+              "unit": "\\mathrm{m}"
+            },
+            {
+              "latex": "j,N",
+              "meaning": "Índice y número de tramos",
+              "unit": "1"
+            }
+          ],
+          "conditions": "Fluidos conectados en reposo; interfaces sin salto capilar. Cada tramo uniforme aporta −ρgΔz."
+        },
+        {
+          "title": "Manómetro de un líquido",
+          "latex": "p_{\\mathrm{gas}}-p_{\\mathrm{atm}}=\\rho_{\\mathrm{m}}g(z_{\\mathrm{d}}-z_{\\mathrm{i}})",
+          "symbols": [
+            {
+              "latex": "p_{\\mathrm{gas}},p_{\\mathrm{atm}}",
+              "meaning": "Presiones del gas y de la atmósfera",
+              "unit": "\\mathrm{Pa}"
+            },
+            {
+              "latex": "\\rho_{\\mathrm{m}}",
+              "meaning": "Densidad del líquido manométrico",
+              "unit": "\\mathrm{kg}/\\mathrm{m}^3"
+            },
+            {
+              "latex": "g",
+              "meaning": "Magnitud de la gravedad",
+              "unit": "\\mathrm{m}/\\mathrm{s}^2"
+            },
+            {
+              "latex": "z_{\\mathrm{d}},z_{\\mathrm{i}}",
+              "meaning": "Alturas derecha e izquierda",
+              "unit": "\\mathrm{m}"
+            }
+          ],
+          "conditions": "Gravedad y densidad constantes; peso del gas y capilaridad despreciables."
+        },
+        {
+          "title": "Barómetro con presión superior",
+          "latex": "p_{\\mathrm{atm}}=p_{\\mathrm{sup}}+\\rho gh",
+          "symbols": [
+            {
+              "latex": "p_{\\mathrm{atm}},p_{\\mathrm{sup}}",
+              "meaning": "Presiones atmosférica y superior",
+              "unit": "\\mathrm{Pa}"
+            },
+            {
+              "latex": "\\rho",
+              "meaning": "Densidad local del material",
+              "unit": "\\mathrm{kg}/\\mathrm{m}^3"
+            },
+            {
+              "latex": "g",
+              "meaning": "Magnitud de la gravedad",
+              "unit": "\\mathrm{m}/\\mathrm{s}^2"
+            },
+            {
+              "latex": "h",
+              "meaning": "Altura de columna sobre el depósito",
+              "unit": "\\mathrm{m}"
+            }
+          ],
+          "conditions": "Columna uniforme en equilibrio; conservar la presión de vapor o gas residual si es relevante."
+        },
+        {
+          "title": "Manómetro de agua y aceite",
+          "latex": "p_{\\mathrm{gas}}=p_{\\mathrm{atm}}+\\rho_{\\mathrm{agua}}gh_{\\mathrm{agua}}-\\rho_{\\mathrm{aceite}}gh_{\\mathrm{aceite}}",
+          "symbols": [
+            {
+              "latex": "p_{\\mathrm{gas}},p_{\\mathrm{atm}}",
+              "meaning": "Presiones absolutas de gas y atmósfera",
+              "unit": "\\mathrm{Pa}"
+            },
+            {
+              "latex": "\\rho_{\\mathrm{agua}},\\rho_{\\mathrm{aceite}}",
+              "meaning": "Densidades de cada líquido",
+              "unit": "\\mathrm{kg}/\\mathrm{m}^3"
+            },
+            {
+              "latex": "h_{\\mathrm{agua}},h_{\\mathrm{aceite}}",
+              "meaning": "Alturas desde la interfaz de referencia",
+              "unit": "\\mathrm{m}"
+            },
+            {
+              "latex": "g",
+              "meaning": "Magnitud de la gravedad",
+              "unit": "\\mathrm{m}/\\mathrm{s}^2"
+            }
+          ],
+          "conditions": "Geometría del ejercicio: bajar por agua y subir por aceite; líquidos inmiscibles."
+        }
+      ],
+      "recommendations": [
+        {
+          "number": "14.16",
+          "page": 479,
+          "focus": "Aplicación directa. Intermedio: Recorrer un manómetro de mercurio y distinguir lecturas absolutas de relativas."
+        },
+        {
+          "number": "14.12",
+          "page": 479,
+          "focus": "Aplicación combinada. Intermedio: Acumular presiones por capas de aceite y agua, distinguiendo la interfaz del fondo. Repasar el balance de columnas que fundamenta la lectura manométrica."
+        },
+        {
+          "number": "14.18",
+          "page": 479,
+          "focus": "Aplicación combinada. Intermedio: Sumar contribuciones de dos líquidos y convertir la altura añadida en volumen. Repasar el balance de columnas que fundamenta la lectura manométrica."
+        },
+        {
+          "number": "14.20",
+          "page": 479,
+          "focus": "Aplicación combinada. Intermedio: Separar el incremento impuesto por un gas del cambio debido al nivel del agua. Repasar el balance de columnas que fundamenta la lectura manométrica."
+        },
+        {
+          "number": "14.11",
+          "page": 479,
+          "focus": "Aplicación combinada. Básico: Determinar la altura mínima que vence una presión manométrica dada. Repasar el balance de columnas que fundamenta la lectura manométrica."
+        },
+        {
+          "number": "14.15",
+          "page": 479,
+          "focus": "Aplicación combinada. Básico: Convertir un desnivel geográfico en presión manométrica de bombeo. Repasar el balance de columnas que fundamenta la lectura manométrica."
+        },
+        {
+          "number": "14.8",
+          "page": 479,
+          "focus": "Aplicación combinada. Básico: Estimar presión a gran profundidad y examinar la hipótesis de densidad constante. Repasar el balance de columnas que fundamenta la lectura manométrica."
+        },
+        {
+          "number": "14.9",
+          "page": 479,
+          "focus": "Aplicación combinada. Intermedio: Comparar columnas equivalentes cuando cambia la gravedad planetaria. Repasar el balance de columnas que fundamenta la lectura manométrica."
+        },
+        {
+          "number": "14.19",
+          "page": 479,
+          "focus": "Aplicación combinada. Intermedio: Incorporar la carga de una cubierta de hielo en el balance de presión del lago. Repasar el balance de columnas que fundamenta la lectura manométrica."
+        },
+        {
+          "number": "14.22",
+          "page": 480,
+          "focus": "Aplicación combinada. Intermedio: Separar fuerzas de presión interiores y exteriores en un tanque en otro planeta. Repasar el balance de columnas que fundamenta la lectura manométrica."
+        }
+      ]
+    },
+    {
+      "id": "pascal-y-prensa-hidraulica",
+      "title": "4. Pascal y la prensa hidráulica",
+      "html": "<p>Una prensa hidráulica permite sostener una carga grande mediante una fuerza menor. La explicación combina la transmisión de un cambio de presión con el equilibrio de los pistones. También muestra por qué multiplicar fuerza no equivale a multiplicar energía.</p>\n<h2>Qué se transmite según Pascal</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Lo que se transmite es el incremento de presión. La presión total puede seguir siendo mayor en los puntos más profundos.</p><figure class=\"concept-figure\"><img alt=\"En un líquido encerrado, el incremento de presión se transmite. A igual altura, un pistón de mayor área sostiene una fuerza mayor.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/pascal.svg\" width=\"600\"/><figcaption>Diagrama propio. En un líquido encerrado, el incremento de presión se transmite. A igual altura, un pistón de mayor área sostiene una fuerza mayor.</figcaption></figure></div>\n<p>En un líquido encerrado, aproximadamente incompresible y que alcanza un nuevo equilibrio, un incremento de presión aplicado en una frontera se transmite sin disminución al resto del líquido. Si no cambian la densidad ni las alturas, añadir presión a la superficie añade la misma cantidad en cada punto.</p>\n<div class=\"equation\" data-tex=\"\\Delta p=p_{\\text{después}}-p_{\\text{antes}}\">Δp = p<sub>después</sub> − p<sub>antes</sub>.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"\\Delta\">Δ</span> significa diferencia, valor final menos inicial. <span data-tex=\"\\Delta p\">Δp</span> es el incremento de presión en <span data-tex=\"\\mathrm{Pa}\">Pa</span></li><li><span data-tex=\"p_{\\text{después}}\">p_después</span> y <span data-tex=\"p_{\\mathrm{antes}}\">p_antes</span> son presiones en el mismo punto y con la misma referencia, también en <span data-tex=\"\\mathrm{Pa}\">Pa</span>.</li></ul>\n<p class=\"note\">Pascal no afirma que toda la presión sea idéntica a cualquier altura. Un punto más bajo conserva una presión mayor por el peso del líquido. La igualdad corresponde al incremento añadido, bajo las hipótesis anteriores. La transmisión tampoco es instantánea: el modelo describe el equilibrio alcanzado, después de los transitorios.</p>\n<h2>De la presión a la multiplicación de fuerza</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Con la misma presión neta, el pistón de mayor área sostiene una fuerza mayor. Calcula las áreas, no compares directamente los diámetros.</p><figure class=\"concept-figure\"><img alt=\"Con la misma presión uniforme, la fuerza normal crece en proporción al área; no hay que confundir presión con fuerza.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/presion.svg\" width=\"600\"/><figcaption>Diagrama propio. Con la misma presión uniforme, la fuerza normal crece en proporción al área; no hay que confundir presión con fuerza.</figcaption></figure></div>\n<p>Consideremos dos pistones a la misma altura, ambos expuestos por fuera a la misma atmósfera. Despreciamos sus pesos, el rozamiento y las fugas. La fuerza aplicada sobre el pequeño y la carga sobre el grande se equilibran con las fuerzas netas de presión.</p>\n<div class=\"equation\" data-tex=\"p_{\\mathrm{man}}=\\frac{F_1}{A_1}=\\frac{F_2}{A_2},\\qquad F_2=F_1\\frac{A_2}{A_1}\">p<sub>man</sub> = F<sub>1</sub>/A<sub>1</sub> = F<sub>2</sub>/A<sub>2</sub>; F<sub>2</sub> = F<sub>1</sub>(A<sub>2</sub>/A<sub>1</sub>).</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"p_{\\mathrm{man}}\">p_man</span> es la presión respecto de la atmósfera común, en <span data-tex=\"\\mathrm{Pa}\">Pa</span></li><li><span data-tex=\"F_{1}\">F_1</span> es la fuerza aplicada al pistón pequeño y <span data-tex=\"F_{2}\">F_2</span> la carga equilibrada por el grande, ambas en <span data-tex=\"\\mathrm{N}\">N</span></li><li><span data-tex=\"A_{1}\">A_1</span> y <span data-tex=\"A_{2}\">A_2</span> son las áreas en <span data-tex=\"\\mathrm{m}^{2}\">m^2</span>. El cociente de áreas no tiene unidades.</li></ul>\n<p>Si se conocen diámetros, hay que convertirlos a áreas: duplicar el diámetro cuadruplica el área.</p>\n<div class=\"equation\" data-tex=\"A=\\frac{\\pi d^2}{4}\">A = πd<sup>2</sup>/4.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"A\">A</span> es el área circular en <span data-tex=\"\\mathrm{m}^{2}\">m^2</span></li><li><span data-tex=\"d\">d</span> es el diámetro en <span data-tex=\"m\">m</span></li><li><span data-tex=\"\\pi\">π</span> es una constante matemática adimensional exacta cuyo valor decimal se aproxima por 3,14159…</li></ul>\n<h2>El precio de la ventaja mecánica: desplazamiento</h2><div class=\"concept-intro\"><p class=\"concept-summary\">La prensa multiplica la fuerza a cambio de un recorrido menor. Un dispositivo ideal no multiplica el trabajo disponible.</p><figure class=\"concept-figure\"><img alt=\"El mismo volumen desplazado pasa de un pistón al otro. La ganancia de fuerza se compensa con menor recorrido de salida.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/recorridos.svg\" width=\"600\"/><figcaption>Diagrama propio. El mismo volumen desplazado pasa de un pistón al otro. La ganancia de fuerza se compensa con menor recorrido de salida.</figcaption></figure></div>\n<p>Para un líquido incompresible sin pérdidas, el volumen empujado por un pistón es igual al volumen recibido por el otro. Los desplazamientos siguientes son magnitudes positivas: uno baja y el otro sube.</p>\n<div class=\"equation\" data-tex=\"A_1s_1=A_2s_2,\\qquad\\frac{s_1}{s_2}=\\frac{A_2}{A_1}\">A<sub>1</sub>s<sub>1</sub> = A<sub>2</sub>s<sub>2</sub>; s<sub>1</sub>/s<sub>2</sub> = A<sub>2</sub>/A<sub>1</sub>.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"A_{1}\">A_1</span> y <span data-tex=\"A_{2}\">A_2</span> son áreas en <span data-tex=\"\\mathrm{m}^{2}\">m^2</span></li><li><span data-tex=\"s_{1}\">s_1</span> y <span data-tex=\"s_{2}\">s_2</span> son los recorridos de los pistones en <span data-tex=\"m\">m</span>. Cada producto área por recorrido es un volumen en <span data-tex=\"\\mathrm{m}^{3}\">m^3</span>.</li></ul>\n<div class=\"equation\" data-tex=\"W_{\\mathrm{entrada}}=F_1s_1=F_2s_2=W_{\\mathrm{salida}}\">W<sub>entrada</sub> = F<sub>1</sub>s<sub>1</sub> = F<sub>2</sub>s<sub>2</sub> = W<sub>salida</sub>.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"W\">W</span> es trabajo mecánico, en julios (<span data-tex=\"\\mathrm{J}\">J</span>), con <span data-tex=\"1 \\mathrm{J} = 1 \\mathrm{N}\\cdot m\">1 J = 1 N·m</span> exactamente</li><li>las <span data-tex=\"F\">F</span> son fuerzas en <span data-tex=\"\\mathrm{N}\">N</span> y las <span data-tex=\"s\">s</span> recorridos en <span data-tex=\"m\">m</span>. Esta expresión supone fuerzas constantes y movimiento cuasiestático, y desprecia pérdidas y cambios de energía gravitatoria del líquido. En una prensa real, parte del trabajo de entrada se disipa y la salida útil es menor.</li></ul>\n<section class=\"derivation\" id=\"fundamento\"><h2>Cómo se obtienen las fórmulas, paso a paso</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Se comparan equilibrios de un líquido incompresible. En la prensa ideal se desprecian fricción, fugas, peso de pistones y cambios de energía del líquido.</p><figure class=\"concept-figure\"><img alt=\"En un líquido encerrado, el incremento de presión se transmite. A igual altura, un pistón de mayor área sostiene una fuerza mayor.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/pascal.svg\" width=\"600\"/><figcaption>Diagrama propio. En un líquido encerrado, el incremento de presión se transmite. A igual altura, un pistón de mayor área sostiene una fuerza mayor.</figcaption></figure></div><ol><li><p>Resta las presiones antes y después de aplicar la carga. Si densidad y geometría no cambian, la contribución gravitatoria se cancela.</p><div class=\"equation\" data-tex=\"\\Delta p=(p_{0,\\mathrm{desp}}+\\rho gh)-(p_{0,\\mathrm{antes}}+\\rho gh)=\\Delta p_0\">\\Delta p=(p_{0,\\mathrm{desp}}+\\rho gh)-(p_{0,\\mathrm{antes}}+\\rho gh)=\\Delta p_0</div></li><li><p>A la misma altura, iguala las presiones manométricas bajo ambos pistones y despeja la fuerza de salida.</p><div class=\"equation\" data-tex=\"\\frac{F_1}{A_1}=\\frac{F_2}{A_2}\\quad\\Longrightarrow\\quad F_2=F_1\\frac{A_2}{A_1},\\qquad A=\\pi(d/2)^2\">\\frac{F_1}{A_1}=\\frac{F_2}{A_2}\\quad\\Longrightarrow\\quad F_2=F_1\\frac{A_2}{A_1},\\qquad A=\\pi(d/2)^2</div></li><li><p>Iguala los volúmenes desplazados. Multiplica la relación de fuerzas por la de recorridos para comprobar el trabajo.</p><div class=\"equation\" data-tex=\"A_1s_1=A_2s_2\\quad\\Longrightarrow\\quad F_2s_2=F_1\\frac{A_2}{A_1}\\frac{A_1}{A_2}s_1=F_1s_1\">A_1s_1=A_2s_2\\quad\\Longrightarrow\\quad F_2s_2=F_1\\frac{A_2}{A_1}\\frac{A_1}{A_2}s_1=F_1s_1</div></li><li><p>A distinta altura, la ecuación hidrostática corrige la relación de presiones.</p><div class=\"equation\" data-tex=\"\\frac{F_2}{A_2}-\\frac{F_1}{A_1}=-\\rho g(z_2-z_1)\">\\frac{F_2}{A_2}-\\frac{F_1}{A_1}=-\\rho g(z_2-z_1)</div></li></ol><p class=\"derivation-source\">Desarrollo propio a partir de las definiciones y los principios citados en esta lección. Las condiciones indicadas son parte de cada resultado.</p></section><h2>Ejercicio original: dimensionar la operación ideal de una prensa</h2>\n<section class=\"exercise\"><h3>Enunciado</h3><p>Los diámetros de una prensa son <span data-tex=\"2{,}40 \\mathrm{cm}\">2,40 cm</span> y <span data-tex=\"12{,}0 \\mathrm{cm}\">12,0 cm</span>. Debe elevar lentamente una carga de masa <span data-tex=\"180 \\mathrm{kg}\">180 kg</span> una distancia de <span data-tex=\"8{,}00 \\mathrm{mm}\">8,00 mm</span>. Calcula la fuerza de entrada, el recorrido del pistón pequeño y el trabajo útil ideal. Usa <span data-tex=\"g = 9{,}81 \\mathrm{m}/\\mathrm{s}^{2}\">g = 9,81 m/s^2</span>. Desprecia la diferencia hidrostática entre los pistones durante el recorrido, sus pesos, el rozamiento y las fugas.</p>\n<div class=\"solution\"><h3>Solución paso a paso</h3><ol>\n<li><strong>Convertir a SI.</strong> Los diámetros son <span data-tex=\"0{,}0240\\,\\mathrm{m}\">0,0240 m</span> y <span data-tex=\"0{,}120\\,\\mathrm{m}\">0,120 m</span>; el recorrido de salida es <span data-tex=\"0{,}00800\\,\\mathrm{m}\">0,00800 m</span>.</li>\n<li><strong>Calcular la razón de áreas.</strong> <span data-tex=\"\\frac{A_2}{A_1}=\\left(\\frac{0{,}120}{0{,}0240}\\right)^2=25{,}0\">A₂/A₁ = (0,120/0,0240)² = 25,0</span>. Las áreas aproximadas son <span data-tex=\"4{,}52 \\times  10^{-4} \\mathrm{m}^{2}\">4,52 × 10^−4 m^2</span> y <span data-tex=\"1{,}13 \\times  10^{-2} \\mathrm{m}^{2}\">1,13 × 10^−2 m^2</span>.</li>\n<li><strong>Hallar la carga.</strong> <span data-tex=\"F_{2} = mg = 180 \\times  9{,}81 = 1765{,}8 \\mathrm{N}\">F_2 = mg = 180 × 9,81 = 1765,8 N</span>. Aquí <span data-tex=\"m\">m</span> es la masa de la carga en <span data-tex=\"\\mathrm{kg}\">kg</span> y <span data-tex=\"g\">g</span> la aceleración en <span data-tex=\"\\mathrm{m}/\\mathrm{s}^{2}\">m/s^2</span>.</li>\n<li><strong>Hallar la fuerza aplicada.</strong> <span data-tex=\"F_{1} = 1765{,}8/25{,}0 = 70{,}632 \\mathrm{N} \\approx  70{,}6 \\mathrm{N}\">F_1 = 1765,8/25,0 = 70,632 N ≈ 70,6 N</span>. Usar presiones absolutas sin restar la atmósfera daría un balance incorrecto de los pistones.</li>\n<li><strong>Conservar el volumen.</strong> <span data-tex=\"s_{1} = 25{,}0 \\times  0{,}00800 = 0{,}200\\,\\mathrm{m}\">s_1 = 25,0 × 0,00800 = 0,200 m</span>: el pistón pequeño recorre <span data-tex=\"20{,}0 \\mathrm{cm}\">20,0 cm</span> para que el grande suba <span data-tex=\"8{,}00 \\mathrm{mm}\">8,00 mm</span>.</li>\n<li><strong>Comprobar la energía.</strong> <span data-tex=\"W_{\\mathrm{salida}} = 1765{,}8 \\times  0{,}00800 = 14{,}1264 \\mathrm{J} \\approx  14{,}1 \\mathrm{J}\">W_salida = 1765,8 × 0,00800 = 14,1264 J ≈ 14,1 J</span>. La entrada es <span data-tex=\"70{,}632 \\times  0{,}200 = 14{,}1264 \\mathrm{J}\">70,632 × 0,200 = 14,1264 J</span>. La fuerza se multiplica por 25 y el recorrido se divide por 25.</li>\n</ol></div></section>\n<h2>Cuándo corregir el modelo</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Si los pistones están a alturas distintas, resta o suma la contribución hidrostática antes de comparar las fuerzas.</p><figure class=\"concept-figure\"><img alt=\"En un líquido de densidad uniforme, presión y altura se relacionan mediante una recta descendente. El eje vertical de presión es esquemático.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/profundidad.svg\" width=\"600\"/><figcaption>Diagrama propio. En un líquido de densidad uniforme, presión y altura se relacionan mediante una recta descendente. El eje vertical de presión es esquemático.</figcaption></figure></div>\n<p>Si el pistón grande queda sensiblemente más alto, la presión bajo él es menor. Con la misma atmósfera externa y pistones sin peso ni rozamiento, el equilibrio se escribe:</p>\n<div class=\"equation\" data-tex=\"\\frac{F_2}{A_2}=\\frac{F_1}{A_1}-\\rho g(z_2-z_1)\">F<sub>2</sub>/A<sub>2</sub> = F<sub>1</sub>/A<sub>1</sub> − ρg(z<sub>2</sub> − z<sub>1</sub>).</div>\n<ul class=\"symbol-list\"><li>Las <span data-tex=\"F\">F</span> son fuerzas en <span data-tex=\"\\mathrm{N}\">N</span></li><li>las <span data-tex=\"A\">A</span>, áreas en <span data-tex=\"\\mathrm{m}^{2}\">m^2</span></li><li><span data-tex=\"\\rho\">ρ</span> es la densidad del líquido en <span data-tex=\"\\mathrm{kg}/\\mathrm{m}^{3}\">kg/m^3</span></li><li><span data-tex=\"g\">g</span> está en <span data-tex=\"\\mathrm{m}/\\mathrm{s}^{2}\">m/s^2</span></li><li><span data-tex=\"z_{1}\">z_1</span> y <span data-tex=\"z_{2}\">z_2</span> son alturas de las caras en contacto con el líquido, en <span data-tex=\"m\">m</span>. Todos los términos tienen unidades <span data-tex=\"\\mathrm{Pa}\">Pa</span>. Los pesos de los pistones se añaden a sus respectivos balances de fuerzas si son relevantes.</li></ul>\n<p>Una burbuja de gas se comprime apreciablemente: parte del recorrido puede destinarse a comprimirla y la respuesta deja de seguir el modelo simple de volúmenes. Un movimiento rápido también introduce aceleraciones y pérdidas de presión que la hidrostática no describe.</p>\n<details><summary>Autoevaluación: si el diámetro grande se triplica y el pequeño se conserva, ¿qué ocurre con la fuerza y el recorrido de salida?</summary><p>El área grande se multiplica por nueve. Para la misma fuerza aplicada, la fuerza ideal de salida se multiplica por nueve. Para un mismo recorrido de entrada, el recorrido de salida se divide por nueve. No aumenta el trabajo disponible.</p></details>\n<h2>Referencia comprobada</h2><p>Sears et al., <cite>Física universitaria</cite>, vol. 1, 12.ª ed., sección 14.2, <span data-tex=\"p\">p</span>. impresa 460: ley de Pascal, figura 14.8 y ecuación (14.7). La corrección de altura se deduce de la ecuación (14.5) en esa misma página. Los balances de volumen y trabajo aquí desarrollados son aplicaciones propias del modelo ideal.</p>\n<p><strong>Contraste con Figueroa.</strong> Douglas Figueroa, <cite>Fluidos y termodinámica</cite>, serie Física para Ciencias e Ingeniería, volumen 4, 3.ª edición, 2008, capítulo 1, «Estática de fluidos»: «Principio de Pascal», <span data-tex=\"p\">p</span>. impresa 5 (PDF 6, mitad derecha). El enunciado leído exige equilibrio y fluido incompresible encerrado y se refiere al cambio de presión. La aplicación a frenos hidráulicos de esa página respalda la transmisión de presión; el cálculo de áreas, recorridos y trabajo de la prensa es un desarrollo propio del módulo. Numeración impresa y contenido comprobados en las imágenes originales, con el OCR como apoyo; las páginas PDF se cuentan desde 1.</p><section class=\"derivation\"><h2>Del balance local al modelo simple</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Resta el equilibrio anterior del posterior para obtener Pascal. Después usa conservación de volumen para relacionar recorridos y trabajos.</p><figure class=\"concept-figure\"><img alt=\"En un líquido encerrado, el incremento de presión se transmite. A igual altura, un pistón de mayor área sostiene una fuerza mayor.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/pascal.svg\" width=\"600\"/><figcaption>Diagrama propio. En un líquido encerrado, el incremento de presión se transmite. A igual altura, un pistón de mayor área sostiene una fuerza mayor.</figcaption></figure></div><p>Comparemos el estado anterior y el posterior a aplicar una carga. Al restar sus ecuaciones hidrostáticas, los términos gravitatorios se cancelan si no cambian densidad ni geometría: el incremento es independiente de la altura. La conservación de volumen se aplica también a desplazamientos infinitesimales; integrarla con áreas constantes da los recorridos finitos. El trabajo se obtiene integrando la fuerza a lo largo del recorrido; las igualdades de fuerzas por áreas y de volúmenes permiten igualar los trabajos ideales cuando es despreciable el cambio de energía del líquido.</p><h3>Transmisión del incremento de presión</h3><div class=\"equation\" data-tex=\"\\Delta p(z)=\\Delta p_0\">Δ p(z)=Δ p_0</div><ul class=\"symbol-list\"><li><span data-tex=\"\\Delta p\">Δ p</span>: Incremento de presión en un punto; unidad: <span data-tex=\"\\mathrm{Pa}\">Pa</span>.</li><li><span data-tex=\"\\Delta p_0\">Δ p_0</span>: Incremento aplicado a la frontera; unidad: <span data-tex=\"\\mathrm{Pa}\">Pa</span>.</li></ul><p>Comparar dos equilibrios con iguales densidad, gravedad y geometría.</p><h3>Conservación de volumen</h3><div class=\"equation\" data-tex=\"A_1\\,ds_1=A_2\\,ds_2,\\qquad A_1s_1=A_2s_2\">A_1 ds_1=A_2 ds_2,;  A_1s_1=A_2s_2</div><ul class=\"symbol-list\"><li><span data-tex=\"A_1,A_2\">A_1,A_2</span>: Áreas constantes de pistones; unidad: <span data-tex=\"\\mathrm{m}^2\">m^2</span>.</li><li><span data-tex=\"s_1,s_2\">s_1,s_2</span>: Recorridos positivos de entrada y salida; unidad: <span data-tex=\"\\mathrm{m}\">m</span>.</li></ul><p>Líquido incompresible y ausencia de fugas; integrar desde recorridos nulos.</p><h3>Trabajo cuasiestático</h3><div class=\"equation\" data-tex=\"W_{\\mathrm{entrada}}=\\int_0^{s_1}F_1(s)\\,ds,\\qquad W_{\\mathrm{salida}}=\\int_0^{s_2}F_2(s)\\,ds\">W_entrada=∫_0^s_1F_1(s) ds,;  W_salida=∫_0^s_2F_2(s) ds</div><ul class=\"symbol-list\"><li><span data-tex=\"W_{\\mathrm{entrada}},W_{\\mathrm{salida}}\">W_entrada,W_salida</span>: Trabajos de entrada y salida; unidad: <span data-tex=\"\\mathrm{J}\">J</span>.</li><li><span data-tex=\"F_1,F_2\">F_1,F_2</span>: Fuerzas aplicadas; unidad: <span data-tex=\"\\mathrm{N}\">N</span>.</li><li><span data-tex=\"s,s_1,s_2\">s,s_1,s_2</span>: Recorrido y sus valores finales; unidad: <span data-tex=\"\\mathrm{m}\">m</span>.</li></ul><p>Trabajos iguales si no hay disipación ni cambio de energía gravitatoria del líquido; fuerzas constantes dan <span data-tex=\"W = Fs\">W = Fs</span>.</p></section><figure class=\"concept-figure\"><svg aria-labelledby=\"hidro-fig-4-title hidro-fig-4-desc\" fill=\"#242424\" font-family=\"sans-serif\" font-size=\"20\" role=\"img\" style=\"width:100%;height:auto;max-width:600px\" viewbox=\"0 0 600 320\" xmlns=\"http://www.w3.org/2000/svg\"><title id=\"hidro-fig-4-title\">Transmisión hidráulica entre pistones</title><desc id=\"hidro-fig-4-desc\">La presión manométrica común actúa sobre áreas distintas. La mayor fuerza de salida se acompaña de menor recorrido, medido en metros. Se desprecia la diferencia de altura y la fricción; dibujo sin escala.</desc><rect fill=\"#faf8f4\" height=\"320\" width=\"600\"></rect><rect fill=\"#dceaf0\" height=\"110\" stroke=\"#242424\" stroke-width=\"2\" width=\"90\" x=\"75\" y=\"135\"></rect><rect fill=\"#dceaf0\" height=\"110\" stroke=\"#242424\" stroke-width=\"2\" width=\"170\" x=\"355\" y=\"135\"></rect><rect fill=\"#dceaf0\" height=\"25\" stroke=\"#242424\" stroke-width=\"2\" width=\"190\" x=\"165\" y=\"220\"></rect><rect fill=\"#7e2836\" height=\"12\" stroke=\"#242424\" stroke-width=\"2\" width=\"100\" x=\"70\" y=\"123\"></rect><rect fill=\"#7e2836\" height=\"12\" stroke=\"#242424\" stroke-width=\"2\" width=\"180\" x=\"350\" y=\"123\"></rect><line stroke=\"#7e2836\" stroke-width=\"3\" x1=\"120\" x2=\"120\" y1=\"55\" y2=\"119\"></line><polygon fill=\"#7e2836\" points=\"120,119 125.0,109.0 115.0,109.0\"></polygon><text fill=\"#242424\" text-anchor=\"start\" x=\"150\" y=\"70\">F₁ (N)</text><line stroke=\"#285b70\" stroke-width=\"3\" x1=\"440\" x2=\"440\" y1=\"120\" y2=\"55\"></line><polygon fill=\"#285b70\" points=\"440,55 435.0,65.0 445.0,65.0\"></polygon><text fill=\"#242424\" text-anchor=\"start\" x=\"470\" y=\"75\">F₂ (N)</text><text fill=\"#242424\" text-anchor=\"start\" x=\"85\" y=\"180\">A₁ (m²)</text><text fill=\"#242424\" text-anchor=\"start\" x=\"385\" y=\"180\">A₂ (m²)</text><text fill=\"#242424\" text-anchor=\"start\" x=\"190\" y=\"290\">Igual presión a igual altura</text><text fill=\"#242424\" text-anchor=\"start\" x=\"180\" y=\"35\">A₂ &gt; A₁; s₂ &lt; s₁</text></svg><figcaption>La presión manométrica común actúa sobre áreas distintas. La mayor fuerza de salida se acompaña de menor recorrido, medido en metros. Se desprecia la diferencia de altura y la fricción; dibujo sin escala.</figcaption></figure><section class=\"sears-recommendations\"><h2>Ejercicios recomendados de Sears</h2><p>Sears, Zemansky, Young y Freedman, <cite>Física universitaria</cite>, 12.ª edición, volumen 1. Numeración y ubicación verificadas en el capítulo 14; las orientaciones siguientes son originales. Los ejercicios compartidos se indican como repaso o aplicación combinada.</p><ol><li><strong>14.24</strong> — sección 14.2, <span data-tex=\"p\">p</span>. impresa 480. Aplicación directa. Intermedio: Diseñar una razón de diámetros a partir de la ventaja mecánica requerida.</li><li><strong>14.25</strong> — sección 14.2, <span data-tex=\"p\">p</span>. impresa 480. Aplicación directa. Básico: Hallar la presión de operación necesaria para sostener una carga con un pistón.</li><li><strong>14.23</strong> — sección 14.2, <span data-tex=\"p\">p</span>. impresa 480. Aplicación directa. Intermedio: Relacionar una carga sobre un disco con el incremento de presión a diferentes niveles.</li><li><strong>14.20</strong> — sección 14.2, <span data-tex=\"p\">p</span>. impresa 479. Aplicación directa. Intermedio: Separar el incremento impuesto por un gas del cambio debido al nivel del agua.</li><li><strong>14.13</strong> — sección 14.2, <span data-tex=\"p\">p</span>. impresa 479. Aplicación combinada. Intermedio: Separar presión absoluta y manométrica y relacionar carga con área de contacto. Relacionar presión con carga y distinguir incremento transmitido de presión total.</li><li><strong>14.14</strong> — sección 14.2, <span data-tex=\"p\">p</span>. impresa 479. Aplicación combinada. Intermedio: Combinar profundidad y diferencia de presiones para hallar la fuerza en una ventana. Relacionar presión con carga y distinguir incremento transmitido de presión total.</li><li><strong>14.21</strong> — sección 14.2, <span data-tex=\"p\">p</span>. impresa 479. Aplicación combinada. Intermedio: Construir el balance de fuerzas de una escotilla incluyendo su peso y ambas presiones. Relacionar presión con carga y distinguir incremento transmitido de presión total.</li><li><strong>14.22</strong> — sección 14.2, <span data-tex=\"p\">p</span>. impresa 480. Aplicación combinada. Intermedio: Separar fuerzas de presión interiores y exteriores en un tanque en otro planeta. Relacionar presión con carga y distinguir incremento transmitido de presión total.</li><li><strong>14.15</strong> — sección 14.2, <span data-tex=\"p\">p</span>. impresa 479. Aplicación combinada. Básico: Convertir un desnivel geográfico en presión manométrica de bombeo. Relacionar presión con carga y distinguir incremento transmitido de presión total.</li><li><strong>14.12</strong> — sección 14.2, <span data-tex=\"p\">p</span>. impresa 479. Aplicación combinada. Intermedio: Acumular presiones por capas de aceite y agua, distinguiendo la interfaz del fondo. Relacionar presión con carga y distinguir incremento transmitido de presión total.</li></ol></section>",
+      "formulas": [
+        {
+          "title": "Transmisión del incremento de presión",
+          "latex": "\\Delta p(z)=\\Delta p_0",
+          "symbols": [
+            {
+              "latex": "\\Delta p",
+              "meaning": "Incremento de presión en un punto",
+              "unit": "\\mathrm{Pa}"
+            },
+            {
+              "latex": "\\Delta p_0",
+              "meaning": "Incremento aplicado a la frontera",
+              "unit": "\\mathrm{Pa}"
+            }
+          ],
+          "conditions": "Comparar dos equilibrios con iguales densidad, gravedad y geometría."
+        },
+        {
+          "title": "Ventaja mecánica ideal",
+          "latex": "p_{\\mathrm{man}}=\\frac{F_1}{A_1}=\\frac{F_2}{A_2},\\qquad F_2=F_1\\frac{A_2}{A_1}",
+          "symbols": [
+            {
+              "latex": "p_{\\mathrm{man}}",
+              "meaning": "Presión manométrica común",
+              "unit": "\\mathrm{Pa}"
+            },
+            {
+              "latex": "F_1,F_2",
+              "meaning": "Fuerzas de entrada y salida",
+              "unit": "\\mathrm{N}"
+            },
+            {
+              "latex": "A_1,A_2",
+              "meaning": "Áreas de los pistones",
+              "unit": "\\mathrm{m}^2"
+            }
+          ],
+          "conditions": "Pistones a igual altura, atmósfera común, sin peso ni rozamiento."
+        },
+        {
+          "title": "Área circular",
+          "latex": "A=\\frac{\\pi d^2}{4}",
+          "symbols": [
+            {
+              "latex": "A",
+              "meaning": "Área",
+              "unit": "\\mathrm{m}^2"
+            },
+            {
+              "latex": "d",
+              "meaning": "Diámetro del pistón",
+              "unit": "\\mathrm{m}"
+            },
+            {
+              "latex": "\\pi",
+              "meaning": "Constante circular",
+              "unit": "1"
+            }
+          ],
+          "conditions": "Sección circular."
+        },
+        {
+          "title": "Conservación de volumen",
+          "latex": "A_1\\,ds_1=A_2\\,ds_2,\\qquad A_1s_1=A_2s_2",
+          "symbols": [
+            {
+              "latex": "A_1,A_2",
+              "meaning": "Áreas constantes de pistones",
+              "unit": "\\mathrm{m}^2"
+            },
+            {
+              "latex": "s_1,s_2",
+              "meaning": "Recorridos positivos de entrada y salida",
+              "unit": "\\mathrm{m}"
+            }
+          ],
+          "conditions": "Líquido incompresible y ausencia de fugas; integrar desde recorridos nulos."
+        },
+        {
+          "title": "Trabajo cuasiestático",
+          "latex": "W_{\\mathrm{entrada}}=\\int_0^{s_1}F_1(s)\\,ds,\\qquad W_{\\mathrm{salida}}=\\int_0^{s_2}F_2(s)\\,ds",
+          "symbols": [
+            {
+              "latex": "W_{\\mathrm{entrada}},W_{\\mathrm{salida}}",
+              "meaning": "Trabajos de entrada y salida",
+              "unit": "\\mathrm{J}"
+            },
+            {
+              "latex": "F_1,F_2",
+              "meaning": "Fuerzas aplicadas",
+              "unit": "\\mathrm{N}"
+            },
+            {
+              "latex": "s,s_1,s_2",
+              "meaning": "Recorrido y sus valores finales",
+              "unit": "\\mathrm{m}"
+            }
+          ],
+          "conditions": "Trabajos iguales si no hay disipación ni cambio de energía gravitatoria del líquido; fuerzas constantes dan W = Fs."
+        },
+        {
+          "title": "Corrección por diferencia de altura",
+          "latex": "\\frac{F_2}{A_2}=\\frac{F_1}{A_1}-\\rho g(z_2-z_1)",
+          "symbols": [
+            {
+              "latex": "F_1,F_2",
+              "meaning": "Fuerzas sobre pistones",
+              "unit": "\\mathrm{N}"
+            },
+            {
+              "latex": "A_1,A_2",
+              "meaning": "Áreas de pistones",
+              "unit": "\\mathrm{m}^2"
+            },
+            {
+              "latex": "\\rho",
+              "meaning": "Densidad local del material",
+              "unit": "\\mathrm{kg}/\\mathrm{m}^3"
+            },
+            {
+              "latex": "g",
+              "meaning": "Magnitud de la gravedad",
+              "unit": "\\mathrm{m}/\\mathrm{s}^2"
+            },
+            {
+              "latex": "z_1,z_2",
+              "meaning": "Alturas de las caras mojadas",
+              "unit": "\\mathrm{m}"
+            }
+          ],
+          "conditions": "Igual atmósfera exterior, pistones sin peso ni fricción; fluido uniforme en equilibrio."
+        }
+      ],
+      "recommendations": [
+        {
+          "number": "14.24",
+          "page": 480,
+          "focus": "Aplicación directa. Intermedio: Diseñar una razón de diámetros a partir de la ventaja mecánica requerida."
+        },
+        {
+          "number": "14.25",
+          "page": 480,
+          "focus": "Aplicación directa. Básico: Hallar la presión de operación necesaria para sostener una carga con un pistón."
+        },
+        {
+          "number": "14.23",
+          "page": 480,
+          "focus": "Aplicación directa. Intermedio: Relacionar una carga sobre un disco con el incremento de presión a diferentes niveles."
+        },
+        {
+          "number": "14.20",
+          "page": 479,
+          "focus": "Aplicación directa. Intermedio: Separar el incremento impuesto por un gas del cambio debido al nivel del agua."
+        },
+        {
+          "number": "14.13",
+          "page": 479,
+          "focus": "Aplicación combinada. Intermedio: Separar presión absoluta y manométrica y relacionar carga con área de contacto. Relacionar presión con carga y distinguir incremento transmitido de presión total."
+        },
+        {
+          "number": "14.14",
+          "page": 479,
+          "focus": "Aplicación combinada. Intermedio: Combinar profundidad y diferencia de presiones para hallar la fuerza en una ventana. Relacionar presión con carga y distinguir incremento transmitido de presión total."
+        },
+        {
+          "number": "14.21",
+          "page": 479,
+          "focus": "Aplicación combinada. Intermedio: Construir el balance de fuerzas de una escotilla incluyendo su peso y ambas presiones. Relacionar presión con carga y distinguir incremento transmitido de presión total."
+        },
+        {
+          "number": "14.22",
+          "page": 480,
+          "focus": "Aplicación combinada. Intermedio: Separar fuerzas de presión interiores y exteriores en un tanque en otro planeta. Relacionar presión con carga y distinguir incremento transmitido de presión total."
+        },
+        {
+          "number": "14.15",
+          "page": 479,
+          "focus": "Aplicación combinada. Básico: Convertir un desnivel geográfico en presión manométrica de bombeo. Relacionar presión con carga y distinguir incremento transmitido de presión total."
+        },
+        {
+          "number": "14.12",
+          "page": 479,
+          "focus": "Aplicación combinada. Intermedio: Acumular presiones por capas de aceite y agua, distinguiendo la interfaz del fondo. Relacionar presión con carga y distinguir incremento transmitido de presión total."
+        }
+      ]
+    },
+    {
+      "id": "arquimedes-y-peso-aparente",
+      "title": "5. Arquímedes y peso aparente",
+      "html": "<p>Una piedra sumergida puede seguir siendo más pesada que el agua que desplaza y, aun así, resultar más fácil de sostener. La causa es el empuje: la resultante de las fuerzas de presión del fluido sobre el cuerpo. No es una reducción de su masa ni de la gravedad.</p>\n<h2>De la presión al empuje</h2><div class=\"concept-intro\"><p class=\"concept-summary\">La parte inferior del objeto recibe más presión que la superior. La diferencia produce una fuerza neta hacia arriba.</p><figure class=\"concept-figure\"><img alt=\"La presión aumenta con la profundidad. Su resultante sobre el cuerpo apunta hacia arriba y equivale al peso del fluido desplazado.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/empuje.svg\" width=\"600\"/><figcaption>Diagrama propio. La presión aumenta con la profundidad. Su resultante sobre el cuerpo apunta hacia arriba y equivale al peso del fluido desplazado.</figcaption></figure></div>\n<p>En un bloque de caras horizontales, la cara inferior recibe una fuerza ascendente mayor que la fuerza descendente sobre la superior porque está a mayor profundidad. Las fuerzas laterales se compensan. Para un cuerpo de forma arbitraria resulta más útil imaginar que el espacio que ocupa se llenara con el mismo fluido: esa porción imaginaria estaría en equilibrio, por lo que las presiones exteriores tendrían que sostener su peso. Al sustituirla por el cuerpo, las presiones de su contorno producen la misma resultante.</p>\n<div class=\"equation\" data-tex=\"E=\\rho_{\\mathrm{f}}gV_{\\mathrm{des}}\">E = ρ<sub>f</sub>gV<sub>des</sub>.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"E\">E</span> es la magnitud del empuje, en <span data-tex=\"\\mathrm{N}\">N</span>, dirigido hacia arriba</li><li><span data-tex=\"\\rho _{\\mathrm{f}}\">ρ_f</span> es la densidad del fluido en <span data-tex=\"\\mathrm{kg}/\\mathrm{m}^{3}\">kg/m^3</span></li><li><span data-tex=\"g\">g</span> es la gravedad en <span data-tex=\"\\mathrm{m}/\\mathrm{s}^{2}\">m/s^2</span></li><li><span data-tex=\"V_{\\mathrm{des}}\">V_des</span> es el volumen de fluido desplazado, en <span data-tex=\"\\mathrm{m}^{3}\">m^3</span>. La ecuación supone fluido de densidad uniforme y gravedad uniforme. El empuje iguala el peso del fluido desplazado, no necesariamente el peso del objeto.</li></ul>\n<p>Para un cuerpo impermeable totalmente sumergido, el volumen desplazado es su volumen exterior completo. Si está parcialmente sumergido, es solo la parte situada bajo la superficie. Si el fluido es estratificado, no puede usarse una densidad cualquiera: hay que calcular el peso de las distintas porciones de fluido reemplazadas.</p>\n<p>La línea de acción pasa por el centro de gravedad del fluido desplazado. En un fluido homogéneo y gravedad uniforme coincide con el centro geométrico de ese volumen, llamado <strong>centro de empuje</strong>. Puede no coincidir con el centro de masa del cuerpo; esta distinción es esencial para estudiar vuelcos.</p>\n<h2>El dinamómetro mide tensión, no masa</h2><div class=\"concept-intro\"><p class=\"concept-summary\">El cable solo sostiene lo que falta después del empuje. Por eso el dinamómetro marca menos aunque la masa no cambie.</p><figure class=\"concept-figure\"><img alt=\"Para un cuerpo suspendido e inmóvil, tensión y empuje sostienen el peso. El dinamómetro mide la tensión del cable.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/tension.svg\" width=\"600\"/><figcaption>Diagrama propio. Para un cuerpo suspendido e inmóvil, tensión y empuje sostienen el peso. El dinamómetro mide la tensión del cable.</figcaption></figure></div>\n<p>Un cuerpo suspendido de un cable superior, inmóvil y sumergido, tiene tres fuerzas: peso hacia abajo, empuje hacia arriba y tensión del cable hacia arriba.</p>\n<div class=\"equation\" data-tex=\"T+E-mg=0,\\qquad T=mg-E\">T + E − mg = 0; T = mg − E.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"T\">T</span> es la tensión medida por el dinamómetro en <span data-tex=\"\\mathrm{N}\">N</span></li><li><span data-tex=\"E\">E</span> es el empuje en <span data-tex=\"\\mathrm{N}\">N</span></li><li><span data-tex=\"m\">m</span> es la masa del cuerpo en <span data-tex=\"\\mathrm{kg}\">kg</span></li><li><span data-tex=\"g\">g</span> está en <span data-tex=\"\\mathrm{m}/\\mathrm{s}^{2}\">m/s^2</span>. El producto <span data-tex=\"mg\">mg</span> es su peso en <span data-tex=\"\\mathrm{N}\">N</span>. El cero indica equilibrio vertical, y la tensión se interpreta como peso aparente en este montaje.</li></ul>\n<p>Si el cálculo da <span data-tex=\"T\">T</span> negativa, el cable superior no puede mantener ese equilibrio: un cable tira, pero no empuja. Haría falta sujetar el cuerpo hacia abajo o permitir que ascienda. El peso aparente depende del modo de sostener el cuerpo; no debe identificarse automáticamente con una lectura de cualquier balanza.</p>\n<section class=\"derivation\" id=\"fundamento\"><h2>Cómo se obtienen las fórmulas, paso a paso</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Usamos el equilibrio hidrostático y el equilibrio mecánico. La demostración del bloque permite ver la diferencia de fuerzas antes de generalizar la forma.</p><figure class=\"concept-figure\"><img alt=\"La presión aumenta con la profundidad. Su resultante sobre el cuerpo apunta hacia arriba y equivale al peso del fluido desplazado.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/empuje.svg\" width=\"600\"/><figcaption>Diagrama propio. La presión aumenta con la profundidad. Su resultante sobre el cuerpo apunta hacia arriba y equivale al peso del fluido desplazado.</figcaption></figure></div><ol><li><p>Para un bloque de área horizontal A y altura h sumergida, resta las fuerzas de presión sobre sus caras.</p><div class=\"equation\" data-tex=\"E=(p_{\\mathrm{inf}}-p_{\\mathrm{sup}})A=\\rho_fghA=\\rho_fgV_{\\mathrm{des}}\">E=(p_{\\mathrm{inf}}-p_{\\mathrm{sup}})A=\\rho_fghA=\\rho_fgV_{\\mathrm{des}}</div></li><li><p>Para cualquier forma, imagina el mismo volumen lleno de fluido. Las presiones deben sostener exactamente su peso; al sustituirlo por el objeto, la fuerza de presión no cambia.</p><div class=\"equation\" data-tex=\"E=\\text{peso del fluido desplazado}\">E=\\text{peso del fluido desplazado}</div></li><li><p>El equilibrio del objeto suspendido da su tensión. Si está totalmente sumergido, combina las dos pesadas para despejar su densidad.</p><div class=\"equation\" data-tex=\"T+E-P=0,\\qquad P-T=\\rho_fgV,\\qquad P=\\rho_cgV\">T+E-P=0,\\qquad P-T=\\rho_fgV,\\qquad P=\\rho_cgV</div></li><li><p>Divide las dos expresiones para eliminar volumen y gravedad.</p><div class=\"equation\" data-tex=\"\\frac{P}{P-T}=\\frac{\\rho_c}{\\rho_f}\\quad\\Longrightarrow\\quad\\rho_c=\\rho_f\\frac{P}{P-T}\">\\frac{P}{P-T}=\\frac{\\rho_c}{\\rho_f}\\quad\\Longrightarrow\\quad\\rho_c=\\rho_f\\frac{P}{P-T}</div></li></ol><p class=\"derivation-source\">Desarrollo propio a partir de las definiciones y los principios citados en esta lección. Las condiciones indicadas son parte de cada resultado.</p></section><h2>Ejercicio original: medir volumen y densidad por inmersión</h2>\n<section class=\"exercise\"><h3>Enunciado</h3><p>Una pieza sólida impermeable cuelga de un dinamómetro. Marca <span data-tex=\"31{,}4 \\mathrm{N}\">31,4 N</span> en aire y <span data-tex=\"22{,}1 \\mathrm{N}\">22,1 N</span> al quedar totalmente sumergida en agua sin tocar el recipiente. Calcula el empuje, el volumen y la densidad de la pieza. Usa <span data-tex=\"\\rho _{\\mathrm{agua}} = 1000 \\mathrm{kg}/\\mathrm{m}^{3}\">ρ_agua = 1000 kg/m^3</span> y <span data-tex=\"g = 9{,}81 \\mathrm{m}/\\mathrm{s}^{2}\">g = 9,81 m/s^2</span>. Desprecia el empuje del aire y el volumen del hilo; no hay burbujas adheridas.</p>\n<div class=\"solution\"><h3>Solución paso a paso</h3><ol>\n<li><strong>Identificar las lecturas.</strong> En aire, al despreciar su empuje, el peso es <span data-tex=\"mg \\approx  31{,}4 \\mathrm{N}\">mg ≈ 31,4 N</span>. En agua la lectura es la tensión <span data-tex=\"T = 22{,}1 \\mathrm{N}\">T = 22,1 N</span>.</li>\n<li><strong>Obtener el empuje por diferencia.</strong> <span data-tex=\"E = mg - T = 31{,}4 - 22{,}1 = 9{,}3 \\mathrm{N}\">E = mg − T = 31,4 − 22,1 = 9,3 N</span>. La masa no ha cambiado.</li>\n<li><strong>Usar Arquímedes.</strong> <span data-tex=\"V_{\\mathrm{des}} = E/(\\rho _{\\mathrm{agua}}g) = 9,3/(1000 \\times  9{,}81) = 9{,}4801 \\times  10^{-4} \\mathrm{m}^{3}\">V_des = E/(ρ_aguag) = 9,3/(1000 × 9,81) = 9,4801 × 10^−4 m^3</span>, aproximadamente <span data-tex=\"9{,}5 \\times  10^{-4} \\mathrm{m}^{3}\">9,5 × 10^−4 m^3</span>. Son unos <span data-tex=\"0{,}95 \\mathrm{L}\">0,95 L</span>. Al estar totalmente sumergida, este es el volumen de la pieza.</li>\n<li><strong>Recuperar la masa.</strong> <span data-tex=\"m = 31{,}4/9{,}81 = 3{,}2008 \\mathrm{kg} \\approx  3{,}20 \\mathrm{kg}\">m = 31,4/9,81 = 3,2008 kg ≈ 3,20 kg</span>.</li>\n<li><strong>Calcular la densidad.</strong><div class=\"equation\" data-tex=\"\\rho_{\\mathrm{c}}=\\frac{m}{V_{\\mathrm{des}}}=\\rho_{\\mathrm{agua}}\\frac{31{,}4}{9{,}3}\\approx3{,}4\\times10^3\\,\\mathrm{kg}/\\mathrm{m}^3\">ρ<sub>c</sub> = m/V<sub>des</sub> = ρ<sub>agua</sub> × 31,4/9,3 ≈ 3,4 × 10<sup>3</sup> kg/m<sup>3</sup>.</div><ul class=\"symbol-list\"><li><span data-tex=\"\\rho _{\\mathrm{c}}\">ρ_c</span> es la densidad media de la pieza en <span data-tex=\"\\mathrm{kg}/\\mathrm{m}^{3}\">kg/m^3</span></li><li><span data-tex=\"m\">m</span> está en <span data-tex=\"\\mathrm{kg}\">kg</span> y <span data-tex=\"V_{\\mathrm{des}}\">V_des</span> en <span data-tex=\"\\mathrm{m}^{3}\">m^3</span>. El cociente de las dos fuerzas, ambas en <span data-tex=\"\\mathrm{N}\">N</span>, no tiene unidades. Se redondea a dos cifras significativas porque la diferencia de lecturas es <span data-tex=\"9{,}3 \\mathrm{N}\">9,3 N</span>.</li></ul></li>\n<li><strong>Evaluar.</strong> La densidad es mayor que la del agua. El empuje es menor que el peso, así que el cable conserva una tensión positiva. Si se suelta, la pieza comienza a descender.</li>\n</ol></div></section>\n<h2>Límites y errores que cambian el resultado</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Bajar más un cuerpo rígido totalmente sumergido no aumenta su empuje en un líquido homogéneo: sigue desplazando el mismo volumen.</p><figure class=\"concept-figure\"><img alt=\"La presión aumenta con la profundidad. Su resultante sobre el cuerpo apunta hacia arriba y equivale al peso del fluido desplazado.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/empuje.svg\" width=\"600\"/><figcaption>Diagrama propio. La presión aumenta con la profundidad. Su resultante sobre el cuerpo apunta hacia arriba y equivale al peso del fluido desplazado.</figcaption></figure></div>\n<p>Mientras un cuerpo rígido permanezca totalmente sumergido en un líquido homogéneo, bajar más aumenta las presiones en todas sus caras, pero no aumenta el empuje: su volumen desplazado permanece igual. Un objeto compresible, como un globo, puede cambiar de volumen con la profundidad; entonces sí cambia el empuje.</p>\n<p class=\"note\">El argumento supone que el fluido ejerce las presiones necesarias alrededor del contorno sumergido. Si el cuerpo sella el fondo del recipiente y no hay líquido bajo él, no debe aplicarse mecánicamente <span data-tex=\"E=\\rho_{\\mathrm f}gV_{\\mathrm{des}}\">E = ρ_f g V_des</span>: hay que estudiar las presiones reales y la fuerza de contacto. La tensión superficial también puede ser relevante para cuerpos pequeños que atraviesan la superficie.</p>\n<p>El cuerpo empuja al fluido hacia abajo con una fuerza igual al empuje que recibe hacia arriba. Por eso, si el recipiente está sobre una báscula y el soporte del cable es externo a ella, la lectura de la báscula aumenta en <span data-tex=\"E\">E</span> durante la inmersión, siempre que no haya desbordamiento ni contacto con las paredes.</p>\n<details><summary>Autoevaluación: dos cuerpos rígidos de igual volumen, uno de aluminio y otro de acero, están totalmente sumergidos en el mismo líquido. ¿Cuál recibe más empuje?</summary><p>Reciben el mismo empuje si desplazan el mismo volumen y la densidad del fluido es uniforme. Sus pesos son distintos porque sus masas son distintas. Por eso también serán distintas las tensiones necesarias para sostenerlos.</p></details>\n<h2>Referencia comprobada</h2><p>Sears et al., <cite>Física universitaria</cite>, vol. 1, 12.ª ed., sección 14.3: principio y demostración de Arquímedes, pp. impresas 463–464; tensión y empuje del aire, ejemplo 14.5, pp. 464–465; efecto sobre la báscula del recipiente, pregunta de comprensión de <span data-tex=\"p\">p</span>. 465. Los datos del ejercicio de inmersión son originales.</p>\n<p><strong>Contraste con Figueroa.</strong> Douglas Figueroa, <cite>Fluidos y termodinámica</cite>, serie Física para Ciencias e Ingeniería, volumen 4, 3.ª edición, 2008, capítulo 1, «Estática de fluidos»: «Flotabilidad», <span data-tex=\"p\">p</span>. impresa 6 (PDF 7, izquierda), y «Principio de Arquímedes», <span data-tex=\"p\">p</span>. 7 (PDF 7, derecha). Se cotejaron la interpretación del empuje como resultante de presiones, su igualdad con el peso del fluido desplazado y el argumento del volumen imaginario de fluido. «Centro de flotación», <span data-tex=\"p\">p</span>. 7 (PDF 7, derecha), denomina así al centro de aplicación del empuje que este módulo llama centro de empuje. Numeración impresa y contenido comprobados en las imágenes originales, con el OCR como apoyo; las páginas PDF se cuentan desde 1.</p><section class=\"derivation\"><h2>Del balance local al modelo simple</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Suma las fuerzas de presión sobre toda la superficie. El resultado equivale al peso, con sentido opuesto, del fluido que ocuparía ese volumen.</p><figure class=\"concept-figure\"><img alt=\"La presión aumenta con la profundidad. Su resultante sobre el cuerpo apunta hacia arriba y equivale al peso del fluido desplazado.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/empuje.svg\" width=\"600\"/><figcaption>Diagrama propio. La presión aumenta con la profundidad. Su resultante sobre el cuerpo apunta hacia arriba y equivale al peso del fluido desplazado.</figcaption></figure></div><p>La presión produce una fuerza elemental hacia el interior de la superficie del cuerpo. Para un cuerpo totalmente sumergido, sumarla sobre su contorno cerrado y aplicar el teorema de la divergencia transforma la integral de superficie en una de volumen. El gradiente de presión en equilibrio es la densidad por la aceleración gravitatoria vectorial. Por ello el empuje es opuesto al peso del fluido sustituido. Si la densidad varía con la altura, se integra dentro del volumen desplazado; si es constante se recupera Arquímedes. En inmersión parcial se puede cerrar el contorno con una tapa en la superficie libre y usar presión manométrica, despreciando el empuje del aire.</p><h3>Empuje como integral de presión</h3><div class=\"equation\" data-tex=\"\\mathbf E=-\\oint_{\\partial V}p\\,\\mathbf n\\,dA=-\\int_V\\nabla p\\,dV=-\\int_V\\rho_{\\mathrm f}\\mathbf g\\,dV\">\\mathbf E=-∮_frontera Vp \\mathbf n dA=-∫_Vgrad p dV=-∫_Vρ_f\\mathbf g dV</div><ul class=\"symbol-list\"><li><span data-tex=\"\\mathbf E\">\\mathbf E</span>: Fuerza de empuje; unidad: <span data-tex=\"\\mathrm{N}\">N</span>.</li><li><span data-tex=\"p\">p</span>: Presión; unidad: <span data-tex=\"\\mathrm{Pa}\">Pa</span>.</li><li><span data-tex=\"\\mathbf n\">\\mathbf n</span>: Normal exterior unitaria; unidad: <span data-tex=\"1\">1</span>.</li><li><span data-tex=\"V\">V</span>: Volumen; unidad: <span data-tex=\"\\mathrm{m}^3\">m^3</span>.</li><li><span data-tex=\"\\rho_{\\mathrm f}\">ρ_f</span>: Densidad local del fluido desplazado; unidad: <span data-tex=\"\\mathrm{kg}/\\mathrm{m}^3\">kg/m^3</span>.</li><li><span data-tex=\"\\mathbf g\">\\mathbf g</span>: Aceleración gravitatoria vectorial; unidad: <span data-tex=\"\\mathrm{m}/\\mathrm{s}^2\">m/s^2</span>.</li></ul><p>Contorno cerrado mojado; equilibrio <span data-tex=\"\\nabla p = \\rho g\">grad p = ρ g</span> vectorial. El cuerpo sustituye un volumen de fluido.</p></section><figure class=\"concept-figure\"><svg aria-labelledby=\"hidro-fig-5-title hidro-fig-5-desc\" fill=\"#242424\" font-family=\"sans-serif\" font-size=\"20\" role=\"img\" style=\"width:100%;height:auto;max-width:600px\" viewbox=\"0 0 600 320\" xmlns=\"http://www.w3.org/2000/svg\"><title id=\"hidro-fig-5-title\">Peso aparente y diagrama de fuerzas</title><desc id=\"hidro-fig-5-desc\">La tensión del cable y el empuje sostienen el peso. Las flechas representan una partición ilustrativa del balance vertical, no los datos del ejercicio. Azul: tensión; burdeos: empuje; tinta: peso.</desc><rect fill=\"#faf8f4\" height=\"320\" width=\"600\"></rect><rect fill=\"#dceaf0\" height=\"190\" stroke=\"#242424\" stroke-width=\"2\" width=\"240\" x=\"50\" y=\"75\"></rect><line stroke=\"#285b70\" stroke-width=\"4\" x1=\"50\" x2=\"290\" y1=\"75\" y2=\"75\"></line><rect fill=\"#f1e6e7\" height=\"65\" stroke=\"#242424\" stroke-width=\"2\" width=\"80\" x=\"130\" y=\"145\"></rect><line stroke=\"#242424\" stroke-width=\"2\" x1=\"170\" x2=\"170\" y1=\"40\" y2=\"145\"></line><text fill=\"#242424\" text-anchor=\"start\" x=\"65\" y=\"295\">Cuerpo sumergido</text><text fill=\"#242424\" text-anchor=\"start\" x=\"330\" y=\"35\">Fuerzas verticales (N)</text><line stroke=\"#285b70\" stroke-width=\"3\" x1=\"415\" x2=\"415\" y1=\"170\" y2=\"65\"></line><polygon fill=\"#285b70\" points=\"415,65 410.0,75.0 420.0,75.0\"></polygon><text fill=\"#242424\" text-anchor=\"start\" x=\"430\" y=\"85\">T</text><line stroke=\"#7e2836\" stroke-width=\"3\" x1=\"385\" x2=\"385\" y1=\"170\" y2=\"125\"></line><polygon fill=\"#7e2836\" points=\"385,125 380.0,135.0 390.0,135.0\"></polygon><text fill=\"#242424\" text-anchor=\"start\" x=\"340\" y=\"120\">E</text><line stroke=\"#242424\" stroke-width=\"3\" x1=\"400\" x2=\"400\" y1=\"170\" y2=\"270\"></line><polygon fill=\"#242424\" points=\"400,270 405.0,260.0 395.0,260.0\"></polygon><text fill=\"#242424\" text-anchor=\"start\" x=\"430\" y=\"250\">mg</text><text fill=\"#242424\" text-anchor=\"start\" x=\"315\" y=\"300\">Equilibrio: T + E = mg</text></svg><figcaption>La tensión del cable y el empuje sostienen el peso. Las flechas representan una partición ilustrativa del balance vertical, no los datos del ejercicio. Azul: tensión; burdeos: empuje; tinta: peso.</figcaption></figure><section class=\"sears-recommendations\"><h2>Ejercicios recomendados de Sears</h2><p>Sears, Zemansky, Young y Freedman, <cite>Física universitaria</cite>, 12.ª edición, volumen 1. Numeración y ubicación verificadas en el capítulo 14; las orientaciones siguientes son originales. Los ejercicios compartidos se indican como repaso o aplicación combinada.</p><ol><li><strong>14.27</strong> — sección 14.3, <span data-tex=\"p\">p</span>. impresa 480. Aplicación directa. Intermedio: Inferir volumen y densidad de un mineral con dos lecturas de fuerza.</li><li><strong>14.32</strong> — sección 14.3, <span data-tex=\"p\">p</span>. impresa 480. Aplicación directa. Básico: Usar la densidad del aluminio para calcular volumen y tensión bajo el agua.</li><li><strong>14.33</strong> — sección 14.3, <span data-tex=\"p\">p</span>. impresa 480. Aplicación directa. Intermedio: Determinar una densidad desconocida comparando tensiones en dos líquidos.</li><li><strong>14.30</strong> — sección 14.3, <span data-tex=\"p\">p</span>. impresa 480. Aplicación directa. Intermedio: Distinguir el equilibrio de una esfera anclada de su posterior flotación libre.</li><li><strong>14.31</strong> — sección 14.3, <span data-tex=\"p\">p</span>. impresa 480. Aplicación directa. Intermedio: Combinar presiones por capas y empujes para inferir la masa de un bloque en una interfaz.</li><li><strong>14.26</strong> — sección 14.3, <span data-tex=\"p\">p</span>. impresa 480. Aplicación directa. Intermedio: Determinar el volumen mínimo de hielo que sostiene una carga sin sumergirla.</li><li><strong>14.28</strong> — sección 14.3, <span data-tex=\"p\">p</span>. impresa 480. Aplicación directa. Intermedio: Comparar fracciones sumergidas en líquidos y gravedades planetarias distintas.</li><li><strong>14.29</strong> — sección 14.3, <span data-tex=\"p\">p</span>. impresa 480. Aplicación directa. Intermedio: Deducir la fracción emergida mediante densidad media y comprobar casos límite.</li><li><strong>14.14</strong> — sección 14.2, <span data-tex=\"p\">p</span>. impresa 479. Aplicación combinada. Intermedio: Combinar profundidad y diferencia de presiones para hallar la fuerza en una ventana. Repasar fuerzas de presión antes de sumarlas sobre un cuerpo.</li><li><strong>14.21</strong> — sección 14.2, <span data-tex=\"p\">p</span>. impresa 479. Aplicación combinada. Intermedio: Construir el balance de fuerzas de una escotilla incluyendo su peso y ambas presiones. Repasar fuerzas de presión antes de sumarlas sobre un cuerpo.</li></ol></section>",
+      "formulas": [
+        {
+          "title": "Empuje como integral de presión",
+          "latex": "\\mathbf E=-\\oint_{\\partial V}p\\,\\mathbf n\\,dA=-\\int_V\\nabla p\\,dV=-\\int_V\\rho_{\\mathrm f}\\mathbf g\\,dV",
+          "symbols": [
+            {
+              "latex": "\\mathbf E",
+              "meaning": "Fuerza de empuje",
+              "unit": "\\mathrm{N}"
+            },
+            {
+              "latex": "p",
+              "meaning": "Presión",
+              "unit": "\\mathrm{Pa}"
+            },
+            {
+              "latex": "\\mathbf n",
+              "meaning": "Normal exterior unitaria",
+              "unit": "1"
+            },
+            {
+              "latex": "V",
+              "meaning": "Volumen",
+              "unit": "\\mathrm{m}^3"
+            },
+            {
+              "latex": "\\rho_{\\mathrm f}",
+              "meaning": "Densidad local del fluido desplazado",
+              "unit": "\\mathrm{kg}/\\mathrm{m}^3"
+            },
+            {
+              "latex": "\\mathbf g",
+              "meaning": "Aceleración gravitatoria vectorial",
+              "unit": "\\mathrm{m}/\\mathrm{s}^2"
+            }
+          ],
+          "conditions": "Contorno cerrado mojado; equilibrio ∇p = ρg vectorial. El cuerpo sustituye un volumen de fluido."
+        },
+        {
+          "title": "Arquímedes en fluido uniforme",
+          "latex": "E=\\rho_{\\mathrm{f}}gV_{\\mathrm{des}}",
+          "symbols": [
+            {
+              "latex": "E",
+              "meaning": "Magnitud del empuje",
+              "unit": "\\mathrm{N}"
+            },
+            {
+              "latex": "\\rho_{\\mathrm f}",
+              "meaning": "Densidad del fluido",
+              "unit": "\\mathrm{kg}/\\mathrm{m}^3"
+            },
+            {
+              "latex": "g",
+              "meaning": "Magnitud de la gravedad",
+              "unit": "\\mathrm{m}/\\mathrm{s}^2"
+            },
+            {
+              "latex": "V_{\\mathrm{des}}",
+              "meaning": "Volumen desplazado",
+              "unit": "\\mathrm{m}^3"
+            }
+          ],
+          "conditions": "Gravedad y densidad uniformes; el líquido debe ejercer presión bajo el cuerpo."
+        },
+        {
+          "title": "Peso aparente en cable superior",
+          "latex": "T+E-mg=0,\\qquad T=mg-E",
+          "symbols": [
+            {
+              "latex": "T",
+              "meaning": "Tensión del cable",
+              "unit": "\\mathrm{N}"
+            },
+            {
+              "latex": "E",
+              "meaning": "Empuje",
+              "unit": "\\mathrm{N}"
+            },
+            {
+              "latex": "m",
+              "meaning": "Masa",
+              "unit": "\\mathrm{kg}"
+            },
+            {
+              "latex": "g",
+              "meaning": "Magnitud de la gravedad",
+              "unit": "\\mathrm{m}/\\mathrm{s}^2"
+            }
+          ],
+          "conditions": "Cuerpo inmóvil, cable superior tenso y ninguna otra fuerza; exige T ≥ 0."
+        },
+        {
+          "title": "Densidad mediante pesadas",
+          "latex": "\\rho_{\\mathrm c}=\\rho_{\\mathrm f}\\frac{P}{P-T}",
+          "symbols": [
+            {
+              "latex": "\\rho_{\\mathrm c},\\rho_{\\mathrm f}",
+              "meaning": "Densidades del cuerpo y del fluido",
+              "unit": "\\mathrm{kg}/\\mathrm{m}^3"
+            },
+            {
+              "latex": "P",
+              "meaning": "Peso medido en aire",
+              "unit": "\\mathrm{N}"
+            },
+            {
+              "latex": "T",
+              "meaning": "Tensión durante inmersión completa",
+              "unit": "\\mathrm{N}"
+            }
+          ],
+          "conditions": "Cuerpo impermeable totalmente sumergido; empuje del aire despreciable; mismo volumen en ambas mediciones."
+        }
+      ],
+      "recommendations": [
+        {
+          "number": "14.27",
+          "page": 480,
+          "focus": "Aplicación directa. Intermedio: Inferir volumen y densidad de un mineral con dos lecturas de fuerza."
+        },
+        {
+          "number": "14.32",
+          "page": 480,
+          "focus": "Aplicación directa. Básico: Usar la densidad del aluminio para calcular volumen y tensión bajo el agua."
+        },
+        {
+          "number": "14.33",
+          "page": 480,
+          "focus": "Aplicación directa. Intermedio: Determinar una densidad desconocida comparando tensiones en dos líquidos."
+        },
+        {
+          "number": "14.30",
+          "page": 480,
+          "focus": "Aplicación directa. Intermedio: Distinguir el equilibrio de una esfera anclada de su posterior flotación libre."
+        },
+        {
+          "number": "14.31",
+          "page": 480,
+          "focus": "Aplicación directa. Intermedio: Combinar presiones por capas y empujes para inferir la masa de un bloque en una interfaz."
+        },
+        {
+          "number": "14.26",
+          "page": 480,
+          "focus": "Aplicación directa. Intermedio: Determinar el volumen mínimo de hielo que sostiene una carga sin sumergirla."
+        },
+        {
+          "number": "14.28",
+          "page": 480,
+          "focus": "Aplicación directa. Intermedio: Comparar fracciones sumergidas en líquidos y gravedades planetarias distintas."
+        },
+        {
+          "number": "14.29",
+          "page": 480,
+          "focus": "Aplicación directa. Intermedio: Deducir la fracción emergida mediante densidad media y comprobar casos límite."
+        },
+        {
+          "number": "14.14",
+          "page": 479,
+          "focus": "Aplicación combinada. Intermedio: Combinar profundidad y diferencia de presiones para hallar la fuerza en una ventana. Repasar fuerzas de presión antes de sumarlas sobre un cuerpo."
+        },
+        {
+          "number": "14.21",
+          "page": 479,
+          "focus": "Aplicación combinada. Intermedio: Construir el balance de fuerzas de una escotilla incluyendo su peso y ambas presiones. Repasar fuerzas de presión antes de sumarlas sobre un cuerpo."
+        }
+      ]
+    },
+    {
+      "id": "flotacion-y-carga",
+      "title": "6. Flotación, carga y estabilidad",
+      "html": "<p>Un barco de acero puede flotar porque su casco desplaza un volumen de agua grande en relación con su masa total. Para analizarlo debemos elegir el sistema completo, calcular cuánto líquido excluye y distinguir la posibilidad de sostener el peso de la estabilidad frente a un vuelco.</p>\n<h2>La condición de flotación libre</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Un cuerpo que flota libremente desplaza justo la cantidad de líquido cuyo peso iguala al suyo.</p><figure class=\"concept-figure\"><img alt=\"Solo el volumen bajo el agua cuenta para el empuje. En flotación libre, el peso fija cuánto volumen debe sumergirse.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/flotacion.svg\" width=\"600\"/><figcaption>Diagrama propio. Solo el volumen bajo el agua cuenta para el empuje. En flotación libre, el peso fija cuánto volumen debe sumergirse.</figcaption></figure></div>\n<p>Un cuerpo que flota libremente en equilibrio, sin apoyos, cables ni otras fuerzas verticales apreciables, tiene empuje igual al peso. Despreciamos el pequeño empuje del aire y los efectos de tensión superficial.</p>\n<div class=\"equation\" data-tex=\"\\rho_{\\mathrm{f}}gV_{\\mathrm{sum}}=mg,\\qquad V_{\\mathrm{sum}}=\\frac{m}{\\rho_{\\mathrm{f}}}\">ρ<sub>f</sub>gV<sub>sum</sub> = mg; V<sub>sum</sub> = m/ρ<sub>f</sub>.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"\\rho _{\\mathrm{f}}\">ρ_f</span> es la densidad uniforme del líquido en <span data-tex=\"\\mathrm{kg}/\\mathrm{m}^{3}\">kg/m^3</span></li><li><span data-tex=\"g\">g</span> está en <span data-tex=\"\\mathrm{m}/\\mathrm{s}^{2}\">m/s^2</span></li><li><span data-tex=\"V_{\\mathrm{sum}}\">V_sum</span> es el volumen sumergido que desplaza líquido, en <span data-tex=\"\\mathrm{m}^{3}\">m^3</span></li><li><span data-tex=\"m\">m</span> es la masa total del cuerpo y su carga en <span data-tex=\"\\mathrm{kg}\">kg</span>. Ambos miembros de la primera igualdad son fuerzas en <span data-tex=\"\\mathrm{N}\">N</span>. La cancelación de <span data-tex=\"g\">g</span> requiere la misma gravedad para el peso y para el líquido desplazado.</li></ul>\n<p>Si llamamos <span data-tex=\"V_{\\mathrm{ext}}\">V_ext</span> al volumen exterior total disponible para desplazar líquido, la densidad media completa es <span data-tex=\"\\rho _{\\mathrm{med}} = \\mathrm{m}/V_{\\mathrm{ext}}\">ρ_med = m/V_ext</span>. En un cuerpo cerrado incluye paredes, contenido y carga en la masa, y el volumen exterior en el denominador.</p>\n<div class=\"equation\" data-tex=\"f=\\frac{V_{\\mathrm{sum}}}{V_{\\mathrm{ext}}}=\\frac{\\rho_{\\mathrm{med}}}{\\rho_{\\mathrm{f}}}\">f = V<sub>sum</sub>/V<sub>ext</sub> = ρ<sub>med</sub>/ρ<sub>f</sub>.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"f\">f</span> es la fracción de volumen sumergida, sin unidades</li><li><span data-tex=\"V_{\\mathrm{sum}}\">V_sum</span> y <span data-tex=\"V_{\\mathrm{ext}}\">V_ext</span> se expresan en <span data-tex=\"\\mathrm{m}^{3}\">m^3</span></li><li><span data-tex=\"\\rho _{\\mathrm{med}}\">ρ_med</span> y <span data-tex=\"\\rho _{\\mathrm{f}}\">ρ_f</span> en <span data-tex=\"\\mathrm{kg}/\\mathrm{m}^{3}\">kg/m^3</span>. La expresión describe flotación libre y exige que el volumen necesario pueda realmente excluir líquido.</li></ul>\n<table><caption>Comparación de densidades en el modelo ideal</caption><thead><tr><th scope=\"col\">Comparación</th><th scope=\"col\">Resultado posible</th><th scope=\"col\">Precaución</th></tr></thead><tbody>\n<tr><th scope=\"row\"><span data-tex=\"\\rho _{\\mathrm{med}} &lt; \\rho _{\\mathrm{f}}\">ρ_med &lt; ρ_f</span></th><td>Flotación parcialmente sumergida.</td><td>La igualdad de fuerzas no garantiza estabilidad angular.</td></tr>\n<tr><th scope=\"row\"><span data-tex=\"\\rho _{\\mathrm{med}} = \\rho _{\\mathrm{f}}\">ρ_med = ρ_f</span></th><td>Equilibrio totalmente sumergido, o flotación neutra.</td><td>En líquido uniforme no aparece una fuerza restauradora vertical por cambiar la profundidad si el volumen permanece fijo.</td></tr>\n<tr><th scope=\"row\"><span data-tex=\"\\rho _{\\mathrm{med}} &gt; \\rho _{\\mathrm{f}}\">ρ_med &gt; ρ_f</span></th><td>El peso supera al máximo empuje disponible.</td><td>Sin otra fuerza de soporte el cuerpo comienza a hundirse.</td></tr>\n</tbody></table>\n<p>Una fracción <span data-tex=\"f\">f</span> mayor que uno no significa que el objeto se sumerja «más del cien por ciento»: indica que no existe el equilibrio supuesto. Cuando cambia la forma o entra agua, hay que actualizar masa y volumen desplazado.</p>\n<h2>Calado y reserva de flotación</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Añadir carga aumenta el calado y reduce la altura del borde sobre el agua. Esa reserva limita la carga admisible.</p><figure class=\"concept-figure\"><img alt=\"En un prisma horizontal, el calado aumenta con la carga. El bordo libre es la altura del borde que aún queda sobre el agua.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/calado.svg\" width=\"600\"/><figcaption>Diagrama propio. En un prisma horizontal, el calado aumenta con la carga. El bordo libre es la altura del borde que aún queda sobre el agua.</figcaption></figure></div>\n<p>Para un flotador prismático rectangular que permanece horizontal y tiene paredes verticales, el volumen sumergido es el área de su base multiplicada por el calado. El calado es la profundidad del fondo bajo la superficie.</p>\n<div class=\"equation\" data-tex=\"V_{\\mathrm{sum}}=A_{\\mathrm{b}}t,\\qquad t=\\frac{m}{\\rho_{\\mathrm{f}}A_{\\mathrm{b}}},\\qquad b=H-t\">V<sub>sum</sub> = A<sub>b</sub>t; t = m/(ρ<sub>f</sub>A<sub>b</sub>); b = H − t.</div>\n<ul class=\"symbol-list\"><li><span data-tex=\"A_{\\mathrm{b}}\">A_b</span> es el área horizontal de la base en <span data-tex=\"\\mathrm{m}^{2}\">m^2</span></li><li><span data-tex=\"t\">t</span> es el calado en <span data-tex=\"m\">m</span></li><li><span data-tex=\"m\">m</span> es la masa total en <span data-tex=\"\\mathrm{kg}\">kg</span></li><li><span data-tex=\"\\rho _{\\mathrm{f}}\">ρ_f</span> está en <span data-tex=\"\\mathrm{kg}/\\mathrm{m}^{3}\">kg/m^3</span></li><li><span data-tex=\"H\">H</span> es la altura exterior del flotador en <span data-tex=\"m\">m</span> y <span data-tex=\"b\">b</span> el francobordo, distancia vertical entre el agua y su borde superior, en <span data-tex=\"m\">m</span>. Estas relaciones geométricas requieren sección horizontal constante.</li></ul>\n<section class=\"derivation\" id=\"fundamento\"><h2>Cómo se obtienen las fórmulas, paso a paso</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Partimos de Arquímedes y del equilibrio vertical de un cuerpo que flota libremente. Despreciamos empuje del aire y tensión superficial.</p><figure class=\"concept-figure\"><img alt=\"En un prisma horizontal, el calado aumenta con la carga. El bordo libre es la altura del borde que aún queda sobre el agua.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/calado.svg\" width=\"600\"/><figcaption>Diagrama propio. En un prisma horizontal, el calado aumenta con la carga. El bordo libre es la altura del borde que aún queda sobre el agua.</figcaption></figure></div><ol><li><p>Iguala empuje y peso. La gravedad se cancela y queda el volumen sumergido requerido.</p><div class=\"equation\" data-tex=\"\\rho_fgV_{\\mathrm{sum}}=mg\\quad\\Longrightarrow\\quad V_{\\mathrm{sum}}=\\frac m{\\rho_f}\">\\rho_fgV_{\\mathrm{sum}}=mg\\quad\\Longrightarrow\\quad V_{\\mathrm{sum}}=\\frac m{\\rho_f}</div></li><li><p>Divide por el volumen exterior para obtener la fracción sumergida en función de la densidad media.</p><div class=\"equation\" data-tex=\"\\frac{V_{\\mathrm{sum}}}{V_{\\mathrm{ext}}}=\\frac{m/V_{\\mathrm{ext}}}{\\rho_f}=\\frac{\\rho_{\\mathrm{med}}}{\\rho_f}\">\\frac{V_{\\mathrm{sum}}}{V_{\\mathrm{ext}}}=\\frac{m/V_{\\mathrm{ext}}}{\\rho_f}=\\frac{\\rho_{\\mathrm{med}}}{\\rho_f}</div></li><li><p>Para un prisma, escribe el volumen como área de base por calado. Impón después el bordo libre mínimo.</p><div class=\"equation\" data-tex=\"t=\\frac m{\\rho_fA_b},\\qquad t_{\\max}=H-b_{\\min},\\qquad m_{\\lim}=\\rho_fA_b(H-b_{\\min})\">t=\\frac m{\\rho_fA_b},\\qquad t_{\\max}=H-b_{\\min},\\qquad m_{\\lim}=\\rho_fA_b(H-b_{\\min})</div></li><li><p>Resta la masa que ya lleva. La condición angular requiere además momentos equilibrados; un término lineal restaurador tiene signo opuesto al giro.</p><div class=\"equation\" data-tex=\"\\Delta m_{\\max}=m_{\\lim}-m_{\\mathrm{actual}},\\qquad\\tau(\\theta)\\simeq-\\kappa\\theta\\quad(\\kappa&gt;0\\text{ para restauración})\">\\Delta m_{\\max}=m_{\\lim}-m_{\\mathrm{actual}},\\qquad\\tau(\\theta)\\simeq-\\kappa\\theta\\quad(\\kappa&gt;0\\text{ para restauración})</div></li></ol><p class=\"derivation-source\">Desarrollo propio a partir de las definiciones y los principios citados en esta lección. Las condiciones indicadas son parte de cada resultado.</p></section><h2>Ejercicio original: carga con francobordo mínimo</h2>\n<section class=\"exercise\"><h3>Enunciado</h3><p>Un flotador rígido, cerrado e impermeable tiene base de <span data-tex=\"1{,}20\\,\\mathrm{m}\">1,20 m</span> por <span data-tex=\"0{,}800\\,\\mathrm{m}\">0,800 m</span>, altura <span data-tex=\"0{,}400\\,\\mathrm{m}\">0,400 m</span> y masa vacía <span data-tex=\"42{,}0 \\mathrm{kg}\">42,0 kg</span>. Lleva inicialmente <span data-tex=\"126 \\mathrm{kg}\">126 kg</span> de instrumentos. Flota horizontalmente en agua dulce de densidad <span data-tex=\"1000 \\mathrm{kg}/\\mathrm{m}^{3}\">1000 kg/m^3</span>. Determina el calado y francobordo iniciales, la carga adicional compatible con un francobordo mínimo de <span data-tex=\"0{,}100\\,\\mathrm{m}\">0,100 m</span> y el calado inicial si se traslada al mar, con densidad <span data-tex=\"1030 \\mathrm{kg}/\\mathrm{m}^{3}\">1030 kg/m^3</span>. La carga está centrada; se supone orientación horizontal estable.</p>\n<div class=\"solution\"><h3>Solución paso a paso</h3><ol>\n<li><strong>Definir el sistema.</strong> La masa inicial total es <span data-tex=\"42{,}0 + 126 = 168 \\mathrm{kg}\">42,0 + 126 = 168 kg</span>. La base tiene <span data-tex=\"A_{\\mathrm{b}} = 1{,}20 \\times  0{,}800 = 0{,}960 \\mathrm{m}^{2}\">A_b = 1,20 × 0,800 = 0,960 m^2</span>.</li>\n<li><strong>Encontrar el volumen desplazado inicial.</strong> <span data-tex=\"V_{\\mathrm{sum}} = 168/1000 = 0{,}168 \\mathrm{m}^{3}\">V_sum = 168/1000 = 0,168 m^3</span>. No se usa solo la masa de los instrumentos.</li>\n<li><strong>Calcular el calado.</strong> <span data-tex=\"t = 0{,}168/0{,}960 = 0{,}175\\,\\mathrm{m}\">t = 0,168/0,960 = 0,175 m</span>. El francobordo es <span data-tex=\"b = 0{,}400 - 0{,}175 = 0{,}225\\,\\mathrm{m}\">b = 0,400 − 0,175 = 0,225 m</span>.</li>\n<li><strong>Imponer el límite geométrico solicitado.</strong> El calado máximo permitido es <span data-tex=\"0{,}400 - 0{,}100 = 0{,}300\\,\\mathrm{m}\">0,400 − 0,100 = 0,300 m</span>. El volumen desplazado admisible es <span data-tex=\"0{,}960 \\times  0{,}300 = 0{,}288 \\mathrm{m}^{3}\">0,960 × 0,300 = 0,288 m^3</span>.</li>\n<li><strong>Convertir ese volumen en masa total.</strong><div class=\"equation\" data-tex=\"m_{\\text{lím}}=\\rho_{\\mathrm{f}}A_{\\mathrm{b}}(H-b_{\\text{mín}})=288\\,\\mathrm{kg}\">m<sub>lím</sub> = ρ<sub>f</sub>A<sub>b</sub>(H − b<sub>mín</sub>) = 288 kg.</div><ul class=\"symbol-list\"><li><span data-tex=\"m_{\\text{lím}}\">m_lím</span> es la masa total límite en <span data-tex=\"\\mathrm{kg}\">kg</span></li><li><span data-tex=\"\\rho _{\\mathrm{f}}\">ρ_f</span> está en <span data-tex=\"\\mathrm{kg}/\\mathrm{m}^{3}\">kg/m^3</span></li><li><span data-tex=\"A_{\\mathrm{b}}\">A_b</span> en <span data-tex=\"\\mathrm{m}^{2}\">m^2</span></li><li><span data-tex=\"H\">H</span> y <span data-tex=\"b_{\\text{mín}}\">b_mín</span> son altura y francobordo mínimo en <span data-tex=\"m\">m</span>. La carga adicional es <span data-tex=\"288 - 168 = 120 \\mathrm{kg}\">288 − 168 = 120 kg</span>. La carga total de instrumentos en ese límite sería <span data-tex=\"246 \\mathrm{kg}\">246 kg</span>.</li></ul></li>\n<li><strong>Cambiar de líquido conservando la carga inicial.</strong> En agua de mar, <span data-tex=\"t = 168/(1030 \\times  0{,}960) = 0{,}16990\\,\\mathrm{m} \\approx  0{,}170\\,\\mathrm{m}\">t = 168/(1030 × 0,960) = 0,16990 m ≈ 0,170 m</span>. El francobordo es aproximadamente <span data-tex=\"0{,}230\\,\\mathrm{m}\">0,230 m</span>. Se sumerge unos <span data-tex=\"5{,}10 \\mathrm{mm}\">5,10 mm</span> menos que en agua dulce.</li>\n<li><strong>Comprobar la diferencia entre límite y hundimiento.</strong> El volumen exterior completo es <span data-tex=\"0{,}960 \\times  0{,}400 = 0{,}384 \\mathrm{m}^{3}\">0,960 × 0,400 = 0,384 m^3</span>, que en el modelo podría sostener <span data-tex=\"384 \\mathrm{kg}\">384 kg</span> al quedar justo totalmente sumergido. Ese estado tiene francobordo cero y no cumple el requisito de <span data-tex=\"0{,}100\\,\\mathrm{m}\">0,100 m</span>.</li>\n</ol></div></section>\n<h2>Flotar no basta: también importa el giro</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Equilibrar fuerzas evita subir o bajar. Para evitar un vuelco también hay que equilibrar los momentos y comprobar si una inclinación se corrige.</p><figure class=\"concept-figure\"><img alt=\"Al inclinar un flotador cambia el volumen sumergido y se mueve el centro de empuje. El sentido del par determina si recupera su orientación.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/giro.svg\" width=\"600\"/><figcaption>Diagrama propio. Al inclinar un flotador cambia el volumen sumergido y se mueve el centro de empuje. El sentido del par determina si recupera su orientación.</figcaption></figure></div>\n<p>La igualdad entre empuje y peso impide la aceleración vertical, pero dos fuerzas iguales y opuestas con líneas de acción distintas pueden producir un giro. Al inclinar un cuerpo flotante cambia la forma del volumen sumergido y se desplaza el centro de empuje. Si el par resultante tiende a devolverlo a su orientación inicial, el equilibrio es estable; si aumenta la inclinación, es inestable.</p>\n<p>En un cuerpo totalmente sumergido, con volumen rígido y fluido uniforme, situar el centro de masa por debajo del centro de empuje favorece una orientación estable. Para un cuerpo parcialmente sumergido, la posición del centro de empuje cambia con la inclinación y no basta esa comparación inicial: hace falta estudiar la geometría y los momentos de las fuerzas. Colocar carga alta puede perjudicar la estabilidad aunque el calado siga siendo admisible.</p>\n<p class=\"note\">Los <span data-tex=\"120 \\mathrm{kg}\">120 kg</span> del ejercicio son un límite de equilibrio vertical para las hipótesis dadas, no una capacidad certificada de uso. Oleaje, distribución de carga, resistencia estructural, entradas de agua y estabilidad angular requieren análisis adicionales. El cálculo solo responde al requisito geométrico planteado.</p>\n<p>Un hidrómetro aprovecha la misma condición de equilibrio: para una masa fija, se hunde menos en un líquido más denso. La escala debe calibrarse para el estado de referencia porque la densidad del líquido y las dimensiones del instrumento varían con la temperatura.</p>\n<details><summary>Autoevaluación: si una pieza de hielo flota en agua dulce y se funde por completo, ¿sube el nivel?</summary><p>En el modelo ideal, no. Antes de fundirse desplaza agua cuya masa es igual a la masa del hielo. Después produce esa misma masa de agua líquida, que ocupa el mismo volumen que antes se desplazaba. Se supone hielo puro, sin carga ni aire atrapado relevante, agua líquida a densidad uniforme y ausencia de desbordamiento o cambios térmicos apreciables del resto del agua.</p></details>\n<h2>Referencias y cierre conceptual</h2><p>Sears et al., <cite>Física universitaria</cite>, vol. 1, 12.ª ed., sección 14.3, pp. impresas 463–464: dirección y línea de acción del empuje, densidad media, flotación parcial e hidrómetro; <span data-tex=\"p\">p</span>. 465: límites relacionados con tensión superficial. Los cálculos de carga, calado y la discusión cualitativa de estabilidad se desarrollan aquí a partir del equilibrio de fuerzas y momentos. El conjunto cubre la unidad 5 de FS-1112; no incluye dinámica de fluidos.</p>\n<p><strong>Contraste con Figueroa.</strong> Douglas Figueroa, <cite>Fluidos y termodinámica</cite>, serie Física para Ciencias e Ingeniería, volumen 4, 3.ª edición, 2008, capítulo 1, «Estática de fluidos»: «Principio de Arquímedes» y «Centro de flotación», <span data-tex=\"p\">p</span>. impresa 7 (PDF 7, mitad derecha). El segundo apartado sitúa la línea de acción del empuje en el centro de gravedad del fluido desplazado y muestra su desplazamiento al inclinar un bote. Su dibujo ilustra una configuración con par restaurador; el módulo explicita que la estabilidad debe comprobarse y no se deduce solo de la igualdad entre peso y empuje. El cálculo de calado y carga es de elaboración propia. Numeración impresa y contenido comprobados en las imágenes originales, con el OCR como apoyo; las páginas PDF se cuentan desde 1.</p><section class=\"derivation\"><h2>Del balance local al modelo simple</h2><div class=\"concept-intro\"><p class=\"concept-summary\">Suma las rebanadas sumergidas para obtener el volumen. En un prisma basta multiplicar el área de la base por el calado.</p><figure class=\"concept-figure\"><img alt=\"En un prisma horizontal, el calado aumenta con la carga. El bordo libre es la altura del borde que aún queda sobre el agua.\" decoding=\"async\" height=\"270\" loading=\"lazy\" src=\"assets/diagramas/calado.svg\" width=\"600\"/><figcaption>Diagrama propio. En un prisma horizontal, el calado aumenta con la carga. El bordo libre es la altura del borde que aún queda sobre el agua.</figcaption></figure></div><p>Una rebanada horizontal de espesor infinitesimal aporta un volumen igual a su área por el espesor. Integrar desde el fondo hasta la línea de agua permite calcular el calado de formas no prismáticas. Solo cuando el área es constante se recupera el producto base por calado. Después se impone la igualdad de empuje y peso. Este balance de fuerzas debe acompañarse del balance de momentos: ante una pequeña inclinación, el signo del momento lineal determina si el giro tiende a restaurar la orientación. No se introduce una rigidez numérica sin calcular la geometría sumergida.</p><h3>Geometría del volumen sumergido</h3><div class=\"equation\" data-tex=\"V_{\\mathrm{sum}}(t)=\\int_0^t A(u)\\,du\">V_sum(t)=∫_0^t A(u) du</div><ul class=\"symbol-list\"><li><span data-tex=\"V_{\\mathrm{sum}}\">V_sum</span>: Volumen sumergido; unidad: <span data-tex=\"\\mathrm{m}^3\">m^3</span>.</li><li><span data-tex=\"t\">t</span>: Calado; unidad: <span data-tex=\"\\mathrm{m}\">m</span>.</li><li><span data-tex=\"u\">u</span>: Altura desde el fondo; unidad: <span data-tex=\"\\mathrm{m}\">m</span>.</li><li><span data-tex=\"A(u)\">A(u)</span>: Área de sección horizontal a altura <span data-tex=\"u\">u</span>; unidad: <span data-tex=\"\\mathrm{m}^2\">m^2</span>.</li></ul><p>Orientación fija; secciones horizontales. En prisma <span data-tex=\"A(u) = A_{\\mathrm b}\">A(u) = A_b</span> constante.</p><h3>Equilibrio y estabilidad angular local</h3><div class=\"equation\" data-tex=\"\\sum\\mathbf F=\\mathbf0,\\qquad\\sum\\boldsymbol\\tau_O=\\mathbf0,\\qquad\\tau(\\theta)\\simeq-\\kappa\\theta\">Σ\\mathbf F=\\mathbf0,; Σ\\boldsymbolτ_O=\\mathbf0,; τ(θ)≈-κθ</div><ul class=\"symbol-list\"><li><span data-tex=\"\\mathbf F\">\\mathbf F</span>: Fuerzas externas; unidad: <span data-tex=\"\\mathrm{N}\">N</span>.</li><li><span data-tex=\"\\boldsymbol\\tau_O,\\tau\">\\boldsymbolτ_O,τ</span>: Momento vectorial respecto de O y componente de giro; unidad: <span data-tex=\"\\mathrm{N}\\,\\mathrm{m}\">N m</span>.</li><li><span data-tex=\"\\theta\">θ</span>: Ángulo pequeño desde el equilibrio; unidad: <span data-tex=\"\\mathrm{rad}\">rad</span>.</li><li><span data-tex=\"\\kappa\">κ</span>: Rigidez angular restauradora; unidad: <span data-tex=\"\\mathrm{N}\\,\\mathrm{m}/\\mathrm{rad}\">N m/rad</span>.</li></ul><p>Elegir el mismo sentido positivo para giro y momento. <span data-tex=\"\\kappa  &gt; 0\">κ  &gt; 0</span> indica restauración local; <span data-tex=\"\\kappa  &lt; 0\">κ  &lt; 0</span> indica inestabilidad; <span data-tex=\"\\kappa  = 0\">κ  = 0</span> requiere órdenes superiores.</p></section><figure class=\"concept-figure\"><svg aria-labelledby=\"hidro-fig-6-title hidro-fig-6-desc\" fill=\"#242424\" font-family=\"sans-serif\" font-size=\"20\" role=\"img\" style=\"width:100%;height:auto;max-width:600px\" viewbox=\"0 0 600 320\" xmlns=\"http://www.w3.org/2000/svg\"><title id=\"hidro-fig-6-title\">Calado y francobordo de un flotador</title><desc id=\"hidro-fig-6-desc\">La sección azul bajo la línea de agua define el calado; la altura restante es el francobordo. El área horizontal de base se mide en metros cuadrados. Al añadir carga aumenta el calado y disminuye el francobordo; diagrama sin escala.</desc><rect fill=\"#faf8f4\" height=\"320\" width=\"600\"></rect><rect fill=\"#dceaf0\" height=\"110\" stroke=\"#242424\" stroke-width=\"2\" width=\"280\" x=\"55\" y=\"160\"></rect><rect fill=\"#f1e6e7\" height=\"140\" stroke=\"#242424\" stroke-width=\"2\" width=\"150\" x=\"120\" y=\"95\"></rect><line stroke=\"#285b70\" stroke-width=\"3\" x1=\"55\" x2=\"335\" y1=\"160\" y2=\"160\"></line><line stroke=\"#285b70\" stroke-width=\"3\" x1=\"360\" x2=\"360\" y1=\"160\" y2=\"235\"></line><polygon fill=\"#285b70\" points=\"360,235 365.0,225.0 355.0,225.0\"></polygon><text fill=\"#285b70\" text-anchor=\"start\" x=\"380\" y=\"210\">t: calado (m)</text><line stroke=\"#7e2836\" stroke-width=\"3\" x1=\"360\" x2=\"360\" y1=\"160\" y2=\"95\"></line><polygon fill=\"#7e2836\" points=\"360,95 355.0,105.0 365.0,105.0\"></polygon><text fill=\"#242424\" text-anchor=\"start\" x=\"380\" y=\"125\">b: franco-</text><text fill=\"#242424\" text-anchor=\"start\" x=\"380\" y=\"150\">bordo (m)</text><line stroke=\"#242424\" stroke-width=\"2\" x1=\"285\" x2=\"350\" y1=\"95\" y2=\"95\"></line><line stroke=\"#242424\" stroke-width=\"2\" x1=\"285\" x2=\"350\" y1=\"235\" y2=\"235\"></line><text fill=\"#242424\" text-anchor=\"start\" x=\"60\" y=\"45\">Prisma horizontal: H = t + b</text><text fill=\"#242424\" text-anchor=\"start\" x=\"60\" y=\"300\">Volumen sumergido = área de base × calado</text></svg><figcaption>La sección azul bajo la línea de agua define el calado; la altura restante es el francobordo. El área horizontal de base se mide en metros cuadrados. Al añadir carga aumenta el calado y disminuye el francobordo; diagrama sin escala.</figcaption></figure><section class=\"sears-recommendations\"><h2>Ejercicios recomendados de Sears</h2><p>Sears, Zemansky, Young y Freedman, <cite>Física universitaria</cite>, 12.ª edición, volumen 1. Numeración y ubicación verificadas en el capítulo 14; las orientaciones siguientes son originales. Los ejercicios compartidos se indican como repaso o aplicación combinada.</p><ol><li><strong>14.26</strong> — sección 14.3, <span data-tex=\"p\">p</span>. impresa 480. Aplicación directa. Intermedio: Determinar el volumen mínimo de hielo que sostiene una carga sin sumergirla.</li><li><strong>14.28</strong> — sección 14.3, <span data-tex=\"p\">p</span>. impresa 480. Aplicación directa. Intermedio: Comparar fracciones sumergidas en líquidos y gravedades planetarias distintas.</li><li><strong>14.29</strong> — sección 14.3, <span data-tex=\"p\">p</span>. impresa 480. Aplicación directa. Intermedio: Deducir la fracción emergida mediante densidad media y comprobar casos límite.</li><li><strong>14.30</strong> — sección 14.3, <span data-tex=\"p\">p</span>. impresa 480. Aplicación directa. Intermedio: Distinguir el equilibrio de una esfera anclada de su posterior flotación libre.</li><li><strong>14.31</strong> — sección 14.3, <span data-tex=\"p\">p</span>. impresa 480. Aplicación directa. Intermedio: Combinar presiones por capas y empujes para inferir la masa de un bloque en una interfaz.</li><li><strong>14.27</strong> — sección 14.3, <span data-tex=\"p\">p</span>. impresa 480. Repaso de densidad y empuje para la flotación. Intermedio: Inferir volumen y densidad de un mineral con dos lecturas de fuerza.</li><li><strong>14.32</strong> — sección 14.3, <span data-tex=\"p\">p</span>. impresa 480. Repaso de densidad y empuje para la flotación. Básico: Usar la densidad del aluminio para calcular volumen y tensión bajo el agua.</li><li><strong>14.33</strong> — sección 14.3, <span data-tex=\"p\">p</span>. impresa 480. Repaso de densidad y empuje para la flotación. Intermedio: Determinar una densidad desconocida comparando tensiones en dos líquidos.</li><li><strong>14.19</strong> — sección 14.2, <span data-tex=\"p\">p</span>. impresa 479. Aplicación combinada. Intermedio: Incorporar la carga de una cubierta de hielo en el balance de presión del lago. Vincular el peso de un cuerpo sostenido con la presión que comunica al líquido.</li><li><strong>14.23</strong> — sección 14.2, <span data-tex=\"p\">p</span>. impresa 480. Aplicación combinada. Intermedio: Relacionar una carga sobre un disco con el incremento de presión a diferentes niveles. Vincular el peso de un cuerpo sostenido con la presión que comunica al líquido.</li></ol></section>",
+      "formulas": [
+        {
+          "title": "Flotación libre",
+          "latex": "\\rho_{\\mathrm{f}}gV_{\\mathrm{sum}}=mg,\\qquad V_{\\mathrm{sum}}=\\frac{m}{\\rho_{\\mathrm{f}}}",
+          "symbols": [
+            {
+              "latex": "\\rho_{\\mathrm f}",
+              "meaning": "Densidad del líquido",
+              "unit": "\\mathrm{kg}/\\mathrm{m}^3"
+            },
+            {
+              "latex": "g",
+              "meaning": "Magnitud de la gravedad",
+              "unit": "\\mathrm{m}/\\mathrm{s}^2"
+            },
+            {
+              "latex": "V_{\\mathrm{sum}}",
+              "meaning": "Volumen sumergido",
+              "unit": "\\mathrm{m}^3"
+            },
+            {
+              "latex": "m",
+              "meaning": "Masa",
+              "unit": "\\mathrm{kg}"
+            }
+          ],
+          "conditions": "Equilibrio vertical sin cable, apoyo, capilaridad ni empuje del aire apreciables."
+        },
+        {
+          "title": "Fracción sumergida",
+          "latex": "f=\\frac{V_{\\mathrm{sum}}}{V_{\\mathrm{ext}}}=\\frac{\\rho_{\\mathrm{med}}}{\\rho_{\\mathrm{f}}}",
+          "symbols": [
+            {
+              "latex": "f",
+              "meaning": "Fracción sumergida",
+              "unit": "1"
+            },
+            {
+              "latex": "V_{\\mathrm{sum}},V_{\\mathrm{ext}}",
+              "meaning": "Volúmenes sumergido y exterior",
+              "unit": "\\mathrm{m}^3"
+            },
+            {
+              "latex": "\\rho_{\\mathrm{med}},\\rho_{\\mathrm f}",
+              "meaning": "Densidades media del cuerpo y del líquido",
+              "unit": "\\mathrm{kg}/\\mathrm{m}^3"
+            }
+          ],
+          "conditions": "Flotación libre; exige 0 ≤ f ≤ 1 y un volumen exterior que excluya líquido."
+        },
+        {
+          "title": "Geometría del volumen sumergido",
+          "latex": "V_{\\mathrm{sum}}(t)=\\int_0^t A(u)\\,du",
+          "symbols": [
+            {
+              "latex": "V_{\\mathrm{sum}}",
+              "meaning": "Volumen sumergido",
+              "unit": "\\mathrm{m}^3"
+            },
+            {
+              "latex": "t",
+              "meaning": "Calado",
+              "unit": "\\mathrm{m}"
+            },
+            {
+              "latex": "u",
+              "meaning": "Altura desde el fondo",
+              "unit": "\\mathrm{m}"
+            },
+            {
+              "latex": "A(u)",
+              "meaning": "Área de sección horizontal a altura u",
+              "unit": "\\mathrm{m}^2"
+            }
+          ],
+          "conditions": "Orientación fija; secciones horizontales. En prisma A(u) = Ab constante."
+        },
+        {
+          "title": "Calado y francobordo de un prisma",
+          "latex": "V_{\\mathrm{sum}}=A_{\\mathrm{b}}t,\\qquad t=\\frac{m}{\\rho_{\\mathrm{f}}A_{\\mathrm{b}}},\\qquad b=H-t",
+          "symbols": [
+            {
+              "latex": "V_{\\mathrm{sum}}",
+              "meaning": "Volumen desplazado",
+              "unit": "\\mathrm{m}^3"
+            },
+            {
+              "latex": "A_{\\mathrm b}",
+              "meaning": "Área de base",
+              "unit": "\\mathrm{m}^2"
+            },
+            {
+              "latex": "t,H,b",
+              "meaning": "Calado, altura exterior y francobordo",
+              "unit": "\\mathrm{m}"
+            },
+            {
+              "latex": "m",
+              "meaning": "Masa",
+              "unit": "\\mathrm{kg}"
+            },
+            {
+              "latex": "\\rho_{\\mathrm f}",
+              "meaning": "Densidad del líquido",
+              "unit": "\\mathrm{kg}/\\mathrm{m}^3"
+            }
+          ],
+          "conditions": "Flotador prismático horizontal de sección constante en equilibrio."
+        },
+        {
+          "title": "Masa límite y carga adicional",
+          "latex": "m_{\\text{lím}}=\\rho_{\\mathrm f}A_{\\mathrm b}(H-b_{\\text{mín}}),\\qquad\\Delta m_{\\max}=m_{\\text{lím}}-m_{\\mathrm{actual}}",
+          "symbols": [
+            {
+              "latex": "m_{\\text{lím}},m_{\\mathrm{actual}},\\Delta m_{\\max}",
+              "meaning": "Masas total límite, actual y adicional admisible",
+              "unit": "\\mathrm{kg}"
+            },
+            {
+              "latex": "\\rho_{\\mathrm f}",
+              "meaning": "Densidad del líquido",
+              "unit": "\\mathrm{kg}/\\mathrm{m}^3"
+            },
+            {
+              "latex": "A_{\\mathrm b}",
+              "meaning": "Área de base",
+              "unit": "\\mathrm{m}^2"
+            },
+            {
+              "latex": "H,b_{\\text{mín}}",
+              "meaning": "Altura exterior y francobordo mínimo",
+              "unit": "\\mathrm{m}"
+            }
+          ],
+          "conditions": "Límite geométrico vertical; no certifica estabilidad angular ni resistencia estructural."
+        },
+        {
+          "title": "Equilibrio y estabilidad angular local",
+          "latex": "\\sum\\mathbf F=\\mathbf0,\\qquad\\sum\\boldsymbol\\tau_O=\\mathbf0,\\qquad\\tau(\\theta)\\simeq-\\kappa\\theta",
+          "symbols": [
+            {
+              "latex": "\\mathbf F",
+              "meaning": "Fuerzas externas",
+              "unit": "\\mathrm{N}"
+            },
+            {
+              "latex": "\\boldsymbol\\tau_O,\\tau",
+              "meaning": "Momento vectorial respecto de O y componente de giro",
+              "unit": "\\mathrm{N}\\,\\mathrm{m}"
+            },
+            {
+              "latex": "\\theta",
+              "meaning": "Ángulo pequeño desde el equilibrio",
+              "unit": "\\mathrm{rad}"
+            },
+            {
+              "latex": "\\kappa",
+              "meaning": "Rigidez angular restauradora",
+              "unit": "\\mathrm{N}\\,\\mathrm{m}/\\mathrm{rad}"
+            }
+          ],
+          "conditions": "Elegir el mismo sentido positivo para giro y momento. κ > 0 indica restauración local; κ < 0 indica inestabilidad; κ = 0 requiere órdenes superiores."
+        }
+      ],
+      "recommendations": [
+        {
+          "number": "14.26",
+          "page": 480,
+          "focus": "Aplicación directa. Intermedio: Determinar el volumen mínimo de hielo que sostiene una carga sin sumergirla."
+        },
+        {
+          "number": "14.28",
+          "page": 480,
+          "focus": "Aplicación directa. Intermedio: Comparar fracciones sumergidas en líquidos y gravedades planetarias distintas."
+        },
+        {
+          "number": "14.29",
+          "page": 480,
+          "focus": "Aplicación directa. Intermedio: Deducir la fracción emergida mediante densidad media y comprobar casos límite."
+        },
+        {
+          "number": "14.30",
+          "page": 480,
+          "focus": "Aplicación directa. Intermedio: Distinguir el equilibrio de una esfera anclada de su posterior flotación libre."
+        },
+        {
+          "number": "14.31",
+          "page": 480,
+          "focus": "Aplicación directa. Intermedio: Combinar presiones por capas y empujes para inferir la masa de un bloque en una interfaz."
+        },
+        {
+          "number": "14.27",
+          "page": 480,
+          "focus": "Repaso de densidad y empuje para la flotación. Intermedio: Inferir volumen y densidad de un mineral con dos lecturas de fuerza."
+        },
+        {
+          "number": "14.32",
+          "page": 480,
+          "focus": "Repaso de densidad y empuje para la flotación. Básico: Usar la densidad del aluminio para calcular volumen y tensión bajo el agua."
+        },
+        {
+          "number": "14.33",
+          "page": 480,
+          "focus": "Repaso de densidad y empuje para la flotación. Intermedio: Determinar una densidad desconocida comparando tensiones en dos líquidos."
+        },
+        {
+          "number": "14.19",
+          "page": 479,
+          "focus": "Aplicación combinada. Intermedio: Incorporar la carga de una cubierta de hielo en el balance de presión del lago. Vincular el peso de un cuerpo sostenido con la presión que comunica al líquido."
+        },
+        {
+          "number": "14.23",
+          "page": 480,
+          "focus": "Aplicación combinada. Intermedio: Relacionar una carga sobre un disco con el incremento de presión a diferentes niveles. Vincular el peso de un cuerpo sostenido con la presión que comunica al líquido."
+        }
+      ]
+    }
+  ]
+}

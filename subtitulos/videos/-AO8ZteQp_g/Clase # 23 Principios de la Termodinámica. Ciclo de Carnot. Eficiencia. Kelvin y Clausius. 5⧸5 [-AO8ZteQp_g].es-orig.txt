@@ -1,0 +1,240 @@
+Transcripción automática o manual de YouTube. Sin revisión editorial.
+Tiempos relativos al video; VTT original conservado.
+
+[00:00:00.310] es igual a prima 1
+[00:00:03.580] - comprima 2
+[00:00:07.160] ok
+[00:00:09.440] pero entonces
+[00:00:11.810] su prima 1
+[00:00:14.340] - q sub 11
+[00:00:17.120] a esto lo pasa para acá es igual a q
+[00:00:20.450] primados
+[00:00:22.080] esto lo paso para acá - sube 2
+[00:00:25.960] muy bien pero si q prima uno menos
+[00:00:29.619] coseguro si este más grande que este
+[00:00:33.309] esto
+[00:00:35.310] es mayor que 1 p mejor dicho perdón
+[00:00:38.940] disculpen esto es positivo
+[00:00:45.240] si esto más grande que esto esto es
+[00:00:47.220] positivo pero si esto es positivo
+[00:00:49.320] entonces esto también tiene que ser
+[00:00:51.150] positivo entonces cuál es mi resultado
+[00:00:57.880] oprima 1
+[00:01:00.660] mayor que curse 1
+[00:01:04.830] su prima 2
+[00:01:07.760] mayor que tú psuv dos en definitiva qué
+[00:01:12.590] está pasando acá
+[00:01:16.300] este calor que entra es mayor que este
+[00:01:19.450] calor que sale
+[00:01:21.510] su prima uno mayor que curso 1
+[00:01:27.390] como primado mayor que con sus 2
+[00:01:35.970] quiere decir que lo que sale neto de la
+[00:01:38.610] fuente fría es positivo porque sale una
+[00:01:42.960] cantidad
+[00:01:44.240] más grande que la que entra quiere decir
+[00:01:47.640] que aquí está saliendo su prima 2 - sub
+[00:01:50.760] 2 por ciclo y aquí está entrando una
+[00:01:54.300] cantidad de calor que más grande que la
+[00:01:56.700] que sale porque su prima 1 es mayor que
+[00:01:59.190] 1 cuál es el resultado neto de eso una
+[00:02:03.390] cosa que contradice el segundo principio
+[00:02:05.340] de la termodinámica
+[00:02:06.140] porque está entonces es una máquina que
+[00:02:09.960] como nadie le mete trabajo de fuera toda
+[00:02:13.770] ella constituye una máquina que saca su
+[00:02:18.600] prima 2 - q sub 2 de la fuente fría y
+[00:02:22.050] transfiere su prima 1 - curso 1 a la
+[00:02:24.600] fuente caliente
+[00:02:26.030] niega el segundo principio de la
+[00:02:28.520] termodinámica versión clausus
+[00:02:31.660] conclusión esto no puede ser
+[00:02:35.110] porque no hay máquinas que nieguen el
+[00:02:37.090] segundo principio de la termodinámica y
+[00:02:39.460] bueno muy bien por qué pasó eso y por
+[00:02:42.040] qué yo supuse que él era más grande que
+[00:02:46.810] prima
+[00:02:48.980] entonces ahora viene lo divertido del
+[00:02:51.050] argumento a bueno entonces vamos para
+[00:02:52.940] atrás
+[00:02:53.980] supongamos que él es menor que prima
+[00:03:00.580] pero entre él y el prima son la misma
+[00:03:03.730] máquina uno la llama prima y otra la
+[00:03:05.830] llame pri en cuanto ponga lo contrario y
+[00:03:10.000] bueno va a resultar
+[00:03:11.910] exactamente lo mismo que voy a sacar de
+[00:03:15.610] acá una cantidad y la voy a transferir
+[00:03:18.250] allá sin efecto alguno conclusión
+[00:03:22.870] no puedo suponer que él es mayor que
+[00:03:25.810] prima ni que es menor que prima
+[00:03:28.680] resultado y tiene que ser igual al prima
+[00:03:32.519] y esto es un resultado importantísimo
+[00:03:36.569] todas las máquinas reversibles
+[00:03:38.849] funcionando entre dos fuentes térmicas
+[00:03:41.790] tienen la misma eficiencia
+[00:03:44.470] máquinas reversibles la máquina
+[00:03:47.200] reversible tienen una cierta cuota de
+[00:03:50.110] idealidad no puede haber pérdidas por
+[00:03:52.780] fricción etcétera
+[00:03:55.550] entonces esto es importante para
+[00:03:57.950] archivar todas las máquinas reversibles
+[00:04:01.360] funcionando entre dos temperaturas
+[00:04:03.580] fíjense que yo no dije que fueran de
+[00:04:05.630] carne
+[00:04:06.990] máquinas que funcionan entre dos
+[00:04:09.150] temperaturas tienen la misma eficiencia
+[00:04:11.640] y qué pasa con las irreversibles con las
+[00:04:14.880] irreversibles pasa que uno dice bueno
+[00:04:17.840] supongamos que la eficiencia de la
+[00:04:20.610] reversible es mayor que la de la
+[00:04:23.940] irreversible
+[00:04:37.569] no no es inicial el calor que entra el
+[00:04:40.210] que ingresa
+[00:04:44.750] que no se puede convertir en trabajo
+[00:04:53.810] y yo lo puedo utilizar perfecto pero ese
+[00:04:56.930] calor que sale lo puede utilizar como
+[00:04:58.610] fuente para otra máquina pero esa otra
+[00:05:00.980] máquina va a tomar ese calor y va a
+[00:05:03.290] producir una cantidad de trabajo que no
+[00:05:05.300] es igual a lo que tomó algo lo va a
+[00:05:07.730] pasar porque lo va a desperdiciar porque
+[00:05:11.120] es intrínseco que cíclicamente no puedo
+[00:05:14.630] convertir todo el calor en trabajo
+[00:05:18.689] o sea está bien lo que tú dices hay
+[00:05:21.719] porque no aprovechó ese calor
+[00:05:23.899] sq2 a temperatura t2 y meto otra máquina
+[00:05:28.169] que funcione con jugosa t2
+[00:05:32.340] y luego
+[00:05:33.650] genere un trabajo y luego un q3 a otra
+[00:05:39.510] fuente a temperatura menor a bueno y ese
+[00:05:42.000] q3
+[00:05:43.010] con otro con otra máquina que me
+[00:05:45.870] produzca otro trabajo claro pero
+[00:05:47.610] entonces cada vez voy construyendo más
+[00:05:50.520] máquinas no es cierto hasta que llega un
+[00:05:53.820] momento en que la última temperatura
+[00:05:57.210] posible
+[00:05:59.529] en la temperatura más baja a la cual
+[00:06:02.099] puedo trabajar la suma de todos esos
+[00:06:06.039] trabajos nunca va a ser igual a la suma
+[00:06:10.359] de todos los calores ingresados
+[00:06:13.710] o sea hay una imposibilidad natural
+[00:06:16.280] cíclicamente no puedes convertir todo el
+[00:06:18.960] calor en trabajo ahora tú puedes hacer
+[00:06:21.840] todas las máquinas que quieras
+[00:06:24.930] con el costo que tengan con el costo
+[00:06:28.229] energético que tengan y con la
+[00:06:30.449] eficiencia que tengan lo que pasa es que
+[00:06:32.729] esas máquinas esto es interesante la
+[00:06:35.850] pregunta y el problema van a ir
+[00:06:38.039] trabajando en rangos de temperaturas
+[00:06:40.380] cada vez más parecidos y van a tener una
+[00:06:43.259] eficiencia cada vez menor entonces va a
+[00:06:45.360] llegar un momento en el cual no te
+[00:06:47.280] importe hacer máquinas de eficiencia tan
+[00:06:49.770] baja
+[00:06:52.030] veis ahora sí es cierto tú con este
+[00:06:55.060] calor
+[00:06:57.080] que tomas de acá
+[00:06:59.100] puedes hacer funcionar otra máquina
+[00:07:01.670] entre t2 y t3 va a baja todavía si eso
+[00:07:05.730] puede
+[00:07:09.800] ok entonces qué pasa con las
+[00:07:12.259] irreversibles con las irreversibles
+[00:07:14.960] uno puede utilizar esta suposición la
+[00:07:19.400] reversible tiene mayor eficiencia que el
+[00:07:22.129] irreversible y cuando quiere invertir el
+[00:07:25.129] argumento no puede porque la máquina
+[00:07:29.560] irreversible no es reversible
+[00:07:33.190] entonces no puede funcionar
+[00:07:35.590] igual
+[00:07:37.210] que la máquina reversible en definitiva
+[00:07:41.180] todas las máquinas reversibles tienen
+[00:07:44.060] entre las mismas temperaturas la misma
+[00:07:47.419] eficiencia todas las máquinas
+[00:07:49.610] irreversibles tienen una eficiencia
+[00:07:51.770] menor a ver le voy a dar un dato
+[00:08:00.950] una máquina de vapor
+[00:08:03.990] la caldera
+[00:08:07.650] una cosa que trabaja con vapor o vapor
+[00:08:10.590] de agua
+[00:08:11.900] tiene una eficiencia ideal del 35 por
+[00:08:17.389] ciento
+[00:08:18.160] o sea el 35 por ciento de lo que toma lo
+[00:08:21.860] convierte en trabajo mecánico
+[00:08:23.650] y una máquina de vapor real
+[00:08:27.849] la que finalmente
+[00:08:29.610] un ingeniero es capaz de construir con
+[00:08:33.579] toda la ficción que no puede evitar con
+[00:08:35.620] todas las pérdidas térmicas que no puede
+[00:08:38.050] evitar tiene una eficiencia del 20 por
+[00:08:40.959] ciento
+[00:08:43.260] un motor explosión
+[00:08:46.160] tiene una eficiencia real del 22 por
+[00:08:50.839] ciento
+[00:08:52.410] la gasolina y el diésel tiene una
+[00:08:56.370] eficiencia del 40 por ciento mayor
+[00:09:02.320] las máquinas eléctricas tienen unas
+[00:09:04.900] eficiencias mucho mayores que éstas
+[00:09:14.180] m
+[00:09:16.480] no no tengo ahora el número de de cuál
+[00:09:20.139] es la eficiencia de un motor eléctrico
+[00:09:21.660] pero ojo pues los motores eléctricos
+[00:09:24.490] pueden ser muy eficientes en la
+[00:09:26.829] conversión de energía
+[00:09:29.820] que viene de ahí del enchufe en energía
+[00:09:32.760] mecánica pero para convertir energía
+[00:09:36.810] térmica en energía eléctrica hay que
+[00:09:38.850] pasar por una central termoeléctrica que
+[00:09:42.270] tiene una eficiencia mucho menor
+[00:09:44.740] como ustedes ven el problema se va
+[00:09:47.260] haciendo
+[00:09:48.980] cada vez más general cada vez más
+[00:09:51.709] importante
+[00:09:53.300] no en vano tenemos aquí un departamento
+[00:09:55.880] que se llama de transferencia de energía
+[00:09:59.170] transporte y conversión de energía es
+[00:10:01.850] todo un tema central para la ingeniería
+[00:10:06.160] muy bien
+[00:10:07.410] entonces como todas las máquinas
+[00:10:09.670] térmicas tienen la misma eficiencia
+[00:10:13.709] déjenme terminar con esto todas tienen
+[00:10:17.319] la misma
+[00:10:18.149] eficiencia 1 - q sus 2
+[00:10:23.430] sobre curso 1 todas las máquinas
+[00:10:26.250] térmicas funcionando entre temperaturas
+[00:10:28.940] t1 y t2
+[00:10:31.560] esa eficiencia la tendrá mi maquinita de
+[00:10:34.890] carne que funciona entre t1 y t2 hoy
+[00:10:38.190] todas tienen la misma eficiencia y la
+[00:10:40.320] máquina de carne tiene una eficiencia
+[00:10:42.630] que yo demostré que era de 12 / t 1
+[00:10:47.040] en definitiva todas las máquinas
+[00:10:49.769] térmicas reversibles tienen una
+[00:10:52.920] eficiencia que es igual a la que tendría
+[00:10:55.470] la máquina de kart no funcionando
+[00:11:00.250] entre esas temperaturas de modo que los
+[00:11:04.150] calores intercambiados
+[00:11:08.200] están en la relación de las temperaturas
+[00:11:13.590] y esto es lo que se va a utilizar como
+[00:11:17.130] escala de temperatura absoluta
+[00:11:22.000] estos calores
+[00:11:24.949] intercambiados con temperaturas
+[00:11:28.680] kelvin no dependen ni de la sustancia
+[00:11:31.560] que trabaja ni del tipo de motor
+[00:11:34.579] entonces esta igualdad es la que se va a
+[00:11:38.339] utilizar para determinar la escala de
+[00:11:41.970] temperaturas absolutas
+[00:11:43.550] independientemente de la sustancia
+[00:11:46.139] termométrica
+[00:11:48.400] muy bien entonces estoy a punto de
+[00:11:51.070] terminar el segundo principio de la
+[00:11:52.900] termodinámica
+[00:11:53.610] me queda introducir una función que es
+[00:11:57.370] la que va a definir
+[00:12:01.860] o caracterizar el proceso que es la
+[00:12:04.680] entropía
+[00:12:06.290] cosa que lo vamos a hacer en la primera
+[00:12:08.750] sesión del viernes y ya el viernes a la
+[00:12:12.649] tarde voy a empezar a hacer
+[00:12:14.800] ejercicio de esto y de
+[00:12:17.920] y de los temas anteriores

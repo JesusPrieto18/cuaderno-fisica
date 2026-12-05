@@ -1,0 +1,76 @@
+CLASE 19: Arquímedes, flotación y ejemplos
+
+BASE DE CONOCIMIENTO DEPURADA
+Edición conceptual de los subtítulos: no es una cita literal ni una transcripción palabra por palabra.
+5/5 partes con subtítulos. Se conservan el enfoque, las demostraciones y los ejemplos identificados.
+La notación se normaliza y las correcciones se distinguen del dictado original.
+
+1. SEPARAR PESO, EMPUJE Y VOLUMEN SUMERGIDO
+
+El empuje es el peso del fluido desplazado: E = rho_f g V_s. No es el peso del objeto ni el de su fracción sumergida. El peso del objeto homogéneo es P = rho_c g V_c. La condición de equilibrio libre es E = P.
+
+Al igualar y cancelar g, se obtiene V_s/V_c = rho_c/rho_f. Una fracción sumergida menor que uno requiere una densidad media del cuerpo menor que la del fluido. En cuerpos huecos se usa la masa total dividida entre el volumen exterior que desplaza fluido, siempre que no entre líquido en la cavidad.
+
+Para un prisma de sección constante A, altura H y profundidad sumergida x, V_c = AH y V_s = Ax. Por tanto x = (rho_c/rho_f)H. Las fuerzas adicionales —cables, apoyos o cargas— deben incluirse en el balance antes de utilizar esta relación.
+
+Referencias de la clase:
+- Parte 1, 14:00–30:01: https://www.youtube.com/watch?v=6m0lW2qI1bU&t=840s
+- Parte 2, 00:00–15:00: https://www.youtube.com/watch?v=uwbC5XCwzho&t=0s
+
+2. EJEMPLO DEL ICEBERG
+
+El ejemplo usa rho_hielo = 0,92 g/cm³ y rho_mar = 1,03 g/cm³. Son datos aproximados del ejercicio, no constantes exactas de todos los hielos y mares.
+
+  V_s/V_total = 0,92/1,03 ≈ 0,893.
+  V_emergido/V_total = 1 - 0,893 ≈ 0,107.
+
+Aproximadamente el 89,3 % del volumen está sumergido y el 10,7 % emerge. Esta es una proporción de volúmenes; no implica que el 10,7 % de cualquier altura medida quede fuera del agua en una forma irregular.
+
+Referencias de la clase:
+- Parte 2, 16:00–23:00: https://www.youtube.com/watch?v=uwbC5XCwzho&t=960s
+
+3. UN BLOQUE EN AGUA Y EN ACEITE
+
+El mismo bloque flota en agua con 2/3 de su volumen sumergido y en aceite con 0,90. Aplicar el equilibrio por separado:
+
+  rho_bloque = (2/3)rho_agua.
+  rho_bloque = 0,90 rho_aceite.
+  rho_aceite = [(2/3)/0,90]rho_agua ≈ 0,741 rho_agua.
+
+Si se toma rho_agua = 1000 kg/m³, se obtiene rho_bloque ≈ 667 kg/m³ y rho_aceite ≈ 741 kg/m³. Hay más volumen sumergido en el aceite porque es menos denso que el agua.
+
+Referencias de la clase:
+- Parte 2, 23:00–30:06: https://www.youtube.com/watch?v=uwbC5XCwzho&t=1380s
+- Parte 3, 00:00–00:36: https://www.youtube.com/watch?v=Gill5kVnqBg&t=0s
+
+4. OSCILACIONES DE UNA VARILLA FLOTANTE
+
+La varilla tiene sección constante A, longitud total L_0 y densidad rho_c; flota verticalmente en un líquido de densidad rho_f. La longitud sumergida de equilibrio es L = (rho_c/rho_f)L_0.
+
+Si se la hunde una distancia x medida hacia abajo, el empuje aumenta en rho_f g A x. Como el peso y el empuje inicial ya se compensaban:
+
+  m d²x/dt² = -rho_f g A x.
+  d²x/dt² + omega² x = 0.
+  omega = sqrt(rho_f g A/m).
+  Periodo = 2 pi sqrt[m/(rho_f g A)].
+
+Es un modelo de oscilación vertical que desprecia disipación, masa de fluido arrastrada y cambios de orientación. La sección que cruza la superficie debe permanecer constante durante el desplazamiento; no sirve para movimientos que sumergen completamente la varilla o la sacan del líquido. En un líquido real se amortigua el movimiento, como advierte la clase.
+
+Referencias de la clase:
+- Parte 4, 01:00–23:00: https://www.youtube.com/watch?v=8hEYXVX2wKE&t=60s
+
+5. HIELO QUE SE DERRITE Y PREGUNTA DE LA MONEDA
+
+Un hielo de masa m que flota en agua desplaza un volumen V_s = m/rho_agua. Al derretirse produce exactamente esa masa de agua, cuyo volumen es m/rho_agua. Por tanto el nivel no cambia en el modelo que desprecia dilatación y cambios de densidad del agua. No debe extenderse automáticamente a hielo flotando en otro líquido.
+
+La clase deja planteada la variante con una moneda encima del hielo. Resolución editorial del ejercicio propuesto: si la moneda acaba hundiéndose y rho_moneda > rho_agua, antes contribuía al desplazamiento con m_moneda/rho_agua y después desplaza m_moneda/rho_moneda. El segundo volumen es menor, por lo que baja el nivel. Esto es una deducción añadida, no una respuesta transcrita del profesor.
+
+Referencias de la clase:
+- Parte 4, 23:00–30:06: https://www.youtube.com/watch?v=8hEYXVX2wKE&t=1380s
+- Parte 5, 00:00–03:11: https://www.youtube.com/watch?v=gw88Xvt4TCU&t=0s
+
+CRITERIO DE USO
+
+Usar esta edición como fuente pedagógica principal del curso. Los libros apoyan la comprobación física.
+Las notas personales del usuario aún no se han incorporado. Los huecos no equivalen a temas que el profesor haya omitido.
+Consultar el registro de correcciones y cobertura antes de convertir un fragmento en una explicación o un ejercicio web.

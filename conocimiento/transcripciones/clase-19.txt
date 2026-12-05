@@ -1,0 +1,222 @@
+CLASE 19: Arquímedes, flotación y ejemplos
+
+TRANSCRIPCIÓN CON LIMPIEZA CONSERVADORA
+5/5 partes con subtítulos
+Texto completo disponible, con marcas por bloques y exclusiones administrativas registradas.
+El reconocimiento automático puede conservar errores y fórmulas orales ambiguas.
+Para la base de conocimiento corregida, consultar ../clases/clase-19.txt.
+Los tiempos son relativos a cada video; no representan una línea temporal continua de toda la clase.
+
+======================================================================
+PARTE 1/5 — Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 1/5
+https://www.youtube.com/watch?v=6m0lW2qI1bU
+
+[00:00:28–00:00:58] lag Bueno entonces en la clase anterior Yo comencé con digamos los fluidos
+
+[00:01:03–00:01:57] sean en su forma de gases o líquidos la gran diferencia entre uno y otro es en el comportamiento de la densidad como los fluidos son distribuciones de masa se les asocia una densidad que es el cociente de el volumen que ocupa un cierto elemento de masa o bien dicho Cuál es el cociente de el elemento de masa al elemento de volumen en el caso de los líquidos la densidad es Im adamente
+
+[00:02:01–00:02:55] constante quiere decir que un determinado elemento de masa tiene siempre la misma cantidad de volumen asociada O sea no se los puede comprimir el cociente de la masa al volumen es una constante prácticamente constante son casi incompresibles mientras que los gases los gases la densidad de los gases no es constante puesto que son altamente compresibles o sea una determinada masa de gas puede ocupar volúmenes menores bajo los efectos de una compresión o mayores bajo los efectos de una descompresión la misma masa de gas vimos que para los fluidos la característica que tienen es la de no
+
+[00:03:06–00:03:58] soportan esfuerzos de corte los esfuerzos de corte son los que permiten que estas láminas por ejemplo que estas páginas no deslicen una sobre otra lo llamaríamos en este caso fuerzas de fricción esas fuerzas de fricción son forman parte de los llamados esfuerzos de corte yo no puedo apilar láminas de fluido porque se derrama hace falta un recipiente para que lo contenga el hecho de que no puedan soportar esfuerzos de corte hace que uno los caracterice mecánicamente de una manera ligeramente distinta a las
+
+[00:04:01–00:04:56] distribuciones de masa sólida y en ese sentido es que define la presión como el elemento de fuerza normal al elemento de área o sea si esto es un elemento de área diferencial de a considerada en el seno de un fluido el cociente de la fuerza que actúa sobre ese elemento da es lo que se conoce con el nombre de la presión fuerza por unidad de área en realidad es el diferencial de fuerza normal al área considerada y en la clase anterior
+
+[00:05:00–00:05:57] vimos que para un fluido en reposo si esto es un sistema de coordenadas con la dirección y positiva hacia abajo para que este elemento de fluido esté en reposo siendo esto y esto y + diferencial de Y si ese elemento de fluido tiene un área a nosotros calculamos yo calculé mejor dicho nosotros no ustedes no hicieron nada yo calculé que la suma de la fuerzas que el fluido que circunda este elemento considerado tiene tiene que ser
+
+[00:06:00–00:06:59] tal que lo mantengan en equilibrio entonces p por a este men p má diferencial de p por a O sea la fuerza en la cara superior menos la fuerza en la cara inferior tienen que dar como resultado vamos a escribirlo así para que me quede Para que me quede este orientado según este sistema de coordenadas la fuerza que hace la presión del líquido sobre la cara inferior que es la presión más diferencial de p este diferencial de p aparece porque intuyo que va a haber variaciones de presión con la altura entonces la fuerza neta que
+
+[00:07:03–00:07:58] actúa por la acción del líquido sobre este elemento de volumen tiene que ser tal que equilibra al peso del elemento Cuánto vale el peso del elemento Bueno ese diferencial de masa es la densidad por G por el diferencial de volumen y ese diferencial de volumen lo puedo escribir como Delta G el área por el espesor de modo que la presión más el incremento de presión con la profundidad
+
+[00:08:03–00:08:59] menos p todo por a Resulta ser igual a Delta por G por a diferencial de y muy bien el área del elemento se va y entonces me queda esto se va con esto me queda que el cambio de presión es igual a Delta la densidad del líquido por G por el diferencial de profundidad dicho en otros términos las fuerzas que ejerce el fluido que circunda a este elemento de fluido tienen que ser tales que equilib en el peso O sea la presión inferior men la presión superior por el área tiene que
+
+[00:09:02–00:09:59] ser igual al peso del elemento que lo escribo en términos de su densidad y la aceleración de la gravedad y su volumen esto que es general tiene una forma para el caso de los fluidos y otra forma para el caso de los gases Por qué Porque depende de cómo es la densidad en el Entonces perdón dije en el caso de los líquidos y en el caso de los gases para el caso de los líquidos ese Delta Es aproximadamente una constante con muy buena aproximación entonces esto que es una ecuación diferencial dp igual a Delta G de I esta ecuación encial que relaciona el cambio de
+
+[00:10:01–00:10:56] presión con el cambio de profundidad es muy fácil de integrar Por qué Y porque esto es una constante entonces la integral del diferencial de p será igual a la integral de Delta por G por diferencial de I desde I sub 0 hasta y desde y sub hasta y sub 0 es la profundidad para la cual tengo la presión p sub 0 y es la profundidad para la cual tengo la presión p y de aquí esa integral es muy sencilla la integral del diferencial me va a quedar el incremento p - p sub 0 = como esto es una constante fíjense son líquidos esto sale fuera y me queda Delta G por la integral de diferencial y
+
+[00:11:00–00:11:56] que es y - y sub 0 dicho en otros términos la presión en un punto cualquiera es la presión en el punto de coordenada y sub 0 más Delta G * y - y sub 0 Y esto es general y esto es lo que se conoce como el teorema general de la hidr para el caso de líquidos no de gases Por qué líquidos porque yo estoy suponiendo que esta densidad que es constante sale fuera del integral lo puedo escribir de otra manera como es habitual A veces decir bueno la presión es igual a la presión en un punto más la densidad por G por la
+
+[00:12:01–00:12:57] diferencia de profundidades o de altura el y - y sub 0 Ah si lo quiero llamar H donde esto es la distancia entre el punto en el cual la presión vale p sub 0 y el punto en el cual la presión vale p muy bien teorema fundamental de la hidrostática cuando la densidad no es constante yo hice un ejemplo en la clase anterior en el cual ponía una densidad que era proporcional que cambiaba linealmente con la presión y me dio que entonces la presión con la altura era una exponencial A diferencia de esto que la presión es lineal con la profundidad en el otro caso consider la altura porque lo hice para el caso de la atmósfera la presión es exponencial muy bien de aquí va a salir
+
+[00:13:00–00:13:57] todo el comportamiento general para fluidos en reposo qué es lo que nosotros vamos a ver los fluidos en reposo se manejan con esta expresión general de cómo va a cambiando la presión con la profundidad fíjense que la presión crece linealmente con la profundidad la presión es igual a la a la presión en un cierto nivel más el producto de la densidad del líquido por G por la diferencia de nivel entre el punto donde estoy calculando la presión y el punto superior bien entonces utilizamos eso vimos este los tubos en U Cómo era que yo podía calcular la densidad de líquidos inmiscibles y
+
+[00:14:01–00:14:57] llegamos al llamado principio de Arquímedes se lo llama principio pero es nada más que una consecuencia de el comportamiento de los fluidos en equilibrio cuando las cosas no cuando no había una buena teoría para deducir este un resultado bueno se decía mi mi resultado observacional es tal que satisfase esta esta aseveración que voy a hacer ahora un segundo voy a apagar esta cosa
+
+[00:15:10–00:15:57] aquí en este principio entre comillas de Arquímedes reside gran parte de las dificultades que históricamente demuestran tener los estudiantes con el manejo de los fluidos insisto estáticos estos van a ser fluidos tal que están permanentemente en estado de equilibrio el argumento se refiere a la presión integrada sobre un cuerpo sumergido Entonces yo antes de considerar un cuerpo sumergido les voy a
+
+[00:16:00–00:16:59] pedir que hagan un ejercicio de abstracción y piensen que este volumen raro que yo estoy dibujando acá lo pongo raro para enfatizar que es arbitrario yo imagino el líquido que está aquí adentro lo imagino lo delimito con esa línea Entonces pienso que ese líquido que está ahí dentro está sometido a una cierto estado de presión hay fuerzas por unidad de área Por qué Y bueno Porque el otro líquido lo empuja Y por qué lo empuja y lo empuja para que esté en equilibrio porque si no fuera así este pedazo de líquido se me caería con la aceleración de la gravedad Entonces yo tengo que admitir que el
+
+[00:17:03–00:17:57] estado de presión distribuida en el seno del líquido que da lugar a fuerzas que son normales a la superficie porque de lo contrario como el líquido no puede soportar esfuerzos de corte o fuerzas de fricción si esta fuerza que el líquido hace sobre el líquido tuvieran componentes tangenciales el estaría moviendo cosa que no ocurre porque estoy hablando de un líquido en estado de equilibrio entonces la fuerzas que el fluido hace sobre el fluido circundante sobre el fluido que yo imaginé que está acá dentro tienen que ser normales no pueden tener componente tangencial entonces me puedo pasar todo el día flechas como comprenderán lo que
+
+[00:18:00–00:18:59] quiero hacerles notar al poner tantas flechitas es que todo el líquido exterior a mi líquido seleccionado participa ya voy a terminar participa en mantener a esa cosa seleccionada que no es más que una masa de líquido en equilibrio luego la suma de todas estas fuerzas porque es presión distribuida en última instancia ha fuerza por unidad de área tienen que ser tales Que equilibran qué cosa y el peso de esto porque si no lo equilibraran se estaría cayendo se dan cuenta reflexion en un momento tengo una masa de líquido en equilibrio si está en equilibrio cualquier porción
+
+[00:19:02–00:19:56] de líquido esta rara que me dibujé también está en equilibrio de lo contrario tendría corrientes en el líquido no las tengo bueno entonces eso está en equilibrio Si eso está en equilibrio todas las fuerzas que recibe por la acción del fluido circundante lo mantienen en equilibrio cualquiera sea su forma de modo que hay un sistema de fuerzas que provienen del estado de presión que yo ya sé que no es constante porque la presión cambia con la profundidad Ese Conjunto de fuerzas dado por el estado de presión que cambia con la profundidad hace que esta cosa de forma arbitraria esté en equilibrio conclusión Cuánto vale la suma de todas estas fuerzas la
+
+[00:20:00–00:20:58] suma de todas esas fuerzas elementales A qué tiene que ser igual digan algo todo lo que puede pasar es que esté mal tiene que ser el peso de lo que está dentro tiene que ser igual el peso de esta cosa si no se estaría cayendo la cosa entonces la suma de todas esas fuerzas A qué tiene que ser igual al peso de esa cosa Cuánto pesa esa cosa esa cosa pesa su masa por G Pero cuál es la masa que tengo ahí adentro la masa que tengo allí adentro es la densidad de líquido por G por el volumen de esa cosa Sí entonces cualquier volumen de líquido recibe una
+
+[00:21:06–00:21:55] fuerza que tiene que equilibrar el peso de ese líquido y que está dirigida en qué dirección está dirigida en la dirección vertical o sea en la dirección si esto es J está en la dirección - j o sea esta fuerza Está hacia arriba esa fuerza se llama el empuje la fuerza de empuje es el resultado de lo que todo el líquido le hace a una parte de líquido para que esté en equilibrio y es absolutamente independiente de la forma para cualquier forma elegida va a funcionar Igual muy bien entonces ahora sigamos con nuestro
+
+[00:22:01–00:22:58] experimento esto que estamos haciendo es importantísimo desde el punto de vista científico estamos haciendo un experimento pensado no lo estamos haciendo pero estamos pensando a través de toda nuestra experiencia con esta forma de la materia que se llaman los fluidos qué ocurre hay ejemplos en la historia de la física Gloriosos hechos con esto era lo que hacía el gran Alberto Einstein lo que él llamaba los gedanken experimenten gedanken quiere decir pensado en alemán claro como él no podía hacer experimentos Porque nada se movía tan rápido como para hacer correcciones relativistas pensaba las situaciones Entonces desde el punto de vista de
+
+[00:23:00–00:23:55] Procedimientos científicos es importantísimo pensar la situación pensar el experimento aún sin necesidad de tener que hacerlo Entonces yo creo que como ustedes no dijeron nada en contra todos están de acuerdo con que esa masa de líquido recibe del resto del líquido una fuerza de abajo hacia arriba que equilibra su peso muy bien ahora viene la otra parte esa fuerza se la llama e el empuje ahora viene la otra parte ahora supongamos que mediante una un procedimiento ingenioso que no viene al caso yo saco el líquido de acá dentro
+
+[00:24:00–00:24:58] una forma de sacar el líquido de aquí adentro es meter acá un cuerpo que tiene esta forma un pedazo de metal que tiene esta forma si yo meto dentro del líquido un pedazo de metal que tiene esa forma evidentemente el líquido lo deja pasar el líquido se desplaza y el volumen que antes ocupaba el ahora lo ocupa la cosa que metí supónganse que yo me fabrico una botella con esta forma o una lata entonces estas fuerzas van a seguir siendo las mismas porque de qué dependen dependen de que hay líquido y dependen de la altura o de la posición si ustedes quieren con respecto un nivel de referencia quiere decir que este juego
+
+[00:25:01–00:25:59] de fuerzas va a seguir existiendo y este juego de fuerzas da que sobre este cuerpo se está aplicando una fuerza resultante que es igual al peso de qué del líquido que estaba y ahora ya no está quiere decir que esta cosa va a recibir hacia arriba una fuerza que es igual al peso del líquido desalojado por la cosa ya sé que cuando introduzco el objeto como hay líquido desalojado este nivel va a aumentar ya lo sé pero en última instancia las fuerzas de líquido lo que van a hacer es equilibrar el peso del líquido desalojado ese peso de líquido
+
+[00:26:02–00:26:58] desalojado puede ser mayor que el peso de lo que yo estoy metiendo supongan que lo que estoy metiendo es una lata Entonces qué va a pasar como esa fuerza va a ser mayor que el peso de la cosa que estoy metiendo que no importa si es maciza o si es hueca el líquido no se da cuenta en la medida que no penetre Entonces qué va a pasar esto que tiene un cierto peso va a recibir de abajo hacia arriba una fuerza que es igual al peso del líquido desalojado Entonces qué puede pasar puede pasar que esa fuerza que es el empuje sea mayor que el peso de la cosa que he metido Entonces qué pasa si el empuje es mayor de la cosa que he
+
+[00:27:05–00:27:58] metido sube Por qué Y porque esta fuerza es mayor que esta Entonces qué pasa se acelera y sube para arriba y tiende a qué a flotar muy bien pero entonces cómo es la cosa sigue subiendo y sigue subiendo y se pone en órbita no no Por qué no Ahora no voy a Bueno Voy a ver intentar dibujar la misma cosa no por qué esta fuerza depende de este volumen y este volumen es el volumen sumergido el volumen que da está dentro del seno del de modo que cuando el cuerpo esté por
+
+[00:28:07–00:28:58] acá ahora estas fuerzas actúan para mantener en equilibrio esta cantidad de líquido desalojado que es menor que el anterior luego el ha disminuido y el empuje va a seguir disminuyendo hasta que se equilibre con el peso Entonces esto es lo que se llama una condición de flotación el empuje equilibra al peso y elero flota Qué pasa si el empuje es menor que
+
+[00:29:02–00:29:56] el peso el cuerpo se hunde y Qué pasa si el empuje es igual al peso Bueno pues tengo el cuerpo en un estado de equilibrio en el seno del líquido con su peso controlado por el empuje Entonces el famoso principio de Arquímedes que dice todo cuerpo sumergido en un líquido recibe una fuerza de empuje de abajo hacia arriba igual al peso del líquido desalojado dice esto el peso del líquido desalojado V es el volumen sumergido que es el que determina el líquido desalojado y Delta es la densidad del líquido entonces
+
+======================================================================
+PARTE 2/5 — Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 2/5
+https://www.youtube.com/watch?v=uwbC5XCwzho
+
+[00:00:00–00:00:55] ¿Cuándo voy a tener una condición de flotación? Bueno, cuando el empuje sea igual al peso. Ajá. ¿Qué es el empuje? Es el peso del líquido desalojado. Díganselo, repítanselo insistan en eso. Recenlo por la noche. Es el peso del líquido desalojado, no el peso del cuerpo. El empuje no depende de lo que yo meta si es pesado o si es liviano. El empuje depende del líquido que yo desalojo al meter algo. Ese líquido que yo desalojo pesaba y estas fuerzas lo tenían en equilibrio. Siguen estando y miden, todas juntas, el
+
+[00:01:00–00:01:59] peso del líquido que estaba allí, que ya no está más. Hay otra cosa, pero esas fuerzas siguen sumando el peso del líquido desalojado. La condición de flotación se da cuando el empuje equilibra el peso de la cosa que he metido. ¿Cuánto vale el empuje? Vale el peso del líquido desalojado, o sea, la densidad del líquido que la voy a llamar delta por G por el volumen desalojado o, si ustedes quieren, el volumen de cuerpo hundido. Está bien llamarlo desalojado porque es el volumen que antes ocupaba el líquido y ya no lo ocupa más porque lo sacaron para fuera. Eso tiene que ser igual al peso del cuerpo. Pero el peso del cuerpo lo puedo escribir como la densidad del cuerpo por el volumen cuerpo por g.
+
+[00:02:05–00:02:59] Sí, acá. Quiere decir que la condición de flotación es que la densidad del líquido por el volumen desalojado o sumergido sea igual a la densidad del cuerpo por el volumen del cuerpo. Norma Un segundo, normalmente el volumen del cuerpo va a ser, si está flotando, mayor que el volumen desalojado. Luego esta condición se va a dar cuando la densidad del cuerpo sobre, un segundo, la densidad del líquido sea igual al volumen del cuerpo sobre
+
+[00:03:01–00:03:58] el volumen desalojado. Y vamos a analizar brevemente qué quiere decir esto. El volumen del cuerpo va a ser mayor que el volumen desalojado. Luego la densidad del cuerpo tiene que ser menor que la densidad del líquido cosa que ocurre para un cuerpo en flotación. ¿Qué cosa flota? Una cosa cuya densidad sea menor que la densidad del líquido. ¿Perdón? Esto es la densidad del líquido por el volumen desalojado, la densidad del cuerpo por el volumen del cuerpo. Luego d por el volumen desalojado tiene que ser la
+
+[00:04:01–00:04:58] densidad del cuerpo por el volumen del cuerpo. G se va. O sea, que la densidad del cuerpo sobre delta la densidad del cuerpo sobre delta es al revés disculpen, es el Gracias, sí. Es el volumen desalojado sobre el volumen del cuerpo. Cuando esto Lo que pasa es que cuando uno ya tiene la idea de lo que va a ocurrir, lo dice casi sin mirar. El cuerpo tendrá un volumen o dará lugar a un volumen desalojado que cuando flota es menor o igual que el volumen del cuerpo. Luego la densidad del cuerpo tiene que ser menor o igual que la densidad del líquido, ¿hm? La condición de flotación es que el volumen desalojado sea menor o igual que el volumen del cuerpo.
+
+[00:05:01–00:05:55] ¿Cuándo el volumen desalojado es igual al volumen del cuerpo? Y bueno, en esta condición que flote en esta condición. Coincide el volumen desalojado con el volumen del cuerpo. La condición de flotación donde una parte del cuerpo está por arriba del nivel de líquido esta es que el volumen del cuerpo es mayor que el volumen desalojado. Entonces, eso ocurre cuando la densidad del cuerpo es menor que la densidad del líquido. Entonces ¿qué cosas van a flotar en agua? Todo lo que tenga una densidad menor que la del agua, que es 1 g por centímetro cúbico
+
+[00:06:00–00:06:57] 1 kg cada 1 kg por litro o 1 t por metro cúbico, esa es la densidad del agua. ¿Ah? Cualquier cosa que tenga una densidad menor, la madera el hielo el aceite ¿qué va a hacer? Va a flotar en agua precisamente porque el empuje equilibra al peso sumergido perdón, el empuje es mayor que el peso sumergido, de modo que el cuerpo asoma a la superficie y el empuje equilibra el peso con solo una parte de líquido desalojado. Y esa es la condición de flotación. Que deriva del llamado principio de Arquímedes.
+
+[00:07:04–00:07:17] Arquímedes no sabía nada de Newton ni de la suma de las fuerzas aplicadas ni de que el equilibrio se da cuando la fuerza neta es cero, etcétera, etcétera. entonces vamos a hacer algunos ejemplos.
+
+[00:08:09–00:08:55] Un segundo. Te Enseguida te voy a escuchar. Ajá, te escucho. ¿Cómo? ¿Que si puedo repetir qué? El empuje es el peso del líquido desalojado. ¿De qué depende? De la densidad del líquido y del volumen hundido. El volumen desalojado es el volumen de lo que yo metí dentro. Meto una cosa, el líquido se corre, ¿verdad? Entonces, el empuje es el peso
+
+[00:09:00–00:09:59] del líquido desalojado. . Entonces tengo un cuerpo de densidad delta C de cuerpo metido en un líquido de densidad delta. ¿Cuál es Podemos hacerlo como un ejemplo. ¿Cuál es el volumen hundido? Vamos a hacerlo como un ejemplo.
+
+[00:10:07–00:10:59] Supónganse, para fijar ideas, que esto es un cubo de un material que tiene esta densidad y que flota en un líquido de densidad delta. Yo pregunto, ¿cuál es el volumen hundido? Bueno, vamos a ver. Si está flotando, el peso está equilibrado por el empuje. Muy bien. Si flota, el peso está equilibrado por el empuje, o lo que es lo mismo, el empuje menos el peso igual a cero. Muy bien. ¿Cuánto es el peso? Es la masa por la gravedad. Y el empuje ¿qué es?
+
+[00:11:03–00:11:57] Es el peso del líquido desalojado. . O sea, la densidad del líquido por G por el volumen desalojado. Muy bien. ¿Y MG a qué es igual? Es la densidad del cuerpo por G por el volumen del cuerpo. Y esto es igual a la densidad del líquido por G por el volumen desalojado. Muy bien, G se va. ¿Ustedes se dan cuenta que como el volumen del cuerpo es mayor que el volumen desalojado la densidad del líquido tiene que ser
+
+[00:12:00–00:12:58] mayor que la densidad del cuerpo para que esto pueda ocurrir? Entonces vamos a calcular el problema. ¿Cuánto vale el volumen hundido? Bueno, de aquí yo puedo escribir que la densidad del cuerpo del cuerpo por el volumen del cuerpo sobre la densidad del líquido es igual al volumen desalojado que es igual al volumen hundido. Si me hubieran preguntado cuánto vale esta cantidad cuánto vale este x tengo que hacer otra cuenta.
+
+[00:13:01–00:13:59] Tengo que decir, bueno, vamos a ver. La densidad del cuerpo por el volumen del cuerpo El volumen del cuerpo em vale el área por Digamos que el cuerpo es un es un paralelepípedo de área A. El área de esta parte Vamos a suponer que el cuerpo es una cosa así. Que esto es A y que esto es H. Entonces el volumen del cuerpo vale la superficie de esta cara A por H ¿verdad? Entonces eso es A por H sobre la densidad del líquido. Y el volumen
+
+[00:14:02–00:14:57] desalojado vale A. El volumen desalojado es el volumen de esta lámina de cuerpo que es el área A por el X. Esto se va con esto y entonces la parte hundida X es igual a la densidad del cuerpo por H sobre la densidad del líquido. Esto es la porción hundida. alguien me hace una pregunta. No no sé si estoy repitiendo porque me olvidé exactamente qué querías que repitiera. el volumen desalojado es el volumen de cuerpo hundido.
+
+[00:15:00–00:15:57] Es esto es el volumen desalojado. Entró el Recuerda que el líquido es incompresible. Escuchen. Recuerda, el líquido es incompresible. Si yo meto un cuerpo en un líquido, ahí donde el cuerpo entra, el líquido se va. Porque no lo puedo comprimir. Se va y obviamente sube el nivel de líquido. ¿Ah? Este volumen que entró de cuerpo es volumen de líquido desalojado. Si está el cuerpo, no puede estar el líquido. ¿Ah? Bien. Vamos con otro ejemplo parecido a este. ¿Qué parte
+
+[00:16:05–00:16:50] de un iceberg está fuera del agua. Iceberg, ustedes saben qué es un iceberg. Es una montaña de hielo, de ahí viene el nombre. Berg en alemán quiere decir colina montaña ¿? Iceberg, montaña de hielo. para hacer eso necesito saber las densidades.
+
+[00:17:00–00:17:54] Esperen un momento. Para hacer eso necesito saber las densidades del hielo y del agua de mar. Ajá. Esto es 0,92 gramos por centímetro cúbico. Es menor que la del agua. Y la densidad del agua de mar la voy a llamar M de agua de mar es igual, es un poco mayor que la del agua destilada.
+
+[00:18:09–00:18:59] El agua es, a pesar de ser tan común es paradójica porque su estado condensado, el hielo ¿ah? El hielo es agua condensada. Este su estado condensado tiene una densidad menor que la densidad del estado líquido. ¿Ah? El estado agua sólida tiene una densidad menor que el líquido. En general no es así. Y el agua de mar tiene una densidad ligeramente superior a la del agua destilada. ¿? Esa es la razón por la cual en el Mar Muerto todo el mundo flota mucho porque tiene alto contenido de sal y la densidad es mucho mayor que esta.
+
+[00:19:03–00:19:57] . Entonces, vamos a imaginar que tengo un iceberg y quiero saber qué parte está dentro del agua, qué parte está fuera. Bueno, vamos a ver, el iceberg flota en el agua. Quiere decir que el peso del iceberg es igual al empuje. Se da la situación de flotación. ¿Y cuánto vale el peso del iceberg? El peso del iceberg es la masa perdón, la densidad del iceberg, que es hielo por g por el volumen del iceberg. Y el empuje el empuje es la el peso de la cantidad de agua que
+
+[00:20:02–00:20:57] había ahí y que no hay más, porque el iceberg al meterse la quitó. Entonces este empuje es la densidad del agua de mar, la voy a llamar M por g por ¿qué volumen? Este volumen. El volumen sumergido o volúmenes alojado, como lo quieran llamar. Es lo mismo, volumen sumergido o volumen de agua desalojada. Ajá. Entonces resulta que g se va y el volumen sumergido dividido el volumen
+
+[00:21:00–00:21:49] este de hielo es igual a la densidad del hielo sobre la densidad del agua de mar. Y esto es 0,92 sobre 1 03. ¿Alguien puede hacer esa cuenta? ¿Tienen ahí una máquina para hacer esa cuenta? Si no me la copio de acá. Da 0,89.
+
+[00:22:02–00:22:55] Eso quiere decir que el volumen sumergido es igual a 0,89 por el volumen total del iceberg. Esto lo paso para acá. Quiere decir que esto es aproximadamente 0,9 del volumen del iceberg. Quiere decir que el volumen sumergido es el 90% del volumen total. Quiere decir que el volumen que emerge es el 10% del volumen total. O sea, el 90% del volumen está por debajo del agua. Bueno.
+
+[00:23:00–00:23:58] vamos a hacer otro ejemplo. mi otro ejemplo dice que un bloque Por ahora no dice qué.
+
+[00:24:02–00:24:49] Flota en agua con dos terceras partes de su volumen sumergidas. ¿Ah? Un bloque flota en agua con dos tercios de su volumen sumergido. Esto es agua. Y el mismo bloque flota en aceite con 0,90 de su volumen sumergido.
+
+[00:25:07–00:25:58] entonces dice el bloque es de madera. Entonces calcule la densidad de la madera y calcule la densidad del aceite. La aceite es menos denso que el agua ¿hm? Por eso flota en agua. Ajá. Bueno, vamos a ver esta primera condición. Si flota
+
+[00:26:00–00:26:56] es porque está en equilibrio. Si está en equilibrio es porque el peso de esta cosa se ha equilibrado con el empuje. ¿Qué es el empuje? El peso de líquido desalojado. . Entonces el peso de este cuerpo se ha equilibrado con el empuje que es el peso del líquido desalojado. El líquido desalojado pesa lo que la densidad del líquido que es agua, no le voy a poner ningún subíndice por G por el volumen sumergido o volumen desalojado. Muy bien. Quiere decir que la masa del cuerpo por G
+
+[00:27:00–00:27:56] es igual a la densidad del líquido por G por el volumen desalojado. Pero este cuerpo que tiene una masa M tiene una densidad que es la densidad de la madera, porque me dicen que es madera por G por el volumen que tiene ese bloque por el volumen de la madera. Eso tiene que ser igual a la densidad del líquido por G por el volumen desalojado. Bueno, pero el volumen desalojado es 2/3 del volumen total dice el problema. O sea, que esto es la densidad del líquido por 2/3 del volumen total del cuerpo
+
+[00:28:03–00:28:57] que lo llamé B de la madera. Bueno, entonces ya está. Entonces ya está, porque el volumen de la madera se va y entonces la densidad de la madera es igual a 2/3 de la densidad del líquido. Obviamente menor que la densidad del líquido. repito el argumento con el aceite. Es el mismo. El peso del cuerpo es igual al empuje en aceite, pero el empuje en aceite será el peso del líquido desalojado, la densidad del líquido que es la densidad del aceite
+
+[00:29:00–00:29:59] por G por el volumen desalojado. Pero el peso del cuerpo es la densidad de la madera por G por el volumen de la madera igual a la densidad del aceite por G por el volumen desalojado, que en este caso era 0,9 por el volumen de la madera. Bueno, G y G se va, el volumen de la madera se va y entonces resulta que la densidad de la madera es igual a 0,9 la densidad del aceite. Si quiero calcular la densidad del aceite tengo que tener en cuenta que la relativa a la del agua, que esto es lo
+
+[00:30:02–00:30:02] mismo que 0
+
+======================================================================
+PARTE 3/5 — Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 3/5
+https://www.youtube.com/watch?v=Gill5kVnqBg
+
+[00:00:00–00:00:34] 9 perdón esto es lo mismo que dos tercios de la densidad del agua o sea que la densidad del aceite es 0,66 dos tercios / 0,9 por la densidad del agua a instancia de la madera encima del agua
+
+======================================================================
+PARTE 4/5 — Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 4/5
+https://www.youtube.com/watch?v=8hEYXVX2wKE
+
+[00:00:25–00:00:58] vamos a hacer otro ejemplo m el el
+
+[00:01:09–00:01:58] vamos a suponer que tenemos en un líquido de densidad Delta un cuerpo una varilla en esas hundidas con una longitud L por debajo de la superficie y una longitud l pequeña por arriba de la superficie Entonces el problema dice Determine Cuál es la longitud
+
+[00:02:01–00:02:58] que queda fuera del agua sabiendo que l0 es la longitud total de la varilla y sabiendo que la densidad del cuerpo es delta c la densidad de esta cosa es la primera pregunta que hace o sea Determine cuánto queda fuera del agua o cuánto queda dentro es lo mismo porque conozco la longitud total Sabiendo Cuál es la densidad del cuerpo y la densidad del líquido bueno eso está
+
+[00:03:00–00:03:55] flotando si está flotando quiere decir que el peso es igual al empuje necesariamente está en equilibrio Cuánto vale el peso de esta cosa el peso de esta cosa Vale la densidad del cuerpo G por el volumen del cuerpo y el empuje es igual al peso del líquido que estaba acá y que ya no está más porque al meter la varilla Salió de ahí y cuánto vale el peso del líquido que estaba acá vale la densidad Delta supongamos que es agua
+
+[00:04:00–00:04:57] por G por el volumen hundido o el volumen desalojado ahora cuánto vale el volumen del cuerpo el volumen del cuerpo lo puedo escribir como el área supónganse que la varilla es una cosa así qu es un cilindro de longitud l0 o sea l má l entonces Cuánto vale el volumen de este cilindro vale el área esta esta sección o esta área
+
+[00:05:00–00:05:58] la sección por la longitud total vale la sección por la longitud Total que la llamo l0 y cuánto vale el volumen desalojado el volumen desalojado vale esa misma sección por l Entonces está G se va s se va y entonces resulta que la longitud hundida es a la longitud total l es a l0 como el cociente de la densidad del cuerpo a
+
+[00:06:01–00:06:57] la densidad del líquido Cómo es la densidad del cuerpo relativa a la densidad del líquido es menor que uno el cuerpo es menos denso que el líquido puesto que está flotando entonces la longitud hundida es menor que la longitud total si lo que quiero calcular es la longitud que está por fuera bueno la longitud que está por fuera es la longitud hundida menos no al revés la longitud total menos la longitud hundida ahora la parte B Es un poco más compleja pero es interesante hacerla la parte del mismo problema yo
+
+[00:07:01–00:07:56] ya sé en estado de equilibrio Cuánto vale la longitud hundida la longitud que está por fuera puesto que conozco la longitud total y las densidades de líquido ahora vamos a suponer que este mismo cuerpo se lo hunde se lo empuja para abajo una cantidad x y el problema dice movimiento
+
+[00:08:03–00:08:57] resultante yo tengo una cosa que flota así y ahora la undo una cantidad x y voy a describir el movimiento resultante vamos a suponer que Aquí está el centro de masa del cuerpo porque si flota si flota necesariamente la densidad del cuerpo tiene que ser más chica que la densidad del líquido si no las cosas no flotan Por qué Piénsalo sin ninguna ecuación en la cabeza si flota es
+
+[00:09:00–00:09:59] porque el empuje está equilibrando el peso el empuje es el peso de los sumergido Perdón no el empuje es el peso del líquido desalojado ese peso tiene que equilibrar el peso total del cuerpo que tiene un volumen mayor quiere decir que la densidad del cuerpo tiene que ser menor Acá está lo hundido es a lo total como la densidad del cuerpo dividida la densidad del líquido para que una cosa flote Recuerda la condición de flotación hay un volumen hundido y un volumen total bueno eso se da cuando el empuje está equilibrando el peso quiere decir que necesariamente la densidad del cuerpo tiene que ser menor que la densidad del
+
+[00:10:01–00:10:58] líquido necesariamente entonces vamos a ver si yo lo hundo una cantidad x Cuánto vale la suma de las fuerzas aplicadas la suma de las fuerzas aplicadas será igual al peso menos el empuje Y eso va a ser igual a m por a s cuando yo lo hundo una cantidad evidentemente el sistema va a dejar de estar en equilibrio Por qué bueno porque el
+
+[00:11:01–00:11:59] sistema estaba en equilibrio con una cantidad de cuerpo sumergida menor si yo ahora lo meto para dentro y lo suelto el volumen de líquido desalojado es mayor y el peso de ese volumen desalojado es el empuje como el peso de esta cosa no ha cambiado el empuje va a ser mayor y voy a tener una fuerza neta hacia arriba Sí están de acuerdo Entonces esto es igual a m * G menos el empuje que es la densidad del líquido por G por el volumen desalojado Cuánto es el volumen desalojado el volumen de alojado era el volumen que ya
+
+[00:12:07–00:12:58] tenía más x multiplicado por la sección yo tenía un volumen hundido que medía l grande y ahora lo llevé a l + x Esta es la densidad del líquido G esto es m por a pero a es la derivada segunda de y respecto al tiempo dos veces donde y es esta distancia muy bien pero aquí me queda mg Qué es mg es la densidad del
+
+[00:13:02–00:13:57] cuerpo por el volumen total del cuerpo que es l más l pequeña l más l pequeña por G por s por la sección longitud y sección menos Delta G * ls menos Delta G por
+
+[00:14:01–00:14:56] xs igual a m acá Tengo un problema de notación ya lo voy a arreglar Ya lo voy a arreglar déjeme volver a la anotación anterior de m por a ordenar un poco esto Entonces qué tengo acá sabemos que sabemos que Delta l
+
+[00:15:21–00:15:57] es igual a la densidad del cuerpo por l0 Esa era la relación entre la longitud total y la parte original hundida quiere decir que esto es l0 entonces G por s sale factor común de
+
+[00:16:04–00:16:57] todo G por s sale factor común de la densidad del cuerpo l + l que es l0 menos Delta l Delta l este G por s se va afuera menos el G menos Delta x esto es igual a m por a pero la densidad del cuerpo por l es igual a la densidad del líquido por
+
+[00:17:03–00:17:59] l quiere decir que este término se va y entonces la cosa Se me simplifica la cosa Se me simplifica porque queda que menos Delta x g * s es igual a m * a donde a es la aceleración del centro de masa de este cuerpo si el centro de masa estaba en esta posición y toda la varilla se hundió una cantidad x también el
+
+[00:18:03–00:18:59] centro de masa se hundió una cantidad x toda fue metida hacia abajo una cantidad x quiere decir que ese x yo lo puedo considerar el apartamiento del centro de masa de la posición de equilibrio original muy bien Qué es la aceleración de ese cuerpo es la aceleración del centro de masa luego esta aceleración la puedo escribir como la derivada segunda de la posición del centro de masa con respecto al tiempo dos veces Entonces qué me va a quedar fíjense me va a quedar que la derivada segunda de la posición del centro de masa con respecto al tiempo dos veces divido todo por m más del por G por
+
+[00:19:02–00:19:57] s sobre m por x es igual a 0 bien alguien identifica eso estas son características del sistema Esta es la densidad del líquido la aceleración de la gravedad la sección del objeto su masa esto es el apartamiento de la posición de equilibrio y esto es su derivada segunda al tiempo dos veces no no te no te oí
+
+[00:20:01–00:20:59] bueno porque yo estoy partiendo que la situación de equilibrio Delta por l era la densidad del cuerpo por l0 acá me queda la densidad del cuerpo por l0 menos Delta por l esto se va con esto porque yo partí de la situación de equilibrio la situación de equilibrio cuando el centro de masa estaba equilibrado Este término era igual a este término era la condición de flotación esta que es esta que es esta es esta cuando se simplifica Entonces yo pregunto qué es esto un movimiento no pero así no Así muy bien muy bien esto cuando ustedes estudiaron movimiento armónico seguro que sus
+
+[00:21:02–00:21:59] profesor les dijo la derivada segunda contra respecto al tiempo dos veces más una constante más una constante por la variable que están estudiando su movimiento igual cero esto es la ecuación de un oscilador armónico en el caso del resorte esta era la posición y esto era K sobre m esto es un resorte en líquido donde su pulsación al cuadrado que es lo mismo que 2 pi sobre el periodo es igual a la densidad del líquido por G por la sección de la varilla sobre la masa quiere decir que acabo de deducir
+
+[00:22:02–00:22:59] Cuál va a ser el periodo de oscilación cuando tengo una varilla flotando o un cuerpo flotando lo hundo un poquito Cuál va a ser la frecuencia de oscilación lo que ocurre es que en los líquidos Esta aproximación es un poco ordinaria por qué porque hay una fuerza de fricción importante que aquí no está tenida en cuenta ah así sale la fuerza de oscilación que hay en una varilla muy bien Vamos a hacer otro ejemplo vamos a
+
+[00:23:02–00:23:57] suponer que tenemos un líquido Bueno vamos a suponer que tenemos un cubo de hielo flotando en un líquido ya sabemos que el hielo tiene una densidad menor que la del líquido entonces flota Entonces ahora yo agrego líquido de modo de llevar esto hasta el nivel superior dicho en otros términos yo me fabrico este
+
+[00:24:10–00:24:56] experimento el líquido llega exactamente a la superficie del recipiente como es hielo y es agua va a llegar un momento en que se derrita Entonces mi pregunta es qué va a pasar cuando se derrita el hielo se va a derramar agua porque el agua está estrictamente al nivel del vaso qué va a pasar cuando se derrita el hielo Ah el agua llena el vaso hasta el
+
+[00:25:02–00:25:56] límite superior o sea este es el extremo del vaso ahí está la superficie del líquido y Acá hay hielo bueno más bien el hielo se va a hacer agua porque el hielo no lo voy a sacar Ah eso ya lo sé si yo agarro este hielo y lo saco Ya sé que el agua llena el hueco Y entonces qué pasa Ah con el nivel de agua va a disminuir
+
+[00:26:00–00:26:59] si yo saco el hielo el nivel de agua va a bajar Ahora qué pasa si el hielo se derrite es mi pregunta Ah por qué aj Aquí tengo dos argumentos distintos uno dice no se va a quedar igual y otro dice se va a desbordar vamos a ver eso está flotando no exactamente está flotando quiere decir que la masa de por
+
+[00:27:00–00:27:59] G está equilibrado por la densidad del agua por G por el volumen sumergido Sí muy bien Ahora la masa de hielo Esta es la densidad del hielo por el volumen total delel por G eso es igual a la densidad del agua por G por el volumen que está sumergido muy bien Yo Tacho estas G y me queda que la densidad del hielo por el volumen del hielo es igual a la densidad del agua por el volumen sumergido me queda la condición de flotación verdad lógico el peso del hielo está
+
+[00:28:03–00:28:56] equilibrado por el peso del líquido desalojado el peso del líquido desalojado es la densidad del líquido por G por el volumen sumergido Ahora yo lo que tengo que ver es lo siguiente el líquido está con este nivel y aquí ha dejado espacio para el hielo cuando el hielo se derrita y se haga agua qué volumen va a ocupar Ajá cuando el hielo se derrita y se haga agua qué volumen va a ocupar ojo ya hielo hecho agua va a ocupar un volumen qué va a serc recuerden
+
+[00:29:05–00:29:56] esto cuando el hielo se derrita y sea agua va a tener la misma masa Sí pero va a ser distinta su densidad va a ser la densidad del agua verdad entonces va a ocupar un volumen distinto al que ocupaba cuando era hielo y Cuánto vale ese volumen ese nuevo volumen vale la masa de hielo sobre la densidad del agua y cuánto era la masa de hielo la masa de hielo era la densidad de hielo por el volumen de hielo pero pero la densidad de hielo por
+
+[00:30:00–00:30:03] el volumen de hielo era la densidad del agua por el
+
+======================================================================
+PARTE 5/5 — Clase # 19 Fluidos. Principio de Arquímedes. Flotación. Ejemplos. 5/5
+https://www.youtube.com/watch?v=gw88Xvt4TCU
+
+[00:00:00–00:00:57] volumen sumergido. La densidad de hielo por volumen de hielo era la densidad del agua por el volumen perdón, la densidad del agua por el volumen sumergido. Esto dividido la densidad del agua. Luego, el nuevo volumen del hielo resulta ser exactamente el volumen sumergido. El hielo, al derretirse ocupa un volumen ¿ah? que es el volumen sumergido. todo este hielo, al derretirse, se mete acá. Se mete en ese espacio. Conclusión, el nivel de líquido no cambia.
+
+[00:01:00–00:01:59] esta es una de las dos o tres paradojas que hay con los casos de flotación. eso ocurre precisamente por las características que tiene la condición de flotación y el hecho de que el hielo, estado condensado del agua ocupa un volumen mayor que la misma masa siendo líquida. Ese es el problema cuando uno mete cosas en el freezer. Uno mete una masa de agua en el freezer y el freezer no cambia la masa. Pero al cambiar la temperatura hay un cambio de fase, se hace hielo y el volumen de hielo es mayor que el volumen de esa misma cantidad de agua. Entonces, ¿qué pasa? El hielo rompe el envase. cosa que nos ha pasado un montón de veces cuando decimos, voy a enfriar
+
+[00:02:01–00:02:59] rápido, ¿? Esta botellita de vino y el ve ¡pra! . Bueno, vamos a dejar aquí el el lunes ya voy a empezar el lunes voy a empezar con los fenómenos térmicos. Un ejemplo que pueden hacer ustedes solos, sencillísimo, es el siguiente. Supongan que a este mismo problema ahora acá le pongo una moneda. Y todo está aguantado. Tengo agua un bloque de hielo una moneda arriba el nivel del agua llega al nivel del vaso y el hielo se va a derretir.
+
+[00:03:02–00:03:09] ¿Qué pasa con el nivel de agua? Piénsenlo, no hay que hacer muchas cuentas, no hay que hacer más cuentas que esas.

@@ -1,0 +1,55 @@
+RECONSTRUCCIÓN DIDÁCTICA INFERIDA — NO TRANSCRIPCIÓN
+CLASE 21 — PARTE 2
+Trabajo del gas y enlace con la presión molecular
+Video sin subtítulos: https://www.youtube.com/watch?v=Pom4WCH4LGs
+
+CONFIANZA: Alta para el enlace entre trabajo isotérmico y presión molecular; menor para incluir un desarrollo isobárico en esta parte concreta.
+
+EVIDENCIA DISPONIBLE
+- 5ACMDGu_b7k (24:13–30:03): La parte 1 plantea trabajo en una expansión isotérmica con pistón y fuente térmica.
+  https://www.youtube.com/watch?v=5ACMDGu_b7k
+- aunTeAHOekg (00:17–02:27): La parte 3 retoma la presión del modelo molecular y la compara con pV = nRT.
+  https://www.youtube.com/watch?v=aunTeAHOekg
+- Jifip8xcG88 (04:00–14:00): La clase 20 ya desarrolla el trabajo isotérmico: respalda el método, no el contenido literal del video ausente.
+  https://www.youtube.com/watch?v=Jifip8xcG88
+
+Los tiempos anteriores pertenecen a videos disponibles, no al tramo ausente.
+
+ALCANCE
+El inicio y el final del hueco están delimitados por las partes conservadas: trabajo de expansión y modelo cinético. Las deducciones siguientes construyen ese enlace. No se recuperan las intervenciones, ejercicios ni el orden exacto del profesor.
+
+1. TRABAJO DE FRONTERA
+Adoptamos W > 0 para trabajo realizado por el gas. Un pistón de área A se desplaza dx: dV = A dx. Contra una presión exterior resistente p_ext, la fuerza es p_ext A y el trabajo es delta W = p_ext A dx = p_ext dV. Si la evolución es cuasiestática y hay equilibrio mecánico en el límite, se puede usar la presión p del gas:
+
+  W = integral de V_i a V_f de p dV.
+
+La integral es el área con signo bajo la trayectoria p–V. Expandirse produce trabajo positivo; comprimirse, negativo. Los estados inicial y final no bastan para determinar W: hace falta la trayectoria. En expansión libre contra vacío p_ext = 0 y W = 0, aunque el volumen aumente.
+
+2. EXPANSIÓN ISOTÉRMICA DE UN GAS IDEAL
+Con n y T constantes, p = nRT/V. Sustituir en la integral anterior permite sacar nRT fuera de ella:
+
+  W = nRT integral de V_i a V_f de dV/V
+    = nRT ln(V_f/V_i).
+
+El cociente dentro del logaritmo es adimensional. La expresión requiere las condiciones mecánicas anteriores. Como la energía interna del gas ideal depende solo de T, Delta U = 0. Usando Delta U = Q - W se obtiene Q = W: durante la expansión isotérmica entra el calor que compensa el trabajo realizado. Esta última conexión con la primera ley es una aclaración editorial; no demuestra que se formulara aquí con esta notación.
+
+3. COMPARACIÓN CON PRESIÓN CONSTANTE
+Como complemento didáctico, si p es constante y puede usarse como presión de frontera:
+
+  W = p(V_f - V_i) = nR(T_f - T_i).
+
+La segunda igualdad usa el gas ideal con n fijo. En el gráfico p–V el área es un rectángulo. No se aplica la fórmula logarítmica de la isoterma, porque la temperatura ahora puede variar. El tema es compatible con la descripción general de la clase, pero los extremos conservados no prueban que esta deducción estuviera en la parte 2.
+
+4. DE LOS CHOQUES A LA PRESIÓN
+Se consideran N moléculas de masa m_0 en una caja cúbica de lado L: volumen molecular despreciable, choques elásticos y movimiento sin dirección privilegiada. Una molécula con componente v_x entrega a una pared un impulso de módulo 2m_0|v_x|. Entre dos impactos con esa misma pared transcurre 2L/|v_x|. Dividir impulso entre tiempo da una fuerza media m_0 v_x²/L. Al sumar las moléculas y dividir entre el área L²:
+
+  p = (m_0/V) suma(v_x²) = (N m_0/V)<v_x²>.
+
+Por isotropía, las medias de v_x², v_y² y v_z² son iguales. Como v² = v_x² + v_y² + v_z², cada media vale <v²>/3. Con rho = N m_0/V:
+
+  p = (N m_0/3V)<v²> = (rho/3)<v²>.
+
+Esta es la expresión que retoma la parte 3. Compararla con pV = N k_B T conduce a (1/2)m_0<v²> = (3/2)k_B T, desarrollada en la continuación. Se trata de energía cinética media traslacional: no equivale necesariamente a toda la energía interna de una molécula.
+
+LO QUE NO PUEDE RESTITUIRSE
+No conocemos los datos ni las soluciones de eventuales ejercicios intermedios. Estas demostraciones estándar enlazan los contenidos observados, sin asignarles tiempos dentro de la parte ausente.

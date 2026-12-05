@@ -1,0 +1,501 @@
+Transcripción automática o manual de YouTube. Sin revisión editorial.
+Tiempos relativos al video; VTT original conservado.
+
+[00:00:10.559] vamos a suponer que tengo una
+[00:00:15.039] máquina
+[00:00:21.680] frigorífica
+[00:00:28.960] ideal
+[00:00:33.320] una máquina frigorífica ideal funciona
+[00:00:39.280] así toma una cantidad de calor a
+[00:00:43.239] temperatura t sub2 una cantidad de calor
+[00:00:47.039] q sub2 y la transfiere
+[00:00:51.600] integramente a una fuente térmica que
+[00:00:54.199] está a una temperatura
+[00:00:56.000] mayor verdad Creo que es esa la
+[00:01:04.280] creo que es a
+[00:01:09.759] ver okay Entonces vamos a calcular la
+[00:01:14.520] cantidad de las variaciones de
+[00:01:18.080] entropía en ese proceso cíclico que
+[00:01:24.360] contradice
+[00:01:26.920] el el principio de clausius
+[00:01:33.200] esto no genera cambio de entropía porque
+[00:01:36.520] es
+[00:01:37.240] cíclico y nada cíclico hace cambiar la
+[00:01:40.720] entropía porque es una función de estado
+[00:01:43.320] es como
+[00:01:44.240] u la máquina empieza y termina en el
+[00:01:47.200] mismo punto por eso la dibujo redonda
+[00:01:50.119] porque es cíclica la máquina Pero hay un
+[00:01:54.479] cambio de entropía debido a que estoy
+[00:01:56.399] sacando calor de esta fuente y estoy
+[00:01:58.920] metiendo calor en esta fuente vamos a
+[00:02:00.960] calcular cuánto
+[00:02:02.479] vale aquí es muy fácil porque este calor
+[00:02:05.439] sale a temperatura constante entonces El
+[00:02:08.520] delta s total será el Delta s de la
+[00:02:12.680] máquina cero porque es cíclica más El
+[00:02:16.360] delta s de la Fuente a temperatura t
+[00:02:20.200] sub2 más El delta s de la Fuente a
+[00:02:23.360] temperatura t1
+[00:02:26.879] Ajá Y eso cuánto es Cuánto es el cambio
+[00:02:31.000] de entropía de la Fuente que está a
+[00:02:33.640] temperatura t sub2 bueno eso será la
+[00:02:37.160] integral de las cantidades de calor
+[00:02:41.239] entregadas sobre la temperatura a la
+[00:02:44.040] cual se entregan desde dónde hasta dónde
+[00:02:46.920] en un
+[00:02:50.360] ciclo sobre la Fuente dos más la
+[00:02:54.200] integral de delta q sobre t para la
+[00:02:58.599] Fuente 1
+[00:03:01.319] pero para la Fuente dos la cantidad de
+[00:03:03.239] calor que sale esa temperatura constante
+[00:03:06.480] esta temperatura sale fuera del integral
+[00:03:08.920] quiere decir que me queda la cantidad de
+[00:03:10.640] calor que en un ciclo salió de la Fuente
+[00:03:14.280] fría Okay eso es igual a menos q sub2 y
+[00:03:19.760] A qué temperatura sale ese calor a la
+[00:03:23.360] temperatura de la
+[00:03:26.480] Fuente
+[00:03:28.680] Ajá y ahora tengo que agregar el cambio
+[00:03:32.400] de entropía de la Fuente que está a
+[00:03:34.319] temperatura uno ese cambio de entropía
+[00:03:37.599] será esta
+[00:03:40.360] integral de ingreso de calor a
+[00:03:44.560] temperatura constante que sale fuera del
+[00:03:46.760] integral y esa temperatura constante es
+[00:03:50.599] t1 que es la
+[00:03:55.280] temperatura bueno no quiere t1 la
+[00:03:59.040] temperatura de la Fuente caliente y cuál
+[00:04:01.599] es el calor que entra y el calor que
+[00:04:04.200] entra el primer principio dice que tiene
+[00:04:06.360] que
+[00:04:07.920] ser q
+[00:04:09.920] sub2 porque acá no entra trabajo y la
+[00:04:12.720] energía se tiene que conservar si de
+[00:04:14.920] aquí sale este calor la máquina no se
+[00:04:16.799] queda con nada porque es cíclica aquí
+[00:04:20.079] tengo que tener el calor que salió de
+[00:04:22.040] esta otra okay Y a qué es igual
+[00:04:26.560] esto Esto es igual eh
+[00:04:30.520] Perdonen voy a seguir acá esto es igual
+[00:04:33.360] a q
+[00:04:35.320] sub2
+[00:04:37.600] por 1 sobre
+[00:04:40.520] t1 -
+[00:04:43.080] 1 sobre
+[00:04:45.560] T2 verdad pero t1 es más grande que
+[00:04:50.800] T2 por hipótesis es la Fuente caliente
+[00:04:55.919] t1 es más grande que
+[00:04:58.560] t2 Entonces si t1 es más grande que T2
+[00:05:02.280] este cociente es más chico que este
+[00:05:04.240] quiere decir que esto es menor que
+[00:05:07.120] cer entonces resulta que el cambio de
+[00:05:11.000] entropía de esta evolución cíclica del
+[00:05:15.039] sistema más el
+[00:05:16.560] entorno de esta máquina que
+[00:05:20.600] contradice el principio de clausius es
+[00:05:24.199] negativa el sistema más entorno da
+[00:05:27.039] cambio de entropía negativa y yo dije
+[00:05:30.520] que no era así que el segundo principio
+[00:05:33.639] de la termodinámica Establece que en las
+[00:05:37.400] evoluciones
+[00:05:39.199] reversibles el cambio de entropía del
+[00:05:41.600] sistema más el entorno es cero y el
+[00:05:44.199] cambio de entropía del sistema más el
+[00:05:48.520] entorno en el caso Irreversible es
+[00:05:50.800] positivo Acá tengo un sistema
+[00:05:55.160] cíclico tal que el cambio de entropía
+[00:05:58.000] total lo que se llama el
+[00:06:00.360] entre comillas es como si mi universo
+[00:06:02.919] fuera solo esto es negativo
+[00:06:06.599] a contradicción con el segundo principio
+[00:06:09.319] de la termodinámica en su tercera forma
+[00:06:12.400] Por qué Y porque estoy trabajando con
+[00:06:15.120] una máquina que contradice el segundo
+[00:06:17.120] principio de la termodinámica en la
+[00:06:19.560] forma No importa si es la primera O la
+[00:06:22.000] segunda en la forma de máquina
+[00:06:23.759] frigorífica o sea otra vez una
+[00:06:26.880] contradicción a un enunciado implica una
+[00:06:29.960] contradicción al otro
+[00:06:45.880] enunciado
+[00:06:49.080] Bueno muy bien
+[00:06:53.800] Ah a
+[00:06:57.440] ver qué pasa en el otro caso qué pasa
+[00:07:01.639] con una máquina de Kelvin A ver vamos a
+[00:07:17.280] ver vamos a suponer una
+[00:07:20.319] máquina
+[00:07:28.319] térmica
+[00:07:43.800] Ajá cómo funciona una máquina térmica
+[00:07:47.000] ideal de esas que no hay
+[00:07:50.680] funciona con una sola
+[00:07:54.680] fuente tomando de ahí una cierta
+[00:07:57.440] cantidad de calor
+[00:08:02.120] y la máquina la transforma íntegramente
+[00:08:05.440] en
+[00:08:07.639] trabajo esa es una máquina térmica ideal
+[00:08:10.639] que contradice el segundo principio de
+[00:08:12.479] la termodinámica en la
+[00:08:15.800] versión bueno máquina térmica o en la
+[00:08:18.840] versión Kelvin si ustedes
+[00:08:21.599] quieren Bueno vamos a ver cuál es el
+[00:08:24.639] cambio de
+[00:08:26.319] entropía de todo esto
+[00:08:29.759] Cuál es el cambio de entropía de esa
+[00:08:33.599] evolución cambio de entropía de esa
+[00:08:35.800] evolución para la máquina es cero porque
+[00:08:38.760] es un proceso
+[00:08:42.039] reversible más el cambio de entropía de
+[00:08:44.839] la única fuente que
+[00:08:52.640] hay entonces esto es cero por
+[00:08:56.680] cíclico y el cambio de entrop de la
+[00:09:00.880] Fuente si ese calor está saliendo
+[00:09:03.880] reversiblemente
+[00:09:05.560] esto es El delta
+[00:09:09.600] q sobre
+[00:09:11.839] t como ese calor sale a temperatura
+[00:09:16.120] constante esto sale fuera 1 sobre t1 y
+[00:09:21.440] la cantidad Total que sale en el
+[00:09:26.240] ciclo la estoy llamando sub un Sí pero
+[00:09:30.040] es negativa porque desde la Fuente es un
+[00:09:33.240] calor que sale cuando yo digo El delta s
+[00:09:36.440] total es el de la máquina que es nulo
+[00:09:38.800] por cíclico y el de la Fuente Sí pero la
+[00:09:42.440] Fuente entrega calor para la Fuente el
+[00:09:46.640] calor que sale es negativo es el que
+[00:09:49.279] ingresa la máquina pero con signo menos
+[00:09:51.640] si no hay pérdidas entonces El delta s
+[00:09:54.760] me queda menor que cer otra vez lo
+[00:09:58.120] mismo si tengo una máquina térmica que
+[00:10:01.000] contradice el segundo principio de la
+[00:10:03.120] termodinámica tengo una contradicción
+[00:10:05.519] del segundo principio de la
+[00:10:07.000] termodinámica que establece que las
+[00:10:09.920] variaciones de entropía de un sistema y
+[00:10:13.079] su
+[00:10:14.279] entorno son nulas si el proceso es
+[00:10:18.680] reversible y positivas si el proceso es
+[00:10:22.560] Irreversible esta queda negativa
+[00:10:26.040] conclusión nuevamente una máquina que
+[00:10:29.320] contradice el segundo principio en la
+[00:10:31.399] forma Kelvin contradice el segundo
+[00:10:34.040] principio con el enunciado de la
+[00:10:37.320] entropía entonces la entropía parece
+[00:10:39.920] como una función muy muy importante
+[00:10:42.760] porque en realidad es la que va a
+[00:10:47.279] establecer cómo progresan las cosas es
+[00:10:50.240] la primera vez que en la
+[00:10:53.200] física se puede decir que las cosas
+[00:10:55.800] evolucionan en un sentido la mecánica no
+[00:10:59.279] permite eso porque las ecuaciones de la
+[00:11:15.079] mecánica son simétricas en el
+[00:11:18.880] tiempo si un sistema tiene una solución
+[00:11:21.560] para el tiempo t también tiene solución
+[00:11:23.800] para el tiempo men
+[00:11:26.160] t de modo que
+[00:11:29.519] qué es lo
+[00:11:30.600] que
+[00:11:32.120] implica un sentido de evolución y
+[00:11:36.480] esto el segundo principio de la
+[00:11:40.800] termodinámica en términos de la función
+[00:11:44.519] entropía en realidad es todo lo mismo
+[00:11:46.680] por eso es que uno contradecir uno
+[00:11:49.360] contradice el otro las evoluciones se
+[00:11:51.720] van a dar en el sentido de entropía o
+[00:11:54.760] nula o en aumento de sistema más entorno
+[00:11:58.519] nunca solo del S Entonces eso es lo que
+[00:12:02.040] va a hacer eso es lo que va a marcar si
+[00:12:05.320] se quiere la flecha lo que se llama la
+[00:12:08.279] flecha del tiempo Hacia dónde
+[00:12:10.839] evolucionan las cosas y esto es tan
+[00:12:13.560] general que no solo es cómo evoluciona
+[00:12:17.079] una masa de gas es cómo evoluciona un
+[00:12:20.360] sistema bioquímico complejo como es por
+[00:12:23.920] ejemplo un ser vivo un sistema
+[00:12:26.480] bioquímico complejo como por ejemplo qué
+[00:12:29.920] s yo la la la evolución en la
+[00:12:33.320] cristalización de un conjunto de átomos
+[00:12:35.720] y moléculas eh Por eso es tan tan tan
+[00:12:38.639] tan tan central sea para la física
+[00:12:43.040] fundamental como para las aplicaciones
+[00:12:46.120] de
+[00:12:47.240] eh de la termodinámica que son son
+[00:12:50.639] abundants imas muy
+[00:12:53.959] bien Bueno entonces este yo ahora voy a
+[00:12:58.279] hacer algunos
+[00:13:27.760] ejemplos
+[00:13:45.839] dice
+[00:13:50.839] calcule la variación de
+[00:13:55.320] entropía
+[00:13:57.759] de
+[00:14:01.680] gr de
+[00:14:10.240] hielo que se
+[00:14:17.800] funden en
+[00:14:27.680] agua
+[00:14:30.320] a la
+[00:14:34.279] misma
+[00:14:43.000] temperatura entonces tengo un sistema
+[00:14:46.959] que tiene
+[00:14:48.360] agua y m gr de hielo todo está en
+[00:14:53.000] equilibrio térmico a la temperatura t =
+[00:14:57.720] 12
+[00:15:00.880] Cuánto vale la variación de entropía del
+[00:15:04.959] hielo y del sistema en
+[00:15:07.160] general Bueno qué le pasa al hielo tengo
+[00:15:10.040] m G de
+[00:15:11.959] hielo hielo hielo sólido que se funden
+[00:15:17.240] en agua qué hay que hacer para que el
+[00:15:19.639] hielo se funda en
+[00:15:22.120] agua
+[00:15:27.600] ah
+[00:15:29.519] para que el hielo se funda en agua
+[00:15:31.880] no no hay que meterle
+[00:15:36.759] calor no
+[00:15:38.759] quitarle Ah tú dices yo y quitarle claro
+[00:15:42.920] Hay que meterle calor al hielo para que
+[00:15:44.720] se funda muy bien entonces Y ese calor
+[00:15:50.120] va a entrar a temperatura
+[00:15:56.079] constante o sea Cómo calculo el aumento
+[00:16:00.279] de entropía del hielo Bueno ya sé que
+[00:16:04.240] eso es la integral de la cantidad de
+[00:16:07.399] calor
+[00:16:09.000] intercambiada dividido la temperatura a
+[00:16:12.120] la cual se produce el intercambio desde
+[00:16:14.720] el estado inicial al estado final ya voy
+[00:16:17.000] a ver sobre qué variable integro muy
+[00:16:19.639] bien pero ocurre que los cambios de fase
+[00:16:23.360] se dan a temperatura
+[00:16:26.399] constante cuando el hielo
+[00:16:29.079] la temperatura no va a cambiar todo eso
+[00:16:31.959] va a pasar a 0 grad cados verdad Muy
+[00:16:36.279] bien Entonces esto es 1 sobre t por la
+[00:16:41.040] cantidad de
+[00:16:42.399] calor requerida para fundir Qué necesito
+[00:16:46.759] para fundir necesito entregarle calor
+[00:16:50.040] cuánto
+[00:16:51.800] y la masa por el calor latente de fusión
+[00:16:56.319] que
+[00:16:57.480] son
+[00:17:03.079] 79,6 calorías por gr muy bien esa la
+[00:17:06.280] cantidad de calor que hay que entregarle
+[00:17:09.120] el hielo lo recibe y se funde qué meto
+[00:17:12.640] acá ojo no voy a meter un cero
+[00:17:16.559] eh entropía No diverge hay que meter 273
+[00:17:20.640] la temperatura de equilibrio a la cual
+[00:17:22.959] funde bueno Perfecto entonces la masa m
+[00:17:25.959] de hielo por el calor latente de fusión
+[00:17:28.480] los
+[00:17:30.080] 79,6 calorías por gramo este entre t me
+[00:17:34.320] va a dar unidades de entropía caloría
+[00:17:36.799] grado Kelvin o jou grado Kelvin como
+[00:17:39.600] quieran Okay pero esto qué esto es
+[00:17:44.000] positivo o sea hay una variación de
+[00:17:48.000] entropía del hielo positiva aumenta la
+[00:17:51.799] entropía del hielo en realidad Es lógico
+[00:17:54.559] Por qué Y porque aumenta su grado de
+[00:17:56.880] desorden antes estaba cristalizado Ah
+[00:18:01.039] con un grado de orden que se pierde
+[00:18:03.520] cuando se hace fluido cuando digo un
+[00:18:06.640] estado de orden dio un estado de orden
+[00:18:08.600] molecular un estado de orden interno que
+[00:18:11.120] ustedes todavía no lo saben caracterizar
+[00:18:13.320] pero ya va a
+[00:18:15.240] venir pero es el único cambio de
+[00:18:18.799] entropía que
+[00:18:20.400] hay no Qué
+[00:18:23.480] falta el agua por qué Porque el agua
+[00:18:27.320] participa entregando
+[00:18:30.640] calor
+[00:18:32.919] Sí para que se funda el hielo entonces
+[00:18:36.480] El delta
+[00:18:39.080] s del
+[00:18:41.960] agua a que será
+[00:18:45.039] igual el agua entrega
+[00:18:48.240] calor a temperatura constante
+[00:18:52.720] entonces este del tacú que entrega el
+[00:18:56.120] agua si no hay pérdidas tiene que ser
+[00:18:59.280] igual al que entra en el hielo siempre
+[00:19:01.480] suponiendo que no hay pérdida entonces
+[00:19:03.159] Cuánto vale el Delta l El delta s del
+[00:19:06.000] agua vale a la temperatura constante de
+[00:19:09.760] fusión los 273 o de equilibrio hielo
+[00:19:13.760] agua a la temperatura constante de
+[00:19:16.400] fusión
+[00:19:17.520] 273 el agua entrega menos
+[00:19:22.840] m
+[00:19:24.960] lf no
+[00:19:27.240] perdón
+[00:19:32.520] hay un flujo de calor del agua al hielo
+[00:19:35.520] ese calor sale del baño y se funde bien
+[00:19:41.919] y si sumo esto qué me va a dar está
+[00:19:46.520] bien tú dices No
+[00:19:50.159] sé Está bien si no se sabe no se sabe
+[00:19:53.720] Este sí está bien porque ese es un
+[00:19:56.880] proceso reversible
+[00:20:00.760] fundir
+[00:20:03.640] hielo tomando calor del agua es un
+[00:20:06.360] proceso
+[00:20:10.840] reversible
+[00:20:15.280] recíprocamente fundir hielo tomando
+[00:20:17.840] calor del agua formar
+[00:20:20.679] hielo formar hielo a partir del
+[00:20:25.480] agua también es posible basta qué para
+[00:20:29.919] formar hielo Ah tiene que para fundirlo
+[00:20:35.520] necesito entregar calor para formarlo
+[00:20:39.280] Necesito que el flujo de calor vaya al
+[00:20:41.640] agua entonces si yo tengo agua a
+[00:20:46.240] 273
+[00:20:48.080] K puedo tener hielo y agua a
+[00:20:52.360] 273k o bien más hielo y menos agua a
+[00:20:57.120] 273k
+[00:20:58.640] el fenómeno es totalmente reversible de
+[00:21:02.280] ida y de
+[00:21:05.000] vuelta y es un fenómeno a temperatura
+[00:21:07.679] constante reversible cambio de entropía
+[00:21:10.799] total
+[00:21:14.360] nulo o sea el sistema puede ir y
+[00:21:18.880] volver en ambos sentidos tanto puedo
+[00:21:22.799] tener más o menos yelo fundido con
+[00:21:27.200] intercambio térmicos de uno con otro del
+[00:21:30.840] agua hacia el hielo lo fundo del hielo
+[00:21:34.320] hacia el agua formo hielo cada vez más
+[00:21:37.440] grande y tengo cada vez menos agua la
+[00:21:40.360] suma de las entropías me va a dar
+[00:21:43.440] cero porque es un proceso
+[00:21:46.520] reversible
+[00:21:54.600] ahora
+[00:21:57.039] ahora
+[00:22:01.400] vamos a
+[00:22:11.159] suponer
+[00:22:26.960] ah
+[00:22:51.159] Ajá está la misma temperatura significa
+[00:22:53.760] que todas las moléculas tienen la misma
+[00:22:56.120] velocidad eh
+[00:22:59.039] no no no porque son dos estados físicos
+[00:23:01.840] distintos Ah V este no porque el el
+[00:23:06.400] hielo es una estructura
+[00:23:08.600] cristalina es distinto no puede suponer
+[00:23:12.159] que es un gas de de partículas que se
+[00:23:14.840] mueven al
+[00:23:16.320] azar pero este hay alguna forma de
+[00:23:19.320] conocer la proporción entre hielo y agua
+[00:23:21.360] sin
+[00:23:24.919] utiliz bueno eh el
+[00:23:30.559] veamos la proporción de hielo y
+[00:23:34.440] agua va a estar dada por tu estado
+[00:23:38.200] inicial y por el
+[00:23:41.440] hecho de saber si a este sistema le va a
+[00:23:44.799] entrar o no le va a entrar calor si este
+[00:23:47.679] sistema le entra calor externo que no es
+[00:23:50.880] exactamente lo que yo hice si a este
+[00:23:53.440] sistema le entra calor externo la
+[00:23:56.080] temperatura no cambia funde hielo si por
+[00:24:00.200] el contrario utilizo esto como fuente
+[00:24:02.559] térmica y Sale calor de aquí hay cada
+[00:24:06.279] vez más hielo y menos agua y el sistema
+[00:24:09.320] oscila su proporción de hielo y agua en
+[00:24:12.760] función de la energía térmica que entre
+[00:24:14.720] o
+[00:24:21.960] salga hagamos otra
+[00:24:26.799] cuenta
+[00:24:34.840] supongamos que tenemos m gr de
+[00:24:41.240] agua a temperatura t1 y m gr de agua
+[00:24:47.440] para simplificar las
+[00:24:49.720] cuentas a temperatura
+[00:24:53.360] T2 y las
+[00:24:56.760] mezclo
+[00:25:08.960] o sea lo mezclo y en un recipiente más
+[00:25:12.919] grande qué me va a quedar 2 m gr de agua
+[00:25:18.640] a una temperatura intermedia que va a
+[00:25:21.080] ser la temperatura
+[00:25:23.000] final Cuál va a ser la temperatura
+[00:25:26.679] final
+[00:25:28.600] hay que
+[00:25:29.480] calcularla
+[00:25:32.000] no a pesar de que ahí uno la puede sacar
+[00:25:34.760] a Ojo Pero cuál va a ser la temperatura
+[00:25:38.720] final vamos a ver cuando yo ponga estos
+[00:25:41.679] dos sistemas termodinámicos en
+[00:25:45.080] equilibrio si esto esta experiencia la
+[00:25:49.360] hago sin aporte de calor del
+[00:25:53.200] exterior la cantidad de
+[00:25:56.679] calor
+[00:25:59.760] que entrega ooc de un más la cantidad de
+[00:26:03.960] calor que cede o entrega do tiene que
+[00:26:07.120] ser Cero dich en otros
+[00:26:11.320] términos vamos a suponer para fijar
+[00:26:13.919] ideas que t1 es más grande que
+[00:26:17.880] T2 Esto está más caliente y esto está
+[00:26:21.399] más frío las mezclo vamos a suponer por
+[00:26:25.399] ahora que las masas son iguales para que
+[00:26:27.960] la cuenta me dé más sencilla si las
+[00:26:29.480] masas son distintas y las sustancias son
+[00:26:31.960] distintas ahora lo voy a mostrar
+[00:26:34.799] entonces la cantidad de calor que sale
+[00:26:37.039] de este tiene que ser a la la que entra
+[00:26:39.640] acá si no hay pérdidas Esta es la regla
+[00:26:42.919] básica de la calorimetría
+[00:26:45.679] en un recinto
+[00:26:48.320] adiabático lo que entra acá es lo que
+[00:26:50.480] sale de acá Muy bien Entonces cuál es la
+[00:26:54.760] cantidad de calor intercambiada por t1
+[00:26:58.039] es la masa 1 por la capacidad calorífica
+[00:27:02.360] 1 por la temperatura final menos la
+[00:27:08.520] inicial fíjense que si la final es
+[00:27:12.559] menor Ah Esto me va a dar negativo
+[00:27:16.480] quiere decir que q1 es negativo Sale
+[00:27:19.559] calor de q1
+[00:27:21.559] más la masa
+[00:27:23.799] dos la capacidad
+[00:27:26.520] calorífica del la sustancia 2 * t - T2 =
+[00:27:34.559] c Bueno Esta es la ecuación básica
+[00:27:37.080] general de la calorimetría
+[00:27:39.840] es la ecuación básica general de la
+[00:27:42.399] calorimetría porque no hubo Cambio de
+[00:27:44.519] fase Si hubiera tenido acá un hielo que
+[00:27:47.240] se derrite hubiera tenido que agregar m
+[00:27:51.240] por el calor de fusión o Si hubiera
+[00:27:53.880] tenido una masa de agua que vaporiza
+[00:27:56.679] hubiera tenido que agregar m por el
+[00:28:00.120] calor de vaporización Okay no los tengo
+[00:28:03.080] en este problema muy bien entonces
+[00:28:04.919] Cuánto vale la temperatura final porque
+[00:28:07.760] es lo que estoy buscando Cuánto vale la
+[00:28:10.200] temperatura de una mezcla es el primer
+[00:28:13.080] problema que estoy haciendo de esto que
+[00:28:16.240] es significativo pero es simple como la
+[00:28:19.480] cantidad de calor total tiene que ser
+[00:28:21.760] cero porque no entra ni Sale entonces si
+[00:28:25.039] yo despejo de ahí me va a quedar la
+[00:28:29.919] temperatura me va a quedar que la
+[00:28:32.039] temperatura final es fácil verlo es M1
+[00:28:38.360] c1 por t1 +
+[00:28:42.159] m2 C2 por T2 sobre
+[00:28:48.640] M1 más
+[00:28:50.799] m2 Esta es la temperatura final de una
+[00:28:53.519] mezcla fíjense que es el promedio de y
+[00:28:57.919] T2
+[00:28:59.440] pesado con las masas y las capacidades
+[00:29:05.240] caloríficas abajo Sí sí claro Ah bueno
+[00:29:08.799] está
+[00:29:09.600] bien Sí sí
+[00:29:13.399] gracias Ok Esa es la temperatura
+[00:29:17.640] final en el ejemplo sencillito que
+[00:29:20.919] propuse esto vale siempre que no haya
+[00:29:23.480] cambios de fase para la mezcla de dos
+[00:29:26.320] cosas
+[00:29:27.840] siempre la temperatura final depende de
+[00:29:30.799] las temperaturas iniciales de las masas
+[00:29:33.919] y de las capacidades caloríficas muy
+[00:29:36.600] bien Eso es lo que se llama comúnmente
+[00:29:40.200] un
+[00:29:41.559] calorímetro si las masas son iguales y
+[00:29:45.519] las capacidades caloríficas son
+[00:29:48.480] iguales eh si esto es igual a esto a
+[00:29:52.360] esto y a esto en ese caso particular
+[00:29:56.760] entonces t es el promedio de t1 + T2 2
+[00:30:04.399] si M1 c1 es igual a m2
+[00:30:10.919] C2 es lo mismo que el centro de masa de
+[00:30:13.960] dos masas igual en la mitad Ok entonces
+[00:30:17.240] Yo calculo la temperatura final de la
+[00:30:19.720] mezcla ahora cuánto vale

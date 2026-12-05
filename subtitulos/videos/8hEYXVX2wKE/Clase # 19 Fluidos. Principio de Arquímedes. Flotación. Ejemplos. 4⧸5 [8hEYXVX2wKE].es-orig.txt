@@ -1,0 +1,449 @@
+Transcripción automática o manual de YouTube. Sin revisión editorial.
+Tiempos relativos al video; VTT original conservado.
+
+[00:00:25.080] Okay vamos a hacer otro
+[00:00:28.960] ejemplo
+[00:00:48.600] m el
+[00:00:58.920] el
+[00:01:09.680] vamos a suponer que tenemos en un
+[00:01:24.840] líquido de densidad
+[00:01:28.920] Delta un cuerpo una
+[00:01:33.119] varilla en esas
+[00:01:35.880] hundidas con una longitud L por debajo
+[00:01:39.600] de la superficie y una longitud l
+[00:01:42.560] pequeña por arriba de la
+[00:01:45.399] superficie Entonces el problema dice
+[00:01:50.680] Determine Cuál
+[00:01:55.399] es la
+[00:01:58.840] longitud
+[00:02:01.560] que queda fuera del
+[00:02:08.560] agua
+[00:02:10.760] eh sabiendo que
+[00:02:13.040] l0 es la longitud
+[00:02:15.959] total de la varilla
+[00:02:19.560] y sabiendo que la densidad del cuerpo es
+[00:02:26.239] delta
+[00:02:27.400] c la densidad de esta cosa
+[00:02:36.080] es la primera pregunta que
+[00:02:39.959] hace o sea Determine cuánto queda fuera
+[00:02:44.519] del agua o cuánto queda dentro es lo
+[00:02:47.280] mismo porque conozco la longitud total
+[00:02:51.959] eh Sabiendo Cuál es la densidad del
+[00:02:54.720] cuerpo y la densidad del
+[00:02:57.239] líquido
+[00:02:58.840] bueno eso está
+[00:03:00.800] flotando si está
+[00:03:03.799] flotando quiere decir que el
+[00:03:07.560] peso es igual al
+[00:03:12.840] empuje necesariamente está en
+[00:03:17.239] equilibrio Cuánto vale el
+[00:03:20.280] peso de esta cosa el peso de esta cosa
+[00:03:24.080] Vale la densidad del
+[00:03:28.760] cuerpo
+[00:03:31.879] G por el volumen del
+[00:03:35.760] cuerpo y el empuje es
+[00:03:39.959] igual al peso del líquido que estaba acá
+[00:03:44.439] y que ya no está más porque al meter la
+[00:03:47.120] varilla Salió de
+[00:03:48.519] ahí y cuánto vale el peso del líquido
+[00:03:51.720] que estaba acá vale la
+[00:03:55.360] densidad Delta supongamos que es agua
+[00:04:00.720] por
+[00:04:01.879] G por el volumen hundido o el volumen
+[00:04:06.239] desalojado
+[00:04:09.239] OK
+[00:04:10.760] ahora cuánto vale el volumen del cuerpo
+[00:04:13.720] el volumen del cuerpo lo puedo
+[00:04:16.079] escribir
+[00:04:17.600] como el
+[00:04:21.320] área supónganse que la varilla es una
+[00:04:25.040] cosa
+[00:04:28.720] así
+[00:04:32.639] qu es un
+[00:04:35.199] cilindro de
+[00:04:37.880] longitud
+[00:04:40.160] l0 o
+[00:04:42.479] sea
+[00:04:44.680] l má
+[00:04:48.919] l entonces Cuánto vale el volumen de
+[00:04:52.000] este cilindro vale el área esta esta
+[00:04:57.600] sección o esta área
+[00:05:00.160] la sección por la longitud total vale la
+[00:05:04.400] sección por la longitud Total que la
+[00:05:10.000] llamo
+[00:05:13.360] l0 y cuánto vale el volumen
+[00:05:17.280] desalojado el volumen desalojado
+[00:05:21.199] vale esa misma
+[00:05:23.880] sección por
+[00:05:27.720] l Entonces está
+[00:05:33.479] G se va s se va y entonces
+[00:05:38.919] resulta
+[00:05:40.639] que la
+[00:05:42.600] longitud hundida es a la longitud total
+[00:05:48.800] l es a l0 como el cociente de la
+[00:05:56.080] densidad del cuerpo
+[00:05:58.639] a
+[00:06:01.240] la densidad del
+[00:06:03.440] líquido Cómo es la densidad del cuerpo
+[00:06:06.400] relativa a la densidad del líquido es
+[00:06:09.120] menor que uno el cuerpo es menos denso
+[00:06:12.840] que el líquido puesto que está
+[00:06:15.120] flotando entonces la longitud hundida es
+[00:06:19.680] menor que la longitud total si lo que
+[00:06:23.120] quiero
+[00:06:24.319] calcular es la longitud que está por
+[00:06:27.919] fuera bueno la longitud que está por
+[00:06:31.000] fuera es la longitud hundida menos no al
+[00:06:36.759] revés la longitud total menos la
+[00:06:40.039] longitud
+[00:06:48.840] hundida
+[00:06:51.199] ahora la parte B Es un poco más compleja
+[00:06:55.919] pero es interesante
+[00:06:57.840] hacerla la parte del mismo problema yo
+[00:07:01.680] ya sé en estado de equilibrio Cuánto
+[00:07:05.160] vale la longitud
+[00:07:07.879] hundida la longitud que está por
+[00:07:13.319] fuera puesto que conozco la longitud
+[00:07:16.120] total y las densidades de
+[00:07:20.080] líquido ahora vamos a
+[00:07:25.039] suponer que este mismo cuerpo se lo
+[00:07:38.599] hunde se lo empuja para
+[00:07:45.840] abajo una cantidad
+[00:07:56.720] x y el problema dice movimiento
+[00:08:03.440] resultante yo tengo una cosa que flota
+[00:08:09.639] así y ahora la undo una cantidad x y voy
+[00:08:15.280] a describir el movimiento
+[00:08:22.560] resultante vamos a suponer
+[00:08:28.440] que
+[00:08:32.279] Aquí está el centro de masa del
+[00:08:40.479] cuerpo porque si
+[00:08:45.000] flota si flota necesariamente la
+[00:08:48.839] densidad del cuerpo tiene que ser más
+[00:08:50.360] chica que la densidad del líquido si no
+[00:08:52.480] las cosas no
+[00:08:53.519] flotan Por qué Piénsalo sin ninguna
+[00:08:57.160] ecuación en la cabeza si flota es
+[00:09:00.760] porque el empuje está equilibrando el
+[00:09:03.720] peso el empuje es el peso de los
+[00:09:08.360] sumergido Perdón no el empuje es el peso
+[00:09:12.920] del líquido
+[00:09:15.839] desalojado ese peso tiene que equilibrar
+[00:09:20.160] el peso total del cuerpo que tiene un
+[00:09:22.480] volumen mayor quiere decir que la
+[00:09:25.040] densidad del cuerpo tiene que ser
+[00:09:27.079] menor Acá está
+[00:09:30.240] lo
+[00:09:31.600] hundido es a lo total como la densidad
+[00:09:36.680] del cuerpo dividida la densidad del
+[00:09:38.720] líquido para que una cosa flote Recuerda
+[00:09:41.560] la condición de
+[00:09:43.040] flotación hay un volumen hundido y un
+[00:09:45.800] volumen
+[00:09:48.399] total bueno eso se da cuando el empuje
+[00:09:51.640] está equilibrando el peso quiere decir
+[00:09:54.720] que necesariamente la densidad del
+[00:09:57.959] cuerpo tiene que ser menor que la
+[00:09:59.600] densidad del
+[00:10:01.240] líquido
+[00:10:02.959] necesariamente
+[00:10:06.480] Okay entonces vamos a
+[00:10:09.360] ver si yo lo hundo una cantidad
+[00:10:13.839] x Cuánto vale la suma de las fuerzas
+[00:10:19.160] aplicadas la suma de las fuerzas
+[00:10:21.440] aplicadas será igual al
+[00:10:27.720] peso menos
+[00:10:31.320] el
+[00:10:38.120] empuje Y eso va a ser igual a
+[00:10:43.160] m por
+[00:10:46.720] a
+[00:10:48.800] s cuando yo lo hundo una
+[00:10:53.120] cantidad evidentemente
+[00:10:55.560] el sistema va a dejar de estar en
+[00:10:58.240] equilibrio Por qué bueno porque el
+[00:11:01.880] sistema estaba en
+[00:11:03.160] equilibrio con una cantidad de cuerpo
+[00:11:06.320] sumergida
+[00:11:07.639] menor si yo ahora lo meto para dentro y
+[00:11:11.200] lo
+[00:11:13.320] suelto el volumen de líquido desalojado
+[00:11:16.560] es
+[00:11:17.839] mayor y el peso de ese volumen
+[00:11:20.839] desalojado es el empuje como el peso de
+[00:11:24.720] esta cosa no ha cambiado el empuje va a
+[00:11:27.839] ser mayor y voy a tener una fuerza neta
+[00:11:29.959] hacia arriba Sí están de acuerdo
+[00:11:33.720] okay
+[00:11:35.560] Entonces esto es igual a m *
+[00:11:41.240] G menos el empuje que es la
+[00:11:46.560] densidad del
+[00:11:50.040] líquido por
+[00:11:53.200] G por el volumen desalojado Cuánto es el
+[00:11:57.000] volumen desalojado el volumen de alojado
+[00:11:59.959] era el volumen que ya
+[00:12:07.560] tenía más x
+[00:12:11.240] multiplicado por la sección yo tenía un
+[00:12:14.760] volumen hundido que medía l
+[00:12:19.279] grande y ahora lo llevé a l +
+[00:12:24.399] x Esta es la densidad del líquido G Okay
+[00:12:27.760] esto es
+[00:12:29.880] m por a pero
+[00:12:32.839] a es la derivada segunda de y respecto
+[00:12:37.600] al tiempo dos veces donde
+[00:12:44.160] y es esta
+[00:12:49.040] distancia muy
+[00:12:51.639] bien
+[00:12:53.839] pero aquí me queda mg Qué es mg es la
+[00:12:58.120] densidad del
+[00:13:02.880] cuerpo por el volumen total del cuerpo
+[00:13:06.240] que es l
+[00:13:09.000] más l
+[00:13:20.399] pequeña
+[00:13:22.199] okay l
+[00:13:25.440] más l
+[00:13:28.120] pequeña por
+[00:13:30.160] G por s por la sección eh longitud y
+[00:13:37.760] sección
+[00:13:39.360] menos
+[00:13:41.040] Delta G *
+[00:13:44.440] ls
+[00:13:52.279] menos
+[00:13:55.639] Delta
+[00:13:57.519] G por
+[00:14:01.480] xs igual a m acá Tengo un problema de
+[00:14:06.399] notación ya lo voy a
+[00:14:23.639] arreglar Ya lo voy a arreglar déjeme
+[00:14:26.040] volver a la anotación anterior de m por
+[00:14:28.720] a
+[00:14:31.720] ordenar un poco
+[00:14:33.320] esto okay Entonces qué tengo
+[00:14:49.600] acá sabemos
+[00:14:52.680] que sabemos
+[00:14:56.480] que Delta l
+[00:15:21.000] es
+[00:15:23.519] igual a la densidad del cuerpo por
+[00:15:27.959] l0
+[00:15:30.079] Esa era la relación entre la longitud
+[00:15:33.079] total y la parte original
+[00:15:37.079] hundida quiere decir
+[00:15:39.800] que esto es
+[00:15:49.480] l0
+[00:15:55.720] entonces G por
+[00:15:57.920] s sale factor común de
+[00:16:04.600] todo G por s sale factor común de la
+[00:16:08.959] densidad del
+[00:16:10.920] cuerpo l +
+[00:16:14.680] l que es
+[00:16:21.480] l0
+[00:16:24.199] menos Delta
+[00:16:27.920] l
+[00:16:30.160] Delta l este G por s se va
+[00:16:36.199] afuera
+[00:16:41.160] menos el G menos Delta
+[00:16:47.000] x esto es igual a m por
+[00:16:53.160] a pero la densidad del cuerpo por
+[00:16:57.839] l es igual a la densidad del líquido por
+[00:17:03.720] l quiere decir que este término se va y
+[00:17:08.000] entonces la cosa Se me
+[00:17:13.319] simplifica la cosa Se me simplifica
+[00:17:15.959] porque queda
+[00:17:21.400] que
+[00:17:27.840] menos
+[00:17:29.840] Delta
+[00:17:31.559] x g *
+[00:17:36.600] s es igual a m * a donde a es la
+[00:17:42.799] aceleración del centro de masa de este
+[00:17:52.120] cuerpo si el centro de masa estaba en
+[00:17:55.400] esta posición y toda la varilla
+[00:17:59.600] se hundió una cantidad x también el
+[00:18:03.320] centro de masa se hundió una cantidad x
+[00:18:07.320] toda fue metida hacia abajo una cantidad
+[00:18:11.440] x quiere decir que ese x yo lo puedo
+[00:18:15.080] considerar el apartamiento del centro de
+[00:18:17.840] masa de la posición de equilibrio
+[00:18:20.520] original muy
+[00:18:22.360] bien Qué es la
+[00:18:24.840] aceleración de ese cuerpo es la
+[00:18:27.120] aceleración del centro de masa
+[00:18:29.520] luego esta
+[00:18:31.640] aceleración la puedo escribir como la
+[00:18:35.679] derivada
+[00:18:36.919] segunda de la posición del centro de
+[00:18:39.880] masa con respecto al tiempo dos
+[00:18:44.559] veces Entonces qué me va a quedar
+[00:18:47.080] fíjense me va a quedar que la derivada
+[00:18:49.720] segunda de la posición del centro de
+[00:18:51.720] masa con respecto al tiempo dos veces
+[00:18:54.400] divido todo por m
+[00:18:57.240] más del
+[00:18:59.280] por G por
+[00:19:02.679] s sobre
+[00:19:04.720] m por
+[00:19:08.039] x es igual a
+[00:19:17.960] 0 bien alguien identifica
+[00:19:26.039] eso estas son características del
+[00:19:28.840] sistema Esta es la densidad del líquido
+[00:19:31.960] la aceleración de la gravedad la
+[00:19:34.600] sección del objeto su
+[00:19:39.320] masa esto es el
+[00:19:42.120] apartamiento de la posición de
+[00:19:44.120] equilibrio y esto es su derivada segunda
+[00:19:47.640] al tiempo dos
+[00:19:51.720] veces no no te no te
+[00:19:57.640] oí
+[00:20:01.200] bueno porque yo estoy partiendo que la
+[00:20:03.799] situación de
+[00:20:06.480] equilibrio Delta por l era la densidad
+[00:20:10.679] del cuerpo por
+[00:20:12.159] l0 acá me queda la densidad del cuerpo
+[00:20:15.080] por l0 menos Delta por l esto se va con
+[00:20:19.080] esto porque yo partí de la situación de
+[00:20:22.720] equilibrio la situación de equilibrio
+[00:20:25.480] cuando el centro de masa estaba
+[00:20:27.640] equilibrado Este término era igual a
+[00:20:30.480] este término era la condición de
+[00:20:35.760] flotación esta que es esta que es esta
+[00:20:38.120] es esta cuando se
+[00:20:40.440] simplifica
+[00:20:43.640] Entonces yo
+[00:20:45.600] pregunto qué es
+[00:20:48.559] esto un movimiento no pero así no Así
+[00:20:54.320] muy bien muy bien
+[00:20:57.600] esto cuando ustedes estudiaron
+[00:20:59.840] movimiento armónico seguro que sus
+[00:21:02.679] profesor les dijo la derivada segunda
+[00:21:06.080] contra respecto al tiempo dos veces más
+[00:21:10.679] una
+[00:21:12.520] constante más una
+[00:21:16.400] constante por la variable que están
+[00:21:19.520] estudiando su movimiento igual cero esto
+[00:21:23.120] es la ecuación de un oscilador
+[00:21:25.360] armónico en el caso del resorte
+[00:21:30.120] esta era la posición y esto
+[00:21:34.520] era K sobre
+[00:21:37.840] m esto es un resorte en líquido donde
+[00:21:42.640] su pulsación al cuadrado que es lo mismo
+[00:21:47.480] que 2 pi sobre el periodo es igual a la
+[00:21:53.240] densidad del líquido por G por la
+[00:21:56.159] sección de la varilla sobre la
+[00:21:59.080] masa quiere decir que acabo de deducir
+[00:22:02.559] Cuál va a ser el periodo de
+[00:22:04.720] oscilación cuando tengo una varilla
+[00:22:07.279] flotando o un cuerpo flotando lo hundo
+[00:22:11.080] un poquito Cuál va a ser la frecuencia
+[00:22:13.799] de oscilación lo que ocurre es que en
+[00:22:16.520] los líquidos Esta aproximación es un
+[00:22:20.000] poco ordinaria por qué porque hay una
+[00:22:23.440] fuerza de fricción importante que aquí
+[00:22:25.559] no está tenida en cuenta ah Okay así
+[00:22:29.760] sale la fuerza de
+[00:22:32.799] oscilación que hay en una
+[00:22:36.440] varilla muy bien Vamos a hacer otro
+[00:22:57.440] ejemplo
+[00:22:59.559] vamos a
+[00:23:02.919] suponer que tenemos un
+[00:23:09.039] líquido
+[00:23:11.960] Bueno vamos a suponer que tenemos un
+[00:23:15.039] cubo de
+[00:23:27.440] hielo
+[00:23:30.120] flotando en un
+[00:23:36.360] líquido ya sabemos que el hielo tiene
+[00:23:38.640] una densidad
+[00:23:39.840] menor que la del líquido entonces
+[00:23:43.679] flota Entonces
+[00:23:46.440] ahora yo agrego
+[00:23:49.120] líquido de modo de llevar esto hasta el
+[00:23:53.760] nivel
+[00:23:54.799] superior dicho en otros
+[00:23:57.440] términos yo me fabrico este
+[00:24:10.240] experimento el líquido
+[00:24:15.039] llega
+[00:24:19.240] exactamente a la superficie del
+[00:24:26.679] recipiente como es hielo y es agua va a
+[00:24:29.679] llegar un momento en que se
+[00:24:31.360] derrita Entonces mi
+[00:24:34.200] pregunta
+[00:24:35.919] es qué va a pasar cuando se derrita el
+[00:24:40.799] hielo se va a derramar
+[00:24:43.559] agua porque el agua está estrictamente
+[00:24:47.399] al nivel del
+[00:24:50.679] vaso qué va a pasar cuando se derrita el
+[00:24:55.080] hielo
+[00:24:56.760] Ah el el agua llena el vaso hasta el
+[00:25:02.600] límite superior o sea este es el extremo
+[00:25:06.799] del vaso ahí está la superficie del
+[00:25:11.840] líquido y Acá hay
+[00:25:24.159] hielo
+[00:25:27.320] bueno
+[00:25:29.360] más bien el hielo se va a hacer
+[00:25:36.000] agua porque el hielo no lo voy a sacar
+[00:25:38.720] eh Ah eso ya lo sé si yo agarro este
+[00:25:43.600] hielo y lo
+[00:25:45.200] saco Ya sé que el agua llena el
+[00:25:49.760] hueco Y entonces qué
+[00:25:52.440] pasa Ah con el nivel de
+[00:25:56.320] agua va a disminuir
+[00:26:00.679] si yo saco el
+[00:26:02.520] hielo el nivel de agua va a
+[00:26:07.440] bajar Ahora qué pasa si el hielo se
+[00:26:10.520] derrite es mi
+[00:26:12.720] pregunta Ah por
+[00:26:27.240] qué
+[00:26:41.360] aj Aquí tengo dos argumentos distintos
+[00:26:44.520] uno dice no se va a quedar igual y otro
+[00:26:47.320] dice se va a
+[00:26:48.440] desbordar vamos a
+[00:26:51.600] ver eso está flotando no exactamente
+[00:26:55.360] está flotando quiere decir que la masa
+[00:26:57.640] de
+[00:26:59.120] por
+[00:27:00.200] G está
+[00:27:03.279] equilibrado por la densidad del
+[00:27:07.640] agua por
+[00:27:09.760] G por el volumen
+[00:27:14.559] sumergido Sí muy bien Ahora la masa de
+[00:27:19.760] hielo Esta es la densidad del
+[00:27:25.039] hielo por el volumen total delel
+[00:27:29.559] por G eso es igual a la densidad del
+[00:27:33.960] agua por G por el volumen que está
+[00:27:38.000] sumergido muy bien Yo Tacho estas G y me
+[00:27:42.320] queda que la densidad del hielo por el
+[00:27:45.399] volumen del
+[00:27:46.960] hielo es igual a la densidad del
+[00:27:51.200] agua por el volumen sumergido me queda
+[00:27:54.760] la condición de
+[00:27:56.360] flotación verdad
+[00:27:59.240] lógico el peso del hielo está
+[00:28:03.720] equilibrado por el peso del líquido
+[00:28:07.080] desalojado el peso del líquido
+[00:28:09.440] desalojado es la densidad del líquido
+[00:28:11.720] por G por el volumen sumergido Ahora yo
+[00:28:15.320] lo que tengo que ver es lo
+[00:28:16.960] siguiente el líquido está con este nivel
+[00:28:20.320] y aquí ha dejado espacio para el
+[00:28:24.039] hielo cuando el hielo se derrita y se
+[00:28:27.200] haga agua
+[00:28:28.919] qué volumen va a
+[00:28:35.159] ocupar
+[00:28:37.159] Ajá cuando el hielo se derrita y se haga
+[00:28:41.120] agua qué volumen va a ocupar ojo ya
+[00:28:45.799] hielo hecho agua va a ocupar un
+[00:28:51.840] volumen qué va a
+[00:28:54.399] serc
+[00:28:56.480] eh recuerden
+[00:29:05.360] esto cuando el hielo se derrita y sea
+[00:29:09.799] agua va a tener la misma
+[00:29:13.679] masa
+[00:29:15.440] Sí pero va a ser distinta su densidad va
+[00:29:19.679] a ser la densidad del
+[00:29:22.200] agua verdad entonces va a ocupar un
+[00:29:27.039] volumen distinto al que ocupaba cuando
+[00:29:30.399] era
+[00:29:31.880] hielo y Cuánto vale ese
+[00:29:35.120] volumen ese nuevo volumen vale la masa
+[00:29:39.720] de hielo sobre la densidad del
+[00:29:43.320] agua y cuánto era la masa de hielo la
+[00:29:48.000] masa de hielo era la densidad de
+[00:29:52.320] hielo por el volumen de
+[00:29:56.640] hielo pero pero la densidad de hielo por
+[00:30:00.200] el volumen de hielo era la densidad del
+[00:30:03.880] agua por el

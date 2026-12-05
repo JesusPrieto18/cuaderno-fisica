@@ -1,0 +1,505 @@
+Transcripción automática o manual de YouTube. Sin revisión editorial.
+Tiempos relativos al video; VTT original conservado.
+
+[00:00:00.480] [Música]
+[00:00:28.960] lag
+[00:00:40.280] Bueno entonces en la clase anterior Yo
+[00:00:44.120] comencé con
+[00:00:47.320] eh
+[00:00:49.039] digamos los
+[00:00:58.920] fluidos
+[00:01:03.519] sean en su
+[00:01:05.280] forma de
+[00:01:08.520] gases o
+[00:01:14.200] líquidos la gran diferencia entre uno y
+[00:01:19.520] otro es en el comportamiento de la
+[00:01:24.000] densidad como los fluidos son
+[00:01:26.799] distribuciones de
+[00:01:28.840] masa
+[00:01:30.560] se les asocia una densidad que es el
+[00:01:35.720] cociente
+[00:01:37.280] de el volumen que ocupa un cierto
+[00:01:41.799] elemento de masa o bien dicho Cuál
+[00:01:45.479] es el cociente de el elemento de masa al
+[00:01:50.280] elemento de
+[00:01:52.040] volumen en el caso de los líquidos la
+[00:01:57.479] densidad es Im adamente
+[00:02:01.520] constante quiere decir que un
+[00:02:04.119] determinado elemento de
+[00:02:06.320] masa tiene
+[00:02:09.520] siempre la misma cantidad de volumen
+[00:02:12.640] asociada O sea no se los puede comprimir
+[00:02:16.319] el cociente de la masa al volumen es una
+[00:02:20.440] constante prácticamente constante son
+[00:02:23.319] casi incompresibles mientras que los
+[00:02:27.280] gases los gases la densidad de los gases
+[00:02:31.319] no es
+[00:02:32.959] constante puesto que son altamente
+[00:02:35.840] compresibles o sea una determinada masa
+[00:02:39.959] de gas puede ocupar
+[00:02:42.519] volúmenes menores bajo los efectos de
+[00:02:45.400] una compresión o mayores bajo los
+[00:02:48.640] efectos de una descompresión la misma
+[00:02:51.480] masa de gas vimos que para los fluidos
+[00:02:55.239] la característica que tienen es la de no
+[00:03:06.040] soportan esfuerzos de
+[00:03:18.120] corte los esfuerzos de corte son los que
+[00:03:23.159] permiten que estas láminas por ejemplo
+[00:03:27.040] que estas páginas no deslicen una sobre
+[00:03:30.280] otra lo llamaríamos en este caso fuerzas
+[00:03:33.159] de fricción esas fuerzas de fricción
+[00:03:37.040] son forman parte de los llamados
+[00:03:39.560] esfuerzos de corte yo no puedo apilar
+[00:03:42.360] láminas de fluido porque se derrama hace
+[00:03:45.920] falta un recipiente para que lo contenga
+[00:03:48.959] el hecho de que no puedan soportar
+[00:03:51.319] esfuerzos de de corte hace que uno los
+[00:03:55.840] caracterice mecánicamente de una manera
+[00:03:58.959] ligeramente distinta a las
+[00:04:01.079] distribuciones de masa sólida y en ese
+[00:04:04.000] sentido es que define la presión
+[00:04:09.840] como el elemento de
+[00:04:12.799] fuerza normal al elemento de área o sea
+[00:04:17.639] si esto
+[00:04:21.720] es un elemento de área diferencial de
+[00:04:28.600] a
+[00:04:30.160] considerada en el seno de un
+[00:04:33.479] fluido el cociente de la fuerza que
+[00:04:37.600] actúa sobre ese elemento da es lo que se
+[00:04:41.400] conoce con el nombre de la
+[00:04:43.440] presión fuerza por unidad de
+[00:04:48.919] área en realidad es el diferencial de
+[00:04:52.880] fuerza normal al área
+[00:04:56.400] considerada y en la clase anterior
+[00:05:00.400] vimos que para un fluido en
+[00:05:14.639] reposo si esto es un sistema de
+[00:05:17.560] coordenadas con la dirección y positiva
+[00:05:20.680] hacia abajo para que este elemento de
+[00:05:24.160] fluido esté en
+[00:05:27.600] reposo siendo esto
+[00:05:30.600] y Y
+[00:05:36.800] esto y + diferencial de Y si ese
+[00:05:41.840] elemento de fluido tiene un área
+[00:05:44.639] a nosotros calculamos yo calculé mejor
+[00:05:47.880] dicho nosotros no ustedes no hicieron
+[00:05:49.479] nada yo calculé que la suma de la
+[00:05:53.360] fuerzas que el fluido que circunda este
+[00:05:57.199] elemento considerado tiene tiene que ser
+[00:06:00.080] tal que lo mantengan en equilibrio
+[00:06:04.160] entonces p por
+[00:06:09.520] a
+[00:06:11.240] este men p má diferencial de
+[00:06:17.120] p por a O sea la fuerza en la cara
+[00:06:22.919] superior menos la fuerza en la cara
+[00:06:27.400] inferior tienen que dar como resultado
+[00:06:30.599] vamos a escribirlo así para que me quede
+[00:06:34.440] Para que me quede
+[00:06:35.960] este orientado según este sistema de
+[00:06:38.960] coordenadas la fuerza que hace la
+[00:06:42.240] presión del líquido sobre la cara
+[00:06:44.720] inferior que es la presión
+[00:06:49.639] eh más diferencial de p este diferencial
+[00:06:53.520] de p aparece porque intuyo que va a
+[00:06:56.960] haber variaciones de presión con con la
+[00:06:59.800] altura entonces la fuerza neta que
+[00:07:03.960] actúa por la acción del líquido sobre
+[00:07:06.800] este elemento de volumen tiene que ser
+[00:07:09.479] tal que
+[00:07:11.160] equilibra al peso del
+[00:07:15.759] elemento Cuánto vale el peso del
+[00:07:19.400] elemento Bueno ese diferencial de masa
+[00:07:22.879] es la densidad por G por el diferencial
+[00:07:28.240] de volumen
+[00:07:32.440] y ese diferencial de volumen lo puedo
+[00:07:35.479] escribir como Delta G el área
+[00:07:42.000] por el
+[00:07:48.240] espesor de modo
+[00:07:50.599] que la presión más el incremento de
+[00:07:54.919] presión con la
+[00:07:58.319] profundidad
+[00:08:03.599] menos
+[00:08:05.599] p todo por
+[00:08:08.440] a Resulta ser igual a Delta por G por a
+[00:08:15.560] diferencial de y muy bien el área del
+[00:08:19.080] elemento se va y entonces me queda esto
+[00:08:22.720] se va con esto me queda que el cambio de
+[00:08:26.120] presión es igual a Delta
+[00:08:30.039] la densidad del líquido por
+[00:08:34.719] G por el diferencial de
+[00:08:40.719] profundidad dicho en otros términos las
+[00:08:43.479] fuerzas que ejerce el fluido que
+[00:08:47.800] circunda a este elemento de fluido
+[00:08:51.440] tienen que ser tales que equilib en el
+[00:08:53.839] peso O sea la presión inferior men la
+[00:08:59.600] presión superior por el área tiene que
+[00:09:02.880] ser igual al peso del elemento que lo
+[00:09:06.040] escribo en términos de su densidad y la
+[00:09:09.279] aceleración de la gravedad y su
+[00:09:13.480] volumen esto que es general tiene una
+[00:09:18.399] forma para el caso de los fluidos y otra
+[00:09:21.279] forma para el caso de los gases Por qué
+[00:09:24.920] Porque depende de cómo es la densidad en
+[00:09:28.720] el Entonces perdón dije en el caso de
+[00:09:31.600] los líquidos y en el caso de los gases
+[00:09:34.040] para el caso de los
+[00:09:39.959] líquidos ese Delta Es aproximadamente
+[00:09:44.640] una constante con muy buena
+[00:09:47.519] aproximación entonces esto que es una
+[00:09:50.200] ecuación diferencial
+[00:09:53.000] dp igual a Delta G de I esta ecuación
+[00:09:59.320] encial que relaciona el cambio de
+[00:10:01.640] presión con el cambio de profundidad es
+[00:10:04.000] muy fácil de integrar Por qué Y porque
+[00:10:07.560] esto es una constante entonces la
+[00:10:10.200] integral del diferencial de
+[00:10:13.320] p será igual a la integral de Delta por
+[00:10:17.880] G por diferencial de I desde I sub
+[00:10:23.320] 0 hasta y desde y sub hasta
+[00:10:28.040] y y sub 0 es la profundidad para la cual
+[00:10:32.440] tengo la presión p sub 0 y y es la
+[00:10:36.399] profundidad para la cual tengo la
+[00:10:38.160] presión p y de aquí esa integral es muy
+[00:10:41.240] sencilla la integral del diferencial me
+[00:10:44.000] va a quedar el incremento p - p sub 0 =
+[00:10:49.360] como esto es una constante fíjense son
+[00:10:52.800] líquidos esto sale fuera y me queda
+[00:10:56.720] Delta G por la integral de diferencial y
+[00:11:00.839] que es y - y sub 0 dicho en otros
+[00:11:06.360] términos la presión en un punto
+[00:11:08.959] cualquiera es la
+[00:11:11.720] presión en el punto de coordenada y sub
+[00:11:15.440] 0 más Delta G * y - y sub 0 Y esto es
+[00:11:23.240] general y esto
+[00:11:25.040] es lo que se conoce como el teorema
+[00:11:27.680] general de la hidr
+[00:11:30.839] para el caso de
+[00:11:32.320] líquidos no de gases Por qué líquidos
+[00:11:35.800] porque yo estoy suponiendo que esta
+[00:11:37.560] densidad que es constante sale fuera del
+[00:11:40.560] integral lo puedo escribir de otra
+[00:11:43.120] manera como es habitual A veces decir
+[00:11:48.040] bueno la presión es igual a la presión
+[00:11:52.880] en un punto
+[00:11:56.120] más la densidad por por G por la
+[00:12:01.160] diferencia de profundidades o de altura
+[00:12:04.720] el y - y sub 0 Ah si lo quiero llamar
+[00:12:09.839] H donde esto es la distancia entre el
+[00:12:14.079] punto en el cual la presión vale p sub 0
+[00:12:17.199] y el punto en el cual la presión vale
+[00:12:20.720] p muy bien teorema fundamental de la
+[00:12:24.000] hidrostática cuando la densidad no es
+[00:12:27.880] constante yo hice un ejemplo en la clase
+[00:12:31.000] anterior en el cual ponía una densidad
+[00:12:34.040] que era
+[00:12:36.240] proporcional que cambiaba linealmente
+[00:12:38.680] con la presión y me dio que entonces la
+[00:12:41.519] presión con la altura era una
+[00:12:43.880] exponencial eh A diferencia de esto que
+[00:12:47.600] la presión es lineal con la profundidad
+[00:12:51.000] en el otro caso consider la altura
+[00:12:53.839] porque lo hice para el caso de la
+[00:12:55.480] atmósfera la presión es
+[00:12:57.839] exponencial muy bien de aquí va a salir
+[00:13:00.360] todo el comportamiento general para
+[00:13:03.959] fluidos en reposo qué es lo que nosotros
+[00:13:07.360] vamos a ver los fluidos en reposo se
+[00:13:11.320] manejan con esta expresión general de
+[00:13:14.040] cómo va a cambiando la presión con la
+[00:13:16.519] profundidad fíjense que la presión crece
+[00:13:19.839] linealmente con la profundidad la
+[00:13:22.880] presión es igual a la a la presión en un
+[00:13:26.320] cierto nivel más el producto de la
+[00:13:30.440] densidad del líquido por G por la
+[00:13:33.240] diferencia de nivel entre el punto donde
+[00:13:35.880] estoy calculando la presión y el punto
+[00:13:39.279] superior bien entonces utilizamos eso
+[00:13:43.920] vimos este los tubos en U eh Cómo era
+[00:13:49.880] que yo podía calcular la densidad de
+[00:13:54.160] líquidos no misibles
+[00:13:57.759] y
+[00:14:01.639] llegamos al
+[00:14:04.240] llamado principio de Arquímedes
+[00:14:11.000] se lo llama
+[00:14:13.720] principio pero es nada más que una
+[00:14:16.800] consecuencia de
+[00:14:18.720] el comportamiento de los fluidos en
+[00:14:22.759] equilibrio cuando las cosas no cuando no
+[00:14:25.199] había una buena teoría para deducir este
+[00:14:29.759] un resultado bueno se decía mi mi
+[00:14:32.800] resultado observacional es tal que
+[00:14:37.079] satisfase esta esta aseveración que voy
+[00:14:40.600] a hacer
+[00:14:42.040] ahora un segundo voy a apagar esta
+[00:14:57.680] cosa
+[00:15:10.160] Okay aquí en
+[00:15:13.639] este principio entre comillas de
+[00:15:16.040] Arquímedes reside gran parte de las
+[00:15:19.040] dificultades que históricamente
+[00:15:21.160] demuestran tener los estudiantes con el
+[00:15:24.560] manejo de los fluidos insisto estáticos
+[00:15:29.240] estos van a ser
+[00:15:30.920] fluidos tal que están permanentemente en
+[00:15:34.680] estado de
+[00:15:35.920] equilibrio el argumento se refiere
+[00:15:48.600] a la presión integrada sobre un
+[00:15:53.399] cuerpo
+[00:15:55.560] sumergido Entonces yo antes de
+[00:15:57.959] considerar un cuerpo sumergido les voy a
+[00:16:00.959] pedir que hagan un ejercicio de
+[00:16:03.920] abstracción y piensen que este volumen
+[00:16:07.839] raro que yo estoy dibujando
+[00:16:12.839] acá lo pongo raro para enfatizar que es
+[00:16:18.720] arbitrario yo imagino el
+[00:16:22.360] líquido que está aquí adentro eh lo
+[00:16:27.519] imagino lo delimito con esa
+[00:16:31.279] línea Entonces pienso que ese líquido
+[00:16:34.639] que está ahí dentro está sometido a una
+[00:16:37.839] cierto estado de presión hay fuerzas por
+[00:16:40.959] unidad de área Por qué Y bueno Porque el
+[00:16:43.759] otro líquido lo empuja Y por qué lo
+[00:16:46.959] empuja y lo empuja para que esté en
+[00:16:50.440] equilibrio porque si no fuera así este
+[00:16:53.680] pedazo de líquido se me caería con la
+[00:16:56.759] aceleración de la gravedad
+[00:16:59.079] Entonces yo tengo que admitir que el
+[00:17:03.040] estado de presión distribuida en el seno
+[00:17:06.679] del líquido que da lugar a fuerzas que
+[00:17:11.160] son normales a la
+[00:17:13.480] superficie porque de lo contrario como
+[00:17:15.959] el líquido no puede soportar esfuerzos
+[00:17:19.199] de corte o fuerzas de fricción si esta
+[00:17:22.559] fuerza que el líquido hace sobre el
+[00:17:24.679] líquido tuvieran componentes
+[00:17:26.880] tangenciales el estaría moviendo cosa
+[00:17:30.679] que no ocurre porque estoy hablando de
+[00:17:32.919] un líquido en estado de equilibrio
+[00:17:35.240] entonces la fuerzas que el fluido
+[00:17:38.840] hace sobre el fluido
+[00:17:42.200] circundante sobre el fluido que yo
+[00:17:45.160] imaginé que está acá
+[00:17:47.720] dentro tienen que ser
+[00:17:50.799] normales no pueden tener componente
+[00:17:54.520] tangencial entonces me puedo pasar todo
+[00:17:57.760] el día flechas como comprenderán lo que
+[00:18:00.840] quiero hacerles notar al poner tantas
+[00:18:03.799] flechitas es que todo el líquido
+[00:18:06.559] exterior a mi líquido
+[00:18:10.200] seleccionado participa ya voy a
+[00:18:13.880] terminar
+[00:18:16.440] participa en mantener a esa cosa
+[00:18:20.760] seleccionada que no es más que una masa
+[00:18:23.320] de líquido en
+[00:18:25.760] equilibrio
+[00:18:27.320] luego la suma de todas estas
+[00:18:31.440] fuerzas porque es presión distribuida en
+[00:18:35.039] última instancia ha fuerza por unidad de
+[00:18:36.960] área tienen que ser tales Que equilibran
+[00:18:41.679] qué cosa y el peso de
+[00:18:44.240] esto porque si no lo equilibraran se
+[00:18:46.880] estaría cayendo se dan
+[00:18:51.559] cuenta reflexion en un momento tengo una
+[00:18:54.360] masa de líquido en
+[00:18:57.320] equilibrio
+[00:18:59.640] si está en equilibrio cualquier porción
+[00:19:02.120] de líquido esta rara que me dibujé
+[00:19:05.280] también está en equilibrio de lo
+[00:19:07.520] contrario tendría corrientes en el
+[00:19:09.000] líquido no las tengo bueno entonces eso
+[00:19:11.679] está en equilibrio Si eso está en
+[00:19:13.799] equilibrio todas las fuerzas que recibe
+[00:19:18.159] por la acción del fluido circundante lo
+[00:19:21.400] mantienen en equilibrio cualquiera sea
+[00:19:23.760] su
+[00:19:25.080] forma de modo que hay un sistema de
+[00:19:29.440] fuerzas que provienen del estado de
+[00:19:32.280] presión que yo ya sé que no es constante
+[00:19:37.080] porque la presión cambia con la
+[00:19:41.840] profundidad Ese
+[00:19:44.480] Conjunto de fuerzas dado por el estado
+[00:19:47.400] de presión que cambia con la profundidad
+[00:19:50.919] hace que esta cosa de forma arbitraria
+[00:19:53.159] esté en equilibrio conclusión Cuánto
+[00:19:56.400] vale la suma de todas estas fuerzas la
+[00:20:00.640] suma de todas esas fuerzas
+[00:20:05.559] elementales A qué tiene que ser
+[00:20:09.520] igual digan algo todo lo que puede pasar
+[00:20:13.360] es que esté
+[00:20:16.039] mal tiene que ser el peso de lo que está
+[00:20:19.400] dentro tiene que ser igual el peso de
+[00:20:21.840] esta cosa si no se estaría cayendo la
+[00:20:25.679] cosa entonces la suma de todas esas
+[00:20:28.360] fuerzas A qué tiene que ser igual al
+[00:20:30.799] peso de esa cosa Cuánto pesa esa cosa
+[00:20:34.400] esa cosa
+[00:20:35.760] pesa su
+[00:20:37.799] masa por
+[00:20:40.120] G Pero cuál es la masa que tengo ahí
+[00:20:43.039] adentro la masa que tengo allí adentro
+[00:20:45.600] es la densidad de líquido por
+[00:20:50.039] G por el
+[00:20:52.039] volumen de esa
+[00:20:55.640] cosa Sí entonces
+[00:20:58.919] cualquier volumen de líquido recibe una
+[00:21:06.880] fuerza que tiene que
+[00:21:09.320] equilibrar el peso de ese líquido y que
+[00:21:12.559] está dirigida en qué dirección está
+[00:21:15.159] dirigida en la dirección vertical o sea
+[00:21:17.760] en la dirección si esto es
+[00:21:22.400] J está en la dirección -
+[00:21:27.039] j o
+[00:21:29.120] sea esta fuerza Está hacia arriba esa
+[00:21:33.120] fuerza se llama el
+[00:21:35.720] empuje la fuerza de empuje es el
+[00:21:40.120] resultado de lo que todo el líquido le
+[00:21:43.320] hace a una parte de líquido para que
+[00:21:46.600] esté en equilibrio y es absolutamente
+[00:21:48.880] independiente de la forma para cualquier
+[00:21:52.200] forma elegida va a funcionar Igual muy
+[00:21:55.520] bien entonces ahora sigamos con nuestro
+[00:22:01.080] experimento esto que estamos haciendo es
+[00:22:03.559] importantísimo desde el punto de vista
+[00:22:06.440] científico estamos haciendo un
+[00:22:08.400] experimento
+[00:22:10.039] pensado no lo estamos haciendo pero
+[00:22:13.600] estamos
+[00:22:14.640] pensando a través de toda nuestra
+[00:22:19.600] experiencia con esta forma de la materia
+[00:22:22.279] que se llaman los fluidos qué
+[00:22:26.960] ocurre
+[00:22:30.240] hay ejemplos en la historia de la física
+[00:22:34.000] Gloriosos hechos con esto era lo que
+[00:22:37.559] hacía el gran Alberto Einstein lo que él
+[00:22:41.200] llamaba los gedanken experimenten
+[00:22:44.000] gedanken quiere decir pensado en alemán
+[00:22:47.480] claro como él no podía hacer
+[00:22:49.080] experimentos Porque nada se movía tan
+[00:22:51.640] rápido como para hacer correcciones
+[00:22:54.320] relativistas pensaba las
+[00:22:56.960] situaciones Entonces desde el punto de
+[00:22:58.880] vista de de
+[00:23:00.600] Procedimientos científicos es
+[00:23:03.159] importantísimo pensar la
+[00:23:05.799] situación pensar el experimento aún sin
+[00:23:08.600] necesidad de tener que
+[00:23:10.600] hacerlo okay Entonces yo creo que como
+[00:23:13.400] ustedes no dijeron nada en contra todos
+[00:23:15.480] están de acuerdo con
+[00:23:18.799] que esa masa de líquido recibe del resto
+[00:23:23.120] del líquido una fuerza de abajo hacia
+[00:23:25.960] arriba que equilibra
+[00:23:28.880] su
+[00:23:29.799] peso muy bien ahora viene la otra parte
+[00:23:33.279] esa fuerza se la llama e el
+[00:23:39.400] empuje ahora viene la otra parte ahora
+[00:23:43.960] supongamos que mediante
+[00:23:46.520] una un procedimiento ingenioso que no
+[00:23:51.120] viene al
+[00:23:53.559] caso yo
+[00:23:55.400] saco el líquido de acá dentro
+[00:24:00.799] una forma de sacar el líquido de aquí
+[00:24:03.279] adentro es meter acá un cuerpo que tiene
+[00:24:07.760] esta
+[00:24:09.760] forma un pedazo de metal que tiene esta
+[00:24:13.360] forma si yo meto dentro del líquido un
+[00:24:16.000] pedazo de metal que tiene esa forma
+[00:24:18.679] evidentemente el líquido lo deja
+[00:24:21.240] pasar el líquido se
+[00:24:23.760] desplaza y el volumen que antes ocupaba
+[00:24:27.159] el
+[00:24:28.480] ahora lo ocupa la cosa que metí
+[00:24:31.919] supónganse que yo me fabrico una botella
+[00:24:34.120] con esta forma o una
+[00:24:37.679] lata entonces estas
+[00:24:42.880] fuerzas van a seguir siendo las
+[00:24:45.760] mismas porque de qué dependen dependen
+[00:24:50.000] de que hay
+[00:24:51.440] líquido y dependen de la altura o de la
+[00:24:55.240] posición si ustedes quieren con respecto
+[00:24:57.919] un nivel de
+[00:24:58.960] referencia quiere decir que este juego
+[00:25:01.399] de fuerzas va a seguir existiendo
+[00:25:04.799] y este juego de fuerzas da que sobre
+[00:25:09.159] este cuerpo se está aplicando una fuerza
+[00:25:12.440] resultante que es igual al peso de
+[00:25:16.600] qué del líquido que estaba y ahora ya no
+[00:25:22.679] está quiere decir que esta cosa va a
+[00:25:25.760] recibir hacia arriba una fuerza que es
+[00:25:29.120] igual al peso del líquido
+[00:25:32.960] desalojado por la
+[00:25:35.399] cosa ya sé que cuando
+[00:25:40.399] introduzco el objeto como hay líquido
+[00:25:44.320] desalojado este nivel va a aumentar ya
+[00:25:47.679] lo sé pero en última instancia las
+[00:25:50.360] fuerzas de líquido lo que van a hacer es
+[00:25:55.559] equilibrar el peso del líquido
+[00:25:59.240] desalojado ese peso de líquido
+[00:26:02.200] desalojado puede ser mayor que el peso
+[00:26:06.120] de lo que yo estoy metiendo supongan que
+[00:26:09.240] lo que estoy metiendo es una
+[00:26:12.039] lata Entonces qué va a pasar como esa
+[00:26:16.000] fuerza va a ser mayor que el peso de la
+[00:26:19.279] cosa que estoy metiendo que no importa
+[00:26:22.080] si es maciza o si es hueca el líquido no
+[00:26:25.320] se da cuenta en la medida que no penetre
+[00:26:28.559] Entonces qué va a pasar esto que tiene
+[00:26:31.360] un cierto peso va a recibir de abajo
+[00:26:35.120] hacia arriba una fuerza que es igual al
+[00:26:38.000] peso del líquido desalojado Entonces qué
+[00:26:40.720] puede pasar puede pasar que esa fuerza
+[00:26:43.960] que es el
+[00:26:47.840] empuje sea mayor que el peso de la cosa
+[00:26:52.200] que he metido Entonces qué
+[00:26:55.399] pasa si el empuje es mayor de la cosa
+[00:26:58.919] que he
+[00:27:05.640] metido sube Por qué
+[00:27:08.399] Y porque esta fuerza es mayor que esta
+[00:27:11.399] Entonces qué pasa se
+[00:27:13.720] acelera y sube para
+[00:27:17.200] arriba y tiende a qué a flotar muy bien
+[00:27:22.600] pero entonces cómo es la cosa sigue
+[00:27:24.480] subiendo y sigue subiendo y se pone en
+[00:27:28.960] órbita
+[00:27:30.799] no no Por qué no Ahora no voy a Bueno
+[00:27:34.919] okay Voy a ver intentar dibujar la misma
+[00:27:39.039] cosa no por
+[00:27:43.679] qué esta
+[00:27:46.000] fuerza depende de este volumen y este
+[00:27:49.679] volumen es el volumen
+[00:27:52.559] sumergido el volumen que da está dentro
+[00:27:56.320] del seno del
+[00:27:58.159] de modo que cuando el cuerpo esté por
+[00:28:07.399] acá
+[00:28:09.200] ahora estas
+[00:28:11.600] fuerzas
+[00:28:16.039] actúan para mantener en equilibrio esta
+[00:28:19.880] cantidad de líquido
+[00:28:23.000] desalojado que es menor que el anterior
+[00:28:26.360] luego el
+[00:28:28.159] ha
+[00:28:29.640] disminuido y el empuje va a seguir
+[00:28:32.440] disminuyendo
+[00:28:33.919] hasta que se equilibre con el
+[00:28:37.880] peso Entonces esto es lo que se llama
+[00:28:41.760] una condición de flotación el
+[00:28:48.519] empuje
+[00:28:50.720] equilibra al
+[00:28:55.519] peso y elero
+[00:28:58.440] flota Qué pasa si el empuje es menor que
+[00:29:02.640] el peso el cuerpo se
+[00:29:06.399] hunde y Qué pasa si el empuje es igual
+[00:29:09.640] al peso Bueno pues tengo el cuerpo en un
+[00:29:13.559] estado de equilibrio en el seno del
+[00:29:17.760] líquido con su
+[00:29:20.320] peso controlado por el
+[00:29:23.000] empuje
+[00:29:25.000] Entonces el famoso principio de
+[00:29:27.760] Arquímedes que dice todo cuerpo
+[00:29:30.480] sumergido en un líquido recibe una
+[00:29:32.799] fuerza de empuje de abajo hacia arriba
+[00:29:36.120] igual al peso del líquido
+[00:29:39.240] desalojado dice esto el peso del líquido
+[00:29:46.240] desalojado
+[00:29:48.399] V es el volumen
+[00:29:51.360] sumergido que es el que determina el
+[00:29:53.960] líquido desalojado y Delta es la
+[00:29:56.480] densidad del líquido entonces

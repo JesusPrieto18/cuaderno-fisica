@@ -1,0 +1,22 @@
+/* Extiende la tipografía, colores y controles del cuaderno. Sin animaciones. */
+.thermal-lab .thermal-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem 1.5rem;margin:1.5rem 0}
+.thermal-lab .thermal-controls>div{min-width:0}
+.thermal-lab .thermal-controls label{display:block;line-height:1.5;margin-bottom:.4rem}
+.thermal-lab .thermal-controls input,.thermal-lab .thermal-controls select{width:100%;min-height:44px;padding:.65rem;border:1px solid var(--muted,#595959);border-radius:0;background:white;color:var(--ink,#242424);font:1rem Arial,sans-serif}
+.thermal-lab input[aria-invalid=true]{border:2px solid var(--accent,#7e2836)}
+.thermal-lab [hidden]{display:none!important}
+.thermal-lab svg{display:block;width:100%;height:auto;margin:1.5rem 0 .75rem}
+.thermal-lab svg text{font:18px Arial,sans-serif;fill:var(--ink,#242424)}
+.thermal-lab .thermal-caption{font-size:1rem;color:var(--muted,#595959);line-height:1.55}
+.thermal-lab [role=status]{font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.thermal-lab nav{line-height:2}
+.thermal-lab li{margin-bottom:.6rem}
+.thermal-lab select:focus-visible,.thermal-lab input:focus-visible{outline:3px solid var(--blue,#285b70);outline-offset:4px}
+@media(max-width:540px){.thermal-lab .thermal-controls{grid-template-columns:1fr}.thermal-lab svg text{font-size:18px}}
+@media(prefers-reduced-motion:reduce){.thermal-lab,.thermal-lab *{scroll-behavior:auto;animation:none!important;transition:none!important}}
+
+.thermal-lab .thermal-plot{max-width:100%;overflow-x:auto;margin:1.5rem 0 .75rem;overscroll-behavior-inline:contain}
+.thermal-lab .thermal-plot svg{min-width:600px;margin:0}
+.thermal-lab .thermal-results{margin:0;padding-left:1.25rem}
+.thermal-lab .thermal-results li{margin:.35rem 0}
+@media print{.thermal-lab .thermal-plot{overflow:visible}.thermal-lab .thermal-plot svg{min-width:0}}

@@ -1,0 +1,39 @@
+Transcripción automática o manual de YouTube. Sin revisión editorial.
+Tiempos relativos al video; VTT original conservado.
+
+[00:00:03.360] de CA. Bueno, ese es un calor que está
+[00:00:06.520] entrando a volumen
+[00:00:09.800] constante. Si entra a volumen constante,
+[00:00:12.519] entra con CB.
+[00:00:15.040] Eh, la relación entre el calor y la
+[00:00:16.960] temperatura la da CB, o sea, va a ser la
+[00:00:21.840] integral del calor que entra en esa
+[00:00:25.960] etapa y eso va a ser desde C hasta
+[00:00:33.320] A. Y eso va a
+[00:00:35.920] ser la integral
+[00:00:38.879] de N
+[00:00:42.160] CB.
+[00:00:44.480] de T.
+[00:01:01.280] N
+[00:01:03.000] CB DT, pero ese DT es la temperatura en
+[00:01:08.680] A menos la temperatura en C, pero la
+[00:01:13.040] temperatura en C es la temperatura en B,
+[00:01:16.720] que ya la había
+[00:01:18.720] calculado. Recuerden que estaba por acá.
+[00:01:22.680] Ya la había calculado con
+[00:01:25.600] la con la ida
+[00:01:29.439] adiabática. Esta la temperatura en B la
+[00:01:32.720] calculé a partir del enlace adiabático.
+[00:01:36.040] Allá
+[00:01:37.040] está. Este es sub a * 2 a la gama - 1.
+[00:01:41.000] Okay. Entonces, esto listo en función de
+[00:01:45.360] datos y de cosas conocidas.
+[00:01:48.360] esto listo en función de datos y cosas
+[00:01:51.960] conocidas. Y entonces el trabajo
+[00:01:56.399] total es la suma de esta cantidad más
+[00:02:01.159] esa cantidad
+[00:02:04.200] negativa. Muy
+[00:02:07.319] bien. Dice, "Calcule el calor neto
+[00:02:11.239] intercambiado en cada una de las
+[00:02:14.280] evoluciones parciales, especificando si
+[00:02:17.440] entra o si sale. Lo hice.

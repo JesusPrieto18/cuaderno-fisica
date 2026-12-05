@@ -1,0 +1,144 @@
+CLASE 25: Problemas integradores de termodinámica
+
+TRANSCRIPCIÓN CON LIMPIEZA CONSERVADORA
+3/4 partes con subtítulos
+Texto completo disponible, con marcas por bloques y exclusiones administrativas registradas.
+El reconocimiento automático puede conservar errores y fórmulas orales ambiguas.
+Para la base de conocimiento corregida, consultar ../clases/clase-25.txt.
+Los tiempos son relativos a cada video; no representan una línea temporal continua de toda la clase.
+
+======================================================================
+PARTE 1/4 — Clase # 25 Máquina Térmica. Ejemplos. 1/4
+https://www.youtube.com/watch?v=V_hCFD-yr0M
+
+[00:00:04–00:00:56] siguiendo la con la secuencia de la clase anterior vamos a a repasarlo todos los conceptos de termodinámica con algunos problemas que yo seleccioné de este libro que es del mismo tipo que el texto de ustedes el holid rednik durante muchos años Fue nuestro texto de hecho lo sigue siendo porque es parecido al alas una edición un poco más antigua y con dibujos más feos pero pero el nivel del libro es un poco superior no este este problema dice así dice un mol de gas
+
+[00:01:00–00:01:56] monoatómico ideal es llevado desde un estado inicial de presión y volumen p sub cero a un estado que duplica la presión y el volumen por dos procesos diferentes por si alguno le interesa es el 41 del capítulo 26 del Holiday y resnik es el número 41 del capítulo 26 Uy la edición la cuarta edición en general los problemas no cambian con las ediciones cambian a veces el orden pero
+
+[00:02:00–00:02:58] en general la secuencia de problemas es la misma entonces dice que un mol que está a presión inicial y volumen inicial es llevado a un estado de presión 2p sub 2 B sub 0 mediante Dos Caminos Diferentes en el primero se expande isotérmicamente hasta que su volumen se duplica cuando ustedes vean esto en un en una en un parcial en un examen presten atención la expansión es isotérmica esto es un dato no Entonces se expande isotérmicamente hasta que su
+
+[00:03:00–00:03:54] volumen se duplica y luego se aumenta la presión a volumen constante hasta el estado final quiere decir que está haciendo esto desde una presión y volumen inicial se expande isotérmicamente Hasta que el volumen se duplica y luego isobáricamente se aumenta la presión a volumen constante hasta el estado final así ese es un camino el otro camino se comprime isotérmicamente hasta que su presión se duplica
+
+[00:04:14–00:04:58] se comprime isotérmicamente hasta que la presión se duplica y luego a presión constante se lo lleva al estado final o sea el estado final es el mismo en ambos casos Dice que se muestre la trayectoria Ya lo hice y que para cada parte del proceso se calcule el calor absorbido el trabajo efectuado el cambio de energía
+
+[00:05:01–00:05:59] interna y el cambio de entropía que se calcule q W el cambio de energía interna y el cambio de entropía para cada evolución Bueno entonces vamos a hacer Sí vamos a llamar e vamos a llamar esta la evolución uno la isotérmica que duplica el volumen y dos la isocora que lo lleva al doble de presión tres a esta que duplica la presión a lo largo de un camino isotérmico y
+
+[00:06:02–00:06:56] cuatro a esta que duplica el volumen a lo largo de un isobara O sea desde aquí con dos caminos distintos se va a llegar a un estado final que tiene dos b0 2 p sub 0 conviene inicialmente tener una idea de cuáles son las coordenadas de los extremos este punto se ha duplicado la presión y se ha mantenido constante la temperatura quiere decir que Perdón dije mal se duplicó el volumen se a mantenido constante la temperatura quiere decir que la presión se redujo a la mitad aquí se duplicó el volumen se duplicó la temperatura Perdón se duplicó el
+
+[00:07:00–00:07:59] volumen se duplicó la presión la temperatura se multiplicó por cuatro quiere decir que aquí necesariamente tenemos cuatro veces la temperatura inicial entonces vamos a ver para la evolución uno qué tenemos q a lo largo de 1 qué particularidad tiene es una evolución sobre un isoterma verdad Entonces si es un isoterma y Está realizando trabajo Quiere decir que el trabajo que realiza propio de esta expansión es un trabajo positivo el sistema entrega trabajo al exterior la energía interna no cambia porque la temperatura es la misma las moléculas del gas no pierden energía interna esa energía viene del hecho que al
+
+[00:08:07–00:08:54] sistema le está ingresando calor que se convierte íntegramente en trabajo mecánico Entonces ese q sub 1 es igual a la integral de p diferencial B O sea el trabajo mecánico realizado desde B sub 0 hasta 2 B sub como la presión en cada caso se mantiene como el producto de la temperatura sobre el volumen por diferencial de B esa integral me va a quedar nr t sub sub qué si t sub
+
+[00:09:00–00:09:57] por el logaritmo neperiano de 2 porque va a duplicar el volumen obviamente positivo calor que ingresa en el sistema la expansión isotérmica y el calor vamos a ver qué pasa ahora en la compresión aumenta a volumen constante no se realiza trabajo el sistema aumenta la presión qué va a pasar con la temperatura obviamente aumenta pasa de esta isoterma a esta isoterma 4 t0 se calienta no no realiza trabajo si se calienta y no realiza trabajo está aumentando su energía interna porque
+
+[00:10:00–00:10:52] hay un ingreso de calor un ingreso de calor a volumen constante entonces q sub2 va a ser igual a la integral de la cantidad de calor que entra a volumen constante que es n el número de moles por la capacidad calorífica a volumen constante por el incremento de temperatura para los gases ideales esto es una constante esto Sale afuera y esto me queda nr por c Perdón ncb me equivoqué ncb por 4 t0 - t0
+
+[00:11:03–00:11:54] entonces entra energía térmica se realiza trabajo entra energía térmica se calienta muy bien para la primera evolución cuánto vale el trabajo realizado en esta evolución el trabajo realizado en esta evolución es solo el trabajo cuando duplica su volumen sobre la isoterma que será igual a p diferencial B que será igual a n r t sub 0 por el logaritmo de 2 o sea igual a la cantidad de calor que ingresa porque a lo largo de la isoterma Ah esto es en uno a lo largo de la isoterma Delta u a lo largo de un es cer
+
+[00:12:00–00:12:57] es un isoterma la energía interna del gas ideal solo depende de la temperatura que aquí no cambia y el incremento de energía interna a lo largo del camino dos es siendo la energía interna una función de estado ncb por Delta t y Delta t es t men t0 tenemos todo listo a lo largo de la evolución 1 2 vamos con la evolución 34 antes de Bueno me falta Delta s Perdón me falta esto aquí va un
+
+[00:13:00–00:13:55] incremento de entropía por este incremento de calor y aquí va a haber un incremento de entropía por este ingreso de calor entonces cuánto vale Delta s a lo largo de la isoterma vale la integral de la cantidad de calor que entrego Ah con este signo para recordar que no es un diferencial de coordenadas sobre la temperatura a la cual ingresa ese calor sobre la isoterma el calor ingresa a temperatura constante quiere decir que esto sale fuera y esto es 1 sobre t sub cero se llamaba por la cantidad de calor que ingresa que es el número de moles por la capacidad calorífica a volumen constante por la temperatura final
+
+[00:14:01–00:14:59] que es Perdón no no no Gracias por el que dijo ahí no esto sale la cantidad de calor que ingresa ya la calculé es igual al trabajo y es nr t logaritmo 2 que con este c0 se va Ah y la variación de entropía El incremento de entropía en este proceso que tiene que ser positivo este va con el logaritmo de la duplicación de volumen Y cuánto vale ahora el incremento de entropía a lo largo del camino dos bueno Esto es general la suma de los calores ingresados sobre la temperatura a la que
+
+[00:15:02–00:15:51] ingresan a lo largo de este camino el calor ingresa a volumen constante entonces uno puede escribir que esto es igual a la integral de n cb d t ingresa a volumen constante sobre t desde t0 a 4 t0 y est es igual esto es igual a ncb por el logaritmo de 4 porque es el logaritmo de 4 t0 sobre t0 Delta s1 y Delta s2 la suma de estas dos cosas positivas
+
+[00:16:00–00:16:58] es el Delta s para ir de esta posición inicial a esta posición final y eso queda bueno nr logaritmo de 2 más ncb logaritmo de 4 la variación entropía total positiva para el proceso para ir desde la posición inicial a la final por uno dos Bueno entonces ahora qué va a pasar cuando haga el proceso 34 Bueno cuando haga el proceso 34 hay cosas que van a cambiar porque el calor total intercambiado para ir desde la posición inicial a la final va a cambiar a pesar
+
+[00:17:01–00:17:57] de que la posición final es la misma que en el otro camino pero el calor no es una función de camino Perdón quise decir el calor no es una función de estado y sí depende del camino así que nos va a dar distinto lo que no nos va a dar distinto es el aumento de entropía ni el aumento de energía interna que sí son funciones de estado Enton ent vamos a calcular el calor 34 a lo largo del camino 3 tenemos una evolución que es isoterma vamos por un isoterma este y como es un
+
+[00:18:01–00:18:58] isoterma y no hay variación de energía interna porque la energía interna es solo función de camino la cantidad de calor que entra o sale es igual a la cantidad de trabajo que realiza el sistema porque no hay variación de energía interna en esa parte y eso va a ser igual va a ser positivo o negativo va negativo por qué va a ser negativo porque sobre el sistema se trabaja el gas se comprime desde fuera es negativo como el gas se comprime se le entrega trabajo como el gas no va a cambiar su energía interna entonces sale una cantidad de calor que voy a llamar q sub3 va a ser negativo entonces la integral del trabajo va a ser la integral de p diferencial B
+
+[00:19:03–00:19:59] desde desde V sub 0 Hasta cuánto vale Este volumen Bueno vamos a ver si la presión se duplica y el la temperatura se mantiene constante el volumen se tiene que reducir a la mitad para que el producto de la presión por el volumen se mantenga con la misma temperatura qui decir que esto es b0 2 entonces tengo que integrar desde B sub 0 hasta B sub 0 entre 2 y eso va a ser igual a la integral la presión es nr t sobre V diferencial D B pero a lo largo de la
+
+[00:20:03–00:20:59] isoterma a lo largo de la isoterma la temperatura es constante Entonces esto es n RT por el logaritmo de b0 / 2 sobre b0 el logaritmo de 1/2 Que obviamente es negativo esto es q sub3 Y qué va a pasar acá cuando aumento el volumen Lo voy a triplicar desde acá un dos 3 a presión constante el gas realiza trabajo la presión se mantiene constante el gas se calienta porque pasa de T sub 0 a 4t sub 0 hay un ingreso de calor que lo voy a llamar q sub4 Entonces ese ingreso de calor ese
+
+[00:21:02–00:21:55] ingreso de energía térmica q sub4 va a ser igual a el calor va ingresa Sobre un sobre una isobara quiere decir que lo puedo escribir como n CP diferencial t desde cuánto era t0 no A4 t0 Y eso es igual a n CP por 4 t0 - t0 que es 3 t0 y obviamente positivo Entonces si uno Cómo no pero arranco acá arranco aquí
+
+[00:22:01–00:22:58] arranco en la isoterma a quién le estoy diciendo arranco en la isoterma inicial entonces va de t0 a 4 t0 Este Entonces esto es positivo este es negativo y q3 + q4 el total intercambiado en la rama 34 no va a ser igual a q1 + q2 esta est Es perdón es q sub3 va a lo largo de la isoterma que está es la isoterma que va del Estado inicial hasta hasta la
+
+[00:23:02–00:23:56] isobara si es esta q3 es acá y sobre esta isoterma que está a temperatura de0 la inicial entonces q1 + q2 es distinto de q3 + q4 Es lógico porque en un caso en un caso el trabajo involucrado es solo este y en el otro caso es todo esto menos este pedazo los calores son distintos los trabajos son distintos la energía interna es igual porque voy de un punto al mismo estado final hay un cambio de energía interna bueno ahora Cuánto vale el cambio de
+
+[00:24:02–00:24:57] entropía cuánto vale ahora Delta s un segundo cuánto vale Delta S3 más Delta S4 sí escucho la pregunta para qué no No acá entra calor se realiza el sistema trabaja y el sistema se calienta claro Hay aumento de energía interna hay realización de trabajo hay
+
+[00:25:00–00:25:58] ingreso de energía térmica y yo calculé el calor que entra entra presión constante sí No te olvides que c p esb + r o sea hay una parte para el trabajo y hay una parte para la energía interna Entonces ahora cuánto vale el cambio de entropía por el camino 3 bueno el cambio de entropía por el camino 3 va a ser igual a la integral de las cantidades de calor que entran sobre la temperatura a la cual se produce el intercambio Pero esto en tres es un isoterma quiere decir que la temperatura fuera así que es igual a 1 sobre
+
+[00:26:05–00:26:59] t0 es la isoterma t0 por la integral de la cantidad de calor que entra que es la cantidad de calor que entra en la isoterma que es lo mismo que el trabajo que se realiza que es nr t ya lo calculé a este delta q es igual al trabajo que entra en la isoterma por el logaritmo de 1/2 esto se va y me queda Bueno esto que es menor que cer0 aquí Delta S3 es negativo la entropía del gas disminuye está a la misma temperatura pero la entropía disminuye está en un
+
+[00:27:02–00:27:59] estado más compacto el volumen se ha reducido lo cual muestra que la entropía de un sistema No necesariamente tiene que aumentar siempre recuerden lo que siempre es positivo es la variación de entropi en un proceso Irreversible en los procesos reversibles la variación de entropía es nula verdad este Perdón perdón en un proceso Irreversible la variación de entropía del sistema y el entorno en un proceso Irreversible La total es positiva en un proceso reversible la total se mantiene constante pero acá no estoy hablando de entropía total acá estoy hablando de la entropía del gas la entropía del gas puede aumentar o disminuir Ah en este caso
+
+[00:28:01–00:28:58] disminuye qué me falta me falta calcular el cambio de entropía en la evolución 4 en la evolución 4 el cambio de entropía que va a ser la suma de los cambios diferenciales de entropía perdón de los intercambios diferenciales de calor sobre la temperatura voy a lo largo de una evolución a presión constante Entonces el calor entra entra generando Un aumento de temperatura a presión constante O sea que esto es a
+
+[00:29:02–00:29:57] ncp por el logaritmo de la temperatura final Aquí voy desde t0 hasta 4 t0 es delta S4 entonces bueno es todo lo que quiera el problema el trabajo cu Oigan es muy fácil es el área bajo la curva ah
+
+======================================================================
+PARTE 2/4 — Clase # 25 Máquina Térmica. Ejemplos. 2/4
+https://www.youtube.com/watch?v=611euyOB_NU
+
+[PENDIENTE: NO SE RECUPERARON SUBTÍTULOS DE ESTA PARTE.]
+La transcripción conserva este hueco. Existe un puente didáctico separado, no una transcripción:
+../reconstrucciones/clase-25-parte-2.txt
+
+======================================================================
+PARTE 3/4 — Clase # 25 Máquina Térmica. Ejemplos. 3/4
+https://www.youtube.com/watch?v=nf6yO4iNQiM
+
+[00:00:03–00:00:44] de CA. Bueno, ese es un calor que está entrando a volumen constante. Si entra a volumen constante entra con CB. la relación entre el calor y la temperatura la da CB, o sea, va a ser la integral del calor que entra en esa etapa y eso va a ser desde C hasta A. Y eso va a ser la integral de N CB. de T.
+
+[00:01:01–00:01:56] N CB DT, pero ese DT es la temperatura en A menos la temperatura en C, pero la temperatura en C es la temperatura en B que ya la había calculado. Recuerden que estaba por acá. Ya la había calculado con la con la ida adiabática. Esta la temperatura en B la calculé a partir del enlace adiabático. Allá está. Este es sub a * 2 a la gama - 1. . Entonces, esto listo en función de datos y de cosas conocidas. esto listo en función de datos y cosas conocidas. Y entonces el trabajo total es la suma de esta cantidad más
+
+[00:02:01–00:02:17] esa cantidad negativa. Muy bien. Dice, "Calcule el calor neto intercambiado en cada una de las evoluciones parciales, especificando si entra o si sale. Lo hice.
+
+======================================================================
+PARTE 4/4 — Clase # 25 Máquina Térmica. Ejemplos. 4/4
+https://www.youtube.com/watch?v=HpmMt_jxrYc
+
+[00:00:06–00:00:52] no es exactamente la misma pregunta es la misma respuesta y me preguntan una cosa que tiene esa respuesta es la misma que vamos a hacer para terminar otro problema que requiere un poco más de ingenio total y
+
+[00:01:15–00:01:58] esto también es un ejemplo de un parcial pero es menos convencional dice así se tiene una caja totalmente a diabética quiere decir que acá no entra ni sale calor y se tiene un pistón también adiabático que puede correr a la derecha oa la izquierda aquí se tienen n moles
+
+[00:02:01–00:02:57] de un gas a una cierta presión a un cierto volumen inicial y a una cierta temperatura inicial y acá del otro lado también se tienen n moles a la misma presión igual volumen igual temperatura el volumen total del recinto es dos veces cero acá hay un gas en equilibrio térmico y acá hay un gas en equilibrio térmico entonces aquí a través d esta resistencia eléctrica se calienta este gas se le mete calor a este gas a través de un dispositivo aunque es una resistencia eléctrica y entonces este gas se dilata
+
+[00:03:01–00:03:59] se dilata y el pistón se corre y dice que la dilatación dice que se entra calor se calienta y se dilata hasta que la presión en el lado derecho va de 0 a veintisiete octavos de cero yo no voy a hacer el problema numéricamente entonces pregunta pregunta cuanto vale
+
+[00:04:02–00:04:57] la temperatura final en b pregunta el trabajo realizado sobre be la temperatura final de a la cantidad de calor que entra en la y la variación de entropía del gas ese es el problema entonces recinto a
+
+[00:05:01–00:05:58] recinto b entonces que tengo que pensar evidentemente aquí se incorpora a calor solo acá esto se dilata comprime el gas de la derecha hasta que la presión de la derecha llega a este valor entonces lo primero que tengo que pensar es que bueno él dice que la evolución es lenta y que los sistemas inician y finalizan ese es el estado final en un estado de equilibrio tengo que pensar que cuando finaliza la expansión de la presión a ambos lados en la misma se equilibra puesto que vuelve a ser un estado de equilibrio este se dilata comprime a este gas y la presión a ambos lados del pistón es la misma de lo contrario
+
+[00:06:00–00:06:58] se estaría desplazando a la derecha oa la izquierda muy bien entonces pasamos con la evolución de fe qué tipo de evolución va a ser ve digan algo oigo ofertas perdón no lo comprime el volumen se reduce va a ser adiabática también lo que dice no sé quién por qué porque no le entra calor til para esas diabéticas no le entra calor lo comprime sin meter calor
+
+[00:07:00–00:07:59] y una compresión adiabática ve entonces lo que puedo decir es que peso cero por b sub zero a la gama es igual a la voy a llamar pese hubo uno a la presión final está esta que es mayor b sub 1 por de sub 1 a la gama bueno entonces qué puedo decir puedo decir qué esta es conocida entonces me queda que peso 0 de subsidio a la gama es igual a 27 octavos
+
+[00:08:02–00:08:58] dp sub zero por de su vino a la gama o sea que de sub 1 a la gama es 8 de 27 por b sub zero a la gama o sea que este esto me queda una y tomé que es un exponencial porque gamma por el logaritmo debes ubu no es igual a logaritmo
+
+[00:09:02–00:09:52] de 8 sobre 27 más gamma el logaritmo desde su cero quiere decir que el logaritmo de b sub uno es 1 sobre gamma logaritmo de 8 sobre 27 este más el logaritmo debes 10 quiere decir que de su 1 es igual a el elevado a la logaritmo de b sub zero más uno sobre gamma logaritmo de 8 sobre 27
+
+[00:10:00–00:10:57] 8 sobre 27 qué es dos tercios al curso pero pero no sé si me sirve de mucho de todas maneras no me voy a preocupar demasiado en invertir esta relación me queda una ecuación exponencial en su forma reducir el sect para sacar este gamma lo bajo con los logaritmos y me va a quedar que la inversa del logaritmo es un exponencial que se hace en un 3 por 4 con una calculadora pero yo puedo calcular el volumen final qué tiene esto debido a la compresión isotérmica a
+
+[00:11:00–00:11:57] partir del dato de la presión final de la cámara 1 conocido el volumen final de esta de esta cámara puedo calcular el volumen final de esta porque bueno por qué esto sería de su mundo que en realidad cuál sería el volumen final de la cámara bueno el volumen final de la cámara de su 1a va a ser 90 menos de 1 b verdad b sub zero el volumen de esta el volumen de ésta si este me queda con un volumen b 1 b quiere decir que esta ocupa todo lo que
+
+[00:12:00–00:12:54] hay menos lo que ocupa la otra o sea que yo puedo inferir el volumen de la primera cámara si conozco el volumen de la primera cámara y la presión de la primera cámara entonces como la presión de la primera cámara peso 1a tiene que ser igual a la presión pesó 1 que es igual a 27 octavos p 0 con estos dos valores yo puedo calcular la temperatura que alcanzó puedo calcular la temperatura que alcanzó el gas que en la cámara 1 fue calentado por la resistencia porque de sub 1 a fortes su 1a
+
+[00:13:00–00:13:59] es el número de moles n por r por de 1a o sea yo puedo calcular el estado termodinámico final del gas en el estado a con lo cual ya hace mucho se hace que aquí entró calor el gas hizo trabajo etcétera etcétera muy bien entonces la temperatura final del gas en el compartimento de la primera pregunta bueno como conozco en realidad me olvidé disculpen porque a partir de este dato de la presión final debe y el volumen final debe podemos hacer exactamente lo mismo que hice allí la presión
+
+[00:14:04–00:14:57] 1 en b que este sub 12 por el volumen 1 en b es igual a nr por la temperatura de 1 en b y puedo calcular la temperatura 1b la temperatura a la que alcanza este gas t 1 b y de 1b o sea al cabo del ingreso de calor puedo calcular cuáles son las variables termodinámicas en a y en be y de hecho ya lo tengo casi todo listo porque ahora conozco las variables termodinámicas finales entonces ahora puede empezar a
+
+[00:15:00–00:15:54] ver cómo son las evoluciones qué trabajo se hizo esto la temperatura final en vez ya está lo que yo sea mete uno ve qué trabajo se hizo sobre be como hago para calcular eso como se trabajó sobre be cómo y no digo bien sí sí pero quiero saber cuánto trabajo se le hizo evidentemente entro trabajo lo hizo este gas dilatándose se comprimió no cabe duda y fue una compresión diabética
+
+[00:16:00–00:16:58] no no la formula nada la formula fórmulas son malas amigas de uno lo que son buenos son los conceptos no las fórmulas conceptualizamos qué le pasó entro trabajo no entro calor se calentó entonces si se calentó sin que entrara trabajo sin que entrara calor fue porque entró trabajo que dice el primer principio de la termodinámica dice que la energía térmica que ingresa en un sistema sirve para aumentar la energía interna y para que el sistema realice trabajo 70 y sobre el sistema entro trabajo
+
+[00:17:02–00:17:56] esto negativo quien sí que esto tiene que ser positivo lógico lo comprimirá se calentó aumentó la temperatura hasta que valor hasta este lo conozco entonces cuánto vale el trabajo que ingresó el aumento de energía interna entonces w más el aumento de energía interna de la parte ve tiene que ser cero muy bien entonces el aumento de energía interna en la parte de vale el número de moles por la capacidad molar a volumen constante por la temperatura de uno menos la temperatura de cero
+
+[00:18:02–00:18:57] está el acabo de calcular porque hice la compresión adiabática calculé la el volumen final con el volumen final y la presión final calculé la temperatura final perfecto este es el aumento de energía de energía interna debe bueno esto es igual a menos el trabajo que entro el trabajo que entró en negativo x este menos me da ese más que es el aumento de energía interna muy bien entonces contexto el trabajo que se hizo sobre la temperatura final de a bueno yo me entusiasmé con el problema y se lo había calculado porque como calculé el volumen final de a partir del que había menos el final de
+
+[00:19:01–00:19:59] b con el volumen y con la presión final que es la misma en ambas partes calculé la temperatura final de nada ahora cuánto calor entro en a esa es una buena pregunta cuánto calor ingreso en a qué hace bueno le ingresa calor se calienta y realiza trabajo entonces el calor que ingresa en a va a ser en cd por la temperatura final de a menos de cero
+
+[00:20:05–00:20:57] el calor que ingresa una parte aumenta la energía interna del sector y puesto que se calienta con una temperatura final que sea la cálculo más que ese gas hace trabajo sobre ve cuanto ese pero acá es positivo porque es trabajo realizado por el gas entonces cuánto es el trabajo realizado por el gas bueno ese trabajo realizado por el gas va a aumentar la energía interna debe bueno eso es lo que hace parte del calor que ingresa en la entonces es n se ve x p 1 - tercero
+
+[00:21:00–00:21:52] y en términos energéticos se entiende muy bien el calor que entrena se usa en aumentar la energía interna de a más trabajar sobre ve siempre el trabajo que se hace sobre be sólo se usa en aumentar la energía interna debe o sea en calentar no tanto tanto como en calentar lo bueno se calienta y se comprime aquí está el balance bueno y qué falta el cambio de entropía el cambio de entropía de a el cambio de entropía de a lo puedo calcular a partir de acá delta s de y va a ser la integral
+
+[00:22:02–00:22:57] delta q / t que será igual a la integral de n se ve dt sobre tech desde cero hasta de 1a más en ese de diferencial t
+
+[00:23:00–00:23:59] sobre té desde 30 hasta te uno ve o sea ese calor que ingresa va a dar lugar al incremento de energía en allende a través de un calor que entra en a aumentando la energía interna realizando trabajo pero el trabajo que ingresa que realiza es el aumento de energía interna debe entonces por eso me aparece en estas dos integrales porque este en el tacu este delta q es es el de un de a más el w de a 7 w de w
+
+[00:24:02–00:24:18] es el de un bebé entonces sale con esta doble integral que se decide hacer son dos logaritmos desde 3º ate 1 b y desde el tercero a t 1 el aumento de entropía del gas

@@ -1,0 +1,527 @@
+Transcripción automática o manual de YouTube. Sin revisión editorial.
+Tiempos relativos al video; VTT original conservado.
+
+[00:00:00.170] anteriormente de señalar problemas del
+[00:00:05.840] capítulo 20 del libro de
+[00:00:10.570] decir el yang fridman se llama que es la
+[00:00:14.349] versión moderna del psir semansky que
+[00:00:18.029] sugeridos para esta parte de la
+[00:00:20.320] asignatura a capítulo 20
+[00:00:26.570] dijo como ejercicios para esta parte eso
+[00:00:30.140] les dio uno del capítulo anterior y
+[00:00:33.350] entonces seleccione el 39
+[00:00:37.680] el 40
+[00:00:40.780] el 42
+[00:00:44.870] 43
+[00:00:49.770] 45
+[00:00:53.210] 46
+[00:00:58.520] 48
+[00:01:02.110] 57
+[00:01:06.170] 58
+[00:01:09.540] 60
+[00:01:12.270] 61
+[00:01:14.690] alguno de ellos es probable que los haga
+[00:01:17.330] yo de otra forma y tal vez con otros
+[00:01:20.600] datos lo que pasa que
+[00:01:27.220] no hay demasiado demasiado margen de
+[00:01:30.340] maniobra para inventar en esta parte
+[00:01:35.120] y que se mantenga dentro del marco del
+[00:01:37.760] hotel o realizable este
+[00:01:42.310] en la
+[00:01:51.350] y yo les había anunciado para hoy una
+[00:01:55.100] clase extra de tres y media cinco y
+[00:01:58.100] media
+[00:01:59.740] y
+[00:02:02.370] ahora no veo bien
+[00:02:07.040] se mezcla con la del lunes
+[00:02:10.399] ajá es esta así en el auditorio me
+[00:02:14.780] asignaron el auditorio de e-mails que
+[00:02:18.530] creo que es el otro verdad este s n
+[00:02:22.569] ok entonces en el auditorio de e-mails
+[00:02:25.209] hoy 3 y media como una clase para
+[00:02:29.139] resolver algunos ejemplos
+[00:02:32.560] este
+[00:03:01.770] bueno
+[00:03:03.580] ya dotados de nuestro primer principio
+[00:03:11.700] de la termodinámica que dice que en los
+[00:03:15.780] procesos termodinámicos la cantidad de
+[00:03:19.200] calor que ingresa es igual al aumento de
+[00:03:23.580] energía interna hace el trabajo que
+[00:03:26.790] realiza el sistema
+[00:03:31.830] estamos considerando que las sustancias
+[00:03:35.160] que trabaja es un gas ideal que obedece
+[00:03:39.060] en los estados de equilibrio a esta
+[00:03:42.180] ecuación en ese caso la energía interna
+[00:03:45.840] siempre se puede escribir para esto que
+[00:03:49.290] es un gas ideal como el número de moles
+[00:03:51.990] por la capacidad calorífica molar a
+[00:03:55.050] volumen constante por el incremento de
+[00:03:58.020] temperatura y es una función de estado y
+[00:04:01.800] no de camino mientras que q y w son
+[00:04:05.580] funciones de camino quiere decir que el
+[00:04:08.070] valor que toman no sólo depende del
+[00:04:10.620] estado inicial y final sino del camino
+[00:04:13.170] recorrido o sea que no ocurre para la
+[00:04:16.650] energía interna entonces esto
+[00:04:22.109] digamos
+[00:04:24.139] rápidamente se puede interpretar como
+[00:04:26.659] que lo que entra
+[00:04:30.440] en energía térmica es igual a lo que
+[00:04:34.580] aumenta lo que estaba adentro más lo que
+[00:04:38.090] sale en trabajo mecánico realizado por
+[00:04:41.780] el sistema es el balance energético que
+[00:04:45.590] representa el primer principio de la
+[00:04:47.510] termodinámica se va a mantener la
+[00:04:50.000] energía y ya en la clase anterior
+[00:04:54.860] consideramos el segundo principio de la
+[00:04:57.780] termodinámica que independientemente de
+[00:05:01.800] que esto se mantenga establece que hay
+[00:05:04.440] fenómenos que no ocurren y prescribe que
+[00:05:08.550] no pueden ocurrir uno de ellos es la
+[00:05:11.790] transformación integral y cíclica de
+[00:05:15.270] calor en trabajo y la otra es la
+[00:05:18.110] imposibilidad de transferir calor desde
+[00:05:21.750] una fuente fría a una fuente más
+[00:05:23.340] caliente sin entregar energía mecánica
+[00:05:25.820] esos dos esas dos posibilidades que en
+[00:05:30.180] realidad son manifestaciones de una sola
+[00:05:35.040] y es que hay ciertos procesos que no se
+[00:05:37.260] pueden hacer que no se dan
+[00:05:39.630] espontáneamente se resumían en dos
+[00:05:42.600] enunciados uno era el enunciado térmico
+[00:05:47.010] de kelvin que decía que es imposible
+[00:05:51.320] construir una máquina térmica que
+[00:05:55.490] funcionando
+[00:05:57.400] a temperatura funcionando entre los
+[00:06:01.360] focos a temperaturas de sub 17 sub dos
+[00:06:06.419] tomaron una cierta cantidad de calor del
+[00:06:10.990] foco a temperatura t sub 11 transformará
+[00:06:16.889] íntegramente en trabajo
+[00:06:21.889] lo cual no contradice el primer
+[00:06:25.129] principio de la termodinámica el
+[00:06:27.650] enunciado de kelvin dice que esto no
+[00:06:31.330] puede ocurrir no es posible transformar
+[00:06:36.110] cíclicamente el calor en trabajo y lo
+[00:06:39.710] que sí ocurre para una máquina térmica
+[00:06:42.650] es que funcionando entre un foco a
+[00:06:46.400] temperatura de uno del cual extrae la
+[00:06:49.759] energía térmica q sub1 puede convertir
+[00:06:54.050] en trabajo una parte de q sub 1
+[00:06:59.840] y otra parte
+[00:07:02.710] entregarla a una fuente que está a una
+[00:07:07.550] temperatura interior inferior perdón en
+[00:07:11.170] inferior de sus dos de sub uno mayor que
+[00:07:14.960] te sube dos o sea esto sí
+[00:07:19.240] o sea que no es posible transferir el
+[00:07:23.860] calor íntegramente en trabajo mecánico
+[00:07:26.800] de forma cíclica insisto porque a lo
+[00:07:31.120] largo de un isoterma si se puede
+[00:07:35.860] y que las máquinas cíclicas están
+[00:07:38.729] condenadas a transferir una parte de la
+[00:07:43.180] energía térmica que les entra en trabajo
+[00:07:46.780] y otra parte la devuelven o la ceden o
+[00:07:51.250] se pierde como lo quieran llamar a una
+[00:07:54.099] temperatura inferior
+[00:07:56.129] enunciado de kelvin el otro enunciado es
+[00:08:00.099] el llamado este
+[00:08:03.310] es la primera versión
+[00:08:08.460] enunciado en la forma de kelvin kelvin
+[00:08:11.520] dice esto no no se puede y el enunciado
+[00:08:16.710] en la forma de claudius dice que es
+[00:08:19.710] imposible
+[00:08:22.040] este es más intuitivo
+[00:08:25.040] que es imposible extraer calor
+[00:08:32.520] de una fuente que está a una temperatura
+[00:08:35.420] de sub 2 y transferirlo íntegramente
+[00:08:41.400] a una temperatura mayor sin entregar
+[00:08:45.510] trabajo
+[00:08:47.130] no se puede
+[00:08:49.160] esta sería la máquina frigorífica ideal
+[00:08:51.850] saca de acá donde estamos frescos y
+[00:08:55.490] manda para afuera donde hace calor no se
+[00:08:58.370] puede
+[00:09:00.390] si uno no la enchufa osea si uno no
+[00:09:03.420] entrega trabajo mecánico la versión real
+[00:09:06.480] de la máquina de claudius es una máquina
+[00:09:09.810] una máquina frigorífica que toma
+[00:09:17.040] una cantidad de calor que extrae si
+[00:09:20.550] ustedes quieren de una fuente térmica
+[00:09:23.459] que está a temperaturas de 2 hay que
+[00:09:26.160] entregar trabajo mecánico y entonces
+[00:09:31.040] transfiere a la temperatura superior una
+[00:09:34.829] cantidad de calor que es w
+[00:09:37.199] más q sub 2 fíjense que siempre se está
+[00:09:40.680] cumpliendo el primer principio de la
+[00:09:43.139] termodinámica esta es la versión clausus
+[00:09:50.510] del segundo principio de la
+[00:09:52.160] termodinámica y en la clase anterior
+[00:09:55.060] demostramos que son equivalentes puesto
+[00:09:58.820] que si niego éste automáticamente voy a
+[00:10:02.570] negar el otro estamos hablando de
+[00:10:05.090] máquinas
+[00:10:07.389] de máquinas térmicas y recíprocamente si
+[00:10:11.420] niego este automáticamente en jewel
+[00:10:16.830] en la clase anterior también habíamos
+[00:10:19.020] definido la eficiencia de una máquina
+[00:10:22.830] que funciona entre
+[00:10:25.910] dos temperaturas como el trabajo que
+[00:10:29.870] realiza relativo a lo que incorporó
+[00:10:33.200] energéticamente y habíamos visto que
+[00:10:35.810] siempre era menor que uno precisamente
+[00:10:38.420] por el enunciado de que el y a su vez
+[00:10:41.120] habíamos considerado una máquina
+[00:10:43.280] particular que era el ciclo de carne
+[00:10:48.250] el ciclo de carne que trabaja con un gas
+[00:10:53.050] vamos a suponer ideal es un ciclo que
+[00:10:56.050] tiene esta forma
+[00:10:59.180] es una evolución en la cual
+[00:11:05.040] 2 a diabéticas
+[00:11:07.760] están limitadas por dosis o termas
+[00:11:11.590] perdón
+[00:11:14.270] dosis o ternas señalaba le dije bien
+[00:11:17.330] pero señalé mal dos isotermas a
+[00:11:20.480] temperaturas de 1 y t 2 de su boom o
+[00:11:24.140] mayor que te sube 2
+[00:11:28.460] entre 2 isotermas y 2 a diabética se
+[00:11:31.670] realiza
+[00:11:35.059] el ciclo termodinámico y habíamos visto
+[00:11:38.119] que si este es el punto inicial a la
+[00:11:41.569] expansión isotérmica le sigue la
+[00:11:45.529] expansión a diabética a la compresión
+[00:11:48.789] isotérmica le sigue la compresión a
+[00:11:52.399] diabética en las a diabéticas o mejor
+[00:11:54.979] dicho a lo largo de las a diabéticas no
+[00:11:57.949] hay ningún intercambio de calor el
+[00:12:00.259] intercambio de calor se da
+[00:12:05.030] a lo largo de la de la isoterma superior
+[00:12:08.420] en la cual entra a la máquina una
+[00:12:10.490] cantidad de calor con sub 1 que se
+[00:12:13.040] transfiere íntegramente en trabajo
+[00:12:15.170] mecánico y durante la compresión hizo
+[00:12:18.290] térmica
+[00:12:20.980] se realiza trabajo sobre la máquina la
+[00:12:23.709] energía interna no cambia
+[00:12:26.370] hay una generación de calor hacia el
+[00:12:29.850] exterior bros y habíamos visto que para
+[00:12:33.990] la máquina de carnota ocurría que curso
+[00:12:37.650] 1 sobre curso 2
+[00:12:40.870] era de 1 sobre de sub 2
+[00:12:46.610] y mencionamos que esa es la razón por la
+[00:12:51.110] cual
+[00:12:52.819] el ciclo de carne es destacable porque
+[00:13:00.200] no depende de la sustancia que trabaja
+[00:13:02.920] no depende del tipo de gas que trabaja
+[00:13:06.980] lo único que hice fue suponer un gas
+[00:13:09.410] ideal para el cual recuerden utilice la
+[00:13:14.630] expresión de las isotermas
+[00:13:18.800] según las cuales en la isoterma pep orbe
+[00:13:21.950] es constante y en la diabética p por vía
+[00:13:24.740] la gama es constante o sea utilizando la
+[00:13:28.070] ecuación general de estado
+[00:13:32.080] deduje aquello quiere decir que
+[00:13:34.030] cualquier gas ideal tiene la misma
+[00:13:39.120] el mismo rendimiento puesto que perdón
+[00:13:42.300] la misma eficiencia puesto que la
+[00:13:44.070] eficiencia que era w lo que da sobre lo
+[00:13:48.779] que aporto
+[00:13:51.370] esto es
+[00:13:53.380] 81 - 12
+[00:13:56.620] sobre su boom o qué es lo mismo que uno
+[00:14:01.270] menos
+[00:14:02.260] 2
+[00:14:03.490] sobre uno y esto es lo mismo que uno de
+[00:14:08.140] sus dos sobre este suv uno y entonces
+[00:14:11.620] resulta que todas las máquinas de carne
+[00:14:13.540] que trabajan entre esas dos temperaturas
+[00:14:15.820] tienen la misma eficiencia todos
+[00:14:18.910] muy bien
+[00:14:20.760] pero después demostré también en la
+[00:14:22.980] clase anterior que todas las máquinas
+[00:14:26.150] reversibles o sea que trabajan a lo
+[00:14:29.670] largo de trayectorias reversibles tienen
+[00:14:33.450] el mismo rendimiento
+[00:14:35.440] todas y todas las máquinas irreversibles
+[00:14:38.380] entre las mismas temperaturas tienen un
+[00:14:41.200] rendimiento menor
+[00:14:43.779] entonces
+[00:14:47.220] resultó que esta expresión
+[00:14:50.730] es general e independiente
+[00:14:54.480] para él
+[00:14:56.370] la sustancia que trabaja es la
+[00:15:00.240] eficiencia el cociente de calor es
+[00:15:02.520] intercambiados para una máquina de kart
+[00:15:04.830] no y es la base de la escala de
+[00:15:06.990] temperaturas absolutas
+[00:15:09.720] muy bien
+[00:15:13.170] entonces ahora voy a seguir
+[00:15:16.790] prestando atención a eso que ocurre por
+[00:15:20.300] la máquina de carne que tiene la misma
+[00:15:22.370] eficiencia que cualquier máquina
+[00:15:24.190] reversible entre las mismas fuentes
+[00:15:27.320] térmicas
+[00:15:33.730] esa expresión la puedo escribir así
+[00:15:37.200] un suv 1 sobre t sub 1
+[00:15:41.040] igual
+[00:15:42.700] acn un suv 2 sobre sus dos de lo mismo
+[00:15:52.070] este curso 2 apareció acá con un signo
+[00:15:55.100] menos
+[00:15:56.570] que se puso porque se sabe que este
+[00:16:00.920] calor que es esta la máquina en la
+[00:16:03.380] compresión isotérmica es negativa al
+[00:16:06.200] negativo
+[00:16:07.040] si yo
+[00:16:08.589] pusiera el signo correspondiente a este
+[00:16:12.230] curso blog a mí me va a quedar que esta
+[00:16:15.410] igualdad la puede escribir así puso uno
+[00:16:18.529] sobre t uno más un sub 2 sobre t 2 igual
+[00:16:24.619] a 0 teniendo en cuenta que este curso es
+[00:16:27.019] 2 es negativo en realidad cuando yo lo
+[00:16:30.350] escribo así es porque el signo ya lo
+[00:16:32.269] puse a casa le pulse el signo negativo y
+[00:16:35.899] aquí me estoy refiriendo al módulo
+[00:16:39.040] quiere decir que a lo largo
+[00:16:41.790] del ciclo de carne se mantiene
+[00:16:47.680] esa suma
+[00:16:49.570] y es que el cociente de los calores
+[00:16:52.180] intercambiados a la temperatura a la que
+[00:16:55.060] entra ese calor
+[00:16:58.390] a lo largo de todo el ciclo es cero
+[00:17:01.180] claro esa suma en el ciclo de kart no
+[00:17:03.790] tiene dos suman dos porque hay sólo dos
+[00:17:05.890] ramas en las cuales entra calor
+[00:17:09.539] si yo ahora considero
+[00:17:14.160] considera un ciclo cualquiera
+[00:17:18.339] reversible
+[00:17:21.550] en el diagrama en un diagrama de d
+[00:17:29.310] yo puedo considerar que este ciclo
+[00:17:33.650] se hace
+[00:17:37.049] o es similar a infinitos ciclos de carne
+[00:17:41.740] o sea
+[00:17:43.500] si yo
+[00:17:47.260] hago
+[00:17:49.150] un dibujo
+[00:17:51.530] dónde
+[00:17:56.429] trazo
+[00:18:01.299] a diabéticas
+[00:18:04.540] familias diabéticas
+[00:18:08.029] y aquí esa familia de a diabéticas las
+[00:18:11.989] considero muy próximas unas de otras
+[00:18:15.429] entonces yo puedo considerar que esto
+[00:18:19.059] esta parte del ciclo y esta parte del
+[00:18:22.700] ciclo
+[00:18:24.890] la voy a aproximar a un isoterma
+[00:18:27.950] es válido eso y tal como lo estoy
+[00:18:30.559] dibujando evidentemente no porque es
+[00:18:33.380] porque estoy dibujando a diabéticas
+[00:18:36.139] contiguas pero muy gordas en la medida
+[00:18:39.260] en que esta partición del espacio
+[00:18:42.799] presión volumen lo haga bien apretado lo
+[00:18:47.179] que me va a quedar aquí de ciclo va a
+[00:18:49.490] ser tan pequeñito que lo voy a poder
+[00:18:52.460] aproximar a isotermas así
+[00:18:57.149] entonces yo puedo pensar que este ciclo
+[00:19:00.749] es la superposición de muchísimos ciclos
+[00:19:03.659] de carne recorridos así
+[00:19:10.390] así
+[00:19:14.770] así y vuelta a empezar claro
+[00:19:20.269] esta evolución no está presente en el
+[00:19:22.879] ciclo real no obstante esta evolución
+[00:19:26.570] que la voy a recorrer en un sentido
+[00:19:29.779] cuando considere este ciclo auxiliar la
+[00:19:33.799] voy a recorrer en el sentido contrario
+[00:19:36.700] cuando recorra el otro ciclo auxiliar de
+[00:19:42.259] modo que como son evoluciones
+[00:19:45.999] reversibles la ida y la vuelta se van a
+[00:19:49.879] cancelar
+[00:19:51.690] de modo que yo puedo considerar que
+[00:19:53.610] cualquier ciclo reversible es una
+[00:19:56.879] superposición de un elevadísimo número
+[00:20:01.500] de ciclos de carne
+[00:20:04.550] entonces y para un ciclo de carnaval
+[00:20:07.130] esto
+[00:20:10.119] para cualquier ciclo vale que la suma
+[00:20:14.800] de las cantidades diferenciales del taco
+[00:20:19.470] sobre t
+[00:20:23.630] son iguales a 0
+[00:20:27.420] porque cualquier ciclo va a ser la
+[00:20:29.850] superposición
+[00:20:31.850] de ciclos de carne y para cada ciclo de
+[00:20:35.090] carne vale que el calor que entra a la
+[00:20:37.070] temperatura que lo hace más el calor que
+[00:20:39.559] sale la temperatura que lo hace es cero
+[00:20:41.830] entonces si la suma de éstas es cero
+[00:20:44.510] para cada mini ciclo la suma de 0 sigue
+[00:20:48.380] siendo 0
+[00:20:53.650] mi amigo que me corrige la nomenclatura
+[00:20:56.350] no dijo nada quiere decir que está
+[00:20:58.150] distraído porque puse este delta q
+[00:21:03.870] este es el taco es una cantidad de calor
+[00:21:06.270] pequeña
+[00:21:09.200] correspondiente a lo que entra en esta
+[00:21:12.840] pequeñísima y diferencial evolución y lo
+[00:21:17.550] que sale
+[00:21:19.500] bueno digamos lo que entra después lo
+[00:21:21.450] que sale vendrá cuando hago la suma
+[00:21:23.910] total pero porque le puse del taco en
+[00:21:27.060] realidad yo lo que quise decir es que
+[00:21:29.760] esto es una pequeña cantidad de calor
+[00:21:35.630] no los llame diferencial q
+[00:21:39.580] si no le que le puse el prefijo de la d
+[00:21:43.030] griega a la delta
+[00:21:45.549] porque no puedo dejar de recordar que q
+[00:21:50.789] no es una función de las coordenadas
+[00:21:54.179] porque si el calor fue la función de las
+[00:21:56.889] coordenadas entonces
+[00:22:00.740] sería una función de estado y no lo es
+[00:22:04.360] depende de por donde vaya entonces es
+[00:22:08.120] una vieja costumbre cuando uno estudia
+[00:22:11.000] cursos de termodinámica más avanzado de
+[00:22:14.570] nunca escribir esto
+[00:22:18.320] porque esto quiere decir el diferencial
+[00:22:21.830] de una función y q no es una función de
+[00:22:25.850] las variables que depende de variables
+[00:22:28.730] de camino a uno en función de donde está
+[00:22:34.520] entonces por eso para señalar una
+[00:22:37.720] pequeña cantidad de calor utilice la
+[00:22:41.270] delta griega
+[00:22:42.790] eso no es
+[00:22:45.549] la cantidad diferencial de la función
+[00:22:50.080] que no hay una función q de la
+[00:22:52.269] coordenada termodinámica porque sólo
+[00:22:54.700] depende en este caso sólo dependería de
+[00:22:57.700] las coordenadas y depende de las
+[00:22:59.499] coordenadas y del camino por eso nos da
+[00:23:01.480] medio otra manera es un
+[00:23:05.340] es un detalle importante ya los los
+[00:23:09.510] libros no lo mencionan y los libros se
+[00:23:13.200] escriben esto
+[00:23:15.830] porque los libros tratan de
+[00:23:17.360] simplificarle la vida a los estudiantes
+[00:23:19.450] pero ojo no confundan no es el
+[00:23:23.360] diferencial de una función de las
+[00:23:25.340] coordenadas muy bien si esto es verdad
+[00:23:28.460] entonces en el límite
+[00:23:32.690] en el límite de ciclo cada vez más
+[00:23:36.580] apretados la integral cerrada sobre
+[00:23:40.820] cualquier ciclo de los de q
+[00:23:45.290] me duele un poco el estómago cada vez
+[00:23:47.630] que lo escribo pero bueno sobre t será 0
+[00:23:56.080] los libros lo escriben así
+[00:23:58.470] a mí nos gusta pero los libros que ven
+[00:24:00.570] así quiere decir que si yo sumo a lo
+[00:24:04.620] largo del ciclo reversible las
+[00:24:07.320] cantidades de calor que entran con su
+[00:24:09.870] signo positiva si son si están entrando
+[00:24:13.350] y negativas y están saliendo y saliendo
+[00:24:16.530] y la / la temperatura a lo largo del
+[00:24:19.860] ciclo y sumo
+[00:24:23.330] este anillo quiere decir que estoy
+[00:24:25.280] sumando sobre un ciclo entonces esta
+[00:24:29.450] cosa es cero
+[00:24:33.309] no para nada en el ciclo de kart no la
+[00:24:36.700] temperatura no es constante es solo
+[00:24:38.889] constante en las isotermas
+[00:24:45.630] globalmente será la temperatura la cual
+[00:24:48.510] entra esa cantidad diferencial de calor
+[00:24:50.780] o sea en cada mini evolución entrará un
+[00:24:57.750] delta aquí
+[00:25:01.100] que yo lo voy a considerar en este curso
+[00:25:04.270] sinónimo desde el taco aunque no me
+[00:25:06.650] guste ya dije porque entrara a un del
+[00:25:09.830] taco y ese es el taco que entra es una
+[00:25:13.070] cantidad diferencial
+[00:25:15.650] y esa incorporación diferencial se hace
+[00:25:18.440] una temperatura dada después de esa
+[00:25:21.050] incorporación diferencial la temperatura
+[00:25:23.360] va a cambiar y el siguiente sumando de
+[00:25:25.970] la integral será otra
+[00:25:31.539] y cuando sale sale la cantidad que salga
+[00:25:34.570] será negativo y será la temperatura la
+[00:25:38.109] cual está el sistema con ese calor sal
+[00:25:39.999] son revoluciones diferenciales
+[00:25:43.520] me explico que claro en el ciclo de
+[00:25:46.250] carne como no es un ciclo diferencial
+[00:25:51.240] este no lo es este hay una progresión
+[00:25:54.710] isotérmica una progresión a diabética
+[00:25:57.809] esto no es un ciclo diferencial pero la
+[00:26:00.510] suma de los calores que ingresan a la
+[00:26:05.610] temperatura que ingresan da 0
+[00:26:09.900] claro este es un calor que ingresa
+[00:26:12.510] consignó - es un calor que se va verdad
+[00:26:15.210] ok entonces esto en general
+[00:26:19.149] para cualquier ciclo
+[00:26:21.700] siempre que sea reversible
+[00:26:24.250] porque son sólo los ciclos reversibles
+[00:26:26.860] los que se pueden asimilar
+[00:26:31.809] evoluciona ciclos de carne récord en la
+[00:26:34.549] máquina de carne es reversible son
+[00:26:37.490] estados reversibles puedo ir y volver
+[00:26:40.520] por el mismo camino reversible quiere
+[00:26:43.309] decir cuasi estático no
+[00:26:46.380] reversibles quiere decir cuasi estático
+[00:26:50.220] o sea que va cambiando de manera
+[00:26:53.130] paulatina de un estado de equilibrio a
+[00:26:56.250] otro estado de equilibrio a otro estado
+[00:26:57.810] de equilibrio más que la trayectoria sea
+[00:27:01.020] reversible porque la expansión libre yo
+[00:27:04.320] la puedo hacer despacito despacito
+[00:27:05.580] despacito despacito pero no es
+[00:27:07.920] reversible hay reversibilidad es
+[00:27:10.200] intrínsecas que no dependen de que vaya
+[00:27:14.040] solo estado de equilibrio por estado de
+[00:27:17.880] equilibrio
+[00:27:19.670] entonces cuando la integral cerrada de
+[00:27:23.460] una cosa es cero
+[00:27:27.900] para cualquier trayectoria reversible
+[00:27:30.900] quiere decir que eso es lo que se llama
+[00:27:33.480] un diferencial exacto esto
+[00:27:37.190] es el diferencial de una función y la
+[00:27:41.300] integral cerrada del diferencial de una
+[00:27:43.220] función es cero lógico porque es algo de
+[00:27:45.470] un punto y voy al mismo punto cualquiera
+[00:27:48.470] sea el camino quiere decir entonces que
+[00:27:52.330] aparece
+[00:27:54.720] como diferencial exacto quiere decir
+[00:27:59.429] como diferencial de una función de las
+[00:28:01.559] coordenadas termodinámicas una función
+[00:28:05.210] tal que su integral cerrada como es
+[00:28:09.840] lógico en nula y esa función se llama la
+[00:28:14.760] entropía
+[00:28:24.570] la variación de esa entropía fíjense que
+[00:28:28.200] se define de una manera diferencial la
+[00:28:31.590] variación de esa entropía es la cantidad
+[00:28:36.360] o perdón
+[00:28:38.039] la variación diferencial de entropía el
+[00:28:41.009] cambio diferencial de la función
+[00:28:43.169] entropía
+[00:28:46.530] se la define como el cambio diferencial
+[00:28:49.800] del calor intercambiado sobre la
+[00:28:53.430] temperatura a la cual se produce el
+[00:28:56.280] intercambio y aquí tengo los dos
+[00:28:59.130] diferenciales mezclados para mostrar que
+[00:29:01.920] esto no es el diferencial de una función
+[00:29:06.570] de las coordenadas es simplemente la
+[00:29:09.630] pequeña cantidad de calor que entra al
+[00:29:11.580] sistema a temperatura t no obstante este
+[00:29:14.850] cociente convierte a esta cantidad lo
+[00:29:18.360] que se llama un diferencial matemático
+[00:29:20.670] real un diferencial exacto el
+[00:29:22.650] diferencial de una función en seguida de
+[00:29:26.430] las coordenadas termodinámica
+[00:29:32.690] perdón
+[00:29:41.480] ejemplo real no porque ninguna es
+[00:29:44.809] reversible es una abstracción
+[00:29:49.190] no solamente porque haya no puede no
+[00:29:52.790] haber cambios químicos mientras no haya
+[00:29:54.860] transiciones de fase mientras no haya
+[00:29:58.130] reacciones químicas que hay químicamente
+[00:30:00.710] en un motor de kart no no cambia nada si
+[00:30:03.620] tienes un gas ideal que se expande se
+[00:30:06.740] contrae intercambia calor e intercambia
+[00:30:09.050] trabajo químicamente no pasa nada
+[00:30:12.850] físicamente si va cambiando la energía
+[00:30:15.440] interna y el trabajo realizado
+[00:30:18.980] con mi minúsculo conocimiento de que es
+[00:30:23.780] un proceso químico que no lo es
+[00:30:26.150] esto es todo físico claro si hay un
+[00:30:29.270] reordenamiento molecular a una real

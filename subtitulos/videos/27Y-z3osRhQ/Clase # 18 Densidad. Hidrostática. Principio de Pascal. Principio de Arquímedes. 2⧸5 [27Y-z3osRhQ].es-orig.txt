@@ -1,0 +1,497 @@
+Transcripción automática o manual de YouTube. Sin revisión editorial.
+Tiempos relativos al video; VTT original conservado.
+
+[00:00:01.440] Okay quiere decir
+[00:00:03.960] que el diferen esto se va con esto
+[00:00:09.080] quiere decir que el diferencial o cambio
+[00:00:12.639] de diferencial de presión por el área
+[00:00:16.160] tiene que ser igual a la densidad del
+[00:00:18.720] líquido por G por el área
+[00:00:23.680] por el diferencial de la coordenada en
+[00:00:26.920] el sentido de la profundidad el área
+[00:00:30.519] se va con el área y entonces queda que
+[00:00:34.680] dp a
+[00:00:39.039] dy la derivada de la presión con la
+[00:00:42.200] profundidad dp a dy es
+[00:00:46.719] igual a la
+[00:00:49.399] densidad por
+[00:00:53.120] G donde la densidad es la densidad del
+[00:00:57.160] líquido Eso quiere decir que
+[00:01:00.879] necesariamente en un fluido la presión
+[00:01:03.800] no puede ser constante Por qué Y porque
+[00:01:07.600] la presión tiene que cambiar con la
+[00:01:10.000] profundidad de manera de ir aguantando
+[00:01:13.400] el peso del líquido que está
+[00:01:17.200] arriba Esta cosa para estar en
+[00:01:20.840] equilibrio requiere que el fluido haga
+[00:01:24.000] en la parte inferior una fuerza que es
+[00:01:27.520] mayor que la que el fluido hace en la
+[00:01:30.200] parte superior es igual a la que hace en
+[00:01:33.680] la parte superior
+[00:01:35.479] más la necesaria para mantener en
+[00:01:38.960] equilibrio el peso de ese
+[00:01:43.079] fluido
+[00:01:45.840] esto que es muy general se llama el
+[00:01:50.040] teorema fundamental de la hidrostática
+[00:01:52.479] es en realidad la
+[00:01:55.880] aplicación de las leyes de Newton a una
+[00:02:00.520] a una cápsula de fluido que está en
+[00:02:03.840] equilibrio las fuerza que hace el resto
+[00:02:06.840] del fluido sobre él tienen que ser tales
+[00:02:10.640] que haya una diferencia de la que hace
+[00:02:13.480] el arriba con el abajo y Esa diferencia
+[00:02:16.720] hacia justamente el peso de esta
+[00:02:20.440] cápsula Muy bien Entonces eso que es tan
+[00:02:24.640] simple que se llama el teorema general o
+[00:02:27.560] Yo lo conocí así como el
+[00:02:30.519] no es un principio es un teorema ni siqu
+[00:02:32.959] Bueno no sé es es si llamarlo teorema es
+[00:02:38.040] la aplicación de una condición de
+[00:02:40.159] equilibrio a
+[00:02:42.319] una cápsula elemental de
+[00:02:45.400] fluido Entonces ahora lo vamos a hacer
+[00:02:48.560] lo vamos a
+[00:02:49.760] generalizar para dos casos bien
+[00:02:52.080] distintos fluido líquido y fluido
+[00:02:56.319] gaseoso
+[00:02:58.840] entonces Qué pasa en el caso de fluido
+[00:03:16.599] líquido los fluidos líquidos Se
+[00:03:19.799] caracterizan porque su densidad es
+[00:03:23.920] prácticamente
+[00:03:25.440] constante recuerden
+[00:03:27.560] eso es muy difícil imprimir un líquido
+[00:03:32.200] Entonces el fluido
+[00:03:35.799] líquido
+[00:03:37.640] Delta es una
+[00:03:39.920] constante para el caso del agua 1 gramo
+[00:03:42.680] por cím cbico para el caso del aceite un
+[00:03:45.959] poco
+[00:03:47.040] menos etcétera etcétera el alcohol
+[00:03:50.040] también un poco menos Entonces si esto
+[00:03:53.920] es una constante yo puedo integrar esta
+[00:03:57.239] ecuación entonces dp
+[00:04:00.239] a
+[00:04:01.599] dy ig Delta G yo la puedo integrar yo
+[00:04:07.439] puedo decir que dp
+[00:04:10.560] es delta G por diferencial de y y yo
+[00:04:16.280] integro
+[00:04:18.840] aquí desde
+[00:04:22.320] cer
+[00:04:23.960] hasta
+[00:04:28.720] y Y esa integral es muy
+[00:04:32.039] fácil porque la integral del diferencial
+[00:04:35.360] de presión será la presión en y menos la
+[00:04:41.720] presión en cer que en este caso yo lo
+[00:04:45.400] estoy
+[00:04:48.000] tomando como la superficie libre del
+[00:04:51.320] líquido igual como esto es una
+[00:04:55.880] constante a la densidad del líquido G
+[00:05:00.880] por el
+[00:05:02.639] diferencial
+[00:05:04.440] y quiere decir que la presión en
+[00:05:08.199] cualquier parte del líquido que está a
+[00:05:12.520] una distancia y por debajo de la
+[00:05:15.240] superficie es la presión en la
+[00:05:18.520] superficie más Delta por G *
+[00:05:25.759] y forma estándar o escolar Si se quiere
+[00:05:29.800] de el teorema fundamental de la
+[00:05:31.960] hidrostática para el caso de un
+[00:05:34.560] líquido no
+[00:05:36.800] compresible Y obviamente ojo para el
+[00:05:40.880] caso de un líquido donde la densidad sea
+[00:05:45.800] constante si yo tengo dos láminas de
+[00:05:48.240] líquido uno de una densidad por arriba
+[00:05:50.479] otro de otra densidad por abajo no puedo
+[00:05:52.759] decir esto porque la densidad no hubiera
+[00:05:55.680] sido constante en el intervalo de
+[00:05:58.280] integración ya vamos a hacer algún
+[00:05:59.960] ejemplo donde voy a poner dos líquidos
+[00:06:02.199] no misibles uno arriba de otro entonces
+[00:06:05.919] un segundo Ah bueno
+[00:06:09.720] sí
+[00:06:11.720] qué
+[00:06:15.639] Qué el peso del volumen considerado es
+[00:06:19.680] la densidad por g o sea la masa por
+[00:06:24.240] unidad de volumen por G
+[00:06:27.880] verdad multiplicado por el
+[00:06:32.120] volumen
+[00:06:33.720] dp a db el peso por unidad de volumen es
+[00:06:41.080] la densidad que es la masa por unidad de
+[00:06:44.199] volumen por
+[00:06:46.759] G luego entonces el peso de ese volumen
+[00:06:51.440] diferencial será el peso por unidad de
+[00:06:54.400] volumen porque esta es la masa por
+[00:06:56.680] unidad de volumen por el volumen pero
+[00:06:59.639] volumen de esta pastilla de líquido es
+[00:07:02.759] el área por el
+[00:07:05.479] espesor sí esto
+[00:07:11.120] es el volumen
+[00:07:13.599] diferencial que tiene mi pastilla de
+[00:07:17.319] líquido okay Entonces eso qué dice acá
+[00:07:22.879] bueno Y eso dice que si yo represento la
+[00:07:27.280] presión en función de la
+[00:07:31.199] profundidad me queda una cosa
+[00:07:34.400] lineal Ah la presión en función de la
+[00:07:38.680] profundidad es la presión en la
+[00:07:40.960] superficie
+[00:07:43.759] más Este término lineal que crece
+[00:07:47.639] linealmente con la densidad y con la
+[00:07:50.159] aceleración de la
+[00:07:51.479] gravedad O sea la presión aumenta
+[00:07:54.639] linealmente con la
+[00:07:57.039] superficie Sí eso es lo que hace
+[00:08:00.240] que uno se sienta bien cuando está en
+[00:08:03.599] una piscina 50 cm bajo el agua pero si
+[00:08:07.560] uno se mete un poco más ya a 3 m a uno
+[00:08:10.840] le empieza a molestar en los oídos No es
+[00:08:13.479] cierto los oídos tienen sensores de
+[00:08:15.479] presión muy susceptibles entonces la
+[00:08:19.080] presión del líquido a 3 Met de
+[00:08:20.840] profundidad es mucho mayor que la
+[00:08:22.800] presión de la superficie y ya empieza a
+[00:08:25.039] molestar en los
+[00:08:26.199] oídos Okay ahora
+[00:08:31.599] esto es una forma de escribirlo
+[00:08:33.519] evidentemente en
+[00:08:37.839] general entre dos puntos
+[00:08:41.440] cualesquiera tendré que la presión en el
+[00:08:48.040] punto de profundidad y
+[00:08:51.480] sub2 será igual a la presión en un punto
+[00:08:55.560] de profundidad y sub
+[00:08:58.440] 1
+[00:09:09.680] más la densidad por G por y sub2 men y
+[00:09:15.880] sub 1 esto es exactamente lo
+[00:09:19.079] mismo esto es exactamente lo mismo que
+[00:09:21.920] antes pero acá ese resultado proviene de
+[00:09:26.399] integrar entre la profundidad y sub 1 y
+[00:09:29.480] la y sub2 eh En lugar de hacerlo entre 0
+[00:09:33.160] y y entre y sub 1 y y sub2 quiere decir
+[00:09:36.880] que la diferencia de
+[00:09:39.880] presiones es proporcional a la
+[00:09:42.839] diferencia de
+[00:09:45.399] alturas y la constante de
+[00:09:47.720] proporcionalidad es la densidad por la
+[00:09:50.880] aceleración de la
+[00:09:53.079] gravedad Cuándo es válido eso cuando
+[00:09:56.040] tengo un fluido en el cual la densidad
+[00:09:58.680] es
+[00:10:00.959] Y entonces salió fuera de la integral
+[00:10:04.160] vamos a hacerlo ahora para un fluido tal
+[00:10:06.920] que la densidad no es
+[00:10:28.320] constante
+[00:10:31.000] vamos a hacerlo ahora para el caso de un
+[00:10:43.639] fluido gaseoso o sea
+[00:10:55.600] comprimible por ejemplo la
+[00:10:58.240] atmósfera
+[00:11:12.560] o sea ahora lo que vamos a hacer es
+[00:11:15.560] calcular Cuánto vale la presión en
+[00:11:20.880] función de la
+[00:11:28.240] altura para el caso de la
+[00:11:32.040] atmósfera Este es el
+[00:11:35.000] piso y por arriba
+[00:11:38.800] tengo toda la masa
+[00:11:41.279] atmosférica ustedes se dan cuenta que
+[00:11:43.480] toda esa masa atmosférica que es una
+[00:11:45.560] masa de
+[00:11:47.200] fluido está soportando cada lámina de
+[00:11:50.959] fluido el peso de todo el fluido que
+[00:11:53.560] está
+[00:11:55.600] arriba como el fluido atmósfera es
+[00:12:00.959] compresible abajo está comprimido
+[00:12:04.600] respecto de las capas Superiores de modo
+[00:12:08.200] que si bien Esto es
+[00:12:21.560] cierto hay que tener en cuenta que ahora
+[00:12:25.399] este
+[00:12:26.959] Delta no es constante
+[00:12:32.680] la densidad no es la misma en las
+[00:12:35.959] distintas láminas atmosféricas porque
+[00:12:39.240] estoy con un fluido
+[00:12:42.000] compresible como es la mezcla de la
+[00:12:44.600] atmósfera que
+[00:12:47.040] son má la atmósfera tiene más o menos
+[00:12:50.720] grosso modo 70 por de nitrógeno y 30% de
+[00:12:55.480] oxígeno es una mezcla de dos gases bueno
+[00:12:59.279] son gases compresibles de modo que no
+[00:13:01.040] puedo suponer que la densidad sea
+[00:13:04.160] constante Por otra parte si quiero
+[00:13:08.600] tomar la coordenada altura positiva
+[00:13:12.959] hacia arriba tengo que tener en cuenta
+[00:13:16.360] que esto fue demostrado con la
+[00:13:18.519] coordenada positiva hacia abajo quiere
+[00:13:21.920] decir que en este caso tengo que poner
+[00:13:25.240] un signo menos aquí con lo cual estoy
+[00:13:30.360] diciendo que al invertir esa
+[00:13:33.639] coordenada la presión
+[00:13:37.000] disminuye con la altura para este caso
+[00:13:40.800] en el cual he invertido coordenada si no
+[00:13:43.800] les gusta así puedo hacer una
+[00:13:45.959] triquiñuela
+[00:13:58.040] matemática
+[00:14:02.800] Ah donde Z es la coordenada vertical
+[00:14:06.120] hacia arriba pero como Z es igual a - y
+[00:14:11.639] d Z es igual a - diferencial de Y
+[00:14:20.040] entonces dp a d y me había dado Esto
+[00:14:24.480] entonces si Z es - Y entonces resulta
+[00:14:29.680] que dp a dy es como si fuera un cambio
+[00:14:32.759] de variables de hecho lo es es igual a
+[00:14:36.079] dp a- d
+[00:14:38.560] Z que es igual a Delta G lo cual quiere
+[00:14:43.360] decir que en este caso dp a
+[00:14:47.800] dz este menos pasa para acá es igual a
+[00:14:52.519] menos Delta
+[00:14:55.519] G Exactamente lo mismo lo que estoy
+[00:14:58.000] diciendo que ahora estoy viendo con una
+[00:15:01.560] coordenada que es
+[00:15:04.440] positiva opuesta a la coordenada
+[00:15:07.680] anterior que fue la que yo usé para
+[00:15:09.759] demostrar este
+[00:15:11.399] teorema Muy
+[00:15:13.360] bien Entonces ahora cómo voy a hacer
+[00:15:17.160] Bueno yo no puedo progresar ahora si no
+[00:15:20.920] sé cómo cambia esto con
+[00:15:27.959] z
+[00:15:30.120] Entonces el problema dice suponga que la
+[00:15:34.720] densidad es proporcional a la
+[00:15:48.600] altura esto quiere decir proporcional o
+[00:15:52.560] sea cuando
+[00:15:54.560] aumenta
+[00:15:57.920] este eh
+[00:16:00.279] Perdón perdón que es inversamente
+[00:16:14.880] proporcional O sea que cuando aumenta la
+[00:16:17.720] altura disminuye la densidad haga ese
+[00:16:20.680] modelo suponga que son variables
+[00:16:23.000] inversamente proporcionales Eso quiere
+[00:16:25.839] decir que es lo mismo que decir la
+[00:16:29.639] densidad es a la densidad cuando Z es
+[00:16:35.279] 0
+[00:16:37.480] como no perdón perdón perdón vamos a
+[00:16:40.920] Disculpen
+[00:16:42.120] no vamos a suponer que la densidad con
+[00:16:45.759] la
+[00:16:47.560] presión este tiene esa relación
+[00:16:53.000] Perdón vamos a poner que la
+[00:16:56.120] densidad
+[00:16:57.839] aumenta
+[00:17:00.240] con la presión exactamente vamos a
+[00:17:02.079] suponer que la densidad es
+[00:17:04.959] proporcional a la presión quiere decir
+[00:17:08.280] que la densidad es a la densidad en Z =
+[00:17:12.039] 0 como la presión es a la presión en Z =
+[00:17:17.959] 0 la densidad aumenta con la presión y
+[00:17:22.160] aumenta linealmente es una primera
+[00:17:25.039] aproximación quiere decir que Cuanto más
+[00:17:27.240] grande es la presión en la
+[00:17:30.520] inferiores más grande es la densidad
+[00:17:33.120] puesto
+[00:17:34.880] que el gas está comprimido muy bien
+[00:17:38.440] suponga Esto para hacer el modelo la
+[00:17:41.600] densidad esa la densidad en la
+[00:17:43.520] superficie como la presión es a la
+[00:17:45.880] presión en la
+[00:17:47.760] superficie Bueno entonces qué tenemos
+[00:17:50.840] tenemos que dp a
+[00:17:54.919] Z es igual a menos Delta
+[00:18:00.919] G esto lo puedo escribir
+[00:18:05.960] así dp a d
+[00:18:10.720] Z como
+[00:18:12.799] menos la densidad la puedo escribir como
+[00:18:16.480] Delta 0 sobre p sub
+[00:18:20.200] 0 esto lo paso para acá por la presión
+[00:18:24.960] por
+[00:18:27.760] G esta densidad es la densidad en la
+[00:18:31.640] superficie por p sobre p sub 0
+[00:18:35.799] H por G Okay entonces ahora ya me doy
+[00:18:40.720] cuenta qué es lo que va a ocurrir esta
+[00:18:42.799] presión la traigo para acá y me queda
+[00:18:45.679] que dp es
+[00:18:47.919] ap para este caso como
+[00:18:52.960] menos Delta 0 sobre p sub 0 que son
+[00:18:57.679] datos del problema esto es la densidad
+[00:18:59.840] del aire en la superficie esto es la
+[00:19:02.120] presión atmosférica en la superficie por
+[00:19:05.960] la
+[00:19:07.080] variable por
+[00:19:10.200] G diferencial
+[00:19:13.760] Z muy bien Esto es una forma muy
+[00:19:17.200] estándar en física en química en
+[00:19:19.679] biología cosas que
+[00:19:21.799] cambian cosas que
+[00:19:26.120] cambian proporcionalmente a ella
+[00:19:29.679] la derivada es proporcional al valor de
+[00:19:33.400] la
+[00:19:34.159] función es una cosa muy muy común y es
+[00:19:37.400] fácil de integrar Porque si yo integro
+[00:19:40.679] ambos
+[00:19:41.760] miembros entre la
+[00:19:44.919] presión de la superficie y la presión a
+[00:19:49.480] la altura Z de p sobre
+[00:19:53.960] p esto es igual a la integral de menos
+[00:19:59.400] Delta 0 sobre p sub 0 G diferencial Z
+[00:20:07.919] entre z0 que lo voy a tomar como
+[00:20:13.679] 0 y
+[00:20:17.880] z esta integral ustedes la
+[00:20:21.799] conocen
+[00:20:23.559] verdad cuánto
+[00:20:27.640] vale
+[00:20:29.480] eh cuánto vale esa
+[00:20:32.720] integral
+[00:20:34.840] Ah es la integral del logaritmo de X
+[00:20:39.039] sobre x de y sobre y de Z sobre Z es la
+[00:20:42.320] integral del logaritmo es el logaritmo
+[00:20:44.600] neperiano el logaritmo de
+[00:20:50.039] p menos el
+[00:20:52.840] logaritmo de p sub 0 porque la integral
+[00:20:56.039] es el logaritmo entre p sub y p tiene
+[00:20:59.919] que ser igual a qué esto este integral
+[00:21:03.480] es muy fácil porque Delta 0 p sub y g
+[00:21:07.000] son constantes esto Sale para fuera y me
+[00:21:09.840] queda os Delta 0
+[00:21:13.039] G sobre p sub 0 por Z - 0 que es
+[00:21:19.400] Z muy
+[00:21:22.559] bien vuelvo para
+[00:21:24.799] acá es decir en realidad no vuelvo sigo
+[00:21:27.799] pero
+[00:21:31.320] sigo Entonces ustedes saben que una de
+[00:21:34.559] las propiedades básicas de los
+[00:21:36.159] logaritmos dicen que la diferencia de
+[00:21:38.720] logaritmo es el logaritmo del cociente
+[00:21:41.520] quiere decir que ahí lo que me
+[00:21:43.559] quedó es que el
+[00:21:45.720] logaritmo de p sobre p sub
+[00:21:49.720] 0 es igual a
+[00:21:55.279] menos la densidad en la superficie por
+[00:21:59.679] G
+[00:22:01.919] sobre la presión en la
+[00:22:04.720] superficie por Z la
+[00:22:08.760] altura Okay entonces cómo hago para
+[00:22:11.559] invertir un
+[00:22:13.559] logaritmo el logaritmo de un argumento
+[00:22:15.960] es igual a una cierta cosa Cuánto vale
+[00:22:18.240] el argumento Cuál es la función
+[00:22:21.760] inversa la la exponencial con qué
+[00:22:27.520] base e porque estoy con el logaritmo
+[00:22:31.520] neperiano verdad Entonces esto lo puedo
+[00:22:34.440] invertir y decir que p sobre p sub 0 es
+[00:22:38.760] e la base neperiana e 2 0 y pico a la
+[00:22:45.799] menos Delta
+[00:22:48.520] 0
+[00:22:51.200] G sobre p sub
+[00:22:55.360] Z O sea
+[00:22:57.440] que
+[00:23:00.679] p es igual a p sub 0 por e a la
+[00:23:06.840] menos Delta 0
+[00:23:09.760] sobre p sub 0
+[00:23:12.720] G
+[00:23:17.600] Z Y ese es el
+[00:23:22.840] resultado esto que he hecho yo
+[00:23:26.039] acá se llama hacer un
+[00:23:29.679] modelo y es
+[00:23:32.520] importantísimo pero
+[00:23:34.919] importantísimo para cualquier
+[00:23:37.120] profesional hacer un modelo
+[00:23:41.559] Imagine Imagine una situación
+[00:23:46.559] plausible o digamos
+[00:23:49.520] razonable y haga un modelo eso es lo que
+[00:23:52.640] hacen los economistas todos los días
+[00:23:56.159] imaginan que con la progresión de de los
+[00:23:58.720] precios de petróleo que con la
+[00:24:00.360] progresión del gasto que con la
+[00:24:02.799] progresión de la Bueno del ahorra mucho
+[00:24:04.840] No pero etcétera etcétera el consumo el
+[00:24:08.880] crecimiento económico va a ser de eso en
+[00:24:12.039] el caso de la economía la física
+[00:24:14.720] permanentemente se están haciendo
+[00:24:16.559] modelos acá el modelo fue Imagine que la
+[00:24:21.520] densidad es proporcional a la
+[00:24:26.080] presión es verdad eso
+[00:24:29.520] Bueno a lo mejor es proporcional a la
+[00:24:32.440] presión y todavía hay un término que va
+[00:24:35.159] con el cubo de la presión depende pero
+[00:24:38.480] si en primera aproximación se puede
+[00:24:41.720] considerar lineal entonces resulta que
+[00:24:45.600] la presión es exponencial con la
+[00:24:48.720] altura quiere decir que si yo represento
+[00:24:52.120] la presión en función de la altura que
+[00:24:55.320] acá la llamamos Z porque era positiva I
+[00:24:58.679] para arriba cuando Z es 0 e a la 0 es 1
+[00:25:03.559] tengo la presión p sub 0 Y eso es una es
+[00:25:07.320] una
+[00:25:09.559] Perdón eso es una función este buena es
+[00:25:13.840] una función continua una exponencial
+[00:25:16.399] decreciente es una cosa
+[00:25:21.720] así una exponencial
+[00:25:24.520] decreciente a partir del
+[00:25:27.320] valor p sub
+[00:25:30.520] 0 con una cosa que luego ustedes van a
+[00:25:33.360] estudiar mucho con una constante de
+[00:25:39.919] decrecimiento
+[00:25:41.960] dada
+[00:25:45.240] por el coeficiente de la variable en el
+[00:25:48.919] término exponencial quiere decir que mi
+[00:25:51.679] modelo dice que si la densidad del
+[00:25:55.600] aire va con la presión es lineal con la
+[00:25:59.320] presión Ah o sea la densidad del aire Es
+[00:26:02.679] proporcional a la presión y el
+[00:26:04.799] coeficiente de proporcionalidad es la
+[00:26:07.120] densidad en la superficie sobre la
+[00:26:09.480] presión en la superficie entonces tengo
+[00:26:11.960] que esperar que la presión atmosférica
+[00:26:15.240] disminuya exponencialmente con la
+[00:26:18.840] altura una disminución exponencial es
+[00:26:21.559] una disminución importante eh No es
+[00:26:25.000] simplemente un aumento lineal
+[00:26:28.880] como es en el caso de los líquidos que
+[00:26:32.320] son incompresibles qui decir que la
+[00:26:34.880] presión con la
+[00:26:36.520] profundidad aumenta linealmente
+[00:26:40.000] lo
+[00:26:41.919] borré No acá
+[00:26:44.960] está la presión con la profundidad este
+[00:26:48.960] i2 - i1 es H la
+[00:26:52.760] profundidad la presión con la
+[00:26:55.000] profundidad aumenta linealmente porque
+[00:26:58.279] esto es
+[00:26:59.200] constante mientras
+[00:27:01.320] que en el caso
+[00:27:03.679] atmosférico fuertemente
+[00:27:05.720] compresible la presión disminuye con la
+[00:27:09.320] altura exponencialmente
+[00:27:14.760] bien eso
+[00:27:17.279] Entonces la primera
+[00:27:20.640] aproximación
+[00:27:22.760] [Aplausos]
+[00:27:24.440] al teorema fundamental de la
+[00:27:27.159] hidrostática
+[00:27:33.760] esto
+[00:27:47.600] que este comportamiento de la
+[00:27:54.559] presión lineal en el caso de los fluidos
+[00:28:00.760] líquidos aproximadamente
+[00:28:03.519] exponencial en el caso de mi modelo
+[00:28:07.880] gaseoso
+[00:28:09.519] vale esto que p en
+[00:28:13.640] i2 es igual a p en i1
+[00:28:20.519] más Delta G por i2 men
+[00:28:27.120] i1
+[00:28:46.279] y esto que la diferencia de presiones en
+[00:28:49.760] dos puntos sea proporcional a la
+[00:28:53.559] diferencia de altura de esos dos
+[00:28:57.039] puntos vale para cualquier forma del
+[00:29:01.720] recipiente por ejemplo
+[00:29:04.279] vale si el recipiente tiene esta
+[00:29:14.720] forma O sea si yo lo lleno de
+[00:29:25.320] líquido la presión en este
+[00:29:29.760] punto necesariamente tiene que ser igual
+[00:29:33.600] a la presión en este punto porque están
+[00:29:35.360] a la misma
+[00:29:36.640] altura el hecho de que en el medio no
+[00:29:39.159] haya líquido acá no quiere decir nada
+[00:29:42.080] porque el líquido se entera de la
+[00:29:44.480] presencia del otro por este vaso
+[00:29:47.679] comunicante verdad Y entonces ahí tiene
+[00:29:51.120] uno la base de un sistema para medir una
+[00:29:57.039] presión
+[00:29:59.240] si aquí tengo un
+[00:30:00.919] reservorio del cual quiero medir la
+[00:30:03.960] presión basta Por
+[00:30:07.480] conectarlo con un tubo en
+[00:30:10.760] U suficientemente

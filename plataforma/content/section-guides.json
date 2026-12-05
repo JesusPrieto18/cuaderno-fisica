@@ -1,0 +1,128 @@
+{
+"fluidos-y-densidad": [
+["fluido","Un fluido sigue deformándose si intentas deslizar una capa sobre otra. En reposo, empuja las paredes de forma perpendicular."],
+["densidad","La densidad indica cuánta masa hay en cada unidad de volumen. El peso es otra cosa: una fuerza debida a la gravedad."],
+["unidades","Convierte primero las unidades. En áreas y volúmenes, el factor de longitud también se eleva al cuadrado o al cubo."],
+["densidad","Divide el cuerpo en porciones pequeñas, calcula la masa de cada una y súmalas. Si la densidad es uniforme, esa suma se reduce a masa igual a densidad por volumen."]],
+"presion-y-equilibrio-hidrostatico": [
+["presion","La presión reparte una fuerza sobre un área. Si el área aumenta y la presión se mantiene, la fuerza total también aumenta."],
+["referencias","Una lectura manométrica de cero significa que la presión coincide con la atmosférica; no significa vacío."],
+["sears:equilibrio-14-5","Imagina una rebanada de líquido en reposo. La presión inferior debe sostener tanto la presión superior como el peso de esa rebanada."],
+["profundidad","La ecuación local dice cómo cambia la presión al subir. Integrarla suma esos cambios entre dos alturas; la fórmula lineal exige densidad y gravedad constantes."]],
+"manometros": [
+["manometro","El líquido sube del lado que recibe menos presión. La diferencia vertical entre superficies permite calcular la diferencia de presión."],
+["capas","Recorre el tubo desde una presión conocida: suma al bajar, resta al subir y cambia de densidad al cambiar de líquido."],
+["barometro","La presión atmosférica sostiene la columna frente a la presión que hay arriba. Conserva esa presión superior si no es despreciable."],
+["capas","Cada tramo añade su propio cambio de presión. Al sumar los tramos, las presiones de los puntos intermedios se cancelan."]],
+"pascal-y-prensa-hidraulica": [
+["pascal","Lo que se transmite es el incremento de presión. La presión total puede seguir siendo mayor en los puntos más profundos."],
+["presion","Con la misma presión neta, el pistón de mayor área sostiene una fuerza mayor. Calcula las áreas, no compares directamente los diámetros."],
+["recorridos","La prensa multiplica la fuerza a cambio de un recorrido menor. Un dispositivo ideal no multiplica el trabajo disponible."],
+["profundidad","Si los pistones están a alturas distintas, resta o suma la contribución hidrostática antes de comparar las fuerzas."],
+["pascal","Resta el equilibrio anterior del posterior para obtener Pascal. Después usa conservación de volumen para relacionar recorridos y trabajos."]],
+"arquimedes-y-peso-aparente": [
+["empuje","La parte inferior del objeto recibe más presión que la superior. La diferencia produce una fuerza neta hacia arriba."],
+["tension","El cable solo sostiene lo que falta después del empuje. Por eso el dinamómetro marca menos aunque la masa no cambie."],
+["empuje","Bajar más un cuerpo rígido totalmente sumergido no aumenta su empuje en un líquido homogéneo: sigue desplazando el mismo volumen."],
+["empuje","Suma las fuerzas de presión sobre toda la superficie. El resultado equivale al peso, con sentido opuesto, del fluido que ocuparía ese volumen."]],
+"flotacion-y-carga": [
+["flotacion","Un cuerpo que flota libremente desplaza justo la cantidad de líquido cuyo peso iguala al suyo."],
+["calado","Añadir carga aumenta el calado y reduce la altura del borde sobre el agua. Esa reserva limita la carga admisible."],
+["giro","Equilibrar fuerzas evita subir o bajar. Para evitar un vuelco también hay que equilibrar los momentos y comprobar si una inclinación se corrige."],
+["calado","Suma las rebanadas sumergidas para obtener el volumen. En un prisma basta multiplicar el área de la base por el calado."]],
+"temperatura-equilibrio-escalas": [
+["sears:ley-cero-17-2","La ley cero permite comparar dos cuerpos usando el mismo termómetro. Si ambos están en equilibrio con él, tienen la misma temperatura."],
+["sears:escalas-17-7","Una temperatura tiene distintas lecturas según la escala. El subíndice K, C o F dirá qué lectura estamos usando, sin dividir temperaturas entre símbolos de unidad."],
+["conversion","Para obtener la conversión Fahrenheit–Celsius hacen falta dos datos: cuánto cambia el tamaño del intervalo y dónde empieza cada escala."],
+["intervalos","No confundas una lectura con un cambio. Pasar de 20 a 30 °C es aumentar 10 °C, equivalentes a 10 K."],
+["intervalos","Al restar la lectura inicial de la final, los desplazamientos de origen desaparecen. Por eso no se suma 273,15 ni 32 a un intervalo."]],
+"calor-capacidad-equivalente": [
+["energia","Un cuerpo almacena energía interna. Calor y trabajo son maneras de transferir energía a través de su frontera."],
+["capacidad","La capacidad de una muestra depende de cuánto material hay. El calor específico indica la capacidad por unidad de masa, para un proceso definido."],
+["joule","El trabajo también puede aumentar la temperatura. Joule mostró que ese aporte puede compararse con el calentamiento por calor usando una misma unidad de energía."],
+["potencia","Suma pequeños aportes de energía. Si el calor específico o la potencia cambian, conserva la integral; si son constantes, puedes usar el producto."]],
+"calorimetria-cambios-fase": [
+["calorimetria","Dentro de un conjunto aislado, lo que un cuerpo cede lo recibe otro. Escribe los calores con signo e incluye el recipiente."],
+["fase","Durante una transición ideal a presión fija, aportar energía puede cambiar la fase sin subir la temperatura."],
+["calorimetria","Sin cambios de fase, el balance da una media ponderada por capacidades. Si aparece hielo o vapor, primero decide qué etapas llegan a completarse."]],
+"trabajo-pv-trayectoria": [
+["piston","El gas realiza trabajo cuando empuja una frontera que se mueve. Fuerza por desplazamiento se convierte en presión por cambio de volumen."],
+["trabajo","Suma las pequeñas áreas bajo la curva presión–volumen. La expansión aporta trabajo positivo; la compresión, negativo."],
+["rutas","Los mismos estados inicial y final no determinan el trabajo. Expandir a presión alta entrega más trabajo que hacerlo a presión baja."],
+["ciclo","Calcula el trabajo de cada tramo con sus propios límites y luego suma. En un ciclo queda el área encerrada con signo."]],
+"primera-ley-signos": [
+["energia","La energía interna depende del estado. El calor recibido y el trabajo realizado describen cómo se llega a él."],
+["rutas","Dos caminos entre los mismos estados tienen el mismo cambio de energía interna. Sus calores y trabajos pueden ser distintos."],
+["energia","La primera ley es contabilidad de energía: cambio interno igual a lo que entra como calor menos lo que sale como trabajo."],
+["joule","En el experimento de paletas, el aislamiento hace que el calor sea cero. El trabajo de entrada explica el aumento de energía interna."]],
+"procesos-termodinamicos": [
+["restricciones","Antes de calcular, identifica qué se mantiene fijo o qué intercambio se impide. Cada condición simplifica una parte distinta del balance."],
+["mayer","En un gas ideal, cambiar la temperatura cambia la energía interna. El calor adicional de una isóbara cubre el trabajo de expansión."],
+["isoterma","A temperatura fija, la presión ideal es proporcional a 1/V. Integrar esa función produce el logaritmo del cociente de volúmenes."],
+["adiabatica","Adiabático significa calor cero. Para deducir las leyes de potencias también necesitamos reversibilidad, gas ideal y capacidades constantes."],
+["mayer","Sustituye primero las condiciones del proceso en la primera ley. Después integra: así cada fórmula conserva sus hipótesis."]],
+"gas-ideal-mol-avogadro": [
+["gas","Describe el gas con presión absoluta, volumen, temperatura en kelvin y cantidad de sustancia. Un manómetro puede requerir sumar la presión ambiente."],
+["moles","Un mol cuenta entidades. La masa molar convierte esa cantidad en masa; Avogadro la convierte en número de partículas."],
+["gas","El gas ideal resume cómo se relacionan presión, volumen, temperatura y cantidad. Funciona mejor cuando las partículas están muy separadas."],
+["isoterma","Para la misma cantidad de gas ideal, pV/T permanece constante. Si además la temperatura no cambia, el producto pV tampoco cambia."],
+["isoterma","Al diferenciar pV hay dos contribuciones: cambiar la presión y cambiar el volumen. Su suma debe corresponder al cambio de temperatura."]],
+"modelo-molecular-presion": [
+["gas","La presión resulta de muchos choques contra las paredes. El modelo supone partículas pequeñas, choques elásticos y equilibrio sin flujo colectivo."],
+["impacto","Un rebote invierte la velocidad normal a la pared. Divide el impulso de cada choque entre el tiempo entre choques para obtener la fuerza media."],
+["isotropia","Suma las contribuciones de todas las partículas. Sin dirección preferente, cada eje aporta un tercio del cuadrado medio de la rapidez."],
+["rms","La presión depende de los cuadrados de las velocidades. Esos mismos cuadrados aparecen en la energía cinética, y permiten relacionar ambas magnitudes."],
+["impacto","Integra la fuerza durante cada choque para obtener el impulso. Si hay una corriente de gas, separa su velocidad colectiva del movimiento térmico."]],
+"temperatura-rapidez-rms": [
+["isotropia","La temperatura fija la energía cinética media de traslación por partícula. A igual temperatura, una partícula más pesada se mueve más lentamente en promedio."],
+["rms","Rms significa: cuadrar, promediar y sacar raíz. No es lo mismo que promediar directamente las rapideces."],
+["raiz","La rapidez rms depende de la raíz de la temperatura absoluta y de la inversa de la raíz de la masa."],
+["maxwell","A una misma temperatura hay muchas rapideces. La más probable, la media y la rms describen aspectos distintos de esa distribución."],
+["maxwell","La probabilidad de un intervalo es el área bajo la curva. Para un promedio, multiplica cada rapidez por su peso probabilístico antes de sumar."]],
+"equiparticion-grados-libertad": [
+["isotropia","Cada término independiente que aparece al cuadrado en la energía aporta kBT/2, si puede equilibrarse y el tratamiento clásico es válido."],
+["modos","Trasladarse, rotar y vibrar almacenan energía de maneras diferentes. Una vibración cuenta dos términos: uno cinético y otro potencial."],
+["modos","Cuenta los términos cuadráticos activos, suma sus aportes y multiplica por el número de partículas. Ese recuento no es universal a toda temperatura."],
+["gauss","El factor de Boltzmann da más peso a las energías bajas. Promediar una energía cuadrática con ese peso produce kBT/2."]],
+"capacidades-calorificas": [
+["energia","El calor puede aumentar la energía interna y permitir que el gas realice trabajo. Por eso el calor depende del proceso."],
+["moles","Distingue la capacidad de toda la muestra, la capacidad por mol y el calor específico por kilogramo. Sus unidades no son intercambiables."],
+["mayer","A presión fija, el mismo aumento de temperatura requiere el aporte de energía interna más el trabajo de expansión. De ahí sale Cp − Cv = R."],
+["capacidad-variable","Las capacidades indican cuánto cambia la energía por un pequeño aumento de temperatura. Si varían, hay que integrar sus valores a lo largo del intervalo."]],
+"limites-y-aplicaciones": [
+["niveles","Un gas puede fallar como ideal por interacciones entre partículas, o fallar como clásico por sus niveles de energía. Son límites diferentes."],
+["capacidad-variable","Si cambia la capacidad calorífica, suma las contribuciones de cada intervalo. No sustituyas sin más un número variable de modos en una fórmula de capacidad constante."],
+["adiabatica","La primera ley permite obtener una adiabática con capacidad variable. La ley de potencias solo aparece al suponer esa capacidad constante."],
+["mayer","Más modos disponibles permiten repartir la energía de la compresión. Para una misma razón de volúmenes, el aumento de temperatura puede ser menor."],
+["modelo","Escoge el modelo según la pregunta: ecuación de estado para p, V y T; capacidad para energía; trayectoria y primera ley para calor y trabajo."]],
+"direccion-y-reversibilidad": [
+["energia","Define qué incluyes en el sistema y qué queda fuera. La conservación de energía es necesaria, pero no decide por sí sola qué proceso ocurre."],
+["reversibilidad","Para deshacer un proceso reversible deben restaurarse tanto el sistema como el entorno. Hacerlo despacio no elimina la fricción."],
+["calorimetria","Un balance de energía puede calcular la temperatura final. Para comprobar el sentido posible del proceso hay que añadir la segunda ley."],
+["calorimetria","Integra los cambios de energía de ambos cuerpos y exige que sumen cero. Si sus capacidades son constantes, aparece la media ponderada."]],
+"enunciados-y-maquinas": [
+["motor","Un motor recibe calor, entrega trabajo y rechaza una parte del calor. En este módulo, los calores de las fuentes se escriben como magnitudes positivas."],
+["refrigerador","Un motor cíclico no puede convertir todo el calor de una sola fuente en trabajo. Un refrigerador necesita otro efecto, como trabajo de entrada, para llevar calor del frío al caliente."],
+["motor","Comprueba primero la energía: lo recibido debe repartirse entre trabajo y calor cedido. Luego comprueba si la segunda ley permite esa propuesta."],
+["ciclo","Al terminar el ciclo, la energía interna vuelve al inicio. Por eso el trabajo neto coincide con el calor neto recibido."]],
+"refrigeradores-y-bombas": [
+["refrigerador","El equipo toma energía del recinto frío y recibe trabajo. Entrega la suma al recinto caliente; no crea ni destruye esa energía."],
+["potencia","Una potencia es energía por tiempo. Para comparar consumo y efecto útil, usa energías del mismo intervalo o tasas medidas bajo las mismas condiciones."],
+["potencia","Si las tasas varían, intégralas. El cociente entre energías del intervalo no es, en general, el promedio de los COP instantáneos."]],
+"carnot-y-limites": [
+["carnot","Carnot combina dos isotermas y dos adiabáticas reversibles. El gas vuelve al inicio y la energía recibida se reparte entre trabajo y calor cedido."],
+["eficiencia","El límite depende de las temperaturas absolutas de los focos, no de elegir un gas mejor. Toda máquina real entre esos focos tiene menor rendimiento."],
+["isoterma","Integra el trabajo en las isotermas y relaciona sus volúmenes con las adiabáticas. Así se cancelan los factores del gas y quedan las temperaturas."]],
+"calcular-entropia": [
+["entropia","La entropía es una propiedad del estado. Para calcular su cambio, usa un camino reversible que conecte los mismos estados, aunque el proceso real no lo sea."],
+["logaritmo","Elige la herramienta según el proceso auxiliar: temperatura constante, calentamiento con capacidad conocida o cambio de estado de un gas ideal."],
+["expansion-libre","En expansión libre aislada no entra calor ni se realiza trabajo externo. Aun así, aumenta la entropía al crecer el volumen accesible al gas."],
+["capacidad-variable","Sustituye la primera ley en la definición de entropía. Para gas ideal aparecen dos contribuciones: una por temperatura y otra por volumen."]],
+"balances-y-desigualdad": [
+["entropia","El cambio de entropía suma lo que se transfiere y lo que se genera. La generación nunca es negativa; el cambio del sistema sí puede serlo."],
+["entorno","Al incluir el entorno, las transferencias internas se cancelan. Para un conjunto aislado, solo queda la generación total."],
+["ciclo","En un ciclo la entropía del dispositivo vuelve al inicio. La suma de calor dividido por temperatura de frontera debe compensar su generación."],
+["calorimetria","Un cuerpo finito cambia de temperatura al ceder o recibir calor. Por eso no puede tratarse automáticamente como una fuente de temperatura constante."],
+["flujo","Cuando entra o sale materia, también transporta entropía. En estado estacionario no hay acumulación, pero puede seguir habiendo generación."],
+["entropia","Parte del balance infinitesimal, suma todas las etapas y exige generación no negativa. Una generación negativa señala una propuesta imposible o datos inconsistentes."]]
+}

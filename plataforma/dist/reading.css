@@ -1,0 +1,68 @@
+/* Shared reading surface: KaTeX's text face, smaller scale and full available width.
+   Prose remains semantic text; KaTeX retains its specialist mathematical faces. */
+:root{font-size:100%;font-family:KaTeX_Main,serif}
+body{font-family:KaTeX_Main,serif;font-size:1rem;line-height:1.6}
+.wrap{max-width:none;width:100%;margin:0;padding:1.5rem}
+.study-layout{grid-template-columns:220px minmax(0,1fr);gap:1.75rem}
+.lesson,.formula-index{max-width:none;width:100%;margin-inline:0;font-size:1rem}
+.lesson p,.reading-note{max-width:none}
+.footer{max-width:none;margin-inline:0;padding:1.5rem}
+h1,.lesson h1{font-size:clamp(2rem,3vw,2.8rem)}
+h2,.lesson h2{font-size:1.6rem}h3,.module h3{font-size:1.3rem}
+.formula-index h4{font-size:1.15rem}.hero p{font-size:1.05rem}
+main button,main input,main select,main label,main summary,main output,main .meta,main .button,main th,main nav{font-family:KaTeX_Main,serif}
+main button,main input,main select,main label,main summary,main output,main th{font-size:1rem}
+.formula-filters input,.formula-filters select,.thermal-lab .thermal-controls input,.thermal-lab .thermal-controls select{font-family:KaTeX_Main,serif}
+.lesson .equation,.equation{font-size:1.05rem;padding:1rem;line-height:1.5}
+.katex,.katex-display .katex{font-size:1em}
+.equation[data-overflow=true]::after{font-family:KaTeX_Main,serif;font-size:1rem}
+main svg text,.thermal-lab svg text{font-family:KaTeX_Main,serif}
+/* The main navigation keeps its established typography. */
+.masthead{font-size:1.125rem}
+.masthead .brand{font-family:'Times New Roman',Times,serif}
+.masthead nav,.masthead .brand span{font-family:Arial,sans-serif}
+/* The standalone hydrostatic lab shares the same reading surface. */
+body:not(:has(.masthead)) main{max-width:none;margin:0;padding:1.5rem}
+body:not(:has(.masthead)) main>nav,body:not(:has(.masthead)) main>nav a,body:not(:has(.masthead)) main>nav span{font-family:Arial,sans-serif;font-size:1rem}
+body:not(:has(.masthead)) .intro{font-size:1.05rem;max-width:none}
+body:not(:has(.masthead)) h1{font-size:clamp(2rem,3vw,2.8rem)}
+body:not(:has(.masthead)) .small,body:not(:has(.masthead)) .figtop,body:not(:has(.masthead)) .figbottom,body:not(:has(.masthead)) .ends,body:not(:has(.masthead)) .eyebrow{font-family:KaTeX_Main,serif;font-size:1rem}
+body:not(:has(.masthead)) .formula{font-family:KaTeX_Main,serif;font-size:1.05rem}
+body:not(:has(.masthead)) .reading strong{font-size:1.6rem}
+@media(max-width:800px){.wrap,body:not(:has(.masthead)) main{padding:1rem}.study-layout{grid-template-columns:1fr;gap:1rem}.lesson{font-size:1rem}.lesson h2{font-size:1.5rem}.footer{padding:1rem}}
+@media print{.wrap,body:not(:has(.masthead)) main{padding:0}.lesson{font-size:11pt}.study-layout{display:block}.katex{font-size:1em}}
+
+/* Revisión didáctica: ecuaciones centradas, colecciones compactas y figuras junto a su idea. */
+.equation,.lesson .equation{border-left:0;border-block:1px solid var(--line);text-align:center}
+.equation .katex-display,.equation .katex-display>.katex{text-align:center}
+.formula-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:1.5rem;align-items:start}
+.formula-entry{min-width:0;padding:1.25rem;background:white;border:1px solid var(--line)}
+.formula-entry h4{margin:0 0 1rem}.formula-entry .equation{margin:1rem 0;padding:.8rem .5rem}
+.formula-entry .symbol-list{margin-bottom:0}.formula-topic{margin-block:2rem}
+.formula-conditions{margin-bottom:.75rem}.formula-filters{max-width:68rem}
+.lab-catalog{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.5rem;list-style:none;padding:0;margin-block:2rem}
+.lab-catalog>li{min-width:0;padding:1.25rem;border:1px solid var(--line);background:white}
+.lab-catalog>li>a,.lab-catalog h2{font-size:1.3rem;line-height:1.4}
+.lab-catalog h2{padding:0;margin:0;border:0}.lab-catalog p{margin:.75rem 0 0}
+.experiments-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem;align-items:start;margin-block:2rem}
+.experiments-grid>section{min-width:0;border-top:2px solid var(--accent);padding-block:1rem}
+.experiments-grid>section>h2{border:0;margin:0 0 1rem;padding:0}
+.concept-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:1.5rem;align-items:center;margin:1.5rem 0 2rem}
+.concept-summary{font-size:1.1rem;line-height:1.65;margin:0}
+.concept-intro .concept-figure{margin:0;padding:1rem;border:1px solid var(--line);background:white;min-width:0}
+.concept-figure svg{min-width:0;max-width:680px;margin-inline:auto}
+.concept-figure img{display:block;max-width:100%;height:auto;margin-inline:auto;max-height:30rem;object-fit:contain}
+.concept-figure figcaption{font-size:.9375rem;line-height:1.5;margin-top:.75rem;color:var(--muted)}
+.derivation{margin:2rem 0;border-block:1px solid var(--line);padding:1.25rem 0}
+.derivation h3{margin-top:0}.derivation li{margin-block:.75rem}.derivation .equation{margin:1rem 0}
+.derivation-source{color:var(--muted);font-size:.9375rem}
+@media(min-width:1800px){.experiments-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:1050px){.experiments-grid{grid-template-columns:1fr}.concept-intro{grid-template-columns:1fr}.concept-intro .concept-figure{max-width:42rem;width:100%;justify-self:center}}
+@media(max-width:600px){.formula-grid,.lab-catalog{grid-template-columns:1fr}.formula-entry{padding:1rem}.concept-summary{font-size:1rem}}
+@media print{.formula-grid{grid-template-columns:1fr;gap:1rem}.experiments-grid,.concept-intro{display:block}.concept-figure{break-inside:avoid}.derivation{break-inside:auto}.formula-entry{background:white}.equation .katex{white-space:normal}}
+
+/* Mantener legibles las etiquetas: el desplazamiento queda dentro de la figura. */
+.concept-figure img[src$=".svg"]{width:100%;min-width:480px}
+.concept-figure img[src*="ley-cero"]{min-width:560px}
+.concept-figure[data-overflow=true]::after{content:"Desplaza la figura horizontalmente para ver todos los detalles.";display:block;position:sticky;left:0;max-width:100%;font-size:1rem;line-height:1.5;margin-top:.75rem;color:var(--muted)}
+@media print{.concept-figure img[src$=".svg"],.concept-figure img[src*="ley-cero"]{min-width:0}.concept-figure[data-overflow=true]::after{display:none}}

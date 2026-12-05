@@ -1,0 +1,77 @@
+CLASE 24: Entropía y balances entre sistema y entorno
+
+BASE DE CONOCIMIENTO DEPURADA
+Edición conceptual de los subtítulos: no es una cita literal ni una transcripción palabra por palabra.
+4/4 partes con subtítulos. Se conservan el enfoque, las demostraciones y los ejemplos identificados.
+La notación se normaliza y las correcciones se distinguen del dictado original.
+
+1. DE CARNOT A UNA FUNCIÓN DE ESTADO
+
+Con calores algebraicos, un ciclo de Carnot reversible cumple Q_h/T_h + Q_frio/T_c = 0, donde Q_frio es negativo para el motor. Al descomponer un ciclo reversible en ciclos diferenciales se obtiene integral_cerrada(delta Q_rev/T) = 0.
+
+Esto permite definir una función de estado S, llamada entropía:
+
+  dS = delta Q_rev/T.
+  S_f-S_i = integral reversible entre i y f de delta Q_rev/T.
+
+T debe ser absoluta. La unidad de S es J/K. delta Q representa energía transferida durante un proceso y no el diferencial de una propiedad llamada calor. El subíndice “rev” impide usar indiscriminadamente el calor real de una evolución irreversible para calcular Delta S.
+
+Referencias de la clase:
+- Parte 1, 10:00–30:33: https://www.youtube.com/watch?v=yqJ4y-KnQms&t=600s
+
+2. ENTROPÍA DEL SISTEMA Y ENTROPÍA TOTAL
+
+La entropía de un sistema puede aumentar, disminuir o permanecer constante. La condición de la segunda ley se aplica al conjunto aislado formado por sistema y entorno relevante:
+
+  Delta S_total = Delta S_sistema + Delta S_entorno >= 0.
+
+En un proceso reversible del conjunto, Delta S_total = 0; si hay irreversibilidad, es positiva. En un ciclo del fluido de trabajo, Delta S_fluido = 0 porque retorna al mismo estado, aunque la máquina real genere entropía en el conjunto.
+
+Por tanto “adiabático” no significa automáticamente “isentrópico”, y “el sistema vuelve al estado inicial” no significa “la entropía total no aumenta”. Hay que definir la frontera antes de hacer el balance.
+
+Referencias de la clase:
+- Parte 2, 03:00–09:00: https://www.youtube.com/watch?v=pgnrPdirimI&t=180s
+
+3. EXPANSIÓN LIBRE DE UN GAS IDEAL
+
+En la expansión libre aislada hacia el vacío, Q = 0, W = 0 y Delta U = 0. Para el gas ideal, T_f = T_i. Aunque el calor real sea cero, el cambio de entropía del gas no es cero.
+
+Se calcula mediante otro camino, reversible, que una los mismos estados. Una expansión isotérmica reversible sirve porque S depende de los extremos:
+
+  Delta S_gas = integral de (nRT/V)dV/T
+             = nR ln(V_f/V_i) > 0 para V_f > V_i.
+
+En la expansión libre aislada, el entorno no intercambia calor y Delta S_total = Delta S_gas. En la expansión isotérmica reversible alternativa, el entorno cede calor y tiene Delta S_entorno = -nR ln(V_f/V_i); el total es cero. No son el mismo proceso, aunque coincidan los estados extremos del gas.
+
+Referencias de la clase:
+- Parte 2, 09:00–30:06: https://www.youtube.com/watch?v=pgnrPdirimI&t=540s
+
+4. LA ENTROPÍA DESCARTA MÁQUINAS IMPOSIBLES
+
+Un refrigerador hipotético que transfiriese una cantidad Q desde T_c hasta T_h sin trabajo produciría Delta S_total = Q/T_h - Q/T_c. Como T_h > T_c, ese cambio es negativo: viola la segunda ley.
+
+Un motor cíclico que transformase íntegramente en trabajo el calor Q extraído de una única fuente a T_h dejaría Delta S_total = -Q/T_h. El fluido vuelve a su estado inicial y no compensa esa disminución. Así se recuperan los enunciados de Clausius y Kelvin–Planck mediante un mismo criterio.
+
+Estos balances no autorizan a asignar una entropía Q/T a un flujo de trabajo mecánico. La entropía que cruza una frontera por transferencia térmica debe asociarse al intercambio de calor y a la temperatura de esa frontera.
+
+Referencias de la clase:
+- Parte 4, 00:00–13:00: https://www.youtube.com/watch?v=0FH7cGrWs-s&t=0s
+
+5. FUSIÓN REVERSIBLE Y CONTACTO ENTRE CUERPOS
+
+Para fundir reversiblemente una masa m de hielo en condiciones de coexistencia de fases a temperatura T_fusion, Delta S_hielo = m L_f/T_fusion. Se usa T en K, no el número cero de la escala Celsius. El entorno que cede ese mismo calor a esa temperatura pierde igual entropía en el límite reversible. Este es un balance de transferencia, no la afirmación de que una mezcla aislada hielo–agua se funda sola sin aporte energético.
+
+Para dos cuerpos sin cambios de fase dentro de un recinto aislado, con capacidades C_1 = m_1 c_1 y C_2 = m_2 c_2 constantes, la conservación de energía da:
+
+  T_final = (C_1 T_1 + C_2 T_2)/(C_1+C_2).
+
+La parte disponible termina al preparar el cálculo de entropía de la mezcla. Como desarrollo editorial del método explicado antes, Delta S_total = C_1 ln(T_final/T_1) + C_2 ln(T_final/T_2), usando temperaturas absolutas. Para temperaturas iniciales diferentes, este resultado es positivo; es cero cuando ya eran iguales. No se atribuye esta última evaluación a un tramo no recuperado.
+
+Referencias de la clase:
+- Parte 4, 13:00–30:25: https://www.youtube.com/watch?v=0FH7cGrWs-s&t=780s
+
+CRITERIO DE USO
+
+Usar esta edición como fuente pedagógica principal del curso. Los libros apoyan la comprobación física.
+Las notas personales del usuario aún no se han incorporado. Los huecos no equivalen a temas que el profesor haya omitido.
+Consultar el registro de correcciones y cobertura antes de convertir un fragmento en una explicación o un ejercicio web.

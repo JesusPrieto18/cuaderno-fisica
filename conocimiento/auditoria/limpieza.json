@@ -1,0 +1,3229 @@
+{
+  "counts": {
+    "repetición funcional": 65,
+    "centímetro cúbico": 2,
+    "muletillas": 206,
+    "hidrostática": 1,
+    "inmiscible": 7,
+    "sonidos": 10,
+    "miscible": 1,
+    "Avogadro": 21,
+    "Boltzmann": 2,
+    "diatómico": 1,
+    "Carnot": 28,
+    "Clausius": 20,
+    "adiabático": 13
+  },
+  "edits": [
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:03:19.920",
+      "rule": "repetición funcional",
+      "before": "evolución ustedes ya deben estar en en",
+      "after": "evolución ustedes ya deben estar en"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:14:43.199",
+      "rule": "centímetro cúbico",
+      "before": "volumen menor que un cím cúbico el agua",
+      "after": "volumen menor que un centímetro cúbico el agua"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:15:02.240",
+      "rule": "repetición funcional",
+      "before": "volumen no no les traje una una tabla",
+      "after": "volumen no no les traje una tabla"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:15:15.920",
+      "rule": "muletillas",
+      "before": "eh 1 gramo por cím",
+      "after": " 1 gramo por cím"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:15:44.959",
+      "rule": "muletillas",
+      "before": "dieron cuenta eh de esas cosas que ponen",
+      "after": "dieron cuenta  de esas cosas que ponen"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:17:01.279",
+      "rule": "repetición funcional",
+      "before": "voy a traer una tabla de de densidades",
+      "after": "voy a traer una tabla de densidades"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:17:16.559",
+      "rule": "muletillas",
+      "before": "Okay Eh lo que vamos a hacer es",
+      "after": "  lo que vamos a hacer es"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:17:21.199",
+      "rule": "muletillas",
+      "before": "eh estudiar o analizar un caso muy",
+      "after": " estudiar o analizar un caso muy"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:17:26.799",
+      "rule": "muletillas",
+      "before": "particular de eh mecánica de fluidos que",
+      "after": "particular de  mecánica de fluidos que"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:18:34.919",
+      "rule": "muletillas",
+      "before": "equilibrio eh fluidos en equilibrio",
+      "after": "equilibrio  fluidos en equilibrio"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:23:02.279",
+      "rule": "muletillas",
+      "before": "movemos en un fluido eh altamente",
+      "after": "movemos en un fluido  altamente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:24:20.080",
+      "rule": "muletillas",
+      "before": "elemento de masa está en equilibrio eh",
+      "after": "elemento de masa está en equilibrio "
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:24:25.880",
+      "rule": "hidrostática",
+      "before": "hidroestática",
+      "after": "hidrostática"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:25:00.000",
+      "rule": "repetición funcional",
+      "before": "diferencial de y y un área",
+      "after": "diferencial de y un área"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:26:23.399",
+      "rule": "muletillas",
+      "before": "cero okay Y quién hace fuerzas ahí",
+      "after": "cero  Y quién hace fuerzas ahí"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:27:23.080",
+      "rule": "repetición funcional",
+      "before": "igual a la presión por el área de de",
+      "after": "igual a la presión por el área de"
+    },
+    {
+      "video_id": "27Y-z3osRhQ",
+      "time": "00:00:01.440",
+      "rule": "muletillas",
+      "before": "Okay quiere decir",
+      "after": " quiere decir"
+    },
+    {
+      "video_id": "27Y-z3osRhQ",
+      "time": "00:03:42.680",
+      "rule": "centímetro cúbico",
+      "before": "por cím cbico para el caso del aceite un",
+      "after": "por centímetro cúbico para el caso del aceite un"
+    },
+    {
+      "video_id": "27Y-z3osRhQ",
+      "time": "00:04:10.560",
+      "rule": "repetición funcional",
+      "before": "es delta G por diferencial de y y yo",
+      "after": "es delta G por diferencial de y yo"
+    },
+    {
+      "video_id": "27Y-z3osRhQ",
+      "time": "00:04:28.720",
+      "rule": "repetición funcional",
+      "before": "y Y esa integral es muy",
+      "after": "y esa integral es muy"
+    },
+    {
+      "video_id": "27Y-z3osRhQ",
+      "time": "00:06:02.199",
+      "rule": "inmiscible",
+      "before": "no misibles uno arriba de otro entonces",
+      "after": "inmiscibles uno arriba de otro entonces"
+    },
+    {
+      "video_id": "27Y-z3osRhQ",
+      "time": "00:07:17.319",
+      "rule": "muletillas",
+      "before": "líquido okay Entonces eso qué dice acá",
+      "after": "líquido  Entonces eso qué dice acá"
+    },
+    {
+      "video_id": "27Y-z3osRhQ",
+      "time": "00:08:26.199",
+      "rule": "muletillas",
+      "before": "oídos Okay ahora",
+      "after": "oídos  ahora"
+    },
+    {
+      "video_id": "27Y-z3osRhQ",
+      "time": "00:09:29.480",
+      "rule": "muletillas",
+      "before": "la y sub2 eh En lugar de hacerlo entre 0",
+      "after": "la y sub2  En lugar de hacerlo entre 0"
+    },
+    {
+      "video_id": "27Y-z3osRhQ",
+      "time": "00:09:33.160",
+      "rule": "repetición funcional",
+      "before": "y y entre y sub 1 y y sub2 quiere decir",
+      "after": "y entre y sub 1 y sub2 quiere decir"
+    },
+    {
+      "video_id": "27Y-z3osRhQ",
+      "time": "00:15:57.920",
+      "rule": "muletillas",
+      "before": "este eh",
+      "after": "este "
+    },
+    {
+      "video_id": "27Y-z3osRhQ",
+      "time": "00:18:35.799",
+      "rule": "muletillas",
+      "before": "H por G Okay entonces ahora ya me doy",
+      "after": "H por G  entonces ahora ya me doy"
+    },
+    {
+      "video_id": "27Y-z3osRhQ",
+      "time": "00:20:29.480",
+      "rule": "muletillas",
+      "before": "eh cuánto vale esa",
+      "after": " cuánto vale esa"
+    },
+    {
+      "video_id": "27Y-z3osRhQ",
+      "time": "00:22:08.760",
+      "rule": "muletillas",
+      "before": "altura Okay entonces cómo hago para",
+      "after": "altura  entonces cómo hago para"
+    },
+    {
+      "video_id": "27Y-z3osRhQ",
+      "time": "00:22:21.760",
+      "rule": "repetición funcional",
+      "before": "inversa la la exponencial con qué",
+      "after": "inversa la exponencial con qué"
+    },
+    {
+      "video_id": "27Y-z3osRhQ",
+      "time": "00:23:56.159",
+      "rule": "repetición funcional",
+      "before": "imaginan que con la progresión de de los",
+      "after": "imaginan que con la progresión de los"
+    },
+    {
+      "video_id": "27Y-z3osRhQ",
+      "time": "00:26:21.559",
+      "rule": "muletillas",
+      "before": "una disminución importante eh No es",
+      "after": "una disminución importante  No es"
+    },
+    {
+      "video_id": "27Y-z3osRhQ",
+      "time": "00:27:22.760",
+      "rule": "sonidos",
+      "before": "[Aplausos]",
+      "after": ""
+    },
+    {
+      "video_id": "Xe5jKCR3y5c",
+      "time": "00:01:50.600",
+      "rule": "muletillas",
+      "before": "Eh",
+      "after": ""
+    },
+    {
+      "video_id": "Xe5jKCR3y5c",
+      "time": "00:02:08.959",
+      "rule": "inmiscible",
+      "before": "que se mezclen lquidos no misibles",
+      "after": "que se mezclen lquidos inmiscibles"
+    },
+    {
+      "video_id": "Xe5jKCR3y5c",
+      "time": "00:02:28.879",
+      "rule": "repetición funcional",
+      "before": "cambia con con modificaciones de altura",
+      "after": "cambia con modificaciones de altura"
+    },
+    {
+      "video_id": "Xe5jKCR3y5c",
+      "time": "00:03:31.879",
+      "rule": "inmiscible",
+      "before": "no misibles",
+      "after": "inmiscibles"
+    },
+    {
+      "video_id": "Xe5jKCR3y5c",
+      "time": "00:03:39.000",
+      "rule": "miscible",
+      "before": "los líquidos misibles son los líquidos",
+      "after": "los líquidos miscibles son los líquidos"
+    },
+    {
+      "video_id": "Xe5jKCR3y5c",
+      "time": "00:03:59.000",
+      "rule": "inmiscible",
+      "before": "mezcla Esos son los líquidos no misibles",
+      "after": "mezcla Esos son los líquidos inmiscibles"
+    },
+    {
+      "video_id": "Xe5jKCR3y5c",
+      "time": "00:04:11.879",
+      "rule": "inmiscible",
+      "before": "otros para los líquidos no misibles",
+      "after": "otros para los líquidos inmiscibles"
+    },
+    {
+      "video_id": "Xe5jKCR3y5c",
+      "time": "00:04:28.240",
+      "rule": "inmiscible",
+      "before": "un líquido no misible",
+      "after": "un líquido inmiscible"
+    },
+    {
+      "video_id": "Xe5jKCR3y5c",
+      "time": "00:10:25.959",
+      "rule": "muletillas",
+      "before": "agua la altura eh perdón acá es",
+      "after": "agua la altura  perdón acá es"
+    },
+    {
+      "video_id": "Xe5jKCR3y5c",
+      "time": "00:13:56.120",
+      "rule": "repetición funcional",
+      "before": "explicar organizada y y",
+      "after": "explicar organizada y"
+    },
+    {
+      "video_id": "Xe5jKCR3y5c",
+      "time": "00:16:01.480",
+      "rule": "repetición funcional",
+      "before": "y y esta llamé",
+      "after": "y esta llamé"
+    },
+    {
+      "video_id": "Xe5jKCR3y5c",
+      "time": "00:16:26.079",
+      "rule": "repetición funcional",
+      "before": "más la densidad por G por por la",
+      "after": "más la densidad por G por la"
+    },
+    {
+      "video_id": "Xe5jKCR3y5c",
+      "time": "00:22:19.799",
+      "rule": "repetición funcional",
+      "before": "Hoy es el barril Pero antes el El Bueno",
+      "after": "Hoy es el barril Pero antes el Bueno"
+    },
+    {
+      "video_id": "Xe5jKCR3y5c",
+      "time": "00:22:33.080",
+      "rule": "repetición funcional",
+      "before": "como se dice hoy en día y y vamos a",
+      "after": "como se dice hoy en día y vamos a"
+    },
+    {
+      "video_id": "Xe5jKCR3y5c",
+      "time": "00:23:24.200",
+      "rule": "repetición funcional",
+      "before": "capaz de de este saco",
+      "after": "capaz de este saco"
+    },
+    {
+      "video_id": "Xe5jKCR3y5c",
+      "time": "00:27:40.279",
+      "rule": "muletillas",
+      "before": "okay Pero entonces si yo ahora saco el",
+      "after": " Pero entonces si yo ahora saco el"
+    },
+    {
+      "video_id": "JRl6R56IWN4",
+      "time": "00:01:37.640",
+      "rule": "muletillas",
+      "before": "Ah okay Hoy vamos a dejar acá yo ya he",
+      "after": "Ah  Hoy vamos a dejar acá yo ya he"
+    },
+    {
+      "video_id": "6m0lW2qI1bU",
+      "time": "00:00:00.480",
+      "rule": "sonidos",
+      "before": "[Música]",
+      "after": ""
+    },
+    {
+      "video_id": "6m0lW2qI1bU",
+      "time": "00:00:47.320",
+      "rule": "muletillas",
+      "before": "eh",
+      "after": ""
+    },
+    {
+      "video_id": "6m0lW2qI1bU",
+      "time": "00:03:51.319",
+      "rule": "repetición funcional",
+      "before": "esfuerzos de de corte hace que uno los",
+      "after": "esfuerzos de corte hace que uno los"
+    },
+    {
+      "video_id": "6m0lW2qI1bU",
+      "time": "00:05:30.600",
+      "rule": "repetición funcional",
+      "before": "y Y",
+      "after": "y"
+    },
+    {
+      "video_id": "6m0lW2qI1bU",
+      "time": "00:06:49.639",
+      "rule": "muletillas",
+      "before": "eh más diferencial de p este diferencial",
+      "after": " más diferencial de p este diferencial"
+    },
+    {
+      "video_id": "6m0lW2qI1bU",
+      "time": "00:06:56.960",
+      "rule": "repetición funcional",
+      "before": "haber variaciones de presión con con la",
+      "after": "haber variaciones de presión con la"
+    },
+    {
+      "video_id": "6m0lW2qI1bU",
+      "time": "00:10:28.040",
+      "rule": "repetición funcional",
+      "before": "y y sub 0 es la profundidad para la cual",
+      "after": "y sub 0 es la profundidad para la cual"
+    },
+    {
+      "video_id": "6m0lW2qI1bU",
+      "time": "00:10:32.440",
+      "rule": "repetición funcional",
+      "before": "tengo la presión p sub 0 y y es la",
+      "after": "tengo la presión p sub 0 y es la"
+    },
+    {
+      "video_id": "6m0lW2qI1bU",
+      "time": "00:11:56.120",
+      "rule": "repetición funcional",
+      "before": "más la densidad por por G por la",
+      "after": "más la densidad por G por la"
+    },
+    {
+      "video_id": "6m0lW2qI1bU",
+      "time": "00:12:43.880",
+      "rule": "muletillas",
+      "before": "exponencial eh A diferencia de esto que",
+      "after": "exponencial  A diferencia de esto que"
+    },
+    {
+      "video_id": "6m0lW2qI1bU",
+      "time": "00:13:43.920",
+      "rule": "muletillas",
+      "before": "vimos este los tubos en U eh Cómo era",
+      "after": "vimos este los tubos en U  Cómo era"
+    },
+    {
+      "video_id": "6m0lW2qI1bU",
+      "time": "00:13:54.160",
+      "rule": "inmiscible",
+      "before": "líquidos no misibles",
+      "after": "líquidos inmiscibles"
+    },
+    {
+      "video_id": "6m0lW2qI1bU",
+      "time": "00:15:10.160",
+      "rule": "muletillas",
+      "before": "Okay aquí en",
+      "after": " aquí en"
+    },
+    {
+      "video_id": "6m0lW2qI1bU",
+      "time": "00:16:22.360",
+      "rule": "muletillas",
+      "before": "líquido que está aquí adentro eh lo",
+      "after": "líquido que está aquí adentro  lo"
+    },
+    {
+      "video_id": "6m0lW2qI1bU",
+      "time": "00:22:58.880",
+      "rule": "repetición funcional",
+      "before": "vista de de",
+      "after": "vista de"
+    },
+    {
+      "video_id": "6m0lW2qI1bU",
+      "time": "00:23:10.600",
+      "rule": "muletillas",
+      "before": "hacerlo okay Entonces yo creo que como",
+      "after": "hacerlo  Entonces yo creo que como"
+    },
+    {
+      "video_id": "6m0lW2qI1bU",
+      "time": "00:27:34.919",
+      "rule": "muletillas",
+      "before": "okay Voy a ver intentar dibujar la misma",
+      "after": " Voy a ver intentar dibujar la misma"
+    },
+    {
+      "video_id": "uwbC5XCwzho",
+      "time": "00:07:15.795",
+      "rule": "muletillas",
+      "before": "Okay, entonces vamos a hacer algunos",
+      "after": " entonces vamos a hacer algunos"
+    },
+    {
+      "video_id": "uwbC5XCwzho",
+      "time": "00:08:09.395",
+      "rule": "repetición funcional",
+      "before": "Un un segundo. Te Enseguida te voy a",
+      "after": "Un segundo. Te Enseguida te voy a"
+    },
+    {
+      "video_id": "uwbC5XCwzho",
+      "time": "00:09:09.497",
+      "rule": "muletillas",
+      "before": "Okay.",
+      "after": "."
+    },
+    {
+      "video_id": "uwbC5XCwzho",
+      "time": "00:11:09.098",
+      "rule": "muletillas",
+      "before": "Okay.",
+      "after": "."
+    },
+    {
+      "video_id": "uwbC5XCwzho",
+      "time": "00:14:12.599",
+      "rule": "repetición funcional",
+      "before": "por el el X.",
+      "after": "por el X."
+    },
+    {
+      "video_id": "uwbC5XCwzho",
+      "time": "00:14:40.901",
+      "rule": "muletillas",
+      "before": "Eh, alguien me hace una pregunta. No no",
+      "after": " alguien me hace una pregunta. No no"
+    },
+    {
+      "video_id": "uwbC5XCwzho",
+      "time": "00:14:55.101",
+      "rule": "muletillas",
+      "before": "Eh, el volumen desalojado",
+      "after": " el volumen desalojado"
+    },
+    {
+      "video_id": "uwbC5XCwzho",
+      "time": "00:16:43.302",
+      "rule": "muletillas",
+      "before": "¿eh? Iceberg, montaña de hielo.",
+      "after": "¿? Iceberg, montaña de hielo."
+    },
+    {
+      "video_id": "uwbC5XCwzho",
+      "time": "00:16:47.502",
+      "rule": "muletillas",
+      "before": "Okay,",
+      "after": ""
+    },
+    {
+      "video_id": "uwbC5XCwzho",
+      "time": "00:18:52.403",
+      "rule": "muletillas",
+      "before": "¿Eh? Esa es la razón por la cual en el",
+      "after": "¿? Esa es la razón por la cual en el"
+    },
+    {
+      "video_id": "uwbC5XCwzho",
+      "time": "00:19:03.203",
+      "rule": "muletillas",
+      "before": "Okay.",
+      "after": "."
+    },
+    {
+      "video_id": "uwbC5XCwzho",
+      "time": "00:19:43.303",
+      "rule": "muletillas",
+      "before": "eh perdón, la densidad",
+      "after": " perdón, la densidad"
+    },
+    {
+      "video_id": "uwbC5XCwzho",
+      "time": "00:23:00.306",
+      "rule": "muletillas",
+      "before": "Eh, vamos a hacer otro ejemplo.",
+      "after": " vamos a hacer otro ejemplo."
+    },
+    {
+      "video_id": "uwbC5XCwzho",
+      "time": "00:23:51.906",
+      "rule": "muletillas",
+      "before": "Eh, mi otro ejemplo dice que",
+      "after": " mi otro ejemplo dice que"
+    },
+    {
+      "video_id": "uwbC5XCwzho",
+      "time": "00:25:07.707",
+      "rule": "muletillas",
+      "before": "Okay, entonces dice",
+      "after": " entonces dice"
+    },
+    {
+      "video_id": "uwbC5XCwzho",
+      "time": "00:25:10.807",
+      "rule": "muletillas",
+      "before": "eh",
+      "after": ""
+    },
+    {
+      "video_id": "uwbC5XCwzho",
+      "time": "00:26:16.007",
+      "rule": "muletillas",
+      "before": "Okay. Entonces el peso de este cuerpo",
+      "after": ". Entonces el peso de este cuerpo"
+    },
+    {
+      "video_id": "uwbC5XCwzho",
+      "time": "00:26:56.209",
+      "rule": "muletillas",
+      "before": "por eh G",
+      "after": "por  G"
+    },
+    {
+      "video_id": "uwbC5XCwzho",
+      "time": "00:28:32.309",
+      "rule": "muletillas",
+      "before": "Ehm,",
+      "after": ""
+    },
+    {
+      "video_id": "uwbC5XCwzho",
+      "time": "00:29:21.810",
+      "rule": "muletillas",
+      "before": "eh por G",
+      "after": " por G"
+    },
+    {
+      "video_id": "Gill5kVnqBg",
+      "time": "00:00:32.189",
+      "rule": "muletillas",
+      "before": "ok a instancia de la madera encima del",
+      "after": " a instancia de la madera encima del"
+    },
+    {
+      "video_id": "8hEYXVX2wKE",
+      "time": "00:00:25.080",
+      "rule": "muletillas",
+      "before": "Okay vamos a hacer otro",
+      "after": " vamos a hacer otro"
+    },
+    {
+      "video_id": "8hEYXVX2wKE",
+      "time": "00:02:10.760",
+      "rule": "muletillas",
+      "before": "eh sabiendo que",
+      "after": " sabiendo que"
+    },
+    {
+      "video_id": "8hEYXVX2wKE",
+      "time": "00:02:51.959",
+      "rule": "muletillas",
+      "before": "eh Sabiendo Cuál es la densidad del",
+      "after": " Sabiendo Cuál es la densidad del"
+    },
+    {
+      "video_id": "8hEYXVX2wKE",
+      "time": "00:04:09.239",
+      "rule": "muletillas",
+      "before": "OK",
+      "after": ""
+    },
+    {
+      "video_id": "8hEYXVX2wKE",
+      "time": "00:10:06.480",
+      "rule": "muletillas",
+      "before": "Okay entonces vamos a",
+      "after": " entonces vamos a"
+    },
+    {
+      "video_id": "8hEYXVX2wKE",
+      "time": "00:11:33.720",
+      "rule": "muletillas",
+      "before": "okay",
+      "after": ""
+    },
+    {
+      "video_id": "8hEYXVX2wKE",
+      "time": "00:12:24.399",
+      "rule": "muletillas",
+      "before": "x Esta es la densidad del líquido G Okay",
+      "after": "x Esta es la densidad del líquido G "
+    },
+    {
+      "video_id": "8hEYXVX2wKE",
+      "time": "00:13:22.199",
+      "rule": "muletillas",
+      "before": "okay l",
+      "after": " l"
+    },
+    {
+      "video_id": "8hEYXVX2wKE",
+      "time": "00:13:30.160",
+      "rule": "muletillas",
+      "before": "G por s por la sección eh longitud y",
+      "after": "G por s por la sección  longitud y"
+    },
+    {
+      "video_id": "8hEYXVX2wKE",
+      "time": "00:14:33.320",
+      "rule": "muletillas",
+      "before": "esto okay Entonces qué tengo",
+      "after": "esto  Entonces qué tengo"
+    },
+    {
+      "video_id": "8hEYXVX2wKE",
+      "time": "00:22:25.559",
+      "rule": "muletillas",
+      "before": "no está tenida en cuenta ah Okay así",
+      "after": "no está tenida en cuenta ah  así"
+    },
+    {
+      "video_id": "8hEYXVX2wKE",
+      "time": "00:24:56.760",
+      "rule": "repetición funcional",
+      "before": "Ah el el agua llena el vaso hasta el",
+      "after": "Ah el agua llena el vaso hasta el"
+    },
+    {
+      "video_id": "8hEYXVX2wKE",
+      "time": "00:25:38.720",
+      "rule": "muletillas",
+      "before": "eh Ah eso ya lo sé si yo agarro este",
+      "after": " Ah eso ya lo sé si yo agarro este"
+    },
+    {
+      "video_id": "8hEYXVX2wKE",
+      "time": "00:28:56.480",
+      "rule": "muletillas",
+      "before": "eh recuerden",
+      "after": " recuerden"
+    },
+    {
+      "video_id": "gw88Xvt4TCU",
+      "time": "00:00:13.160",
+      "rule": "muletillas",
+      "before": "eh perdón, la densidad del agua por el",
+      "after": " perdón, la densidad del agua por el"
+    },
+    {
+      "video_id": "gw88Xvt4TCU",
+      "time": "00:00:43.880",
+      "rule": "muletillas",
+      "before": "¿ah? que es el volumen sumergido. Eh",
+      "after": "¿ah? que es el volumen sumergido. "
+    },
+    {
+      "video_id": "gw88Xvt4TCU",
+      "time": "00:01:00.960",
+      "rule": "muletillas",
+      "before": "Eh esta es una de las",
+      "after": " esta es una de las"
+    },
+    {
+      "video_id": "gw88Xvt4TCU",
+      "time": "00:01:08.600",
+      "rule": "muletillas",
+      "before": "Eh eso ocurre",
+      "after": " eso ocurre"
+    },
+    {
+      "video_id": "gw88Xvt4TCU",
+      "time": "00:01:57.920",
+      "rule": "muletillas",
+      "before": "Mmm cosa que nos ha pasado un montón de",
+      "after": " cosa que nos ha pasado un montón de"
+    },
+    {
+      "video_id": "gw88Xvt4TCU",
+      "time": "00:02:01.800",
+      "rule": "muletillas",
+      "before": "rápido, ¿eh? Esta botellita de vino y el",
+      "after": "rápido, ¿? Esta botellita de vino y el"
+    },
+    {
+      "video_id": "gw88Xvt4TCU",
+      "time": "00:02:06.040",
+      "rule": "muletillas",
+      "before": "Mmm, okay.",
+      "after": " ."
+    },
+    {
+      "video_id": "3Kmdc6bGeJU",
+      "time": "00:15:16.279",
+      "rule": "muletillas",
+      "before": "ok",
+      "after": ""
+    },
+    {
+      "video_id": "3Kmdc6bGeJU",
+      "time": "00:23:34.509",
+      "rule": "muletillas",
+      "before": "ok pero entonces y tengo esto como como",
+      "after": " pero entonces y tengo esto como como"
+    },
+    {
+      "video_id": "Jifip8xcG88",
+      "time": "00:00:33.360",
+      "rule": "Avogadro",
+      "before": "abogadro así como el número de moles es",
+      "after": "Avogadro así como el número de moles es"
+    },
+    {
+      "video_id": "Jifip8xcG88",
+      "time": "00:00:44.960",
+      "rule": "Avogadro",
+      "before": "tiene sobre el número de abogadro donde",
+      "after": "tiene sobre el número de Avogadro donde"
+    },
+    {
+      "video_id": "Jifip8xcG88",
+      "time": "00:00:51.320",
+      "rule": "Avogadro",
+      "before": "abogadro es 6 por 10 a la",
+      "after": "Avogadro es 6 por 10 a la"
+    },
+    {
+      "video_id": "Jifip8xcG88",
+      "time": "00:01:07.479",
+      "rule": "muletillas",
+      "before": "lugar de comprar las cosas por docena eh",
+      "after": "lugar de comprar las cosas por docena "
+    },
+    {
+      "video_id": "Jifip8xcG88",
+      "time": "00:01:10.560",
+      "rule": "repetición funcional",
+      "before": "una docena de huevos una docena de de de",
+      "after": "una docena de huevos una docena de"
+    },
+    {
+      "video_id": "Jifip8xcG88",
+      "time": "00:01:19.799",
+      "rule": "Avogadro",
+      "before": "de abogadro Qué es el número de abogadro",
+      "after": "de Avogadro Qué es el número de Avogadro"
+    },
+    {
+      "video_id": "Jifip8xcG88",
+      "time": "00:03:31.640",
+      "rule": "muletillas",
+      "before": "Okay volvamos a mi",
+      "after": " volvamos a mi"
+    },
+    {
+      "video_id": "Jifip8xcG88",
+      "time": "00:10:53.720",
+      "rule": "repetición funcional",
+      "before": "de de Estados ocupados por el gas",
+      "after": "de Estados ocupados por el gas"
+    },
+    {
+      "video_id": "Jifip8xcG88",
+      "time": "00:17:57.440",
+      "rule": "repetición funcional",
+      "before": "partículas y y ese sistema de partículas",
+      "after": "partículas y ese sistema de partículas"
+    },
+    {
+      "video_id": "Jifip8xcG88",
+      "time": "00:18:24.159",
+      "rule": "muletillas",
+      "before": "las mezclas eh de nitrógeno con",
+      "after": "las mezclas  de nitrógeno con"
+    },
+    {
+      "video_id": "Jifip8xcG88",
+      "time": "00:19:04.400",
+      "rule": "muletillas",
+      "before": "Okay muchas",
+      "after": " muchas"
+    },
+    {
+      "video_id": "Jifip8xcG88",
+      "time": "00:19:27.400",
+      "rule": "repetición funcional",
+      "before": "independientes y y se mueven totalmente",
+      "after": "independientes y se mueven totalmente"
+    },
+    {
+      "video_id": "Jifip8xcG88",
+      "time": "00:19:55.679",
+      "rule": "Avogadro",
+      "before": "10 número de abogadro la mitad número de",
+      "after": "10 número de Avogadro la mitad número de"
+    },
+    {
+      "video_id": "Jifip8xcG88",
+      "time": "00:19:59.120",
+      "rule": "Avogadro",
+      "before": "abogadro que sigue siendo enorme eh un",
+      "after": "Avogadro que sigue siendo enorme eh un"
+    },
+    {
+      "video_id": "Jifip8xcG88",
+      "time": "00:19:59.120",
+      "rule": "muletillas",
+      "before": "Avogadro que sigue siendo enorme eh un",
+      "after": "Avogadro que sigue siendo enorme  un"
+    },
+    {
+      "video_id": "Jifip8xcG88",
+      "time": "00:20:02.000",
+      "rule": "Avogadro",
+      "before": "décimo del número de abogadro en lugar",
+      "after": "décimo del número de Avogadro en lugar"
+    },
+    {
+      "video_id": "ioYC25q2hFY",
+      "time": "00:00:00.000",
+      "rule": "muletillas",
+      "before": "Eh pues yo estaba con la componente x de",
+      "after": " pues yo estaba con la componente x de"
+    },
+    {
+      "video_id": "ioYC25q2hFY",
+      "time": "00:05:04.840",
+      "rule": "Avogadro",
+      "before": "abogadro este es r la constante de los",
+      "after": "Avogadro este es r la constante de los"
+    },
+    {
+      "video_id": "ioYC25q2hFY",
+      "time": "00:06:19.660",
+      "rule": "sonidos",
+      "before": "[Música]",
+      "after": ""
+    },
+    {
+      "video_id": "ioYC25q2hFY",
+      "time": "00:06:26.870",
+      "rule": "sonidos",
+      "before": "[Aplausos]",
+      "after": ""
+    },
+    {
+      "video_id": "5ACMDGu_b7k",
+      "time": "00:14:11.779",
+      "rule": "Avogadro",
+      "before": "que el número de avogadro en partículas",
+      "after": "que el número de Avogadro en partículas"
+    },
+    {
+      "video_id": "5ACMDGu_b7k",
+      "time": "00:14:30.240",
+      "rule": "Avogadro",
+      "before": "dividido el número de avogadro 6 por 10",
+      "after": "dividido el número de Avogadro 6 por 10"
+    },
+    {
+      "video_id": "5ACMDGu_b7k",
+      "time": "00:25:55.020",
+      "rule": "muletillas",
+      "before": "temperatura constante ok",
+      "after": "temperatura constante "
+    },
+    {
+      "video_id": "f0c_x9KP0ng",
+      "time": "00:02:12.200",
+      "rule": "Avogadro",
+      "before": "abogadro",
+      "after": "Avogadro"
+    },
+    {
+      "video_id": "f0c_x9KP0ng",
+      "time": "00:02:44.800",
+      "rule": "Avogadro",
+      "before": "el número de abogadro por la temperatura",
+      "after": "el número de Avogadro por la temperatura"
+    },
+    {
+      "video_id": "f0c_x9KP0ng",
+      "time": "00:03:02.159",
+      "rule": "Boltzmann",
+      "before": "wsman es una constante que aparece con",
+      "after": "Boltzmann es una constante que aparece con"
+    },
+    {
+      "video_id": "f0c_x9KP0ng",
+      "time": "00:04:42.000",
+      "rule": "Avogadro",
+      "before": "abogadro a ambos lados ya voy a escuchar",
+      "after": "Avogadro a ambos lados ya voy a escuchar"
+    },
+    {
+      "video_id": "f0c_x9KP0ng",
+      "time": "00:05:23.479",
+      "rule": "Avogadro",
+      "before": "masa del número de abogadro de",
+      "after": "masa del número de Avogadro de"
+    },
+    {
+      "video_id": "f0c_x9KP0ng",
+      "time": "00:13:18.320",
+      "rule": "muletillas",
+      "before": "jul el señor eh Por es la unidad de",
+      "after": "jul el señor  Por es la unidad de"
+    },
+    {
+      "video_id": "f0c_x9KP0ng",
+      "time": "00:17:55.200",
+      "rule": "muletillas",
+      "before": "temperatura Delta t eh dado por esta",
+      "after": "temperatura Delta t  dado por esta"
+    },
+    {
+      "video_id": "f0c_x9KP0ng",
+      "time": "00:18:36.080",
+      "rule": "muletillas",
+      "before": "grado eh",
+      "after": "grado "
+    },
+    {
+      "video_id": "f0c_x9KP0ng",
+      "time": "00:19:18.559",
+      "rule": "repetición funcional",
+      "before": "aquí no tengo aquí una tabla de de",
+      "after": "aquí no tengo aquí una tabla de"
+    },
+    {
+      "video_id": "f0c_x9KP0ng",
+      "time": "00:23:54.240",
+      "rule": "repetición funcional",
+      "before": "ingresa es tal que logra fundir la la",
+      "after": "ingresa es tal que logra fundir la"
+    },
+    {
+      "video_id": "f0c_x9KP0ng",
+      "time": "00:24:45.520",
+      "rule": "muletillas",
+      "before": "vaporización eh si no me acuerdo mal Son",
+      "after": "vaporización  si no me acuerdo mal Son"
+    },
+    {
+      "video_id": "f0c_x9KP0ng",
+      "time": "00:25:16.159",
+      "rule": "muletillas",
+      "before": "gramo Ok alrededor de estos valores hay",
+      "after": "gramo  alrededor de estos valores hay"
+    },
+    {
+      "video_id": "f0c_x9KP0ng",
+      "time": "00:26:39.480",
+      "rule": "repetición funcional",
+      "before": "con con el primer principio de la",
+      "after": "con el primer principio de la"
+    },
+    {
+      "video_id": "f0c_x9KP0ng",
+      "time": "00:26:56.960",
+      "rule": "repetición funcional",
+      "before": "asociar la la unidad de calor",
+      "after": "asociar la unidad de calor"
+    },
+    {
+      "video_id": "f0c_x9KP0ng",
+      "time": "00:29:08.840",
+      "rule": "repetición funcional",
+      "before": "la la introducción de el primer",
+      "after": "la introducción de el primer"
+    },
+    {
+      "video_id": "R_jrmBTSlK4",
+      "time": "00:01:25.840",
+      "rule": "Avogadro",
+      "before": "masa por el número de abogados es igual",
+      "after": "masa por el número de Avogadro es igual"
+    },
+    {
+      "video_id": "dX8yJO3ySYI",
+      "time": "00:00:55.559",
+      "rule": "muletillas",
+      "before": "okay",
+      "after": ""
+    },
+    {
+      "video_id": "dX8yJO3ySYI",
+      "time": "00:01:07.610",
+      "rule": "sonidos",
+      "before": "[Música]",
+      "after": ""
+    },
+    {
+      "video_id": "dX8yJO3ySYI",
+      "time": "00:02:06.880",
+      "rule": "Boltzmann",
+      "before": "boltzman igual a",
+      "after": "Boltzmann igual a"
+    },
+    {
+      "video_id": "dX8yJO3ySYI",
+      "time": "00:02:35.200",
+      "rule": "Avogadro",
+      "before": "abogadro por la velocidad cuadrática",
+      "after": "Avogadro por la velocidad cuadrática"
+    },
+    {
+      "video_id": "dX8yJO3ySYI",
+      "time": "00:02:49.080",
+      "rule": "Avogadro",
+      "before": "número de el número de abogadro perdón",
+      "after": "número de el número de Avogadro perdón"
+    },
+    {
+      "video_id": "dX8yJO3ySYI",
+      "time": "00:02:54.120",
+      "rule": "Avogadro",
+      "before": "abogadro es el número de",
+      "after": "Avogadro es el número de"
+    },
+    {
+      "video_id": "dX8yJO3ySYI",
+      "time": "00:04:13.680",
+      "rule": "muletillas",
+      "before": "llamando o considerando Un gas ideal eh",
+      "after": "llamando o considerando Un gas ideal "
+    },
+    {
+      "video_id": "dX8yJO3ySYI",
+      "time": "00:05:38.240",
+      "rule": "muletillas",
+      "before": "de gas ideal eh que es la más fácil de",
+      "after": "de gas ideal  que es la más fácil de"
+    },
+    {
+      "video_id": "dX8yJO3ySYI",
+      "time": "00:08:55.800",
+      "rule": "muletillas",
+      "before": "otro eh ese calor específico",
+      "after": "otro  ese calor específico"
+    },
+    {
+      "video_id": "dX8yJO3ySYI",
+      "time": "00:09:50.040",
+      "rule": "muletillas",
+      "before": "que entregar por unidad de masa eh Para",
+      "after": "que entregar por unidad de masa  Para"
+    },
+    {
+      "video_id": "dX8yJO3ySYI",
+      "time": "00:09:54.560",
+      "rule": "muletillas",
+      "before": "eh perdón",
+      "after": " perdón"
+    },
+    {
+      "video_id": "dX8yJO3ySYI",
+      "time": "00:10:03.720",
+      "rule": "muletillas",
+      "before": "este eh el calor de fusión",
+      "after": "este  el calor de fusión"
+    },
+    {
+      "video_id": "dX8yJO3ySYI",
+      "time": "00:10:23.959",
+      "rule": "muletillas",
+      "before": "eh",
+      "after": ""
+    },
+    {
+      "video_id": "dX8yJO3ySYI",
+      "time": "00:14:14.079",
+      "rule": "muletillas",
+      "before": "atmosférica eh la a la temperatura de",
+      "after": "atmosférica  la a la temperatura de"
+    },
+    {
+      "video_id": "dX8yJO3ySYI",
+      "time": "00:17:40.400",
+      "rule": "repetición funcional",
+      "before": "fueran un conjunto de de de de masas",
+      "after": "fueran un conjunto de masas"
+    },
+    {
+      "video_id": "dX8yJO3ySYI",
+      "time": "00:20:19.799",
+      "rule": "repetición funcional",
+      "before": "el el calor específico a volumen",
+      "after": "el calor específico a volumen"
+    },
+    {
+      "video_id": "dX8yJO3ySYI",
+      "time": "00:20:36.400",
+      "rule": "Avogadro",
+      "before": "por el número de abogadro verdad la masa",
+      "after": "por el número de Avogadro verdad la masa"
+    },
+    {
+      "video_id": "dX8yJO3ySYI",
+      "time": "00:20:43.640",
+      "rule": "muletillas",
+      "before": "gas eh",
+      "after": "gas "
+    },
+    {
+      "video_id": "dX8yJO3ySYI",
+      "time": "00:21:24.200",
+      "rule": "muletillas",
+      "before": "eh Como el número de moles",
+      "after": " Como el número de moles"
+    },
+    {
+      "video_id": "dX8yJO3ySYI",
+      "time": "00:21:44.760",
+      "rule": "Avogadro",
+      "before": "Cada molécula por el número de avogadro",
+      "after": "Cada molécula por el número de Avogadro"
+    },
+    {
+      "video_id": "dX8yJO3ySYI",
+      "time": "00:22:26.360",
+      "rule": "muletillas",
+      "before": "Ajá okay",
+      "after": "Ajá "
+    },
+    {
+      "video_id": "dX8yJO3ySYI",
+      "time": "00:25:23.840",
+      "rule": "repetición funcional",
+      "before": "mol esto era para un un momento hay un",
+      "after": "mol esto era para un momento hay un"
+    },
+    {
+      "video_id": "dX8yJO3ySYI",
+      "time": "00:25:59.760",
+      "rule": "muletillas",
+      "before": "dt Okay a la",
+      "after": "dt  a la"
+    },
+    {
+      "video_id": "dX8yJO3ySYI",
+      "time": "00:26:57.240",
+      "rule": "muletillas",
+      "before": "gramos okay O sea que el número de",
+      "after": "gramos  O sea que el número de"
+    },
+    {
+      "video_id": "dX8yJO3ySYI",
+      "time": "00:28:07.760",
+      "rule": "muletillas",
+      "before": "calorífica molar eh o sea cantidad de",
+      "after": "calorífica molar  o sea cantidad de"
+    },
+    {
+      "video_id": "2ZUxWgl1yuU",
+      "time": "00:05:58.319",
+      "rule": "repetición funcional",
+      "before": "atómico la la capacidad",
+      "after": "atómico la capacidad"
+    },
+    {
+      "video_id": "2ZUxWgl1yuU",
+      "time": "00:06:20.840",
+      "rule": "diatómico",
+      "before": "ve para una molécula bi atómica va a ser",
+      "after": "ve para una molécula diatómica va a ser"
+    },
+    {
+      "video_id": "2ZUxWgl1yuU",
+      "time": "00:09:02.880",
+      "rule": "muletillas",
+      "before": "específico Eh bueno eh buena pregunta",
+      "after": "específico  bueno  buena pregunta"
+    },
+    {
+      "video_id": "2ZUxWgl1yuU",
+      "time": "00:09:26.920",
+      "rule": "muletillas",
+      "before": "de hacer que esta sea una mayúscula eh",
+      "after": "de hacer que esta sea una mayúscula "
+    },
+    {
+      "video_id": "2ZUxWgl1yuU",
+      "time": "00:15:18.839",
+      "rule": "muletillas",
+      "before": "eh que es en",
+      "after": " que es en"
+    },
+    {
+      "video_id": "2ZUxWgl1yuU",
+      "time": "00:19:39.280",
+      "rule": "muletillas",
+      "before": "la tapa del cilindro trancada eh estoy",
+      "after": "la tapa del cilindro trancada  estoy"
+    },
+    {
+      "video_id": "2ZUxWgl1yuU",
+      "time": "00:19:50.559",
+      "rule": "muletillas",
+      "before": "aquí pasará otra por aquí pasará otra eh",
+      "after": "aquí pasará otra por aquí pasará otra "
+    },
+    {
+      "video_id": "2ZUxWgl1yuU",
+      "time": "00:20:59.760",
+      "rule": "muletillas",
+      "before": "4 Okay b sub2 - b",
+      "after": "4  b sub2 - b"
+    },
+    {
+      "video_id": "2ZUxWgl1yuU",
+      "time": "00:22:02.160",
+      "rule": "sonidos",
+      "before": "[Aplausos]",
+      "after": ""
+    },
+    {
+      "video_id": "2ZUxWgl1yuU",
+      "time": "00:27:34.159",
+      "rule": "repetición funcional",
+      "before": "ya lo calculé en un par de de",
+      "after": "ya lo calculé en un par de"
+    },
+    {
+      "video_id": "2ZUxWgl1yuU",
+      "time": "00:29:07.799",
+      "rule": "muletillas",
+      "before": "térmico eh Perdón Disculpen Muchas",
+      "after": "térmico  Perdón Disculpen Muchas"
+    },
+    {
+      "video_id": "2ZUxWgl1yuU",
+      "time": "00:29:36.200",
+      "rule": "muletillas",
+      "before": "misma Ok Muchas",
+      "after": "misma  Muchas"
+    },
+    {
+      "video_id": "IAvvTAm-IEY",
+      "time": "00:00:05.120",
+      "rule": "muletillas",
+      "before": "eh,",
+      "after": ""
+    },
+    {
+      "video_id": "IAvvTAm-IEY",
+      "time": "00:01:23.640",
+      "rule": "muletillas",
+      "before": "eh, evoluciona libremente.",
+      "after": " evoluciona libremente."
+    },
+    {
+      "video_id": "wNxbdohj65M",
+      "time": "00:10:11.300",
+      "rule": "sonidos",
+      "before": "[Aplausos]",
+      "after": ""
+    },
+    {
+      "video_id": "wNxbdohj65M",
+      "time": "00:11:44.360",
+      "rule": "muletillas",
+      "before": "J. La caloría es unidad de energía. Eh,",
+      "after": "J. La caloría es unidad de energía. "
+    },
+    {
+      "video_id": "wNxbdohj65M",
+      "time": "00:12:26.480",
+      "rule": "muletillas",
+      "before": "eh tengo que tener la hoja cerca porque",
+      "after": " tengo que tener la hoja cerca porque"
+    },
+    {
+      "video_id": "wNxbdohj65M",
+      "time": "00:13:13.600",
+      "rule": "muletillas",
+      "before": "de equilibrio. Eh, a volumen constante",
+      "after": "de equilibrio.  a volumen constante"
+    },
+    {
+      "video_id": "wNxbdohj65M",
+      "time": "00:15:18.120",
+      "rule": "muletillas",
+      "before": "Eh, al pasar de I a F, el gas se",
+      "after": " al pasar de I a F, el gas se"
+    },
+    {
+      "video_id": "wNxbdohj65M",
+      "time": "00:15:30.000",
+      "rule": "muletillas",
+      "before": "Eh, 50 - 20 30. Muy bien. Ahora dice,",
+      "after": " 50 - 20 30. Muy bien. Ahora dice,"
+    },
+    {
+      "video_id": "wNxbdohj65M",
+      "time": "00:15:46.199",
+      "rule": "muletillas",
+      "before": "delta u eh if.",
+      "after": "delta u  if."
+    },
+    {
+      "video_id": "wNxbdohj65M",
+      "time": "00:16:00.759",
+      "rule": "muletillas",
+      "before": "Okay, dice, ahora va por de Ib a F.",
+      "after": " dice, ahora va por de Ib a F."
+    },
+    {
+      "video_id": "wNxbdohj65M",
+      "time": "00:17:18.220",
+      "rule": "sonidos",
+      "before": "[Música]",
+      "after": ""
+    },
+    {
+      "video_id": "wNxbdohj65M",
+      "time": "00:19:43.360",
+      "rule": "muletillas",
+      "before": "Eh,",
+      "after": ""
+    },
+    {
+      "video_id": "wNxbdohj65M",
+      "time": "00:23:34.039",
+      "rule": "muletillas",
+      "before": "eh",
+      "after": ""
+    },
+    {
+      "video_id": "wNxbdohj65M",
+      "time": "00:27:11.200",
+      "rule": "muletillas",
+      "before": "Eh,",
+      "after": ""
+    },
+    {
+      "video_id": "wNxbdohj65M",
+      "time": "00:27:25.520",
+      "rule": "muletillas",
+      "before": "Okay. Eh, voy a dibujar así",
+      "after": ".  voy a dibujar así"
+    },
+    {
+      "video_id": "wNxbdohj65M",
+      "time": "00:27:35.159",
+      "rule": "repetición funcional",
+      "before": "un flujo de un un familia de isotermas.",
+      "after": "un flujo de un familia de isotermas."
+    },
+    {
+      "video_id": "wNxbdohj65M",
+      "time": "00:28:59.840",
+      "rule": "muletillas",
+      "before": "Eh, esta temperatura",
+      "after": " esta temperatura"
+    },
+    {
+      "video_id": "yk9dRsYytGU",
+      "time": "00:01:29.720",
+      "rule": "muletillas",
+      "before": "Okay,",
+      "after": ""
+    },
+    {
+      "video_id": "yk9dRsYytGU",
+      "time": "00:02:24.239",
+      "rule": "muletillas",
+      "before": "¿Okay? ¿Cuál es el cambio diferencial de",
+      "after": "¿? ¿Cuál es el cambio diferencial de"
+    },
+    {
+      "video_id": "yk9dRsYytGU",
+      "time": "00:02:46.840",
+      "rule": "muletillas",
+      "before": "Molar. Eh, casi siempre voy a usar el",
+      "after": "Molar.  casi siempre voy a usar el"
+    },
+    {
+      "video_id": "yk9dRsYytGU",
+      "time": "00:03:13.760",
+      "rule": "muletillas",
+      "before": "Okay.",
+      "after": "."
+    },
+    {
+      "video_id": "yk9dRsYytGU",
+      "time": "00:04:06.030",
+      "rule": "sonidos",
+      "before": "[Música]",
+      "after": ""
+    },
+    {
+      "video_id": "yk9dRsYytGU",
+      "time": "00:04:09.680",
+      "rule": "muletillas",
+      "before": "Okay.",
+      "after": "."
+    },
+    {
+      "video_id": "yk9dRsYytGU",
+      "time": "00:04:43.600",
+      "rule": "muletillas",
+      "before": "eh",
+      "after": ""
+    },
+    {
+      "video_id": "yk9dRsYytGU",
+      "time": "00:06:25.160",
+      "rule": "muletillas",
+      "before": "Okay. O sea, que",
+      "after": ". O sea, que"
+    },
+    {
+      "video_id": "yk9dRsYytGU",
+      "time": "00:07:21.639",
+      "rule": "muletillas",
+      "before": "Eh, P * B a la gama.",
+      "after": " P * B a la gama."
+    },
+    {
+      "video_id": "yk9dRsYytGU",
+      "time": "00:10:20.720",
+      "rule": "muletillas",
+      "before": "a la gama. Eh, puede invertir. Entonces,",
+      "after": "a la gama.  puede invertir. Entonces,"
+    },
+    {
+      "video_id": "L1qtr1WczZs",
+      "time": "00:00:35.680",
+      "rule": "repetición funcional",
+      "before": "previsto para el el lunes 11 se corre al",
+      "after": "previsto para el lunes 11 se corre al"
+    },
+    {
+      "video_id": "L1qtr1WczZs",
+      "time": "00:00:48.879",
+      "rule": "repetición funcional",
+      "before": "y y",
+      "after": "y"
+    },
+    {
+      "video_id": "L1qtr1WczZs",
+      "time": "00:00:51.640",
+      "rule": "muletillas",
+      "before": "eh yo les voy a ofrecer una sesión",
+      "after": " yo les voy a ofrecer una sesión"
+    },
+    {
+      "video_id": "L1qtr1WczZs",
+      "time": "00:10:38.760",
+      "rule": "muletillas",
+      "before": "eh supongamos que yo comienzo con",
+      "after": " supongamos que yo comienzo con"
+    },
+    {
+      "video_id": "L1qtr1WczZs",
+      "time": "00:13:38.120",
+      "rule": "muletillas",
+      "before": "eh",
+      "after": ""
+    },
+    {
+      "video_id": "L1qtr1WczZs",
+      "time": "00:15:36.000",
+      "rule": "muletillas",
+      "before": "trabajo Ese es el mecanismo pensado eh",
+      "after": "trabajo Ese es el mecanismo pensado "
+    },
+    {
+      "video_id": "L1qtr1WczZs",
+      "time": "00:19:46.400",
+      "rule": "muletillas",
+      "before": "eh permanente del estado de equilibrio y",
+      "after": " permanente del estado de equilibrio y"
+    },
+    {
+      "video_id": "L1qtr1WczZs",
+      "time": "00:20:15.600",
+      "rule": "muletillas",
+      "before": "camino eh puedo ir por este y volver por",
+      "after": "camino  puedo ir por este y volver por"
+    },
+    {
+      "video_id": "L1qtr1WczZs",
+      "time": "00:27:11.890",
+      "rule": "sonidos",
+      "before": "[Música]",
+      "after": ""
+    },
+    {
+      "video_id": "L1qtr1WczZs",
+      "time": "00:28:26.919",
+      "rule": "repetición funcional",
+      "before": "elementos de materia que que están",
+      "after": "elementos de materia que están"
+    },
+    {
+      "video_id": "3uf3pwbxAFo",
+      "time": "00:01:31.880",
+      "rule": "muletillas",
+      "before": "eh puedo no",
+      "after": " puedo no"
+    },
+    {
+      "video_id": "3uf3pwbxAFo",
+      "time": "00:02:38.959",
+      "rule": "muletillas",
+      "before": "Ok quiero decir pérdida de",
+      "after": " quiero decir pérdida de"
+    },
+    {
+      "video_id": "3uf3pwbxAFo",
+      "time": "00:02:56.239",
+      "rule": "repetición funcional",
+      "before": "perdió bien Vamos a ver ahora una una",
+      "after": "perdió bien Vamos a ver ahora una"
+    },
+    {
+      "video_id": "3uf3pwbxAFo",
+      "time": "00:03:36.360",
+      "rule": "repetición funcional",
+      "before": "través de de una una máquina",
+      "after": "través de una máquina"
+    },
+    {
+      "video_id": "3uf3pwbxAFo",
+      "time": "00:03:53.920",
+      "rule": "Carnot",
+      "before": "máquinas el ciclo de carn es un",
+      "after": "máquinas el ciclo de Carnot es un"
+    },
+    {
+      "video_id": "3uf3pwbxAFo",
+      "time": "00:05:12.280",
+      "rule": "muletillas",
+      "before": "eh a lo largo de la expansión",
+      "after": " a lo largo de la expansión"
+    },
+    {
+      "video_id": "3uf3pwbxAFo",
+      "time": "00:06:24.000",
+      "rule": "Carnot",
+      "before": "eso se llama un ciclo de carn el ciclo",
+      "after": "eso se llama un ciclo de Carnot el ciclo"
+    },
+    {
+      "video_id": "3uf3pwbxAFo",
+      "time": "00:12:07.920",
+      "rule": "muletillas",
+      "before": "Okay uno de los problemas con los cuales",
+      "after": " uno de los problemas con los cuales"
+    },
+    {
+      "video_id": "3uf3pwbxAFo",
+      "time": "00:12:44.920",
+      "rule": "Carnot",
+      "before": "reversible la máquina de carn es una",
+      "after": "reversible la máquina de Carnot es una"
+    },
+    {
+      "video_id": "3uf3pwbxAFo",
+      "time": "00:16:18.959",
+      "rule": "muletillas",
+      "before": "eh q sub un Sí está",
+      "after": " q sub un Sí está"
+    },
+    {
+      "video_id": "3uf3pwbxAFo",
+      "time": "00:18:01.799",
+      "rule": "Carnot",
+      "before": "frigorífica y la máquina de carn puede",
+      "after": "frigorífica y la máquina de Carnot puede"
+    },
+    {
+      "video_id": "3uf3pwbxAFo",
+      "time": "00:18:45.280",
+      "rule": "muletillas",
+      "before": "eh vamos a",
+      "after": " vamos a"
+    },
+    {
+      "video_id": "3uf3pwbxAFo",
+      "time": "00:20:09.520",
+      "rule": "repetición funcional",
+      "before": "la la razón el cociente de",
+      "after": "la razón el cociente de"
+    },
+    {
+      "video_id": "3uf3pwbxAFo",
+      "time": "00:20:28.760",
+      "rule": "muletillas",
+      "before": "Okay como es una adiabática pb por B sub",
+      "after": " como es una adiabática pb por B sub"
+    },
+    {
+      "video_id": "3uf3pwbxAFo",
+      "time": "00:21:23.200",
+      "rule": "muletillas",
+      "before": "bueno Okay entonces ahora me vengo para",
+      "after": "bueno  entonces ahora me vengo para"
+    },
+    {
+      "video_id": "3uf3pwbxAFo",
+      "time": "00:22:36.640",
+      "rule": "muletillas",
+      "before": "okay Bueno entonces aquí hay cosas que",
+      "after": " Bueno entonces aquí hay cosas que"
+    },
+    {
+      "video_id": "3uf3pwbxAFo",
+      "time": "00:23:51.640",
+      "rule": "muletillas",
+      "before": "este Okay entonces B sub B a la g -",
+      "after": "este  entonces B sub B a la g -"
+    },
+    {
+      "video_id": "3uf3pwbxAFo",
+      "time": "00:24:32.360",
+      "rule": "repetición funcional",
+      "before": "por por V sub",
+      "after": "por V sub"
+    },
+    {
+      "video_id": "3uf3pwbxAFo",
+      "time": "00:24:45.279",
+      "rule": "muletillas",
+      "before": "okay Bueno pero si tengo todo elevado a",
+      "after": " Bueno pero si tengo todo elevado a"
+    },
+    {
+      "video_id": "3uf3pwbxAFo",
+      "time": "00:24:59.080",
+      "rule": "muletillas",
+      "before": "por B sub a okay A eso quería",
+      "after": "por B sub a  A eso quería"
+    },
+    {
+      "video_id": "3uf3pwbxAFo",
+      "time": "00:25:27.320",
+      "rule": "Carnot",
+      "before": "d muy bien ciclo de carn se tiene que",
+      "after": "d muy bien ciclo de Carnot se tiene que"
+    },
+    {
+      "video_id": "3uf3pwbxAFo",
+      "time": "00:27:53.360",
+      "rule": "muletillas",
+      "before": "eh t1 es",
+      "after": " t1 es"
+    },
+    {
+      "video_id": "3uf3pwbxAFo",
+      "time": "00:29:05.559",
+      "rule": "muletillas",
+      "before": "d Ok pero resulta que B sub B sobre B",
+      "after": "d  pero resulta que B sub B sobre B"
+    },
+    {
+      "video_id": "3uf3pwbxAFo",
+      "time": "00:29:11.080",
+      "rule": "Carnot",
+      "before": "sub a en el ciclo de carn es igual a b",
+      "after": "sub a en el ciclo de Carnot es igual a b"
+    },
+    {
+      "video_id": "ZfU32AshW60",
+      "time": "00:00:27.080",
+      "rule": "muletillas",
+      "before": "sub2 eh perdón al revés Sí sí sí",
+      "after": "sub2  perdón al revés Sí sí sí"
+    },
+    {
+      "video_id": "ZfU32AshW60",
+      "time": "00:00:38.680",
+      "rule": "muletillas",
+      "before": "errónea q sub1 q sub2 y tenía Okay",
+      "after": "errónea q sub1 q sub2 y tenía "
+    },
+    {
+      "video_id": "ZfU32AshW60",
+      "time": "00:00:45.000",
+      "rule": "Carnot",
+      "before": "eficiencia de una máquina de carn",
+      "after": "eficiencia de una máquina de Carnot"
+    },
+    {
+      "video_id": "ZfU32AshW60",
+      "time": "00:01:10.080",
+      "rule": "Carnot",
+      "before": "que todas las máquinas de carn son",
+      "after": "que todas las máquinas de Carnot son"
+    },
+    {
+      "video_id": "ZfU32AshW60",
+      "time": "00:01:54.000",
+      "rule": "Carnot",
+      "before": "máquina de carn la eficiencia está",
+      "after": "máquina de Carnot la eficiencia está"
+    },
+    {
+      "video_id": "CP3qkFmcL3M",
+      "time": "00:04:34.080",
+      "rule": "Clausius",
+      "before": "clausius hay otro nombre más que no me",
+      "after": "Clausius hay otro nombre más que no me"
+    },
+    {
+      "video_id": "CP3qkFmcL3M",
+      "time": "00:04:55.680",
+      "rule": "Clausius",
+      "before": "clausius wolman no me acuerdo hay otro",
+      "after": "Clausius wolman no me acuerdo hay otro"
+    },
+    {
+      "video_id": "CP3qkFmcL3M",
+      "time": "00:06:06.080",
+      "rule": "Clausius",
+      "before": "caliente o sea clausius dice es",
+      "after": "caliente o sea Clausius dice es"
+    },
+    {
+      "video_id": "CP3qkFmcL3M",
+      "time": "00:06:19.800",
+      "rule": "Clausius",
+      "before": "clausius está diciendo que",
+      "after": "Clausius está diciendo que"
+    },
+    {
+      "video_id": "CP3qkFmcL3M",
+      "time": "00:06:45.599",
+      "rule": "Clausius",
+      "before": "no dice clausius eso no se",
+      "after": "no dice Clausius eso no se"
+    },
+    {
+      "video_id": "CP3qkFmcL3M",
+      "time": "00:07:57.000",
+      "rule": "Clausius",
+      "before": "clausius esto es el ejemplo del segundo",
+      "after": "Clausius esto es el ejemplo del segundo"
+    },
+    {
+      "video_id": "CP3qkFmcL3M",
+      "time": "00:11:37.360",
+      "rule": "Clausius",
+      "before": "clausius Ah no",
+      "after": "Clausius Ah no"
+    },
+    {
+      "video_id": "CP3qkFmcL3M",
+      "time": "00:12:10.399",
+      "rule": "Clausius",
+      "before": "clausius quiere decir una máquina tal",
+      "after": "Clausius quiere decir una máquina tal"
+    },
+    {
+      "video_id": "CP3qkFmcL3M",
+      "time": "00:14:56.600",
+      "rule": "Clausius",
+      "before": "clausius no es posible extraer calor de",
+      "after": "Clausius no es posible extraer calor de"
+    },
+    {
+      "video_id": "CP3qkFmcL3M",
+      "time": "00:15:13.440",
+      "rule": "Clausius",
+      "before": "que niega el principio de clausius",
+      "after": "que niega el principio de Clausius"
+    },
+    {
+      "video_id": "CP3qkFmcL3M",
+      "time": "00:15:24.519",
+      "rule": "Clausius",
+      "before": "clausius vamos ahora a verlo al revés",
+      "after": "Clausius vamos ahora a verlo al revés"
+    },
+    {
+      "video_id": "CP3qkFmcL3M",
+      "time": "00:15:38.639",
+      "rule": "Clausius",
+      "before": "clausius no",
+      "after": "Clausius no"
+    },
+    {
+      "video_id": "CP3qkFmcL3M",
+      "time": "00:15:50.639",
+      "rule": "muletillas",
+      "before": "entonces okay No clus qué quiere decir",
+      "after": "entonces  No clus qué quiere decir"
+    },
+    {
+      "video_id": "CP3qkFmcL3M",
+      "time": "00:16:20.319",
+      "rule": "Clausius",
+      "before": "1 existe Entonces si no clausius existe",
+      "after": "1 existe Entonces si no Clausius existe"
+    },
+    {
+      "video_id": "CP3qkFmcL3M",
+      "time": "00:16:45.120",
+      "rule": "Clausius",
+      "before": "forma clausius muy bien pero",
+      "after": "forma Clausius muy bien pero"
+    },
+    {
+      "video_id": "CP3qkFmcL3M",
+      "time": "00:18:09.480",
+      "rule": "muletillas",
+      "before": "eh todo",
+      "after": " todo"
+    },
+    {
+      "video_id": "CP3qkFmcL3M",
+      "time": "00:19:11.520",
+      "rule": "Clausius",
+      "before": "clausius Me puedo construir una máquina",
+      "after": "Clausius Me puedo construir una máquina"
+    },
+    {
+      "video_id": "CP3qkFmcL3M",
+      "time": "00:19:20.640",
+      "rule": "Clausius",
+      "before": "el principio de clausius conclusión son",
+      "after": "el principio de Clausius conclusión son"
+    },
+    {
+      "video_id": "CP3qkFmcL3M",
+      "time": "00:21:13.559",
+      "rule": "muletillas",
+      "before": "eficiencia eh las fuentes de",
+      "after": "eficiencia  las fuentes de"
+    },
+    {
+      "video_id": "CP3qkFmcL3M",
+      "time": "00:23:12.360",
+      "rule": "repetición funcional",
+      "before": "tendrá un un un coeficiente de",
+      "after": "tendrá un coeficiente de"
+    },
+    {
+      "video_id": "CP3qkFmcL3M",
+      "time": "00:24:04.200",
+      "rule": "muletillas",
+      "before": "eh funcionan",
+      "after": " funcionan"
+    },
+    {
+      "video_id": "-AO8ZteQp_g",
+      "time": "00:00:07.160",
+      "rule": "muletillas",
+      "before": "ok",
+      "after": ""
+    },
+    {
+      "video_id": "-AO8ZteQp_g",
+      "time": "00:07:09.800",
+      "rule": "muletillas",
+      "before": "ok entonces qué pasa con las",
+      "after": " entonces qué pasa con las"
+    },
+    {
+      "video_id": "-AO8ZteQp_g",
+      "time": "00:09:16.480",
+      "rule": "repetición funcional",
+      "before": "no no tengo ahora el número de de cuál",
+      "after": "no no tengo ahora el número de cuál"
+    },
+    {
+      "video_id": "-AO8ZteQp_g",
+      "time": "00:10:40.320",
+      "rule": "Carnot",
+      "before": "máquina de carne tiene una eficiencia",
+      "after": "máquina de Carnot tiene una eficiencia"
+    },
+    {
+      "video_id": "-AO8ZteQp_g",
+      "time": "00:10:55.470",
+      "rule": "Carnot",
+      "before": "la máquina de kart no funcionando",
+      "after": "la máquina de Carnot funcionando"
+    },
+    {
+      "video_id": "yqJ4y-KnQms",
+      "time": "00:02:22.569",
+      "rule": "muletillas",
+      "before": "ok entonces en el auditorio de e-mails",
+      "after": " entonces en el auditorio de e-mails"
+    },
+    {
+      "video_id": "yqJ4y-KnQms",
+      "time": "00:08:16.710",
+      "rule": "Clausius",
+      "before": "en la forma de claudius dice que es",
+      "after": "en la forma de Clausius dice que es"
+    },
+    {
+      "video_id": "yqJ4y-KnQms",
+      "time": "00:09:06.480",
+      "rule": "Clausius",
+      "before": "de la máquina de claudius es una máquina",
+      "after": "de la máquina de Clausius es una máquina"
+    },
+    {
+      "video_id": "yqJ4y-KnQms",
+      "time": "00:10:43.280",
+      "rule": "Carnot",
+      "before": "particular que era el ciclo de carne",
+      "after": "particular que era el ciclo de Carnot"
+    },
+    {
+      "video_id": "yqJ4y-KnQms",
+      "time": "00:10:48.250",
+      "rule": "Carnot",
+      "before": "el ciclo de carne que trabaja con un gas",
+      "after": "el ciclo de Carnot que trabaja con un gas"
+    },
+    {
+      "video_id": "yqJ4y-KnQms",
+      "time": "00:11:05.040",
+      "rule": "adiabático",
+      "before": "2 a diabéticas",
+      "after": "2 adiabáticas"
+    },
+    {
+      "video_id": "yqJ4y-KnQms",
+      "time": "00:11:28.460",
+      "rule": "adiabático",
+      "before": "entre 2 isotermas y 2 a diabética se",
+      "after": "entre 2 isotermas y 2 adiabática se"
+    },
+    {
+      "video_id": "yqJ4y-KnQms",
+      "time": "00:11:45.529",
+      "rule": "adiabático",
+      "before": "expansión a diabética a la compresión",
+      "after": "expansión adiabática a la compresión"
+    },
+    {
+      "video_id": "yqJ4y-KnQms",
+      "time": "00:11:52.399",
+      "rule": "adiabático",
+      "before": "diabética en las a diabéticas o mejor",
+      "after": "diabética en las adiabáticas o mejor"
+    },
+    {
+      "video_id": "yqJ4y-KnQms",
+      "time": "00:11:54.979",
+      "rule": "adiabático",
+      "before": "dicho a lo largo de las a diabéticas no",
+      "after": "dicho a lo largo de las adiabáticas no"
+    },
+    {
+      "video_id": "yqJ4y-KnQms",
+      "time": "00:12:52.819",
+      "rule": "Carnot",
+      "before": "el ciclo de carne es destacable porque",
+      "after": "el ciclo de Carnot es destacable porque"
+    },
+    {
+      "video_id": "yqJ4y-KnQms",
+      "time": "00:14:11.620",
+      "rule": "Carnot",
+      "before": "resulta que todas las máquinas de carne",
+      "after": "resulta que todas las máquinas de Carnot"
+    },
+    {
+      "video_id": "yqJ4y-KnQms",
+      "time": "00:15:02.520",
+      "rule": "Carnot",
+      "before": "intercambiados para una máquina de kart",
+      "after": "intercambiados para una máquina de Carnot"
+    },
+    {
+      "video_id": "yqJ4y-KnQms",
+      "time": "00:15:20.300",
+      "rule": "Carnot",
+      "before": "la máquina de carne que tiene la misma",
+      "after": "la máquina de Carnot que tiene la misma"
+    },
+    {
+      "video_id": "yqJ4y-KnQms",
+      "time": "00:16:41.790",
+      "rule": "Carnot",
+      "before": "del ciclo de carne se mantiene",
+      "after": "del ciclo de Carnot se mantiene"
+    },
+    {
+      "video_id": "yqJ4y-KnQms",
+      "time": "00:17:01.180",
+      "rule": "Carnot",
+      "before": "claro esa suma en el ciclo de kart no",
+      "after": "claro esa suma en el ciclo de Carnot"
+    },
+    {
+      "video_id": "yqJ4y-KnQms",
+      "time": "00:17:37.049",
+      "rule": "Carnot",
+      "before": "o es similar a infinitos ciclos de carne",
+      "after": "o es similar a infinitos ciclos de Carnot"
+    },
+    {
+      "video_id": "yqJ4y-KnQms",
+      "time": "00:18:01.299",
+      "rule": "adiabático",
+      "before": "a diabéticas",
+      "after": "adiabáticas"
+    },
+    {
+      "video_id": "yqJ4y-KnQms",
+      "time": "00:18:08.029",
+      "rule": "adiabático",
+      "before": "y aquí esa familia de a diabéticas las",
+      "after": "y aquí esa familia de adiabáticas las"
+    },
+    {
+      "video_id": "yqJ4y-KnQms",
+      "time": "00:18:33.380",
+      "rule": "adiabático",
+      "before": "porque estoy dibujando a diabéticas",
+      "after": "porque estoy dibujando adiabáticas"
+    },
+    {
+      "video_id": "yqJ4y-KnQms",
+      "time": "00:20:01.500",
+      "rule": "Carnot",
+      "before": "de ciclos de carne",
+      "after": "de ciclos de Carnot"
+    },
+    {
+      "video_id": "yqJ4y-KnQms",
+      "time": "00:20:04.550",
+      "rule": "Carnot",
+      "before": "entonces y para un ciclo de carnaval",
+      "after": "entonces y para un ciclo de Carnot"
+    },
+    {
+      "video_id": "yqJ4y-KnQms",
+      "time": "00:20:31.850",
+      "rule": "Carnot",
+      "before": "de ciclos de carne y para cada ciclo de",
+      "after": "de ciclos de Carnot y para cada ciclo de"
+    },
+    {
+      "video_id": "yqJ4y-KnQms",
+      "time": "00:23:05.340",
+      "rule": "repetición funcional",
+      "before": "es un detalle importante ya los los",
+      "after": "es un detalle importante ya los"
+    },
+    {
+      "video_id": "yqJ4y-KnQms",
+      "time": "00:24:33.309",
+      "rule": "Carnot",
+      "before": "no para nada en el ciclo de kart no la",
+      "after": "no para nada en el ciclo de Carnot la"
+    },
+    {
+      "video_id": "yqJ4y-KnQms",
+      "time": "00:25:54.710",
+      "rule": "adiabático",
+      "before": "isotérmica una progresión a diabética",
+      "after": "isotérmica una progresión adiabática"
+    },
+    {
+      "video_id": "yqJ4y-KnQms",
+      "time": "00:26:15.210",
+      "rule": "muletillas",
+      "before": "ok entonces esto en general",
+      "after": " entonces esto en general"
+    },
+    {
+      "video_id": "yqJ4y-KnQms",
+      "time": "00:26:31.809",
+      "rule": "Carnot",
+      "before": "evoluciona ciclos de carne récord en la",
+      "after": "evoluciona ciclos de Carnot récord en la"
+    },
+    {
+      "video_id": "yqJ4y-KnQms",
+      "time": "00:26:34.549",
+      "rule": "Carnot",
+      "before": "máquina de carne es reversible son",
+      "after": "máquina de Carnot es reversible son"
+    },
+    {
+      "video_id": "yqJ4y-KnQms",
+      "time": "00:30:00.710",
+      "rule": "Carnot",
+      "before": "en un motor de kart no no cambia nada si",
+      "after": "en un motor de Carnot no cambia nada si"
+    },
+    {
+      "video_id": "pgnrPdirimI",
+      "time": "00:01:59.960",
+      "rule": "muletillas",
+      "before": "porque las masas eran iguales. Okay. En",
+      "after": "porque las masas eran iguales. . En"
+    },
+    {
+      "video_id": "pgnrPdirimI",
+      "time": "00:02:40.920",
+      "rule": "muletillas",
+      "before": "okay. Entonces aparece acá una función",
+      "after": ". Entonces aparece acá una función"
+    },
+    {
+      "video_id": "pgnrPdirimI",
+      "time": "00:03:06.360",
+      "rule": "Carnot",
+      "before": "inicial a la final en el ciclo de Carnó,",
+      "after": "inicial a la final en el ciclo de Carnot,"
+    },
+    {
+      "video_id": "pgnrPdirimI",
+      "time": "00:03:54.200",
+      "rule": "muletillas",
+      "before": "reversible. Eh, bueno, acá voy a poner",
+      "after": "reversible.  bueno, acá voy a poner"
+    },
+    {
+      "video_id": "pgnrPdirimI",
+      "time": "00:05:24.440",
+      "rule": "muletillas",
+      "before": "evolución eh diferencial, sino que a su",
+      "after": "evolución  diferencial, sino que a su"
+    },
+    {
+      "video_id": "pgnrPdirimI",
+      "time": "00:08:55.480",
+      "rule": "muletillas",
+      "before": "disminuir. Okay, entonces vamos a hacer",
+      "after": "disminuir.  entonces vamos a hacer"
+    },
+    {
+      "video_id": "pgnrPdirimI",
+      "time": "00:09:36.240",
+      "rule": "muletillas",
+      "before": "para este una a ver para algo eh bien",
+      "after": "para este una a ver para algo  bien"
+    },
+    {
+      "video_id": "pgnrPdirimI",
+      "time": "00:09:42.360",
+      "rule": "muletillas",
+      "before": "irreversible, para una eh ¿cómo se",
+      "after": "irreversible, para una  ¿cómo se"
+    },
+    {
+      "video_id": "pgnrPdirimI",
+      "time": "00:11:57.959",
+      "rule": "muletillas",
+      "before": "sub0, eh, B sub 1, P sub 1. Y yo estoy",
+      "after": "sub0,  B sub 1, P sub 1. Y yo estoy"
+    },
+    {
+      "video_id": "pgnrPdirimI",
+      "time": "00:13:38.639",
+      "rule": "repetición funcional",
+      "before": "experiencia que que hizo pensar",
+      "after": "experiencia que hizo pensar"
+    },
+    {
+      "video_id": "pgnrPdirimI",
+      "time": "00:18:10.080",
+      "rule": "muletillas",
+      "before": "eh, es un isoterma reversible, entra",
+      "after": " es un isoterma reversible, entra"
+    },
+    {
+      "video_id": "pgnrPdirimI",
+      "time": "00:22:55.720",
+      "rule": "repetición funcional",
+      "before": "la la lo que está subyacente acá. o una",
+      "after": "la lo que está subyacente acá. o una"
+    },
+    {
+      "video_id": "pgnrPdirimI",
+      "time": "00:24:05.080",
+      "rule": "muletillas",
+      "before": "duda, es otra evolución. Eh, lo que pasa",
+      "after": "duda, es otra evolución.  lo que pasa"
+    },
+    {
+      "video_id": "pgnrPdirimI",
+      "time": "00:28:02.600",
+      "rule": "repetición funcional",
+      "before": "Pero, ¿dónde está el el el",
+      "after": "Pero, ¿dónde está el"
+    },
+    {
+      "video_id": "pgnrPdirimI",
+      "time": "00:28:50.000",
+      "rule": "muletillas",
+      "before": "interna. Ok.",
+      "after": "interna. ."
+    },
+    {
+      "video_id": "0FH7cGrWs-s",
+      "time": "00:01:09.759",
+      "rule": "muletillas",
+      "before": "ver okay Entonces vamos a calcular la",
+      "after": "ver  Entonces vamos a calcular la"
+    },
+    {
+      "video_id": "0FH7cGrWs-s",
+      "time": "00:01:26.920",
+      "rule": "Clausius",
+      "before": "el el principio de clausius",
+      "after": "el el principio de Clausius"
+    },
+    {
+      "video_id": "0FH7cGrWs-s",
+      "time": "00:01:26.920",
+      "rule": "repetición funcional",
+      "before": "el el principio de Clausius",
+      "after": "el principio de Clausius"
+    },
+    {
+      "video_id": "0FH7cGrWs-s",
+      "time": "00:03:14.280",
+      "rule": "muletillas",
+      "before": "fría Okay eso es igual a menos q sub2 y",
+      "after": "fría  eso es igual a menos q sub2 y"
+    },
+    {
+      "video_id": "0FH7cGrWs-s",
+      "time": "00:04:22.040",
+      "rule": "muletillas",
+      "before": "esta otra okay Y a qué es igual",
+      "after": "esta otra  Y a qué es igual"
+    },
+    {
+      "video_id": "0FH7cGrWs-s",
+      "time": "00:04:26.560",
+      "rule": "muletillas",
+      "before": "esto Esto es igual eh",
+      "after": "esto Esto es igual "
+    },
+    {
+      "video_id": "0FH7cGrWs-s",
+      "time": "00:05:20.600",
+      "rule": "Clausius",
+      "before": "contradice el principio de clausius es",
+      "after": "contradice el principio de Clausius es"
+    },
+    {
+      "video_id": "0FH7cGrWs-s",
+      "time": "00:12:29.920",
+      "rule": "repetición funcional",
+      "before": "s yo la la la evolución en la",
+      "after": "s yo la evolución en la"
+    },
+    {
+      "video_id": "0FH7cGrWs-s",
+      "time": "00:12:35.720",
+      "rule": "muletillas",
+      "before": "y moléculas eh Por eso es tan tan tan",
+      "after": "y moléculas  Por eso es tan tan tan"
+    },
+    {
+      "video_id": "0FH7cGrWs-s",
+      "time": "00:12:47.240",
+      "rule": "muletillas",
+      "before": "eh de la termodinámica que son son",
+      "after": " de la termodinámica que son son"
+    },
+    {
+      "video_id": "0FH7cGrWs-s",
+      "time": "00:17:16.559",
+      "rule": "muletillas",
+      "before": "eh entropía No diverge hay que meter 273",
+      "after": " entropía No diverge hay que meter 273"
+    },
+    {
+      "video_id": "0FH7cGrWs-s",
+      "time": "00:17:39.600",
+      "rule": "muletillas",
+      "before": "quieran Okay pero esto qué esto es",
+      "after": "quieran  pero esto qué esto es"
+    },
+    {
+      "video_id": "0FH7cGrWs-s",
+      "time": "00:22:56.120",
+      "rule": "muletillas",
+      "before": "velocidad eh",
+      "after": "velocidad "
+    },
+    {
+      "video_id": "0FH7cGrWs-s",
+      "time": "00:23:01.840",
+      "rule": "repetición funcional",
+      "before": "distintos Ah V este no porque el el",
+      "after": "distintos Ah V este no porque el"
+    },
+    {
+      "video_id": "0FH7cGrWs-s",
+      "time": "00:23:12.159",
+      "rule": "repetición funcional",
+      "before": "que es un gas de de partículas que se",
+      "after": "que es un gas de partículas que se"
+    },
+    {
+      "video_id": "0FH7cGrWs-s",
+      "time": "00:23:24.919",
+      "rule": "muletillas",
+      "before": "utiliz bueno eh el",
+      "after": "utiliz bueno  el"
+    },
+    {
+      "video_id": "0FH7cGrWs-s",
+      "time": "00:26:37.039",
+      "rule": "repetición funcional",
+      "before": "de este tiene que ser a la la que entra",
+      "after": "de este tiene que ser a la que entra"
+    },
+    {
+      "video_id": "0FH7cGrWs-s",
+      "time": "00:28:00.120",
+      "rule": "muletillas",
+      "before": "calor de vaporización Okay no los tengo",
+      "after": "calor de vaporización  no los tengo"
+    },
+    {
+      "video_id": "0FH7cGrWs-s",
+      "time": "00:29:13.399",
+      "rule": "muletillas",
+      "before": "gracias Ok Esa es la temperatura",
+      "after": "gracias  Esa es la temperatura"
+    },
+    {
+      "video_id": "0FH7cGrWs-s",
+      "time": "00:29:48.480",
+      "rule": "muletillas",
+      "before": "iguales eh si esto es igual a esto a",
+      "after": "iguales  si esto es igual a esto a"
+    },
+    {
+      "video_id": "0FH7cGrWs-s",
+      "time": "00:30:13.960",
+      "rule": "muletillas",
+      "before": "dos masas igual en la mitad Ok entonces",
+      "after": "dos masas igual en la mitad  entonces"
+    },
+    {
+      "video_id": "V_hCFD-yr0M",
+      "time": "00:00:51.320",
+      "rule": "muletillas",
+      "before": "no Okay este este problema dice así dice",
+      "after": "no  este este problema dice así dice"
+    },
+    {
+      "video_id": "V_hCFD-yr0M",
+      "time": "00:02:00.479",
+      "rule": "repetición funcional",
+      "before": "en general la la secuencia de problemas",
+      "after": "en general la secuencia de problemas"
+    },
+    {
+      "video_id": "V_hCFD-yr0M",
+      "time": "00:04:44.080",
+      "rule": "muletillas",
+      "before": "casos Okay Dice que se muestre la",
+      "after": "casos  Dice que se muestre la"
+    },
+    {
+      "video_id": "V_hCFD-yr0M",
+      "time": "00:05:59.039",
+      "rule": "repetición funcional",
+      "before": "largo de un un camino isotérmico y",
+      "after": "largo de un camino isotérmico y"
+    },
+    {
+      "video_id": "V_hCFD-yr0M",
+      "time": "00:06:16.680",
+      "rule": "muletillas",
+      "before": "sub 0 Okay conviene",
+      "after": "sub 0  conviene"
+    },
+    {
+      "video_id": "V_hCFD-yr0M",
+      "time": "00:07:08.960",
+      "rule": "muletillas",
+      "before": "necesariamente tenemos eh cuatro veces",
+      "after": "necesariamente tenemos  cuatro veces"
+    },
+    {
+      "video_id": "V_hCFD-yr0M",
+      "time": "00:07:16.720",
+      "rule": "muletillas",
+      "before": "inicial Okay entonces vamos a ver para",
+      "after": "inicial  entonces vamos a ver para"
+    },
+    {
+      "video_id": "V_hCFD-yr0M",
+      "time": "00:11:03.839",
+      "rule": "muletillas",
+      "before": "Okay entonces entra energía térmica se",
+      "after": " entonces entra energía térmica se"
+    },
+    {
+      "video_id": "V_hCFD-yr0M",
+      "time": "00:11:16.240",
+      "rule": "muletillas",
+      "before": "eh cuánto vale el trabajo realizado en",
+      "after": " cuánto vale el trabajo realizado en"
+    },
+    {
+      "video_id": "V_hCFD-yr0M",
+      "time": "00:12:29.880",
+      "rule": "muletillas",
+      "before": "t men t0 Okay tenemos todo listo a lo",
+      "after": "t men t0  tenemos todo listo a lo"
+    },
+    {
+      "video_id": "V_hCFD-yr0M",
+      "time": "00:13:27.880",
+      "rule": "repetición funcional",
+      "before": "es un diferencial de de coordenadas",
+      "after": "es un diferencial de coordenadas"
+    },
+    {
+      "video_id": "V_hCFD-yr0M",
+      "time": "00:21:55.240",
+      "rule": "muletillas",
+      "before": "Cómo no pero arranco acá eh arranco aquí",
+      "after": "Cómo no pero arranco acá  arranco aquí"
+    },
+    {
+      "video_id": "V_hCFD-yr0M",
+      "time": "00:23:13.799",
+      "rule": "muletillas",
+      "before": "de0 la inicial OK entonces q1 + q2 es",
+      "after": "de0 la inicial  entonces q1 + q2 es"
+    },
+    {
+      "video_id": "V_hCFD-yr0M",
+      "time": "00:23:56.720",
+      "rule": "muletillas",
+      "before": "eh ahora Cuánto vale el cambio de",
+      "after": " ahora Cuánto vale el cambio de"
+    },
+    {
+      "video_id": "V_hCFD-yr0M",
+      "time": "00:25:30.399",
+      "rule": "muletillas",
+      "before": "Okay Entonces ahora cuánto vale el",
+      "after": " Entonces ahora cuánto vale el"
+    },
+    {
+      "video_id": "V_hCFD-yr0M",
+      "time": "00:26:41.720",
+      "rule": "muletillas",
+      "before": "queda Bueno okay esto que es menor que",
+      "after": "queda Bueno  esto que es menor que"
+    },
+    {
+      "video_id": "V_hCFD-yr0M",
+      "time": "00:28:03.880",
+      "rule": "muletillas",
+      "before": "eh qué me falta me falta calcular el",
+      "after": " qué me falta me falta calcular el"
+    },
+    {
+      "video_id": "V_hCFD-yr0M",
+      "time": "00:28:23.799",
+      "rule": "muletillas",
+      "before": "cambios diferenciales de entropía eh",
+      "after": "cambios diferenciales de entropía "
+    },
+    {
+      "video_id": "nf6yO4iNQiM",
+      "time": "00:00:15.040",
+      "rule": "muletillas",
+      "before": "Eh, la relación entre el calor y la",
+      "after": " la relación entre el calor y la"
+    },
+    {
+      "video_id": "nf6yO4iNQiM",
+      "time": "00:01:41.000",
+      "rule": "muletillas",
+      "before": "Okay. Entonces, esto listo en función de",
+      "after": ". Entonces, esto listo en función de"
+    },
+    {
+      "video_id": "HpmMt_jxrYc",
+      "time": "00:00:22.590",
+      "rule": "muletillas",
+      "before": "ok",
+      "after": ""
+    },
+    {
+      "video_id": "HpmMt_jxrYc",
+      "time": "00:01:40.420",
+      "rule": "adiabático",
+      "before": "un pistón también a diabético",
+      "after": "un pistón también adiabático"
+    },
+    {
+      "video_id": "HpmMt_jxrYc",
+      "time": "00:06:44.969",
+      "rule": "adiabático",
+      "before": "va a ser a diabética también lo que dice",
+      "after": "va a ser adiabática también lo que dice"
+    },
+    {
+      "video_id": "HpmMt_jxrYc",
+      "time": "00:07:00.190",
+      "rule": "adiabático",
+      "before": "y una compresión a diabética ve entonces",
+      "after": "y una compresión adiabática ve entonces"
+    },
+    {
+      "video_id": "HpmMt_jxrYc",
+      "time": "00:18:06.130",
+      "rule": "adiabático",
+      "before": "compresión a diabética calculé la el",
+      "after": "compresión adiabática calculé la el"
+    }
+  ],
+  "omissions": [
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:00:01.480",
+      "text": "que el parcial se ha postergado para el",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:00:04.040",
+      "text": "día",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:00:05.520",
+      "text": "miércoles mismo es una decisión de la",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:00:09.080",
+      "text": "coordinación que consideró",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:00:13.839",
+      "text": "que que la versión del parcial no había",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:00:18.359",
+      "text": "sido celosamente custodiada por decir",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:00:22.400",
+      "text": "así",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:00:24.400",
+      "text": "entonces con los mismos contenidos",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:00:28.960",
+      "text": "igual ninguna de contenido se pasa para",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:00:32.960",
+      "text": "el miércoles el miércoles próximo mismo",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:00:35.960",
+      "text": "lugar misma hora Ahora bien",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:00:40.039",
+      "text": "como los los este el programa de la",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:00:44.320",
+      "text": "asignatura nos pisa los",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:00:47.879",
+      "text": "talones a mí Y por consiguiente a",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:00:51.399",
+      "text": "ustedes yo voy necesariamente tengo que",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:00:54.800",
+      "text": "pasar al nuevo tema o sea no no no voy a",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:00:58.320",
+      "text": "esperar este",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:01:01.440",
+      "text": "a que se de El parcial O sea que voy a",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:01:04.080",
+      "text": "continuar con el cronograma haciendo un",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:01:06.320",
+      "text": "cambio",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:01:07.840",
+      "text": "importante de tema",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:01:12.759",
+      "text": "dime ustedes saben cómo es el el caso no",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:01:18.439",
+      "text": "es decir el que quiere hacer paro está",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:01:21.759",
+      "text": "en libertad de hacerlo",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:01:26.079",
+      "text": "este yo por la relación contractual",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:01:30.040",
+      "text": "tengo con la universidad no puedo porque",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:01:33.360",
+      "text": "yo tengo con la universidad un contrato",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:01:36.159",
+      "text": "firmado con fecha fija",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:01:38.799",
+      "text": "independientemente de mi posición",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:01:41.040",
+      "text": "respecto del par de modo que entiendo",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:01:44.520",
+      "text": "que una situación así habría que",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:01:47.920",
+      "text": "canalizarla a través",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:01:50.200",
+      "text": "de como una solicitud particular a",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:01:53.560",
+      "text": "través de del decanato de estudios",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:01:58.079",
+      "text": "generales como si hubieras metido la",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:02:00.880",
+      "text": "pata y hubieras tenido una dificultad",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:02:04.360",
+      "text": "para venir a dar examen Supongo",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:02:09.319",
+      "text": "Supongo no no no no te sé",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:02:12.920",
+      "text": "contestar más allá de lo que digo no el",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:02:17.160",
+      "text": "hecho de que tú presentes una solicitud",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:02:19.920",
+      "text": "de examen extra como si hubieras estado",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:02:23.959",
+      "text": "enfermo diciendo que te asociaste",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:02:28.840",
+      "text": "a",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:02:30.959",
+      "text": "organizado por la la federación de",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:02:34.200",
+      "text": "profesores y y el movimiento",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:02:39.040",
+      "text": "estudiantil entiendo que",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:02:41.720",
+      "text": "sería",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:02:44.239",
+      "text": "considerado no",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "53pcFWQnq5g",
+      "time": "00:02:48.360",
+      "text": "okay",
+      "reason": "Avisos de examen y organización docente"
+    },
+    {
+      "video_id": "f0c_x9KP0ng",
+      "time": "00:29:18.320",
+      "text": "momento alguien me preguntó me",
+      "reason": "Selección de ejercicios y avisos tras finalizar la explicación"
+    },
+    {
+      "video_id": "f0c_x9KP0ng",
+      "time": "00:29:21.640",
+      "text": "dijo que yo eligiera problemas adaptados",
+      "reason": "Selección de ejercicios y avisos tras finalizar la explicación"
+    },
+    {
+      "video_id": "f0c_x9KP0ng",
+      "time": "00:29:27.039",
+      "text": "del libro de",
+      "reason": "Selección de ejercicios y avisos tras finalizar la explicación"
+    },
+    {
+      "video_id": "f0c_x9KP0ng",
+      "time": "00:29:29.640",
+      "text": "friedman del capítulo",
+      "reason": "Selección de ejercicios y avisos tras finalizar la explicación"
+    },
+    {
+      "video_id": "f0c_x9KP0ng",
+      "time": "00:29:32.120",
+      "text": "19 que es el de primer principio de la",
+      "reason": "Selección de ejercicios y avisos tras finalizar la explicación"
+    },
+    {
+      "video_id": "f0c_x9KP0ng",
+      "time": "00:29:36.679",
+      "text": "termodinámica entonces tengo 40",
+      "reason": "Selección de ejercicios y avisos tras finalizar la explicación"
+    },
+    {
+      "video_id": "f0c_x9KP0ng",
+      "time": "00:29:41.159",
+      "text": "41",
+      "reason": "Selección de ejercicios y avisos tras finalizar la explicación"
+    },
+    {
+      "video_id": "f0c_x9KP0ng",
+      "time": "00:29:42.799",
+      "text": "42",
+      "reason": "Selección de ejercicios y avisos tras finalizar la explicación"
+    },
+    {
+      "video_id": "f0c_x9KP0ng",
+      "time": "00:29:45.600",
+      "text": "43",
+      "reason": "Selección de ejercicios y avisos tras finalizar la explicación"
+    },
+    {
+      "video_id": "f0c_x9KP0ng",
+      "time": "00:29:50.760",
+      "text": "44",
+      "reason": "Selección de ejercicios y avisos tras finalizar la explicación"
+    },
+    {
+      "video_id": "f0c_x9KP0ng",
+      "time": "00:29:53.000",
+      "text": "45",
+      "reason": "Selección de ejercicios y avisos tras finalizar la explicación"
+    },
+    {
+      "video_id": "f0c_x9KP0ng",
+      "time": "00:29:55.240",
+      "text": "46 47",
+      "reason": "Selección de ejercicios y avisos tras finalizar la explicación"
+    },
+    {
+      "video_id": "f0c_x9KP0ng",
+      "time": "00:30:01.840",
+      "text": "48",
+      "reason": "Selección de ejercicios y avisos tras finalizar la explicación"
+    },
+    {
+      "video_id": "f0c_x9KP0ng",
+      "time": "00:30:08.679",
+      "text": "49 50",
+      "reason": "Selección de ejercicios y avisos tras finalizar la explicación"
+    },
+    {
+      "video_id": "f0c_x9KP0ng",
+      "time": "00:30:11.200",
+      "text": "51 52",
+      "reason": "Selección de ejercicios y avisos tras finalizar la explicación"
+    },
+    {
+      "video_id": "R_jrmBTSlK4",
+      "time": "00:00:03.480",
+      "text": "58",
+      "reason": "Avisos de revisión del examen; se conserva la pregunta técnica final"
+    },
+    {
+      "video_id": "R_jrmBTSlK4",
+      "time": "00:00:10.240",
+      "text": "61 62",
+      "reason": "Avisos de revisión del examen; se conserva la pregunta técnica final"
+    },
+    {
+      "video_id": "R_jrmBTSlK4",
+      "time": "00:00:13.320",
+      "text": "63",
+      "reason": "Avisos de revisión del examen; se conserva la pregunta técnica final"
+    },
+    {
+      "video_id": "R_jrmBTSlK4",
+      "time": "00:00:15.640",
+      "text": "64 y 65",
+      "reason": "Avisos de revisión del examen; se conserva la pregunta técnica final"
+    },
+    {
+      "video_id": "R_jrmBTSlK4",
+      "time": "00:00:31.400",
+      "text": "les quiero decir",
+      "reason": "Avisos de revisión del examen; se conserva la pregunta técnica final"
+    },
+    {
+      "video_id": "R_jrmBTSlK4",
+      "time": "00:00:34.040",
+      "text": "que hoy me citaron a una",
+      "reason": "Avisos de revisión del examen; se conserva la pregunta técnica final"
+    },
+    {
+      "video_id": "R_jrmBTSlK4",
+      "time": "00:00:37.879",
+      "text": "reunión mis",
+      "reason": "Avisos de revisión del examen; se conserva la pregunta técnica final"
+    },
+    {
+      "video_id": "R_jrmBTSlK4",
+      "time": "00:00:40.280",
+      "text": "colegas y no los voy a poder recibir",
+      "reason": "Avisos de revisión del examen; se conserva la pregunta técnica final"
+    },
+    {
+      "video_id": "R_jrmBTSlK4",
+      "time": "00:00:43.719",
+      "text": "para la",
+      "reason": "Avisos de revisión del examen; se conserva la pregunta técnica final"
+    },
+    {
+      "video_id": "R_jrmBTSlK4",
+      "time": "00:00:45.320",
+      "text": "revisión porque porque tengo que estar",
+      "reason": "Avisos de revisión del examen; se conserva la pregunta técnica final"
+    },
+    {
+      "video_id": "R_jrmBTSlK4",
+      "time": "00:00:48.199",
+      "text": "en la reunión y a ustedes les conviene",
+      "reason": "Avisos de revisión del examen; se conserva la pregunta técnica final"
+    },
+    {
+      "video_id": "R_jrmBTSlK4",
+      "time": "00:00:50.680",
+      "text": "que esté porque son las reuniones donde",
+      "reason": "Avisos de revisión del examen; se conserva la pregunta técnica final"
+    },
+    {
+      "video_id": "R_jrmBTSlK4",
+      "time": "00:00:53.399",
+      "text": "se",
+      "reason": "Avisos de revisión del examen; se conserva la pregunta técnica final"
+    },
+    {
+      "video_id": "R_jrmBTSlK4",
+      "time": "00:00:55.039",
+      "text": "deciden Las",
+      "reason": "Avisos de revisión del examen; se conserva la pregunta técnica final"
+    },
+    {
+      "video_id": "R_jrmBTSlK4",
+      "time": "00:00:56.960",
+      "text": "evaluaciones si yo no estoy pueden",
+      "reason": "Avisos de revisión del examen; se conserva la pregunta técnica final"
+    },
+    {
+      "video_id": "R_jrmBTSlK4",
+      "time": "00:00:59.239",
+      "text": "aparecer Cos raras Entonces les voy a",
+      "reason": "Avisos de revisión del examen; se conserva la pregunta técnica final"
+    },
+    {
+      "video_id": "R_jrmBTSlK4",
+      "time": "00:01:02.120",
+      "text": "pedir que por favor dejemos para el",
+      "reason": "Avisos de revisión del examen; se conserva la pregunta técnica final"
+    },
+    {
+      "video_id": "R_jrmBTSlK4",
+      "time": "00:01:04.960",
+      "text": "miércoles Puede ser desde temprano en la",
+      "reason": "Avisos de revisión del examen; se conserva la pregunta técnica final"
+    },
+    {
+      "video_id": "R_jrmBTSlK4",
+      "time": "00:01:08.040",
+      "text": "mañana la revisión del examen",
+      "reason": "Avisos de revisión del examen; se conserva la pregunta técnica final"
+    },
+    {
+      "video_id": "R_jrmBTSlK4",
+      "time": "00:01:13.159",
+      "text": "sí puede ser desde las",
+      "reason": "Avisos de revisión del examen; se conserva la pregunta técnica final"
+    },
+    {
+      "video_id": "HpmMt_jxrYc",
+      "time": "00:24:29.639",
+      "text": "antes de terminar",
+      "reason": "Despedida y agradecimientos"
+    },
+    {
+      "video_id": "HpmMt_jxrYc",
+      "time": "00:24:33.020",
+      "text": "les quiero recordar",
+      "reason": "Despedida y agradecimientos"
+    },
+    {
+      "video_id": "HpmMt_jxrYc",
+      "time": "00:24:35.950",
+      "text": "que a lo largo de que el miércoles",
+      "reason": "Despedida y agradecimientos"
+    },
+    {
+      "video_id": "HpmMt_jxrYc",
+      "time": "00:24:39.960",
+      "text": "vamos a tener examen",
+      "reason": "Despedida y agradecimientos"
+    },
+    {
+      "video_id": "HpmMt_jxrYc",
+      "time": "00:24:43.850",
+      "text": "y quiero que todos tengamos un",
+      "reason": "Despedida y agradecimientos"
+    },
+    {
+      "video_id": "HpmMt_jxrYc",
+      "time": "00:24:46.190",
+      "text": "reconocimiento con el amigo jorge",
+      "reason": "Despedida y agradecimientos"
+    },
+    {
+      "video_id": "HpmMt_jxrYc",
+      "time": "00:24:56.750",
+      "text": "jorge",
+      "reason": "Despedida y agradecimientos"
+    },
+    {
+      "video_id": "HpmMt_jxrYc",
+      "time": "00:24:58.900",
+      "text": "jorge se merece el aplauso estuvo todo",
+      "reason": "Despedida y agradecimientos"
+    },
+    {
+      "video_id": "HpmMt_jxrYc",
+      "time": "00:25:02.590",
+      "text": "el curso a la hora que comenzaba se iba",
+      "reason": "Despedida y agradecimientos"
+    },
+    {
+      "video_id": "HpmMt_jxrYc",
+      "time": "00:25:06.700",
+      "text": "cuando terminaba no hizo ruido no",
+      "reason": "Despedida y agradecimientos"
+    },
+    {
+      "video_id": "HpmMt_jxrYc",
+      "time": "00:25:10.210",
+      "text": "interrumpió hizo bien su trabajo así que",
+      "reason": "Despedida y agradecimientos"
+    },
+    {
+      "video_id": "HpmMt_jxrYc",
+      "time": "00:25:14.290",
+      "text": "la verdad que le estamos francamente",
+      "reason": "Despedida y agradecimientos"
+    },
+    {
+      "video_id": "HpmMt_jxrYc",
+      "time": "00:25:16.680",
+      "text": "reconocidos los estudiantes y sobre todo",
+      "reason": "Despedida y agradecimientos"
+    },
+    {
+      "video_id": "HpmMt_jxrYc",
+      "time": "00:25:19.420",
+      "text": "porque los futuros estudiantes es es muy",
+      "reason": "Despedida y agradecimientos"
+    },
+    {
+      "video_id": "HpmMt_jxrYc",
+      "time": "00:25:22.930",
+      "text": "agradable que en la universidad se",
+      "reason": "Despedida y agradecimientos"
+    },
+    {
+      "video_id": "HpmMt_jxrYc",
+      "time": "00:25:25.810",
+      "text": "puedan aunar esfuerzos de gente que",
+      "reason": "Despedida y agradecimientos"
+    },
+    {
+      "video_id": "HpmMt_jxrYc",
+      "time": "00:25:28.870",
+      "text": "proviene de distintas formaciones con",
+      "reason": "Despedida y agradecimientos"
+    },
+    {
+      "video_id": "HpmMt_jxrYc",
+      "time": "00:25:31.990",
+      "text": "distintas experiencias y con distintos",
+      "reason": "Despedida y agradecimientos"
+    },
+    {
+      "video_id": "HpmMt_jxrYc",
+      "time": "00:25:35.140",
+      "text": "objetivos muchísimas gracias jorge",
+      "reason": "Despedida y agradecimientos"
+    }
+  ]
+}

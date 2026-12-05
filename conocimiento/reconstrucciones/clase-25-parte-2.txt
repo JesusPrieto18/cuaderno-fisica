@@ -1,0 +1,67 @@
+RECONSTRUCCIÓN DIDÁCTICA INFERIDA — NO TRANSCRIPCIÓN
+CLASE 25 — PARTE 2
+Cierre del balance por caminos y ciclo térmico hipotético
+Video sin subtítulos: https://www.youtube.com/watch?v=611euyOB_NU
+
+CONFIANZA: Alta para completar el balance previo; parcial para el siguiente ejercicio. El ciclo propuesto es una hipótesis compatible, no un enunciado recuperado.
+
+EVIDENCIA DISPONIBLE
+- V_hCFD-yr0M (24:00–30:01): La parte 1 termina calculando entropía y trabajo del camino con un tramo isobárico.
+  https://www.youtube.com/watch?v=V_hCFD-yr0M
+- nf6yO4iNQiM (00:00–01:20): La parte 3 menciona C→A a volumen constante y T_C = T_B.
+  https://www.youtube.com/watch?v=nf6yO4iNQiM
+- nf6yO4iNQiM (01:20–02:23): Se menciona un enlace adiabático hacia B, una expresión reconocida como T_A por 2 elevado a gamma menos 1 y el calor de cada evolución.
+  https://www.youtube.com/watch?v=nf6yO4iNQiM
+
+Los tiempos anteriores pertenecen a videos disponibles, no al tramo ausente.
+
+ALCANCE
+Hay dos tareas distintas: cerrar el problema de caminos iniciado en la parte 1 y explicar un posible ciclo compatible con la continuación de la parte 3. La segunda es más incierta. La igualdad T_C = T_B por sí sola NO demuestra que todo el recorrido B→C fuera isotérmico.
+
+1. CIERRE DEL PROBLEMA ANTERIOR
+En el problema conservado, el camino B comprime isotérmicamente de V_0 a V_0/2, a T_0, y luego expande a presión 2p_0 hasta 2V_0. Por tanto:
+
+  W_B = -nRT_0 ln 2 + 2p_0(2V_0 - V_0/2)
+      = nRT_0(3 - ln 2).
+  Delta U_B = 3n C_V,m T_0.
+  Q_B = Delta U_B + W_B.
+  Delta S_B = -nR ln 2 + n C_p,m ln 4.
+
+Aquí p_0 V_0 = nRT_0 y T_f = 4T_0. Con C_p,m = C_V,m + R, el cambio de entropía coincide con el del otro camino. Para el gas monoatómico del enunciado previo, C_V,m = 3R/2; no se traslada esa suposición automáticamente al ejercicio siguiente. Este cierre se deduce del problema disponible, aunque no sabemos cómo lo explicó el profesor en la parte ausente.
+
+2. LO QUE SUGIERE LA CONTINUACIÓN
+La parte 3 permite conservar Q_CA = n C_V,m(T_A - T_C) para un tramo a volumen constante, con capacidad molar constante. También menciona T_C = T_B y un enlace adiabático que permite calcular T_B. La lectura automática de T_B parece corresponder a T_A 2^(gamma - 1); sin pizarra no se garantiza el factor ni la escritura exacta.
+
+3. EJEMPLO EDITORIAL CON HIPÓTESIS EXPLÍCITAS
+Para desarrollar una solución coherente suponemos un gas ideal con n fijo, capacidades molares constantes y gamma = C_p,m/C_V,m > 1. Proponemos estos tramos:
+
+  A→B: compresión adiabática reversible desde V_A hasta V_B = V_A/r, r > 1.
+  B→C: expansión isotérmica a T_B hasta V_C = V_A (hipótesis añadida).
+  C→A: enfriamiento isócoro que cierra el ciclo.
+
+Estos son los datos de nuestro ejemplo, no datos recuperados del video. Si la lectura del factor 2 es correcta y el enlace es adiabático reversible, se toma r = 2. No se asignan números de moles, temperaturas, presiones ni un tipo de gas que el fragmento no confirma.
+
+4. ESTADOS Y BALANCES DEL EJEMPLO
+En la adiabática reversible, delta Q = 0 y n C_V,m dT = -p dV = -nRT dV/V. Integrando resulta T V^(gamma - 1) = constante. Si theta = r^(gamma - 1):
+
+  T_B = T_C = theta T_A; p_B = p_A r^gamma; p_C = theta p_A.
+
+Con Q positivo hacia el gas y W positivo realizado por él:
+
+  A→B: Q_AB = 0; W_AB = n C_V,m(T_A - T_B) < 0;
+       Delta U_AB = n C_V,m(T_B - T_A).
+  B→C: Delta U_BC = 0; Q_BC = W_BC = nRT_B ln r > 0.
+  C→A: W_CA = 0; Q_CA = Delta U_CA = n C_V,m(T_A - T_B) < 0.
+
+El gas recibe trabajo en la compresión, absorbe calor y realiza trabajo en la expansión isotérmica, y cede calor al enfriarse a volumen constante. Que un cálculo use delta Q no significa que el calor siempre entre: su signo determina la dirección.
+
+Al sumar los tres tramos, Delta U_ciclo = 0 y:
+
+  W_ciclo = Q_neto = nRT_B ln r - n C_V,m(T_B - T_A).
+  eta = W_ciclo/Q_BC
+      = 1 - (1 - 1/theta)/[(gamma - 1) ln r].
+
+Para r > 1 este ejemplo entrega trabajo neto positivo. Como comprobación por estados, Delta S_AB = 0, Delta S_BC = nR ln r y Delta S_CA = n C_V,m ln(T_A/T_B) = -nR ln r: la suma es cero. Esto comprueba el regreso del gas al estado inicial; no establece que el intercambio con un entorno cualquiera sea reversible.
+
+LO QUE PERMANECE DESCONOCIDO
+Faltan el enunciado, el diagrama y los datos reales del segundo problema. La hipótesis de B→C isotérmico es esencial para sus valores de Q y W. El ejemplo se puede usar como material editorial, rotulado como tal; no como solución confirmada del ejercicio original.

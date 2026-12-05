@@ -1,0 +1,5 @@
+const moduleSelect=document.querySelector('#formula-module'),query=document.querySelector('#formula-search');
+const normalized=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const entries=[...document.querySelectorAll('.formula-entry')].map(el=>({el,text:normalized(el.textContent)}));
+function filter(){const term=normalized(query.value.trim());let total=0;for(const {el,text} of entries){el.hidden=!!term&&!text.includes(term)}for(const section of document.querySelectorAll('.formula-module')){const chosen=moduleSelect.value==='all'||section.dataset.module===moduleSelect.value;for(const group of section.querySelectorAll('.formula-topic'))group.hidden=![...group.querySelectorAll('.formula-entry')].some(el=>!el.hidden);const visible=[...section.querySelectorAll('.formula-entry')].filter(el=>!el.hidden).length;section.hidden=!chosen||!visible;if(chosen)total+=visible}document.querySelector('#formula-count').textContent=`${total} fórmulas visibles`}
+moduleSelect.addEventListener('change',filter);query.addEventListener('input',filter);filter();

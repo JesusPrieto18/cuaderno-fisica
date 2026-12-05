@@ -1,0 +1,81 @@
+CLASE 23: Segunda ley, máquinas y ciclo de Carnot
+
+BASE DE CONOCIMIENTO DEPURADA
+Edición conceptual de los subtítulos: no es una cita literal ni una transcripción palabra por palabra.
+5/5 partes con subtítulos. Se conservan el enfoque, las demostraciones y los ejemplos identificados.
+La notación se normaliza y las correcciones se distinguen del dictado original.
+
+1. DIRECCIÓN NATURAL Y REVERSIBILIDAD
+
+La primera ley impone conservación de energía, pero por sí sola no determina qué procesos ocurren espontáneamente. Dos cuerpos a distinta temperatura intercambian calor hasta acercarse al equilibrio; el proceso inverso no aparece espontáneamente al separarlos.
+
+Un proceso reversible es un límite ideal que permite restituir sistema y entorno sin dejar cambios netos. Evolucionar lentamente y pasar cerca del equilibrio es necesario en los ejemplos mecánicos del curso, pero la lentitud por sí sola no elimina la irreversibilidad. Una expansión libre realizada abriendo muy lentamente una llave sigue siendo irreversible.
+
+En procesos reales, fricción y diferencias finitas de presión o temperatura pueden generar irreversibilidad. No debe dibujarse una trayectoria de equilibrio del gas durante una expansión libre solo porque sus estados extremos estén en una misma isoterma.
+
+Referencias de la clase:
+- Parte 1, 02:00–30:20: https://www.youtube.com/watch?v=L1qtr1WczZs&t=120s
+- Parte 2, 00:00–03:00: https://www.youtube.com/watch?v=3uf3pwbxAFo&t=0s
+
+2. BALANCE DE UNA MÁQUINA TÉRMICA Y DE UN REFRIGERADOR
+
+Para evitar confundir calores con signo y magnitudes positivas, se definen Q_h > 0 como calor recibido de la fuente caliente y Q_c > 0 como magnitud del calor entregado a la fuente fría. En un ciclo motor:
+
+  W_salida = Q_h - Q_c.
+  eta = W_salida/Q_h = 1 - Q_c/Q_h.
+
+El calor neto hacia el fluido de trabajo es Q_h-Q_c. El rendimiento térmico no es igual al cociente entre cualquier calor y cualquier trabajo.
+
+En el refrigerador se suministra trabajo W_entrada para retirar Q_c de la fuente fría y entregar Q_h a la caliente: Q_h = Q_c + W_entrada. Como extensión editorial para la página, el coeficiente de operación frigorífico se define COP_R = Q_c/W_entrada; no se confunde con eta y puede ser mayor que uno.
+
+Referencias de la clase:
+- Parte 2, 03:00–18:00: https://www.youtube.com/watch?v=3uf3pwbxAFo&t=180s
+
+3. CONSTRUCCIÓN DEL CICLO DE CARNOT
+
+El ciclo motor reversible tiene cuatro tramos: expansión isotérmica a T_h, expansión adiabática hasta T_c, compresión isotérmica a T_c y compresión adiabática hasta recuperar T_h. Se cumple T_h > T_c > 0 y las temperaturas son absolutas.
+
+Para gas ideal, las adiabáticas relacionan los volúmenes de modo que V_B/V_A = V_C/V_D. Las isotermas intercambian:
+
+  Q_h = nRT_h ln(V_B/V_A).
+  Q_c = nRT_c ln(V_C/V_D), como magnitud positiva.
+
+Al dividir, los logaritmos se cancelan: Q_c/Q_h = T_c/T_h. Por tanto eta_Carnot = 1 - T_c/T_h. La razón de temperaturas debe escribirse fría/caliente; una vacilación verbal en la parte 3 no cambia este resultado.
+
+El motor completo vuelve a su estado inicial. Una sola expansión isotérmica convierte Q en W, pero no constituye por sí sola un ciclo de Carnot ni una máquina cíclica completa.
+
+Referencias de la clase:
+- Parte 2, 03:00–08:00: https://www.youtube.com/watch?v=3uf3pwbxAFo&t=180s
+- Parte 2, 18:00–30:10: https://www.youtube.com/watch?v=3uf3pwbxAFo&t=1080s
+- Parte 3, 00:00–02:03: https://www.youtube.com/watch?v=ZfU32AshW60&t=0s
+
+4. ENUNCIADOS DE KELVIN–PLANCK Y CLAUSIUS
+
+Kelvin–Planck: es imposible un dispositivo que opere cíclicamente y cuyo único resultado sea extraer calor de una sola fuente y convertirlo íntegramente en trabajo.
+
+Clausius: es imposible un dispositivo cíclico cuyo único resultado sea transferir calor de una fuente fría a una caliente, sin aporte compensador de trabajo u otro cambio externo.
+
+Las expresiones “cíclicamente” y “único resultado” son esenciales. Una expansión isotérmica de gas ideal con Delta U = 0 no viola Kelvin–Planck porque cambia el estado del gas. Un refrigerador real no viola Clausius porque consume trabajo.
+
+La equivalencia se demuestra por contradicción: una máquina que violara uno de los enunciados podría acoplarse a una máquina permitida, compensando intercambios intermedios, para construir una máquina que violara el otro. Debe dibujarse el balance del conjunto y comprobar qué intercambios se cancelan.
+
+Referencias de la clase:
+- Parte 4, 00:00–20:00: https://www.youtube.com/watch?v=CP3qkFmcL3M&t=0s
+
+5. RENDIMIENTO MÁXIMO Y TEMPERATURA ABSOLUTA
+
+Todas las máquinas reversibles que operan entre las mismas dos temperaturas tienen el mismo rendimiento. Si una tuviera mayor rendimiento que otra, se podría usar su trabajo para hacer funcionar la otra a la inversa y producir un efecto prohibido por la segunda ley.
+
+Una máquina irreversible que opera entre esas fuentes no puede superar el rendimiento reversible: eta_real <= eta_Carnot. El límite depende de las temperaturas de las fuentes, no del gas particular escogido para demostrarlo.
+
+La relación Q_c/Q_h = T_c/T_h para intercambios reversibles permite construir una escala termodinámica independiente de la sustancia. El comentario informal de la clase sobre eficiencias típicas de máquinas no sustituye los datos de un dispositivo real: no se incorpora como especificación general.
+
+Referencias de la clase:
+- Parte 4, 20:00–30:19: https://www.youtube.com/watch?v=CP3qkFmcL3M&t=1200s
+- Parte 5, 00:00–12:21: https://www.youtube.com/watch?v=-AO8ZteQp_g&t=0s
+
+CRITERIO DE USO
+
+Usar esta edición como fuente pedagógica principal del curso. Los libros apoyan la comprobación física.
+Las notas personales del usuario aún no se han incorporado. Los huecos no equivalen a temas que el profesor haya omitido.
+Consultar el registro de correcciones y cobertura antes de convertir un fragmento en una explicación o un ejercicio web.

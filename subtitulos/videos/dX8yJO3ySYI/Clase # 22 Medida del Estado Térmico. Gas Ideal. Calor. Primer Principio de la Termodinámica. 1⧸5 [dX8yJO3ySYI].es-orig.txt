@@ -1,0 +1,491 @@
+Transcripción automática o manual de YouTube. Sin revisión editorial.
+Tiempos relativos al video; VTT original conservado.
+
+[00:00:00.640] clase extra a las 3:30 de la
+[00:00:04.200] tarde lunes 4 de
+[00:00:07.360] julio clase extra porque yo hubo una que
+[00:00:11.639] yo no pude dar
+[00:00:13.679] entonces con esa clase extra voy a
+[00:00:16.920] recuperar esas horas este día
+[00:00:22.080] lunes
+[00:00:24.480] 4 horas 9:11 O sea 3:30 5:30 aquí n 024
+[00:00:32.879] sí
+[00:00:55.559] okay
+[00:00:57.280] Bueno entonces
+[00:01:07.610] [Música]
+[00:01:09.799] t
+[00:01:14.040] medida
+[00:01:15.560] de el estado
+[00:01:26.439] térmico y
+[00:01:33.399] medida de la energía cinética media de
+[00:01:37.640] un conjunto de moléculas
+[00:01:40.840] abundante de un gas
+[00:01:43.520] monoatómico
+[00:01:45.159] demostramos que 1 medio de la masa de
+[00:01:49.479] una
+[00:01:50.200] molécula por la velocidad cuadrática
+[00:01:53.520] media del conjunto
+[00:01:57.560] Ah es igual a 3
+[00:02:01.479] Med de
+[00:02:03.439] kt donde K es la constante de
+[00:02:06.880] boltzman igual a
+[00:02:09.080] r constante de los gases sobre el número
+[00:02:12.800] de abogado y demostramos que un
+[00:02:19.760] medio
+[00:02:24.239] de este 1
+[00:02:28.840] medio de
+[00:02:31.959] m por el número de
+[00:02:35.200] abogadro por la velocidad cuadrática
+[00:02:38.480] media es igual a 3
+[00:02:42.159] Med de
+[00:02:45.760] RT pero el número de avogadros es el
+[00:02:49.080] número de el número de abogadro perdón
+[00:02:51.800] con singular y suficiente el número de
+[00:02:54.120] abogadro es el número de
+[00:02:56.239] moléculas que tiene un mol de gas que
+[00:02:58.879] siempre se por 10 a la 23 si lo
+[00:03:02.080] multiplico por la masa de cada una eso
+[00:03:05.159] va a dar la masa total de un mol y la
+[00:03:08.799] masa de un mol es la masa molecular o
+[00:03:13.120] bien sea el peso molecular expresado en
+[00:03:17.720] gramos entonces 1/2 de la masa molecular
+[00:03:22.400] por el la velocidad cuadrática media es
+[00:03:26.360] 3 Med de RT o sea es
+[00:03:30.400] es la energía cinética media de 1
+[00:03:38.519] mol quiere decir que un mol de
+[00:03:41.840] gas tiene una energía cinética media que
+[00:03:45.760] solo depende de la
+[00:03:48.000] temperatura de Qué gas de un gas
+[00:03:51.439] particular un gas
+[00:03:54.360] monoatómico O sea sus moléculas son
+[00:03:57.200] pelotitas que lo único que pueden hacer
+[00:04:00.760] es chocar contra las paredes que se
+[00:04:03.920] mueven al azar y que las colisiones son
+[00:04:07.079] siempre
+[00:04:11.239] elásticas eso es lo que yo estoy
+[00:04:13.680] llamando o considerando Un gas ideal eh
+[00:04:17.320] hice un modelo y llegué a esta
+[00:04:20.639] conclusión para el gas ideal
+[00:04:23.600] Entonces la temperatura aparece como la
+[00:04:27.240] medida de la energía ciné
+[00:04:30.680] media
+[00:04:33.639] y puedo precisar más esto que decía que
+[00:04:38.400] la temperatura es la medida del Estado
+[00:04:40.560] térmico ahora la puedo asociar
+[00:04:43.759] directamente para el caso de un gas a la
+[00:04:47.039] energía cinética media de mi gas ideal
+[00:04:51.199] gas ideal que responde como ustedes
+[00:04:54.360] saben a la ecuación p por B =
+[00:04:58.639] n
+[00:05:07.479] RT Y esa es la idea que ustedes tienen
+[00:05:10.400] que
+[00:05:11.360] almacenar para el gas ideal la
+[00:05:15.039] temperatura determina ella sola la
+[00:05:18.520] energía cinética media del
+[00:05:20.840] sistema para los sistemas que no son
+[00:05:23.720] gases
+[00:05:24.960] ideales la energía cinética del sistema
+[00:05:28.680] no depende
+[00:05:30.160] solo de la temperatura puede depender de
+[00:05:33.440] otro parámetro pero por el momento
+[00:05:35.360] nosotros nos vamos a quedar con la idea
+[00:05:38.240] de gas ideal eh que es la más fácil de
+[00:05:41.800] trabajar en esta primera etapa de la
+[00:05:44.080] termodinámica muy bien
+[00:05:47.520] luego hicimos introducción de otro
+[00:05:51.759] elemento que era el
+[00:05:56.960] calor decíamos que el calor
+[00:06:00.880] es energía en
+[00:06:03.919] tránsito que hace que si un cuerpo está
+[00:06:07.880] a una cierta
+[00:06:10.440] temperatura y otro a una temperatura
+[00:06:17.199] menor puestos en contacto térmico las
+[00:06:21.960] temperaturas se
+[00:06:26.720] equilibran en una temperatura
+[00:06:32.400] intermedia menor que la máxima y mayor
+[00:06:37.039] que la
+[00:06:38.280] mínima Este es un proceso de conducción
+[00:06:43.160] térmica el calor apareció porque había
+[00:06:46.919] una diferencia de
+[00:06:49.280] temperaturas el calor estaba almacenado
+[00:06:53.039] acumulado guardado acá No para nada esto
+[00:06:58.000] tenía un estado térmico
+[00:07:00.360] esto tenía otro estado térmico se
+[00:07:03.680] pusieron en contacto y hubo flujo de
+[00:07:07.680] calor el calor fluye nunca está no es
+[00:07:13.919] algo que permanezca y que tenga realidad
+[00:07:18.400] física de permanencia esa energía que
+[00:07:23.879] transita y que da lugar a veces a
+[00:07:28.360] cambios de temperatura
+[00:07:31.720] la cantidad de
+[00:07:34.080] calor que hay que
+[00:07:37.560] entregar para
+[00:07:40.879] que un gramo de
+[00:07:43.919] agua aumente su temperatura en un grado
+[00:07:48.000] se llama la caloría
+[00:08:07.120] cantidad de calor que hay que entregarle
+[00:08:09.120] a 1 gramo de agua para pasar su
+[00:08:11.280] temperatura de 14 y5 a 15 y5 grad cados
+[00:08:16.440] en general la cantidad de calor que hay
+[00:08:18.840] que entregarle a una asociación de masa
+[00:08:21.919] una cierta masa para que aumente su
+[00:08:24.680] temperatura esa q se escribe a través
+[00:08:28.599] del llamado calor
+[00:08:34.719] específico el calor
+[00:08:37.320] específico determina la cantidad de
+[00:08:40.320] calor que le tengo que entregar a una
+[00:08:42.599] masa m para producir un cierto
+[00:08:45.160] incremento de temperatura este calor
+[00:08:48.560] específico se llama así calor
+[00:08:53.160] específico rápidamente voy a pasar a
+[00:08:55.800] otro eh ese calor específico
+[00:09:00.399] lo puedo
+[00:09:02.079] definir como la cantidad de calor que
+[00:09:05.040] tengo que entregar por unidad de masa y
+[00:09:09.000] por unidad de cambio de temperatura Ah
+[00:09:12.839] perdón por unidad de masa y por unidad
+[00:09:16.440] de Delta
+[00:09:19.000] t muy
+[00:09:23.360] bien es este el único efecto de esa
+[00:09:27.000] energía que yo llamo en tránsito que es
+[00:09:30.240] la de aumentar la temperatura no a veces
+[00:09:34.360] esa energía en tránsito se usa para
+[00:09:39.360] fundir por ejemplo para dar lugar a un
+[00:09:42.480] Cambio de fase el calor latente de
+[00:09:46.200] fusión es la cantidad de calor que tengo
+[00:09:50.040] que entregar por unidad de masa eh Para
+[00:09:54.560] eh perdón
+[00:10:03.720] este eh el calor de fusión
+[00:10:09.760] a ejemplo para el caso del
+[00:10:13.959] agua
+[00:10:16.880] calor de
+[00:10:22.399] fusión
+[00:10:23.959] eh
+[00:10:26.880] 79 coma
+[00:10:31.120] cuánto
+[00:10:34.519] 79,6
+[00:10:36.600] calorías por
+[00:10:39.600] gramo para
+[00:10:42.240] fundir el agua o
+[00:10:46.440] sea q la cantidad de calor para la
+[00:10:51.160] fusión es la masa por el calor latente
+[00:10:55.360] de fusión que es propio de cada elemento
+[00:10:58.920] para el agua
+[00:11:00.959] 79,6 calorías por gramo
+[00:11:04.560] mucho mucho por una
+[00:11:08.880] caloría es igual a
+[00:11:11.560] 4,18
+[00:11:13.120] joules medida a través del equivalente
+[00:11:15.920] mecánico del
+[00:11:18.519] calor calor de vaporización también para
+[00:11:21.839] el
+[00:11:23.200] agua llamado
+[00:11:26.279] l de
+[00:11:35.000] calorías por gramo mucho más cantidad de
+[00:11:39.959] energía que hay que entregar para
+[00:11:43.120] vaporizar para pasar de la fase líquida
+[00:11:47.079] a la fase vapor 1 gr de agua 539
+[00:11:51.800] calorías quiere decir que la cantidad de
+[00:11:54.800] calor que necesito para vaporizar m gr
+[00:12:00.160] será q = m por el calor latente de
+[00:12:05.360] fusión perdón de vaporización Me
+[00:12:11.760] equivoqué entonces ustedes Ven aquí que
+[00:12:14.440] esa energía en tránsito llamada el calor
+[00:12:17.279] que tiene que ver con los aumentos de
+[00:12:22.320] temperatura no siempre
+[00:12:25.160] implica Un aumento de temperatura
+[00:12:29.600] o sea
+[00:12:31.680] acá si yo entrego 539 calorías por gramo
+[00:12:36.680] a un recipiente que está en condiciones
+[00:12:40.279] de vaporizar O sea que tiene la
+[00:12:42.920] Temperatura adecuada para el Cambio de
+[00:12:45.360] fase Entonces ese calor se va utilizar
+[00:12:49.720] para producir el Cambio de fase para
+[00:12:52.560] modificar el ordenamiento molecular a
+[00:12:55.760] razón de 539 calorías por gr en este
+[00:12:59.880] caso el ingreso de esa energía en esa
+[00:13:03.800] cosa caliente Ah el recipiente con agua
+[00:13:09.040] acá el
+[00:13:11.839] ingreso de esa cantidad de calor va a
+[00:13:17.079] generar Cambio de fase Y no cambio de
+[00:13:20.560] temperatura la temperatura se mantiene
+[00:13:23.160] constante a la temperatura de
+[00:13:25.880] vaporización que depende de la presión
+[00:13:28.160] atmosférica
+[00:13:30.160] misma cosa
+[00:13:31.639] aquí para
+[00:13:35.279] tener cuando se tiene un
+[00:13:40.639] recipiente con hielo la
+[00:13:45.560] cantidad de hielo que se va a fundir a
+[00:13:50.199] la temperatura propia de la fusión en
+[00:13:52.880] equilibrio con esa presión será de
+[00:13:56.959] 79,6 calorías por gr quiere decir que si
+[00:14:00.600] entrego esa cantidad de calor por unidad
+[00:14:03.880] de masa se funde material a la
+[00:14:08.120] temperatura de fusión correspondiente
+[00:14:10.959] que son 0 grad centígrados a presión
+[00:14:14.079] atmosférica eh la a la temperatura de
+[00:14:18.000] fusión correspondiente No
+[00:14:20.639] necesariamente el ingreso de energía en
+[00:14:23.920] forma de calor genera aumento de
+[00:14:27.040] temperatura
+[00:14:30.079] muy bien pero
+[00:14:34.839] entonces uno
+[00:14:39.279] dice este
+[00:14:42.839] ingreso de calor que es energía en
+[00:14:47.519] tránsito insisto no
+[00:14:50.320] está
+[00:14:52.360] fluye cuando se dan las condiciones para
+[00:14:55.279] que
+[00:14:56.240] ocurra qué le hace a la materia
+[00:15:00.480] puede aumentarle la
+[00:15:02.680] temperatura puede hacerla cambiar de
+[00:15:07.000] estado de líquido a vapor de hielo a
+[00:15:11.399] líquido Pero por qué ocurre eso por qué
+[00:15:14.519] digo que es energía en tránsito Bueno
+[00:15:17.560] digo que es energía porque con energía
+[00:15:23.000] mecánica logro también efectos de
+[00:15:26.759] calentamiento como lo demuestra el
+[00:15:28.480] equivalente mecánico del calor agitando
+[00:15:31.639] adecuadamente entregando energía
+[00:15:34.160] mecánica logro también aumentos de
+[00:15:36.720] temperatura por fricción interna en el
+[00:15:38.800] líquido y
+[00:15:46.040] pude
+[00:15:48.319] medir esta
+[00:15:50.720] equivalencia Pero entonces qué debo
+[00:15:54.880] pensar qué hace el calor
+[00:15:59.160] en una
+[00:16:00.519] sustancia vamos a una sustancia de la
+[00:16:03.360] cual tenemos un comportamiento más o
+[00:16:06.120] menos Claro vamos a la sustancia gas
+[00:16:12.800] ideal supongamos que tenemos un gas
+[00:16:15.759] ideal aquí
+[00:16:18.199] encerrado en un recipiente
+[00:16:23.199] rígido un recipiente rígido es un
+[00:16:25.959] recipiente que no puede mover
+[00:16:30.560] su su contorno no puede cambiar su
+[00:16:33.199] volumen O sea no es un recipiente con un
+[00:16:36.319] pistón móvil rígido si tiene un pistón
+[00:16:40.120] lo tengo bloqueado Eso quiere decir que
+[00:16:43.079] el sistema no va a modificar su volumen
+[00:16:46.839] si el sistema no va a modificar su
+[00:16:48.920] volumen no va a poder trabajar porque
+[00:16:52.160] para que el gas trabaje la manera de
+[00:16:54.880] sacarle trabajo es con expansiones
+[00:16:59.279] quiere decir que si a este
+[00:17:02.199] sistema le ingresa
+[00:17:08.039] Q qué puede hacer con esa
+[00:17:12.039] energía con esa energía lo que puede
+[00:17:15.199] hacer es aumentar su energía interna
+[00:17:19.199] puesto que de aquí no sale energía para
+[00:17:21.640] fuera en forma de trabajo y yo ya tengo
+[00:17:25.600] una medida de la energía
+[00:17:29.760] del gas este gas que es un conjunto de
+[00:17:33.559] pelotitas que solo son moléculas no son
+[00:17:36.120] pelotitas tan inocentes Son son
+[00:17:38.280] extraordinarias pero pero es como si
+[00:17:40.400] fueran un conjunto de de de de masas
+[00:17:43.880] pequeñas en comparación con las
+[00:17:46.200] dimensiones de este recipiente que están
+[00:17:48.960] en estado de agitación térmica con
+[00:17:51.280] velocidades muy altas y que lo que hacen
+[00:17:54.240] es chocar y rebotar contra Las paredes
+[00:17:56.840] del recipiente y así genera la presión
+[00:18:00.039] muy bien pero qué pueden hacer con más
+[00:18:03.240] energía estas partículas bueno pueden
+[00:18:05.880] aumentar la energía cinética y la
+[00:18:08.840] energía cinética va a representar Un
+[00:18:11.080] aumento de temperatura o al
+[00:18:14.600] revés si el sistema se calienta y
+[00:18:17.880] aumenta la temperatura aumentará la
+[00:18:20.400] energía
+[00:18:22.080] cinética Entonces el argumento que viene
+[00:18:25.039] ahora empieza a ser ya más microscópico
+[00:18:28.200] no
+[00:18:29.480] fenomenológico cuánto calor entra cómo
+[00:18:33.200] aumenta la temperatura cuánto calor
+[00:18:35.880] entra Cuánto se funde cuánto vaporiza
+[00:18:39.440] Entonces si el sistema
+[00:18:42.360] está con un volumen constante si B es
+[00:18:48.640] constante
+[00:18:50.480] entonces la cantidad de
+[00:18:53.280] calor que yo le ingrese a ese
+[00:18:57.720] sistema vamos a suponer que la cantidad
+[00:19:00.039] de calor no es muy grande para hacer una
+[00:19:03.280] pequeña transferencia de calor vamos a
+[00:19:06.039] suponer que es una pequeña cantidad de
+[00:19:08.440] calor que yo ingrese en ese sistema será
+[00:19:13.760] igual
+[00:19:15.840] a la masa de ese
+[00:19:19.520] sistema por el calor
+[00:19:22.039] específico de esa sustancia
+[00:19:25.640] por el incremento de temperatura
+[00:19:29.720] y ese calor específico será el calor
+[00:19:32.720] específico a volumen constante
+[00:19:36.799] porque luego lo vamos a ver con más
+[00:19:39.159] detalle los efectos del calor y los
+[00:19:42.760] calores específicos dependen de la forma
+[00:19:46.520] en que yo entrego ese calor si lo
+[00:19:49.320] entrego manteniendo constante el volumen
+[00:19:53.039] el calor específico tiene un valor y si
+[00:19:56.600] lo entrego manteniendo constante la
+[00:19:59.559] tiene otro valor o sea los calores
+[00:20:02.039] específicos en los sólidos no ocurre así
+[00:20:04.760] pero en los gases dependen de la manera
+[00:20:08.159] como está ingresando esa energía en este
+[00:20:11.360] caso como está ingresando manteniendo
+[00:20:15.159] constante el volumen será
+[00:20:19.799] el el calor específico a volumen
+[00:20:22.880] constante Ahora
+[00:20:25.000] bien la masa
+[00:20:29.039] de gas es
+[00:20:30.919] igual al número de
+[00:20:33.520] moles
+[00:20:36.400] por el número de abogadro verdad la masa
+[00:20:40.720] total de
+[00:20:43.640] gas eh
+[00:20:50.960] Perdón estoy llamando m
+[00:20:56.320] grande la masa de gas y m pequeña aquí
+[00:21:00.400] lo llamaba la masa de Cada
+[00:21:02.360] molécula entonces la masa de gas Bueno
+[00:21:05.120] está bien la puedo expresar como el
+[00:21:07.720] número de
+[00:21:11.240] moles
+[00:21:16.919] este
+[00:21:24.200] eh Como el número de moles
+[00:21:27.520] por a
+[00:21:29.720] ver a ver qué me
+[00:21:35.559] conviene un segundo
+[00:21:39.559] este la masa total de gas es la masa de
+[00:21:44.760] Cada molécula por el número de avogadro
+[00:21:49.520] es la masa molecular Déjenme ver como me
+[00:21:52.720] conviene expresarla para que me salga
+[00:21:56.520] rápido para no perder
+[00:22:11.919] a es el número de
+[00:22:14.720] moléculas el número de moles por la masa
+[00:22:21.960] molecular
+[00:22:26.360] Ajá okay
+[00:22:29.320] esto lo puedo
+[00:22:32.039] expresar como el número de
+[00:22:35.000] moles por la masa molecular o peso
+[00:22:40.279] molecular la masa total de
+[00:22:43.480] gas de modo que a ese delta
+[00:22:50.440] q lo voy a llamar el número de moles por
+[00:22:55.360] la masa
+[00:22:57.440] molecular peso
+[00:22:59.400] molecular por el calor específico a
+[00:23:01.960] volumen constante del gas por
+[00:23:04.559] diferencial de t a
+[00:23:11.760] esto al número de moles por el calor
+[00:23:18.000] específico se lo
+[00:23:22.960] llama el calor específico molar a
+[00:23:27.200] volumen constante en lugar de ser el
+[00:23:29.159] calor
+[00:23:30.200] específico cantidad de calor por unidad
+[00:23:32.679] de masa es la cantidad de calor por
+[00:23:35.799] unidad molar que va a generar un cierto
+[00:23:39.200] aumento de temperatura Y entonces me va
+[00:23:42.679] a quedar la masa
+[00:23:46.440] molecular
+[00:23:47.960] por el
+[00:23:50.400] cb calor específico molar de T Esa es la
+[00:23:56.520] cantidad de calor que
+[00:23:59.440] al sistema y genera un cierto cambio de
+[00:24:03.440] temperatura de T O sea lo único que va a
+[00:24:07.200] hacer ese calor que ingresa es aumentar
+[00:24:10.320] la temperatura de este sistema Pero
+[00:24:14.039] aumentar la temperatura de ese
+[00:24:17.440] sistema quiere decir
+[00:24:20.400] aumentar la energía cinética media del
+[00:24:24.000] sistema quiere decir que esa cantidad de
+[00:24:27.120] calor que entra que puede hacer es
+[00:24:29.840] aumentar esto la energía cinética media
+[00:24:32.919] del sistema Y eso cuánto es y la energía
+[00:24:36.840] cinética media por mol es esta quiere
+[00:24:41.360] decir que si lo que tengo
+[00:24:44.919] son si esta es la masa molecular la
+[00:24:48.880] energía cinética media que tengo por mol
+[00:24:52.480] es 3 Med
+[00:24:59.679] 3
+[00:25:01.159] Med de
+[00:25:04.159] r por diferencial
+[00:25:19.159] t esto era para un
+[00:25:23.840] mol esto era para un un momento hay un
+[00:25:26.799] error
+[00:25:28.720] un momento un momento un
+[00:25:31.840] momento hay un error con el número de
+[00:25:34.240] moles Ya lo vamos a
+[00:25:44.799] arreglar cantidad de
+[00:25:47.240] calor que
+[00:25:52.120] ingresa la masa por
+[00:25:56.399] cb por
+[00:25:59.760] dt Okay a la
+[00:26:07.840] masa la voy a
+[00:26:10.640] expresar como el número de
+[00:26:15.360] moles por la masa
+[00:26:18.520] molecular por
+[00:26:22.240] cb
+[00:26:23.799] dt y
+[00:26:28.919] y voy a
+[00:26:37.399] definir voy a
+[00:26:39.799] definir esto como la capacidad
+[00:26:44.120] calorífica
+[00:26:46.440] molar donde esto es la masa molecular
+[00:26:48.919] del gas el peso molecular expresado en
+[00:26:57.240] gramos okay O sea que el número de
+[00:27:00.360] moles
+[00:27:02.799] por cb
+[00:27:06.840] molar por dt toda esa energía que entra
+[00:27:11.120] a n moles de gas tiene que ser
+[00:27:16.279] igual a la energía
+[00:27:19.600] cinética al incremento de energía
+[00:27:22.760] cinética de esa masa de gas que es 3/2
+[00:27:26.679] de RT por mol O sea que para n moles
+[00:27:31.559] será igual a 3 Med de
+[00:27:35.559] n RT
+[00:27:38.840] perdón porque es un incremento de
+[00:27:42.440] temperatura Y entonces llego a la
+[00:27:44.960] conclusión de que la capacidad
+[00:27:47.159] calorífica molar de ese gas es 3
+[00:27:52.519] Med de
+[00:27:56.399] r y este es un resultado
+[00:28:01.000] notable porque uno puede
+[00:28:05.159] predecir Cuánto vale la capacidad
+[00:28:07.760] calorífica molar eh o sea cantidad de
+[00:28:11.559] calor que hay que entregar por mol para
+[00:28:14.559] un aumento de temperatura de 1 grado uno
+[00:28:17.640] la puede
+[00:28:20.200] predecir con la limitación del modelo
+[00:28:23.480] con el que está trabajando que es cuál
+[00:28:26.799] Esto vale si yo puedo expresar la
+[00:28:30.440] energía cinética media de un mol de esta
+[00:28:34.240] manera y eso cuándo vale eso vale cuando
+[00:28:39.440] el modelo es el de una masa de
+[00:28:43.440] gas
+[00:28:45.960] formada por moléculas
+[00:28:49.640] independientes muy
+[00:28:53.320] bien cuando uno quiere comparar esto con
+[00:28:56.960] los resultados experimentales eso se
+[00:29:01.159] mide la cantidad de calor que uno tiene
+[00:29:03.840] que entregar para aumentar la
+[00:29:05.720] temperatura de un mol de gas en un grado
+[00:29:08.279] es posible de ser
+[00:29:09.960] medida este
+[00:29:12.399] número ajusta perfectamente bien para el
+[00:29:17.480] caso de los gases
+[00:29:20.320] monoatómicos o sea gases que
+[00:29:24.799] tengan una molécula formada por una
+[00:29:28.399] entidad atómica
+[00:29:31.039] hidrógeno atómico
+[00:29:33.840] oxígeno atómico o sea moléculas
+[00:29:39.519] monoatómicas
+[00:29:41.600] Entonces por qué ocurre
+[00:29:45.159] eso ocurre eso porque en realidad una
+[00:29:49.039] molécula
+[00:29:50.360] monoatómica la famosa pelotita como la
+[00:29:53.279] llamé
+[00:29:54.559] yo qué puede hacer para tener energía
+[00:29:59.640] bueno puede tener energía
+[00:30:02.240] cinética a lo largo de tres direcciones
+[00:30:05.880] independientes x y z

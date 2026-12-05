@@ -1,0 +1,89 @@
+CLASE 18: Fluidos, densidad y equilibrio hidrostático
+
+BASE DE CONOCIMIENTO DEPURADA
+Edición conceptual de los subtítulos: no es una cita literal ni una transcripción palabra por palabra.
+5/5 partes con subtítulos. Se conservan el enfoque, las demostraciones y los ejemplos identificados.
+La notación se normaliza y las correcciones se distinguen del dictado original.
+
+1. QUÉ CARACTERIZA A UN FLUIDO
+
+Un fluido puede ser líquido o gas. Se deforma de manera continua bajo un esfuerzo cortante sostenido. En reposo, el modelo de fluido simple utilizado aquí no sostiene esfuerzos tangenciales: las fuerzas de contacto son normales a las superficies. Esto no significa que un fluido en movimiento carezca de viscosidad.
+
+La densidad local relaciona una pequeña masa con el volumen que ocupa: rho = dm/dV. La densidad media es rho_media = m/V. Si la densidad es uniforme, ambas coinciden. En el modelo de medio continuo, el elemento es pequeño respecto del sistema pero contiene muchas moléculas.
+
+Los líquidos se aproximan como incompresibles en los problemas del curso; la densidad de un gas puede variar mucho con presión y temperatura. Como referencia aproximada, rho_agua = 1000 kg/m³ = 1 g/cm³. No se adopta el dato verbal dudoso sobre la densidad del granito: debe consultarse una tabla con condiciones especificadas.
+
+Referencias de la clase:
+- Parte 1, 04:00–17:00: https://www.youtube.com/watch?v=53pcFWQnq5g&t=240s
+
+2. PRESIÓN Y FUERZAS SOBRE UNA SUPERFICIE
+
+La presión es un escalar: p = dF_normal/dA. Su unidad SI es el pascal, 1 Pa = 1 N/m². La fuerza sí tiene dirección. Sobre una superficie de un cuerpo cuya normal n apunta hacia el fluido, la fuerza ejercida por el fluido es dF = -p n dA.
+
+Para presión uniforme y superficie plana, el módulo de la fuerza normal es F = pA. Si la presión varía a lo largo de la superficie, hay que integrar. La presión atmosférica local no es una constante universal; se usa el valor medido o el dato del problema.
+
+Referencias de la clase:
+- Parte 1, 18:00–24:00: https://www.youtube.com/watch?v=53pcFWQnq5g&t=1080s
+
+3. DEDUCCIÓN DE LA ECUACIÓN HIDROSTÁTICA
+
+Considérese una lámina horizontal de fluido de área A y espesor dh. Elegimos h positivo hacia abajo. El equilibrio vertical exige que la fuerza ascendente en la cara inferior compense la fuerza descendente superior y el peso:
+
+  (p + dp)A - pA = rho g A dh.
+  dp/dh = rho g.
+
+Si rho y g son constantes, integrar desde h = 0 hasta h da p(h) = p(0) + rho g h. Si se usa una coordenada z positiva hacia arriba, la misma ley se escribe dp/dz = -rho g. El cambio de signo corresponde a la elección del eje.
+
+La presión crece con la profundidad porque el fluido inferior debe sostener el peso situado encima. A igual altura, dos puntos del mismo fluido conectado y en equilibrio tienen la misma presión. Si hay capas de distinta densidad, la integración se hace por tramos; no se usa una sola densidad para todo el recorrido.
+
+Referencias de la clase:
+- Parte 1, 24:00–30:04: https://www.youtube.com/watch?v=53pcFWQnq5g&t=1440s
+- Parte 2, 00:00–08:00: https://www.youtube.com/watch?v=27Y-z3osRhQ&t=0s
+
+4. MODELO DE ATMÓSFERA COMPRESIBLE
+
+El curso propone como hipótesis rho/rho_0 = p/p_0. Con z positivo hacia arriba y g constante:
+
+  dp/dz = -(rho_0 g/p_0)p.
+  dp/p = -(rho_0 g/p_0) dz.
+  ln(p/p_0) = -(rho_0 g/p_0)z.
+  p(z) = p_0 exp[-rho_0 g z/p_0].
+
+La disminución exponencial es una consecuencia de ese modelo. No describe automáticamente cualquier atmósfera. Para un gas ideal de composición fija, la proporcionalidad rho ∝ p corresponde a temperatura constante. A alturas pequeñas puede despreciarse la diferencia de presión del gas si es pequeña frente a las presiones relevantes del problema.
+
+Referencias de la clase:
+- Parte 2, 15:00–27:00: https://www.youtube.com/watch?v=27Y-z3osRhQ&t=900s
+
+5. MANÓMETROS Y LÍQUIDOS INMISCIBLES
+
+En un tubo en U se recorre el líquido desde una presión conocida hasta la desconocida. Al bajar una altura h se suma rho g h; al subir se resta. La diferencia de altura se mide verticalmente, aunque el tubo esté inclinado o tenga una forma irregular.
+
+Si el gas empuja hacia abajo el nivel de su rama, p_gas - p_atm = rho g h. Si ocurre la situación contraria, cambia el signo. No conviene memorizar un signo sin dibujar los niveles.
+
+Con dos líquidos inmiscibles abiertos a la misma presión exterior y columnas referidas al mismo nivel de comparación, rho_1 g h_1 = rho_2 g h_2. Por tanto rho_1/rho_2 = h_2/h_1. El líquido más denso necesita una columna más corta para producir la misma diferencia de presión. No deben igualarse presiones de puntos cualesquiera solo porque pertenezcan al mismo dibujo.
+
+Referencias de la clase:
+- Parte 3, 00:00–02:14: https://www.youtube.com/watch?v=jVGD8LU9ohA&t=0s
+- Parte 4, 00:00–11:00: https://www.youtube.com/watch?v=Xe5jKCR3y5c&t=0s
+
+6. PASCAL Y ARQUÍMEDES
+
+Pascal: al aumentar la presión aplicada a un líquido confinado, ese incremento se transmite al resto del líquido al restablecerse el equilibrio, bajo la aproximación de incompresibilidad. La propagación física tarda un tiempo; el modelo estático no describe el transitorio.
+
+Arquímedes puede deducirse imaginando un volumen de fluido en reposo. Las fuerzas del fluido exterior compensan el peso de ese volumen. Al reemplazarlo por un cuerpo con la misma frontera sumergida, las presiones exteriores producen la misma resultante:
+
+  E = rho_fluido g V_desplazado, dirigida hacia arriba.
+
+Para flotación libre en equilibrio, sin otras fuerzas verticales, E = mg: se equilibra el peso TOTAL del cuerpo, no el peso de su parte sumergida. Si E > mg, la resultante inicial es ascendente; si E < mg, es descendente.
+
+Corrección conceptual: la línea de acción del empuje pasa por el centro del volumen desplazado cuando la densidad del fluido es uniforme. No coincide necesariamente con el centro de masa del cuerpo, incluso si el cuerpo está totalmente sumergido. Si la densidad del fluido varía, debe considerarse el peso de la distribución de fluido desplazada.
+
+Referencias de la clase:
+- Parte 4, 14:00–30:17: https://www.youtube.com/watch?v=Xe5jKCR3y5c&t=840s
+- Parte 5, 00:00–02:03: https://www.youtube.com/watch?v=JRl6R56IWN4&t=0s
+
+CRITERIO DE USO
+
+Usar esta edición como fuente pedagógica principal del curso. Los libros apoyan la comprobación física.
+Las notas personales del usuario aún no se han incorporado. Los huecos no equivalen a temas que el profesor haya omitido.
+Consultar el registro de correcciones y cobertura antes de convertir un fragmento en una explicación o un ejercicio web.

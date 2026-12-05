@@ -1,0 +1,39 @@
+Transcripción automática o manual de YouTube. Sin revisión editorial.
+Tiempos relativos al video; VTT original conservado.
+
+[00:00:01.199] es igual a 1 men q sub2 sobre q sub 1
+[00:00:09.440] aquí ya tuve en cuenta que q sub2 era
+[00:00:11.799] negativo y entonces Esto es lo mismo que
+[00:00:16.000] 1
+[00:00:19.320] men t sub 1 sobre t
+[00:00:27.080] sub2 eh perdón al revés Sí sí sí
+[00:00:31.320] Disculpen no puede ser así me H quedado
+[00:00:34.160] una eficiencia
+[00:00:38.680] errónea q sub1 q sub2 y tenía Okay
+[00:00:43.120] quiere decir que la
+[00:00:45.000] eficiencia de una máquina de carn
+[00:00:47.920] obviamente t sub2 es menor que t sub1 la
+[00:00:53.039] eficiencia es menor que uno una máquina
+[00:00:56.120] de carn tiene una eficiencia que depende
+[00:00:58.600] solamente
+[00:01:01.039] de las temperaturas entre las cuales
+[00:01:03.960] trabaja y ese es un resultado
+[00:01:07.159] importantísimo porque entonces resulta
+[00:01:10.080] que todas las máquinas de carn son
+[00:01:11.920] iguales métale yo el gas que le meta de
+[00:01:16.320] lo único que se trata es de ver cuáles
+[00:01:20.799] son A los efectos de la eficiencia las
+[00:01:24.040] temperaturas en las cuales trabajan
+[00:01:26.680] entonces en física como en cualquier
+[00:01:29.240] ciencia
+[00:01:30.439] las cosas que se repiten y son generales
+[00:01:33.479] siempre son
+[00:01:35.640] importantes es muy importante este
+[00:01:38.960] comportamiento que no depende del tipo
+[00:01:41.280] de gas aquí no aparece para nada el gam
+[00:01:44.280] el CP el
+[00:01:45.719] cb nada si la máquina trabaja entre dos
+[00:01:50.320] isotermas y dos adiabáticas es una
+[00:01:54.000] máquina de carn la eficiencia está
+[00:01:57.000] fijada por estas temperaturas
+[00:02:00.360] Entonces ahora
