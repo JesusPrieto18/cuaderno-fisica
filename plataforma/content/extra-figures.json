@@ -1,0 +1,18 @@
+{
+  "figures": [
+    {
+      "class": 22,
+      "section": 4,
+      "file": "assets/clases/energia-dos-caminos.svg",
+      "title": "Dos caminos, el mismo cambio de energía interna",
+      "caption": "Figura original del ejemplo de clase: por I–A–F el sistema recibe 50 cal y realiza 20 cal de trabajo; por I–B–F recibe 36 cal y realiza 6 cal. Ambos caminos aumentan la energía interna en 30 cal porque unen los mismos estados I y F. Las flechas indican dirección de transferencia, no magnitud; el esquema no es un diagrama p–V. Se conservan las calorías del enunciado."
+    },
+    {
+      "class": 24,
+      "section": 2,
+      "file": "assets/clases/entropia-sistema-entorno.svg",
+      "title": "Entropía: transferencia y generación interna",
+      "caption": "Figura original de un balance de entropía para un sistema cerrado: la entropía puede cruzar su frontera junto con el calor y también generarse dentro por irreversibilidades; el trabajo no la transporta. Las dos flechas representan posibles entradas y salidas, sin exigir simultaneidad ni igual magnitud. El entorno también puede generar entropía. En el conjunto aislado, las transferencias internas se compensan y la generación no es negativa: es nula en el límite reversible. Un sistema adiabático puede generar entropía, y que el sistema cierre un ciclo no implica que la entropía del conjunto permanezca constante."
+    }
+  ]
+}

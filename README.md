@@ -24,13 +24,13 @@ Abrir http://localhost:8769. Las fórmulas se generan antes de publicar y sus fu
 
 - `plataforma/`: generadores, estilos, scripts y versión HTML.
 - `plataforma/dist/modulos/`: contenido editable de los temas.
-- `plataforma/content/`: integración, deducciones y diagramas de las clases. Los archivos `unified-*.json` seleccionan aclaraciones, fórmulas y referencias de Sears; `unified.py` genera la consulta común.
+- `plataforma/content/`: integración, deducciones y diagramas de las clases. Los archivos `unified-*.json` seleccionan las fórmulas del formulario; `formula-lessons-*.json` desarrolla los apartados y las reconstrucciones con concepto, origen, deducción y resultado. `pedagogy.py` los integra.
 - `conocimiento/`: fuentes editoriales, textos depurados, trazabilidad y reconstrucciones identificadas.
 - `subtitulos/`: índice y subtítulos necesarios para regenerar las fuentes, sin herramientas descargadas ni metadatos de acceso temporal.
 - `scripts/`: construcción, comprobación y empaquetado.
 - `.github/workflows/pages.yml`: validación y publicación automática desde `main`.
 
-Para modificar los textos de las clases, editar `conocimiento/editorial.py` o `conocimiento/reconstrucciones.py`, ejecutar `python conocimiento/generar.py` y después construir. Hay 35 de 38 partes con subtítulos; las otras tres son reconstrucciones didácticas identificadas, no transcripciones del profesor.
+Para modificar los textos fuente de las clases, editar `conocimiento/editorial.py` o `conocimiento/reconstrucciones.py`, ejecutar `python conocimiento/generar.py` y actualizar sus desarrollos correspondientes en `plataforma/content/formula-lessons-*.json` antes de construir. La web distingue el desarrollo editorial de los TXT archivados. Hay 35 de 38 partes con subtítulos; las otras tres son reconstrucciones didácticas identificadas, no transcripciones del profesor.
 
 El laboratorio hidrostático ya está generado y funciona sin instalar Anatomy. Su generador opcional en `plataforma/dist/lab/build.mjs` depende de esa herramienta; no forma parte de la construcción normal.
 
@@ -50,10 +50,18 @@ Guía independiente basada en las clases de Canal USB, el programa FS-1112 y ref
 
 Las figuras estáticas están centradas, con ancho máximo de 520 px y enlaces para ampliarlas; el texto permanece en flujo normal. `npm run build` genera también `dist/cuaderno-fisica-sin-conexion.zip`, disponible desde la portada. El ZIP contiene el sitio completo y sus fuentes tipográficas locales; no incluye las fuentes de construcción. Descomprimir y abrir `index.html` permite estudiar sin conexión (los videos externos necesitan Internet).
 
-La selección conserva los 42 apartados de clase y las tres reconstrucciones identificadas. La búsqueda consulta únicamente las ocho clases para evitar resultados duplicados. Cada clase incluye al menos diez recomendaciones únicas de Sears. La exclusión de contenido de un examen concreto requiere el alcance indicado por el profesor.
+La selección conserva los 42 apartados de clase y las tres reconstrucciones identificadas. La búsqueda consulta únicamente las ocho clases para evitar resultados duplicados. La práctica se agrupa por temas y después por problemas generales, sin repetir referencias de Sears entre clases. Cada grupo alcanza diez actividades mediante referencias verificadas y, cuando faltan, ejercicios propios identificados con solución. La exclusión de contenido de un examen concreto requiere el alcance indicado por el profesor.
 
 ## Móvil y tablet
 
 Hasta 1100 px, el encabezado tiene un menú desplegable, la clase actual se centra en la barra horizontal y el índice de clase comienza plegado. En tablet, la lectura usa una columna amplia. Los controles tienen objetivos táctiles de al menos 44 px; las fórmulas largas y gráficas conservan desplazamiento local. `plataforma/dist/responsive.css` y `responsive.js` contienen esta adaptación. El menú y el índice siguen utilizables sin JavaScript.
 
 La comprobación de interacción está en `plataforma/qa/responsive-browser.js` (servidor local en el puerto 8774). Se revisaron anchos de 320, 390, 768, 820, 1024 y 1280 px, navegación horizontal, teclado, enlaces a apartados y simuladores.
+
+## Auditoría de práctica y lectura
+
+`sears-inventory-*.json` registra categoría original, número, página impresa y página PDF. `sears-plan-*.json` asigna cada referencia una sola vez. `practice-own-*.json` completa los grupos: su título debe coincidir exactamente con el plan. La construcción rechaza duplicados, categorías incorrectas y grupos con menos de diez actividades. `dist/practice-audit.json` publica la asignación. Las preguntas P y los desafíos no sustituyen ejercicios por sección ni problemas generales.
+
+`openstax-review.json` documenta las 27 secciones contrastadas, límites de la revisión y propuestas. `lecturas.html` explica los aportes incorporados y enlaza las lecturas por clase. Los diagramas nuevos y las preguntas de comprensión son originales; no se reproducen imágenes ni enunciados de OpenStax.
+
+La revisión de diciembre de 2026 reúne 32 grupos de práctica: 303 referencias únicas de Sears y 75 ejercicios propios resueltos. Las clases tienen 42 apartados desarrollados y tres reconstrucciones identificadas. `qa/pedagogy-browser.js` comprueba las ocho clases a 320, 390, 768, 1024 y 1280 px; `qa/pedagogy-report.json` registra el último resultado.

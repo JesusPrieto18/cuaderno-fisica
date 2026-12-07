@@ -7,6 +7,7 @@ import re
 import shutil
 from bs4 import BeautifulSoup
 from course_math import BLOCKS, SYMBOLS
+from pedagogy import load_lessons, development, self_check, extra_figure, readings
 from course_diagrams import FIGURES, write as write_figures
 from diagrams import D as EXISTING_FIGURES
 from unified import load as load_selection, section_reference, recommendations_html
@@ -133,6 +134,15 @@ def imported_exercise(number,topic):
     soup=BeautifulSoup(topic['html'],'html.parser')
     exercise=soup.select_one('.exercise')
     assert exercise is not None
+    # Los ejercicios heredados también muestran sus relaciones en cuadros.
+    # Un span de presentación block conserva HTML válido dentro de p o li.
+    for element in exercise.select('span[data-tex]'):
+        following=element.next_sibling
+        if isinstance(following,str) and re.match(r'^\s*=\s*3R/2',following):
+            element['data-tex']+=r'=\frac{3}{2}R'
+            following.replace_with(re.sub(r'^\s*=\s*3R/2','',following))
+        if re.search(r'[=<>]|\\(?:approx|int|propto|leq|geq)',element['data-tex']):
+            element['class']=['equation']
     # Las recomendaciones y los enlaces continúan apuntando a las páginas de consulta;
     # únicamente los identificadores internos del fragmento se renombran.
     renames={element['id']:f'practica-{number}-{element["id"]}' for element in exercise.select('[id]')}
@@ -153,6 +163,7 @@ def prepare(modules):
     expected=json.loads((ROOT/'content/course-math-sources.json').read_text())
     write_figures()
     selection=load_selection(modules)
+    developments=load_lessons()
     topics={p['id']:{**p,'title':re.sub(r'^\d+\.\s*','',p['title']),'module':m['id'],'url':m['id']+'-'+p['id']+'.html'} for m in modules for p in m['pages']}
     reverse={key:[] for key in topics}
     lessons=[];report=[]
@@ -167,7 +178,7 @@ def prepare(modules):
             toc.append((anchor,title))
             blocks=paragraphs(item['text'],f'{number}:{index}',expected)
             content=f'<section class="course-section" id="{anchor}" data-knowledge-section="{number}:{index}"><h2>{esc(title)}</h2>'
-            content+=''.join(blocks)+selection['classes'][str(number)]['sections'].get(str(index+1),'')+figure(fig)+section_reference(selection,number,index+1)
+            content+=development(developments[str(number)]['sections'][str(index+1)])+(extra_figure(number,index+1) or figure(fig))+section_reference(selection,number,index+1)
             if item['review']:content+='<p class="editorial-note"><strong>Alcance de esta explicación:</strong> '+esc(item['review'])+'</p>'
             content+=references(item['references'])+'</section>'
             body.append(content)
@@ -181,10 +192,13 @@ def prepare(modules):
                 toc.append(('reconstruccion','Desarrollo editorial: '+bridge['title']))
                 content='<details class="course-section inferred-section" id="reconstruccion" data-reconstruction="'+bridge['missing_video_id']+'"><summary>Desarrollo editorial inferido: '+esc(bridge['title'])+'</summary>'
                 content+='<p class="editorial-note"><strong>Reconstrucción didáctica inferida.</strong> '+esc(bridge['confidence'])+' Se apoya en las partes disponibles; no es una transcripción del video ausente.</p>'
-                content+=''.join(paragraphs(bridge['text'],f'r{number}',expected))+figure(BRIDGE_FIGURE[number])+references(bridge['evidence'])+'</details>'
+                content+=development(developments[str(number)]['reconstruction'])+figure(BRIDGE_FIGURE[number])+references(bridge['evidence'])+'</details>'
                 body.append(content)
+        body.append(self_check(number))
+        toc.append(('comprueba','Comprueba tu comprensión'))
         body.append(imported_exercise(number,topics[EXERCISES[number]]))
         toc.append(('practica','Ejercicio resuelto'))
+        body.append(readings(number))
         body.append(recommendations_html(selection,number))
         toc.append(('ejercicios-sears','Práctica de Sears'))
         lab,title=LABS[number]
@@ -206,7 +220,7 @@ def index_body(lessons):
     intro+='<section aria-labelledby="recorrido"><h2 id="recorrido">Recorrido de estudio</h2><p>Avanza por las clases para seguir el hilo de la explicación. Los repasos recuperan ideas anteriores antes de introducir la siguiente.</p><p data-progress-text data-progress-scope="clases/" class="meta" aria-live="polite"></p><progress class="progress" data-progress data-progress-scope="clases/" data-total="8" max="8" value="0" aria-label="Clases estudiadas"></progress><p class="meta">El progreso se guarda en este navegador.</p><ol class="course-list" start="18">'
     for lesson in lessons:
         n=lesson['number']
-        intro+=f'<li><div><h3><a href="{lesson["url"]}">Clase {n}. {esc(lesson["title"])}</a></h3><p>{esc(lesson["intro"])}</p></div><ol class="course-outline">'+''.join(f'<li><a href="{lesson["url"]}#{anchor}">{esc(title)}</a></li>' for anchor,title in lesson['toc'] if anchor not in ['practica','reconstruccion','ejercicios-sears'])+'</ol></li>'
+        intro+=f'<li><div><h3><a href="{lesson["url"]}">Clase {n}. {esc(lesson["title"])}</a></h3><p>{esc(lesson["intro"])}</p></div><ol class="course-outline">'+''.join(f'<li><a href="{lesson["url"]}#{anchor}">{esc(title)}</a></li>' for anchor,title in lesson['toc'] if anchor not in ['practica','reconstruccion','ejercicios-sears','comprueba'])+'</ol></li>'
     return intro+'</ol></section><section class="course-downloads"><h2>Estudiar sin conexión</h2><p><a class="button" href="cuaderno-fisica-sin-conexion.zip" download>Descargar la plataforma completa</a></p><p>Descomprime el ZIP y abre index.html. Incluye las clases, el formulario y los laboratorios; los enlaces a videos requieren conexión. Los TXT siguientes son los textos fuente, anteriores a la integración de aclaraciones y práctica.</p><p>Las explicaciones de los TXT están integradas en cada clase. Puedes descargar su edición para estudiar sin conexión. Las partes sin subtítulos incluyen desarrollos editoriales identificados como inferencias.</p><p><a href="textos/clases-fisica-textos.zip" download>Descargar los textos de las ocho clases</a> · <a href="fuentes.html">Consultar fuentes y alcance</a> · <a href="ampliaciones.html">Ampliaciones opcionales</a></p></section>'
 
 

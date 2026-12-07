@@ -1,0 +1,4412 @@
+{
+  "edition": "Sears y Zemansky, Física universitaria, volumen 1, 12.ª edición, español",
+  "chapters": [
+    {
+      "chapter": 17,
+      "sections": [
+        {
+          "title": "Preguntas para análisis",
+          "category": "analysis",
+          "exercises": [
+            {
+              "number": "P17.1",
+              "chapter": 17,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 600,
+              "pdf_page": 623,
+              "focus": "Analiza la perturbación térmica causada por el termómetro en una muestra pequeña."
+            },
+            {
+              "number": "P17.2",
+              "chapter": 17,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 600,
+              "pdf_page": 623,
+              "focus": "Distingue proporcionalidad con temperatura absoluta y con lectura Celsius."
+            },
+            {
+              "number": "P17.3",
+              "chapter": 17,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 600,
+              "pdf_page": 623,
+              "focus": "Examina el efecto de dilataciones diferentes en piezas de un motor."
+            },
+            {
+              "number": "P17.4",
+              "chapter": 17,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 600,
+              "pdf_page": 623,
+              "focus": "Compara los cambios de volumen asociados a la congelación de distintos líquidos."
+            },
+            {
+              "number": "P17.5",
+              "chapter": 17,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 600,
+              "pdf_page": 623,
+              "focus": "Compara la expansión exterior de cuerpos huecos y macizos."
+            },
+            {
+              "number": "P17.6",
+              "chapter": 17,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 600,
+              "pdf_page": 623,
+              "focus": "Explica la diferencia entre temperatura del horno y rapidez de calentamiento de la mano."
+            },
+            {
+              "number": "P17.7",
+              "chapter": 17,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 600,
+              "pdf_page": 623,
+              "focus": "Distingue temperatura y energía transferida como calor."
+            },
+            {
+              "number": "P17.8",
+              "chapter": 17,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 600,
+              "pdf_page": 623,
+              "focus": "Examina cuándo el calentamiento cambia la temperatura y cuándo no."
+            },
+            {
+              "number": "P17.9",
+              "chapter": 17,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 600,
+              "pdf_page": 623,
+              "focus": "Comprueba dimensionalmente una unidad de calor específico."
+            },
+            {
+              "number": "P17.10",
+              "chapter": 17,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 600,
+              "pdf_page": 623,
+              "focus": "Relaciona enfriamiento evaporativo y humedad ambiental."
+            },
+            {
+              "number": "P17.11",
+              "chapter": 17,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 600,
+              "pdf_page": 623,
+              "focus": "Distingue las dimensiones del calor específico y del calor latente."
+            },
+            {
+              "number": "P17.12",
+              "chapter": 17,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 600,
+              "pdf_page": 623,
+              "focus": "Relaciona humedad y eficacia de la refrigeración corporal."
+            },
+            {
+              "number": "P17.13",
+              "chapter": 17,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 600,
+              "pdf_page": 623,
+              "focus": "Compara el enfriamiento de una lámina de aluminio y del alimento que envuelve."
+            },
+            {
+              "number": "P17.14",
+              "chapter": 17,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 600,
+              "pdf_page": 623,
+              "focus": "Explica cómo la evaporación enfría un recipiente poroso."
+            },
+            {
+              "number": "P17.15",
+              "chapter": 17,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 600,
+              "pdf_page": 623,
+              "focus": "Interpreta la sensación térmica al secarse después del baño."
+            },
+            {
+              "number": "P17.16",
+              "chapter": 17,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 600,
+              "pdf_page": 623,
+              "focus": "Relaciona la capacidad calorífica del agua con la moderación del clima."
+            },
+            {
+              "number": "P17.17",
+              "chapter": 17,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 600,
+              "pdf_page": 623,
+              "focus": "Explica la progresión espacial y temporal de la congelación."
+            },
+            {
+              "number": "P17.18",
+              "chapter": 17,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 600,
+              "pdf_page": 623,
+              "focus": "Interpreta el enfriamiento de la piel por evaporación de alcohol."
+            },
+            {
+              "number": "P17.19",
+              "chapter": 17,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 600,
+              "pdf_page": 623,
+              "focus": "Compara sensaciones térmicas causadas por materiales con distinta conductividad."
+            },
+            {
+              "number": "P17.20",
+              "chapter": 17,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 600,
+              "pdf_page": 623,
+              "focus": "Analiza cuándo conviene añadir crema para conservar caliente el café."
+            },
+            {
+              "number": "P17.21",
+              "chapter": 17,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 600,
+              "pdf_page": 623,
+              "focus": "Relaciona composición y respuesta térmica de partes de un alimento."
+            },
+            {
+              "number": "P17.22",
+              "chapter": 17,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 600,
+              "pdf_page": 623,
+              "focus": "Explica las ventajas térmicas de una olla gruesa de hierro."
+            },
+            {
+              "number": "P17.23",
+              "chapter": 17,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 600,
+              "pdf_page": 623,
+              "focus": "Compara la evolución estacional de la temperatura del mar y la tierra."
+            },
+            {
+              "number": "P17.24",
+              "chapter": 17,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 600,
+              "pdf_page": 623,
+              "focus": "Examina cómo un inserto metálico o un tubo con fluido acelera la cocción."
+            },
+            {
+              "number": "P17.25",
+              "chapter": 17,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 600,
+              "pdf_page": 623,
+              "focus": "Relaciona calentamiento del suelo y corrientes ascendentes de aire."
+            },
+            {
+              "number": "P17.26",
+              "chapter": 17,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 600,
+              "pdf_page": 623,
+              "focus": "Evalúa un argumento sobre la congelación de agua inicialmente caliente."
+            },
+            {
+              "number": "P17.27",
+              "chapter": 17,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 601,
+              "pdf_page": 624,
+              "focus": "Explica por qué la Tierra no alcanza la temperatura superficial del Sol."
+            },
+            {
+              "number": "P17.28",
+              "chapter": 17,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 601,
+              "pdf_page": 624,
+              "focus": "Evalúa el ahorro energético de distintas pautas de calefacción doméstica."
+            }
+          ]
+        },
+        {
+          "title": "Sección 17.2 Termómetros y escalas de temperatura",
+          "category": "section",
+          "exercises": [
+            {
+              "number": "17.1",
+              "chapter": 17,
+              "section_title": "Sección 17.2 Termómetros y escalas de temperatura",
+              "category": "section",
+              "page": 601,
+              "pdf_page": 624,
+              "focus": "Convierte temperaturas meteorológicas de Celsius a Fahrenheit."
+            },
+            {
+              "number": "17.2",
+              "chapter": 17,
+              "section_title": "Sección 17.2 Termómetros y escalas de temperatura",
+              "category": "section",
+              "page": 601,
+              "pdf_page": 624,
+              "focus": "Convierte lecturas Fahrenheit a Celsius."
+            },
+            {
+              "number": "17.3",
+              "chapter": 17,
+              "section_title": "Sección 17.2 Termómetros y escalas de temperatura",
+              "category": "section",
+              "page": 601,
+              "pdf_page": 624,
+              "focus": "Traduce un incremento térmico a la escala Fahrenheit."
+            },
+            {
+              "number": "17.4",
+              "chapter": 17,
+              "section_title": "Sección 17.2 Termómetros y escalas de temperatura",
+              "category": "section",
+              "page": 601,
+              "pdf_page": 624,
+              "focus": "Compara aumentos térmicos expresados en kelvin y grados Fahrenheit."
+            },
+            {
+              "number": "17.5",
+              "chapter": 17,
+              "section_title": "Sección 17.2 Termómetros y escalas de temperatura",
+              "category": "section",
+              "page": 601,
+              "pdf_page": 624,
+              "focus": "Expresa un descenso de temperatura en diferentes escalas."
+            },
+            {
+              "number": "17.6",
+              "chapter": 17,
+              "section_title": "Sección 17.2 Termómetros y escalas de temperatura",
+              "category": "section",
+              "page": 601,
+              "pdf_page": 624,
+              "focus": "Calcula variaciones térmicas a partir de registros en distintas escalas."
+            },
+            {
+              "number": "17.7",
+              "chapter": 17,
+              "section_title": "Sección 17.2 Termómetros y escalas de temperatura",
+              "category": "section",
+              "page": 601,
+              "pdf_page": 624,
+              "focus": "Convierte temperaturas corporales y ambientales a Fahrenheit."
+            }
+          ]
+        },
+        {
+          "title": "Sección 17.3 Termómetros de gas y la escala Kelvin",
+          "category": "section",
+          "exercises": [
+            {
+              "number": "17.8",
+              "chapter": 17,
+              "section_title": "Sección 17.3 Termómetros de gas y la escala Kelvin",
+              "category": "section",
+              "page": 601,
+              "pdf_page": 624,
+              "focus": "Determina coincidencias numéricas entre escalas de temperatura."
+            },
+            {
+              "number": "17.9",
+              "chapter": 17,
+              "section_title": "Sección 17.3 Termómetros de gas y la escala Kelvin",
+              "category": "section",
+              "page": 601,
+              "pdf_page": 624,
+              "focus": "Expresa temperaturas extremas mediante la escala absoluta."
+            },
+            {
+              "number": "17.10",
+              "chapter": 17,
+              "section_title": "Sección 17.3 Termómetros de gas y la escala Kelvin",
+              "category": "section",
+              "page": 601,
+              "pdf_page": 624,
+              "focus": "Traduce temperaturas astronómicas de kelvin a escalas habituales."
+            },
+            {
+              "number": "17.11",
+              "chapter": 17,
+              "section_title": "Sección 17.3 Termómetros de gas y la escala Kelvin",
+              "category": "section",
+              "page": 601,
+              "pdf_page": 624,
+              "focus": "Convierte la temperatura de licuefacción del nitrógeno."
+            },
+            {
+              "number": "17.12",
+              "chapter": 17,
+              "section_title": "Sección 17.3 Termómetros de gas y la escala Kelvin",
+              "category": "section",
+              "page": 601,
+              "pdf_page": 624,
+              "focus": "Relaciona presión y temperatura en un termómetro gaseoso calibrado."
+            },
+            {
+              "number": "17.13",
+              "chapter": 17,
+              "section_title": "Sección 17.3 Termómetros de gas y la escala Kelvin",
+              "category": "section",
+              "page": 601,
+              "pdf_page": 624,
+              "focus": "Calcula la presión termométrica correspondiente a la solidificación del dióxido de carbono."
+            },
+            {
+              "number": "17.14",
+              "chapter": 17,
+              "section_title": "Sección 17.3 Termómetros de gas y la escala Kelvin",
+              "category": "section",
+              "page": 601,
+              "pdf_page": 624,
+              "focus": "Relaciona la escala Rankine con el punto triple del agua."
+            },
+            {
+              "number": "17.15",
+              "chapter": 17,
+              "section_title": "Sección 17.3 Termómetros de gas y la escala Kelvin",
+              "category": "section",
+              "page": 601,
+              "pdf_page": 624,
+              "focus": "Evalúa la calibración y la extrapolación de un termómetro gaseoso."
+            }
+          ]
+        },
+        {
+          "title": "Sección 17.4 Expansión térmica",
+          "category": "section",
+          "exercises": [
+            {
+              "number": "17.16",
+              "chapter": 17,
+              "section_title": "Sección 17.4 Expansión térmica",
+              "category": "section",
+              "page": 601,
+              "pdf_page": 624,
+              "focus": "Infiere la temperatura a partir del alargamiento de un edificio."
+            },
+            {
+              "number": "17.17",
+              "chapter": 17,
+              "section_title": "Sección 17.4 Expansión térmica",
+              "category": "section",
+              "page": 601,
+              "pdf_page": 624,
+              "focus": "Calcula la variación térmica de longitud de un puente."
+            },
+            {
+              "number": "17.18",
+              "chapter": 17,
+              "section_title": "Sección 17.4 Expansión térmica",
+              "category": "section",
+              "page": 601,
+              "pdf_page": 624,
+              "focus": "Dimensiona un remache para su montaje mediante enfriamiento."
+            },
+            {
+              "number": "17.19",
+              "chapter": 17,
+              "section_title": "Sección 17.4 Expansión térmica",
+              "category": "section",
+              "page": 601,
+              "pdf_page": 624,
+              "focus": "Calcula el diámetro de una moneda a distintas temperaturas."
+            },
+            {
+              "number": "17.20",
+              "chapter": 17,
+              "section_title": "Sección 17.4 Expansión térmica",
+              "category": "section",
+              "page": 601,
+              "pdf_page": 624,
+              "focus": "Determina la expansión del volumen interior de una cúpula."
+            },
+            {
+              "number": "17.21",
+              "chapter": 17,
+              "section_title": "Sección 17.4 Expansión térmica",
+              "category": "section",
+              "page": 602,
+              "pdf_page": 625,
+              "focus": "Obtiene un coeficiente de dilatación a partir de longitudes medidas."
+            },
+            {
+              "number": "17.22",
+              "chapter": 17,
+              "section_title": "Sección 17.4 Expansión térmica",
+              "category": "section",
+              "page": 602,
+              "pdf_page": 625,
+              "focus": "Determina el calentamiento necesario para expandir un cilindro."
+            },
+            {
+              "number": "17.23",
+              "chapter": 17,
+              "section_title": "Sección 17.4 Expansión térmica",
+              "category": "section",
+              "page": 602,
+              "pdf_page": 625,
+              "focus": "Infiere la expansión volumétrica del agua a partir de su densidad."
+            },
+            {
+              "number": "17.24",
+              "chapter": 17,
+              "section_title": "Sección 17.4 Expansión térmica",
+              "category": "section",
+              "page": 602,
+              "pdf_page": 625,
+              "focus": "Calcula la capacidad restante de un tanque enfriado con su contenido."
+            },
+            {
+              "number": "17.25",
+              "chapter": 17,
+              "section_title": "Sección 17.4 Expansión térmica",
+              "category": "section",
+              "page": 602,
+              "pdf_page": 625,
+              "focus": "Deduce la dilatación de un recipiente a partir del líquido derramado."
+            },
+            {
+              "number": "17.26",
+              "chapter": 17,
+              "section_title": "Sección 17.4 Expansión térmica",
+              "category": "section",
+              "page": 602,
+              "pdf_page": 625,
+              "focus": "Relaciona dilatación lineal y cambio de área de una lámina."
+            },
+            {
+              "number": "17.27",
+              "chapter": 17,
+              "section_title": "Sección 17.4 Expansión térmica",
+              "category": "section",
+              "page": 602,
+              "pdf_page": 625,
+              "focus": "Calcula la expansión de un agujero en una placa."
+            },
+            {
+              "number": "17.28",
+              "chapter": 17,
+              "section_title": "Sección 17.4 Expansión térmica",
+              "category": "section",
+              "page": 602,
+              "pdf_page": 625,
+              "focus": "Dimensiona la holgura térmica entre pistón y cilindro."
+            },
+            {
+              "number": "17.29",
+              "chapter": 17,
+              "section_title": "Sección 17.4 Expansión térmica",
+              "category": "section",
+              "page": 602,
+              "pdf_page": 625,
+              "focus": "Evalúa la apertura de una tapa por calentamiento selectivo."
+            },
+            {
+              "number": "17.30",
+              "chapter": 17,
+              "section_title": "Sección 17.4 Expansión térmica",
+              "category": "section",
+              "page": 602,
+              "pdf_page": 625,
+              "focus": "Calcula la fuerza necesaria para impedir la contracción térmica."
+            },
+            {
+              "number": "17.31",
+              "chapter": 17,
+              "section_title": "Sección 17.4 Expansión térmica",
+              "category": "section",
+              "page": 602,
+              "pdf_page": 625,
+              "focus": "Relaciona alargamiento libre y esfuerzo por enfriamiento restringido."
+            },
+            {
+              "number": "17.32",
+              "chapter": 17,
+              "section_title": "Sección 17.4 Expansión térmica",
+              "category": "section",
+              "page": 602,
+              "pdf_page": 625,
+              "focus": "Dimensiona juntas ferroviarias y evalúa esfuerzos térmicos."
+            }
+          ]
+        },
+        {
+          "title": "Sección 17.5 Cantidad de calor",
+          "category": "section",
+          "exercises": [
+            {
+              "number": "17.33",
+              "chapter": 17,
+              "section_title": "Sección 17.5 Cantidad de calor",
+              "category": "section",
+              "page": 602,
+              "pdf_page": 625,
+              "focus": "Calcula el calor necesario para calentar agua y su tetera."
+            },
+            {
+              "number": "17.34",
+              "chapter": 17,
+              "section_title": "Sección 17.5 Cantidad de calor",
+              "category": "section",
+              "page": 602,
+              "pdf_page": 625,
+              "focus": "Relaciona potencia de calentamiento y tiempo para calentar agua."
+            },
+            {
+              "number": "17.35",
+              "chapter": 17,
+              "section_title": "Sección 17.5 Cantidad de calor",
+              "category": "section",
+              "page": 602,
+              "pdf_page": 625,
+              "focus": "Determina el calor específico de una muestra metálica."
+            },
+            {
+              "number": "17.36",
+              "chapter": 17,
+              "section_title": "Sección 17.5 Cantidad de calor",
+              "category": "section",
+              "page": 602,
+              "pdf_page": 625,
+              "focus": "Estima la energía empleada en calentar el aire respirado."
+            },
+            {
+              "number": "17.37",
+              "chapter": 17,
+              "section_title": "Sección 17.5 Cantidad de calor",
+              "category": "section",
+              "page": 602,
+              "pdf_page": 625,
+              "focus": "Estima el aumento de temperatura corporal sin refrigeración."
+            },
+            {
+              "number": "17.38",
+              "chapter": 17,
+              "section_title": "Sección 17.5 Cantidad de calor",
+              "category": "section",
+              "page": 602,
+              "pdf_page": 625,
+              "focus": "Relaciona energía de caída y calentamiento del agua."
+            },
+            {
+              "number": "17.39",
+              "chapter": 17,
+              "section_title": "Sección 17.5 Cantidad de calor",
+              "category": "section",
+              "page": 602,
+              "pdf_page": 625,
+              "focus": "Calcula el calentamiento producido por fricción en una rampa."
+            },
+            {
+              "number": "17.40",
+              "chapter": 17,
+              "section_title": "Sección 17.5 Cantidad de calor",
+              "category": "section",
+              "page": 602,
+              "pdf_page": 625,
+              "focus": "Estima el calentamiento del aire causado por el frenado de un tren."
+            },
+            {
+              "number": "17.41",
+              "chapter": 17,
+              "section_title": "Sección 17.5 Cantidad de calor",
+              "category": "section",
+              "page": 603,
+              "pdf_page": 626,
+              "focus": "Relaciona impactos repetidos y calentamiento de un clavo."
+            },
+            {
+              "number": "17.42",
+              "chapter": 17,
+              "section_title": "Sección 17.5 Cantidad de calor",
+              "category": "section",
+              "page": 603,
+              "pdf_page": 626,
+              "focus": "Determina un calor específico mediante calentamiento eléctrico."
+            },
+            {
+              "number": "17.43",
+              "chapter": 17,
+              "section_title": "Sección 17.5 Cantidad de calor",
+              "category": "section",
+              "page": 603,
+              "pdf_page": 626,
+              "focus": "Compara calentamientos de muestras expresadas en masa y moles."
+            }
+          ]
+        },
+        {
+          "title": "Sección 17.6 Calorimetría y cambios de fase",
+          "category": "section",
+          "exercises": [
+            {
+              "number": "17.44",
+              "chapter": 17,
+              "section_title": "Sección 17.6 Calorimetría y cambios de fase",
+              "category": "section",
+              "page": 603,
+              "pdf_page": 626,
+              "focus": "Deduce calores específicos y calor latente de una curva de calentamiento."
+            },
+            {
+              "number": "17.45",
+              "chapter": 17,
+              "section_title": "Sección 17.6 Calorimetría y cambios de fase",
+              "category": "section",
+              "page": 603,
+              "pdf_page": 626,
+              "focus": "Determina el calor específico de un metal por mezcla calorimétrica."
+            },
+            {
+              "number": "17.46",
+              "chapter": 17,
+              "section_title": "Sección 17.6 Calorimetría y cambios de fase",
+              "category": "section",
+              "page": 603,
+              "pdf_page": 626,
+              "focus": "Calcula el equilibrio térmico del cuerpo tras ingerir una bebida fría."
+            },
+            {
+              "number": "17.47",
+              "chapter": 17,
+              "section_title": "Sección 17.6 Calorimetría y cambios de fase",
+              "category": "section",
+              "page": 603,
+              "pdf_page": 626,
+              "focus": "Relaciona metabolismo y recuperación de la temperatura corporal."
+            },
+            {
+              "number": "17.48",
+              "chapter": 17,
+              "section_title": "Sección 17.6 Calorimetría y cambios de fase",
+              "category": "section",
+              "page": 603,
+              "pdf_page": 626,
+              "focus": "Calcula la energía extraída al enfriar y congelar agua."
+            },
+            {
+              "number": "17.49",
+              "chapter": 17,
+              "section_title": "Sección 17.6 Calorimetría y cambios de fase",
+              "category": "section",
+              "page": 603,
+              "pdf_page": 626,
+              "focus": "Calcula el aporte energético para transformar hielo frío en vapor."
+            },
+            {
+              "number": "17.50",
+              "chapter": 17,
+              "section_title": "Sección 17.6 Calorimetría y cambios de fase",
+              "category": "section",
+              "page": 603,
+              "pdf_page": 626,
+              "focus": "Construye la evolución térmica del hielo calentado a potencia constante."
+            },
+            {
+              "number": "17.51",
+              "chapter": 17,
+              "section_title": "Sección 17.6 Calorimetría y cambios de fase",
+              "category": "section",
+              "page": 603,
+              "pdf_page": 626,
+              "focus": "Convierte una capacidad frigorífica basada en producción de hielo."
+            },
+            {
+              "number": "17.52",
+              "chapter": 17,
+              "section_title": "Sección 17.6 Calorimetría y cambios de fase",
+              "category": "section",
+              "page": 603,
+              "pdf_page": 626,
+              "focus": "Compara el calor cedido por vapor y agua al enfriarse sobre la piel."
+            },
+            {
+              "number": "17.53",
+              "chapter": 17,
+              "section_title": "Sección 17.6 Calorimetría y cambios de fase",
+              "category": "section",
+              "page": 603,
+              "pdf_page": 626,
+              "focus": "Relaciona energía cinética de una bala y su fusión."
+            },
+            {
+              "number": "17.54",
+              "chapter": 17,
+              "section_title": "Sección 17.6 Calorimetría y cambios de fase",
+              "category": "section",
+              "page": 603,
+              "pdf_page": 626,
+              "focus": "Calcula la evaporación necesaria para refrigerar el cuerpo."
+            },
+            {
+              "number": "17.55",
+              "chapter": 17,
+              "section_title": "Sección 17.6 Calorimetría y cambios de fase",
+              "category": "section",
+              "page": 603,
+              "pdf_page": 626,
+              "focus": "Estima el ahorro de agua por variaciones toleradas de temperatura corporal."
+            },
+            {
+              "number": "17.56",
+              "chapter": 17,
+              "section_title": "Sección 17.6 Calorimetría y cambios de fase",
+              "category": "section",
+              "page": 604,
+              "pdf_page": 627,
+              "focus": "Relaciona energía de impacto y vaporización de agua oceánica."
+            },
+            {
+              "number": "17.57",
+              "chapter": 17,
+              "section_title": "Sección 17.6 Calorimetría y cambios de fase",
+              "category": "section",
+              "page": 604,
+              "pdf_page": 627,
+              "focus": "Calcula la carga térmica de alimentos y aire en un refrigerador."
+            },
+            {
+              "number": "17.58",
+              "chapter": 17,
+              "section_title": "Sección 17.6 Calorimetría y cambios de fase",
+              "category": "section",
+              "page": 604,
+              "pdf_page": 627,
+              "focus": "Determina el calor específico de una muestra considerando el calorímetro."
+            },
+            {
+              "number": "17.59",
+              "chapter": 17,
+              "section_title": "Sección 17.6 Calorimetría y cambios de fase",
+              "category": "section",
+              "page": 604,
+              "pdf_page": 627,
+              "focus": "Calcula la masa de hielo necesaria para enfriar agua."
+            },
+            {
+              "number": "17.60",
+              "chapter": 17,
+              "section_title": "Sección 17.6 Calorimetría y cambios de fase",
+              "category": "section",
+              "page": 604,
+              "pdf_page": 627,
+              "focus": "Determina la fusión de hielo al enfriar una muestra y su recipiente."
+            },
+            {
+              "number": "17.61",
+              "chapter": 17,
+              "section_title": "Sección 17.6 Calorimetría y cambios de fase",
+              "category": "section",
+              "page": 604,
+              "pdf_page": 627,
+              "focus": "Calcula cuánto hielo funde un lingote caliente."
+            },
+            {
+              "number": "17.62",
+              "chapter": 17,
+              "section_title": "Sección 17.6 Calorimetría y cambios de fase",
+              "category": "section",
+              "page": 604,
+              "pdf_page": 627,
+              "focus": "Obtiene el equilibrio térmico entre plomo caliente, hielo, agua y recipiente."
+            },
+            {
+              "number": "17.63",
+              "chapter": 17,
+              "section_title": "Sección 17.6 Calorimetría y cambios de fase",
+              "category": "section",
+              "page": 604,
+              "pdf_page": 627,
+              "focus": "Determina el vapor necesario para calentar una mezcla de agua y hielo."
+            }
+          ]
+        },
+        {
+          "title": "Sección 17.7 Mecanismos de transferencia de calor",
+          "category": "section",
+          "exercises": [
+            {
+              "number": "17.64",
+              "chapter": 17,
+              "section_title": "Sección 17.7 Mecanismos de transferencia de calor",
+              "category": "section",
+              "page": 604,
+              "pdf_page": 627,
+              "focus": "Comprueba las unidades de la conductividad térmica."
+            },
+            {
+              "number": "17.65",
+              "chapter": 17,
+              "section_title": "Sección 17.7 Mecanismos de transferencia de calor",
+              "category": "section",
+              "page": 604,
+              "pdf_page": 627,
+              "focus": "Calcula gradiente térmico, corriente de calor y temperaturas en una varilla."
+            },
+            {
+              "number": "17.66",
+              "chapter": 17,
+              "section_title": "Sección 17.7 Mecanismos de transferencia de calor",
+              "category": "section",
+              "page": 604,
+              "pdf_page": 627,
+              "focus": "Obtiene la conductividad de una varilla mediante la fusión de hielo."
+            },
+            {
+              "number": "17.67",
+              "chapter": 17,
+              "section_title": "Sección 17.7 Mecanismos de transferencia de calor",
+              "category": "section",
+              "page": 604,
+              "pdf_page": 627,
+              "focus": "Analiza la conducción estacionaria a través de una pared compuesta."
+            },
+            {
+              "number": "17.68",
+              "chapter": 17,
+              "section_title": "Sección 17.7 Mecanismos de transferencia de calor",
+              "category": "section",
+              "page": 604,
+              "pdf_page": 627,
+              "focus": "Calcula las pérdidas térmicas y la potencia requerida por un horno."
+            },
+            {
+              "number": "17.69",
+              "chapter": 17,
+              "section_title": "Sección 17.7 Mecanismos de transferencia de calor",
+              "category": "section",
+              "page": 604,
+              "pdf_page": 627,
+              "focus": "Calcula el calor transferido a través de un techo aislado."
+            },
+            {
+              "number": "17.70",
+              "chapter": 17,
+              "section_title": "Sección 17.7 Mecanismos de transferencia de calor",
+              "category": "section",
+              "page": 604,
+              "pdf_page": 627,
+              "focus": "Relaciona longitudes y corriente térmica en dos varillas unidas."
+            },
+            {
+              "number": "17.71",
+              "chapter": 17,
+              "section_title": "Sección 17.7 Mecanismos de transferencia de calor",
+              "category": "section",
+              "page": 604,
+              "pdf_page": 627,
+              "focus": "Infiere la temperatura exterior de una olla a partir de la evaporación."
+            },
+            {
+              "number": "17.72",
+              "chapter": 17,
+              "section_title": "Sección 17.7 Mecanismos de transferencia de calor",
+              "category": "section",
+              "page": 604,
+              "pdf_page": 627,
+              "focus": "Dimensiona una varilla para conducir una potencia térmica requerida."
+            },
+            {
+              "number": "17.73",
+              "chapter": 17,
+              "section_title": "Sección 17.7 Mecanismos de transferencia de calor",
+              "category": "section",
+              "page": 604,
+              "pdf_page": 627,
+              "focus": "Compara pérdidas por una ventana con y sin recubrimiento aislante."
+            },
+            {
+              "number": "17.74",
+              "chapter": 17,
+              "section_title": "Sección 17.7 Mecanismos de transferencia de calor",
+              "category": "section",
+              "page": 605,
+              "pdf_page": 628,
+              "focus": "Calcula la emisión térmica por unidad de área de un cuerpo negro."
+            },
+            {
+              "number": "17.75",
+              "chapter": 17,
+              "section_title": "Sección 17.7 Mecanismos de transferencia de calor",
+              "category": "section",
+              "page": 605,
+              "pdf_page": 628,
+              "focus": "Evalúa la pérdida radiativa neta al cambiar la temperatura ambiental."
+            },
+            {
+              "number": "17.76",
+              "chapter": 17,
+              "section_title": "Sección 17.7 Mecanismos de transferencia de calor",
+              "category": "section",
+              "page": 605,
+              "pdf_page": 628,
+              "focus": "Calcula la potencia necesaria para mantener caliente una esfera radiante."
+            },
+            {
+              "number": "17.77",
+              "chapter": 17,
+              "section_title": "Sección 17.7 Mecanismos de transferencia de calor",
+              "category": "section",
+              "page": 605,
+              "pdf_page": 628,
+              "focus": "Deduce el área emisora del filamento de una lámpara."
+            },
+            {
+              "number": "17.78",
+              "chapter": 17,
+              "section_title": "Sección 17.7 Mecanismos de transferencia de calor",
+              "category": "section",
+              "page": 605,
+              "pdf_page": 628,
+              "focus": "Estima radios estelares a partir de luminosidad y temperatura."
+            }
+          ]
+        },
+        {
+          "title": "Problemas",
+          "category": "general",
+          "exercises": [
+            {
+              "number": "17.79",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 605,
+              "pdf_page": 628,
+              "focus": "Construye conversiones para una escala térmica definida mediante mercurio."
+            },
+            {
+              "number": "17.80",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 605,
+              "pdf_page": 628,
+              "focus": "Calcula la separación de un aro terrestre causada por dilatación."
+            },
+            {
+              "number": "17.81",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 605,
+              "pdf_page": 628,
+              "focus": "Relaciona dilatación volumétrica y cambio de densidad de un sólido."
+            },
+            {
+              "number": "17.82",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 605,
+              "pdf_page": 628,
+              "focus": "Estudia cómo la dilatación de un alambre modifica sus ondas estacionarias."
+            },
+            {
+              "number": "17.83",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 605,
+              "pdf_page": 628,
+              "focus": "Determina cuándo se desborda un recipiente con aceite al calentarse."
+            },
+            {
+              "number": "17.84",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 605,
+              "pdf_page": 628,
+              "focus": "Estima coeficientes de expansión del agua a partir de una gráfica."
+            },
+            {
+              "number": "17.85",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 605,
+              "pdf_page": 628,
+              "focus": "Deduce un cambio térmico mediante el desplazamiento de un péndulo."
+            },
+            {
+              "number": "17.86",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 605,
+              "pdf_page": 628,
+              "focus": "Combina equilibrio calorimétrico y derrame por dilatación diferencial."
+            },
+            {
+              "number": "17.87",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 605,
+              "pdf_page": 628,
+              "focus": "Determina las longitudes de una varilla compuesta por su dilatación."
+            },
+            {
+              "number": "17.88",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 605,
+              "pdf_page": 628,
+              "focus": "Infiere una temperatura máxima a partir de combustible derramado."
+            },
+            {
+              "number": "17.89",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 605,
+              "pdf_page": 628,
+              "focus": "Relaciona dilatación restringida y esfuerzos en un ensamblaje metálico."
+            },
+            {
+              "number": "17.90",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 606,
+              "pdf_page": 629,
+              "focus": "Calcula esfuerzos térmicos en dos varillas confinadas entre soportes."
+            },
+            {
+              "number": "17.91",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 606,
+              "pdf_page": 629,
+              "focus": "Determina temperaturas de montaje y separación de un anillo y un eje."
+            },
+            {
+              "number": "17.92",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 606,
+              "pdf_page": 629,
+              "focus": "Relaciona calentamiento a volumen fijo y aumento de presión."
+            },
+            {
+              "number": "17.93",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 606,
+              "pdf_page": 629,
+              "focus": "Combina compresibilidad y dilatación en un líquido confinado."
+            },
+            {
+              "number": "17.94",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 606,
+              "pdf_page": 629,
+              "focus": "Determina el equilibrio y la posible vaporización al enfriar hierro en agua."
+            },
+            {
+              "number": "17.95",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 606,
+              "pdf_page": 629,
+              "focus": "Compara energía orbital y energía de calentamiento de una nave."
+            },
+            {
+              "number": "17.96",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 606,
+              "pdf_page": 629,
+              "focus": "Calcula generación de calor por fricción en un cabrestante."
+            },
+            {
+              "number": "17.97",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 606,
+              "pdf_page": 629,
+              "focus": "Integra una capacidad calorífica dependiente de la temperatura según Debye."
+            },
+            {
+              "number": "17.98",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 606,
+              "pdf_page": 629,
+              "focus": "Relaciona energía de congelación y elevación mecánica en un proceso hipotético."
+            },
+            {
+              "number": "17.99",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 606,
+              "pdf_page": 629,
+              "focus": "Estima el calentamiento del aire producido por los ocupantes de un aula."
+            },
+            {
+              "number": "17.100",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 606,
+              "pdf_page": 629,
+              "focus": "Integra una capacidad calorífica molar variable para obtener calor."
+            },
+            {
+              "number": "17.101",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 606,
+              "pdf_page": 629,
+              "focus": "Dimensiona el aislamiento de una nevera enfriada con hielo."
+            },
+            {
+              "number": "17.102",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 607,
+              "pdf_page": 630,
+              "focus": "Compara la calefacción mediante agua caliente y mediante vapor."
+            },
+            {
+              "number": "17.103",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 607,
+              "pdf_page": 630,
+              "focus": "Determina temperatura y fases finales al introducir vapor en hielo."
+            },
+            {
+              "number": "17.104",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 607,
+              "pdf_page": 630,
+              "focus": "Obtiene la cantidad de hielo añadido mediante un balance calorimétrico."
+            },
+            {
+              "number": "17.105",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 607,
+              "pdf_page": 630,
+              "focus": "Determina el equilibrio y la condensación al mezclar vapor y agua."
+            },
+            {
+              "number": "17.106",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 607,
+              "pdf_page": 630,
+              "focus": "Deduce el calor de vaporización mediante condensación calorimétrica."
+            },
+            {
+              "number": "17.107",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 607,
+              "pdf_page": 630,
+              "focus": "Analiza el equilibrio de plomo fundido y agua con cambios de fase."
+            },
+            {
+              "number": "17.108",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 607,
+              "pdf_page": 630,
+              "focus": "Determina la conductividad de un aislante mediante una caja calentada."
+            },
+            {
+              "number": "17.109",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 607,
+              "pdf_page": 630,
+              "focus": "Compara conducción en una puerta maciza y una puerta con ventana."
+            },
+            {
+              "number": "17.110",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 607,
+              "pdf_page": 630,
+              "focus": "Demuestra la suma de resistencias térmicas en capas consecutivas."
+            },
+            {
+              "number": "17.111",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 607,
+              "pdf_page": 630,
+              "focus": "Compara pérdidas térmicas de ventanas simples y dobles."
+            },
+            {
+              "number": "17.112",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 607,
+              "pdf_page": 630,
+              "focus": "Calcula flujos y temperatura de unión de tres varillas."
+            },
+            {
+              "number": "17.113",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 607,
+              "pdf_page": 630,
+              "focus": "Modela el crecimiento de hielo en un lago limitado por conducción."
+            },
+            {
+              "number": "17.114",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 607,
+              "pdf_page": 630,
+              "focus": "Relaciona gradientes térmicos y calentamiento local de una varilla."
+            },
+            {
+              "number": "17.115",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 607,
+              "pdf_page": 630,
+              "focus": "Deduce la conductividad del aislamiento de una habitación."
+            },
+            {
+              "number": "17.116",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 607,
+              "pdf_page": 630,
+              "focus": "Estima la temperatura superficial solar a partir de radiación recibida."
+            },
+            {
+              "number": "17.117",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 607,
+              "pdf_page": 630,
+              "focus": "Calcula evaporación de helio causada por intercambio radiativo."
+            },
+            {
+              "number": "17.118",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 608,
+              "pdf_page": 631,
+              "focus": "Deduce el coeficiente de expansión isobárica del gas ideal."
+            },
+            {
+              "number": "17.119",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 608,
+              "pdf_page": 631,
+              "focus": "Calcula la temperatura de salida de un calentador de flujo continuo."
+            },
+            {
+              "number": "17.120",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 608,
+              "pdf_page": 631,
+              "focus": "Estima metabolismo y consumo alimentario mediante calorimetría."
+            },
+            {
+              "number": "17.121",
+              "chapter": 17,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 608,
+              "pdf_page": 631,
+              "focus": "Estima el enfriamiento oceánico asociado a la fusión de masas de hielo."
+            }
+          ]
+        },
+        {
+          "title": "Problemas de desafío",
+          "category": "challenge",
+          "exercises": [
+            {
+              "number": "17.122",
+              "chapter": 17,
+              "section_title": "Problemas de desafío",
+              "category": "challenge",
+              "page": 608,
+              "pdf_page": 631,
+              "focus": "Deduce conducción radial y perfiles térmicos en envolturas curvas."
+            },
+            {
+              "number": "17.123",
+              "chapter": 17,
+              "section_title": "Problemas de desafío",
+              "category": "challenge",
+              "page": 608,
+              "pdf_page": 631,
+              "focus": "Calcula pérdidas de una tubería con aislamiento cilíndrico multicapa."
+            },
+            {
+              "number": "17.124",
+              "chapter": 17,
+              "section_title": "Problemas de desafío",
+              "category": "challenge",
+              "page": 608,
+              "pdf_page": 631,
+              "focus": "Analiza la evolución de un perfil térmico sinusoidal por difusión."
+            },
+            {
+              "number": "17.125",
+              "chapter": 17,
+              "section_title": "Problemas de desafío",
+              "category": "challenge",
+              "page": 608,
+              "pdf_page": 631,
+              "focus": "Relaciona dilatación del péndulo y error de un reloj."
+            },
+            {
+              "number": "17.126",
+              "chapter": 17,
+              "section_title": "Problemas de desafío",
+              "category": "challenge",
+              "page": 609,
+              "pdf_page": 632,
+              "focus": "Combina conducción y radiación para hallar una temperatura estacionaria."
+            },
+            {
+              "number": "17.127",
+              "chapter": 17,
+              "section_title": "Problemas de desafío",
+              "category": "challenge",
+              "page": 609,
+              "pdf_page": 632,
+              "focus": "Estima el balance térmico y la evaporación necesaria en el desierto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 18,
+      "sections": [
+        {
+          "title": "Preguntas para análisis",
+          "category": "analysis",
+          "exercises": [
+            {
+              "number": "P18.1",
+              "chapter": 18,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 637,
+              "pdf_page": 660,
+              "focus": "Distingue una ecuación de estado de una transición entre fases."
+            },
+            {
+              "number": "P18.2",
+              "chapter": 18,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 637,
+              "pdf_page": 660,
+              "focus": "Justifica el uso de temperatura absoluta en la ley del gas ideal."
+            },
+            {
+              "number": "P18.3",
+              "chapter": 18,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 637,
+              "pdf_page": 660,
+              "focus": "Interpreta la condensación visible del aliento."
+            },
+            {
+              "number": "P18.4",
+              "chapter": 18,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 637,
+              "pdf_page": 660,
+              "focus": "Relaciona calentamiento de neumáticos y aumento de presión."
+            },
+            {
+              "number": "P18.5",
+              "chapter": 18,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 637,
+              "pdf_page": 660,
+              "focus": "Explica el papel de la presión y la válvula en un radiador."
+            },
+            {
+              "number": "P18.6",
+              "chapter": 18,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 637,
+              "pdf_page": 660,
+              "focus": "Interpreta la deshidratación de alimentos congelados."
+            },
+            {
+              "number": "P18.7",
+              "chapter": 18,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 637,
+              "pdf_page": 660,
+              "focus": "Explica el uso de vacío y aporte energético en la liofilización."
+            },
+            {
+              "number": "P18.8",
+              "chapter": 18,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 637,
+              "pdf_page": 660,
+              "focus": "Relaciona cambios de presión atmosférica y rotura de envases."
+            },
+            {
+              "number": "P18.9",
+              "chapter": 18,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 637,
+              "pdf_page": 660,
+              "focus": "Describe el enfriamiento corporal desde la evaporación molecular."
+            },
+            {
+              "number": "P18.10",
+              "chapter": 18,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 637,
+              "pdf_page": 660,
+              "focus": "Analiza el estado final de un gas que se expande hacia el vacío."
+            },
+            {
+              "number": "P18.11",
+              "chapter": 18,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 637,
+              "pdf_page": 660,
+              "focus": "Distingue masa, cantidad de sustancia y número de átomos."
+            },
+            {
+              "number": "P18.12",
+              "chapter": 18,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 637,
+              "pdf_page": 660,
+              "focus": "Explica microscópicamente cambios de presión por calentamiento o compresión."
+            },
+            {
+              "number": "P18.13",
+              "chapter": 18,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 637,
+              "pdf_page": 660,
+              "focus": "Relaciona masa molecular y composición atmosférica con la altura."
+            },
+            {
+              "number": "P18.14",
+              "chapter": 18,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 637,
+              "pdf_page": 660,
+              "focus": "Distingue igualdad de temperatura e igualdad de rapidez molecular."
+            },
+            {
+              "number": "P18.15",
+              "chapter": 18,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 637,
+              "pdf_page": 660,
+              "focus": "Examina la hipótesis térmica sobre las paredes en el modelo cinético."
+            },
+            {
+              "number": "P18.16",
+              "chapter": 18,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 637,
+              "pdf_page": 660,
+              "focus": "Distingue movimiento colectivo y agitación térmica de un gas."
+            },
+            {
+              "number": "P18.17",
+              "chapter": 18,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 637,
+              "pdf_page": 660,
+              "focus": "Relaciona energía molecular con presión y volumen del gas."
+            },
+            {
+              "number": "P18.18",
+              "chapter": 18,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 637,
+              "pdf_page": 660,
+              "focus": "Evalúa la omisión de la gravedad en un modelo molecular de laboratorio."
+            },
+            {
+              "number": "P18.19",
+              "chapter": 18,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 637,
+              "pdf_page": 660,
+              "focus": "Distingue baja densidad y pequeño número total de moléculas."
+            },
+            {
+              "number": "P18.20",
+              "chapter": 18,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 637,
+              "pdf_page": 660,
+              "focus": "Relaciona masa molecular y rapidez de escape por una fuga."
+            },
+            {
+              "number": "P18.21",
+              "chapter": 18,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 637,
+              "pdf_page": 660,
+              "focus": "Compara energías cinéticas de muestras de igual masa y distinta composición."
+            },
+            {
+              "number": "P18.22",
+              "chapter": 18,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 637,
+              "pdf_page": 660,
+              "focus": "Relaciona cambios de energía cinética con temperatura absoluta."
+            },
+            {
+              "number": "P18.23",
+              "chapter": 18,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 637,
+              "pdf_page": 660,
+              "focus": "Determina cómo escala la temperatura con la rapidez eficaz."
+            },
+            {
+              "number": "P18.24",
+              "chapter": 18,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 637,
+              "pdf_page": 660,
+              "focus": "Compara capacidades caloríficas según los grados de libertad moleculares."
+            },
+            {
+              "number": "P18.25",
+              "chapter": 18,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 637,
+              "pdf_page": 660,
+              "focus": "Distingue capacidad calorífica molar y capacidad por unidad de masa."
+            },
+            {
+              "number": "P18.26",
+              "chapter": 18,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 637,
+              "pdf_page": 660,
+              "focus": "Interpreta una distribución continua de velocidades moleculares."
+            },
+            {
+              "number": "P18.27",
+              "chapter": 18,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 638,
+              "pdf_page": 661,
+              "focus": "Examina un filtro selectivo de velocidades a la luz de la termodinámica."
+            },
+            {
+              "number": "P18.28",
+              "chapter": 18,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 638,
+              "pdf_page": 661,
+              "focus": "Explica la ebullición provocada por reducción de presión."
+            },
+            {
+              "number": "P18.29",
+              "chapter": 18,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 638,
+              "pdf_page": 661,
+              "focus": "Relaciona presión y temperatura de fusión del hielo."
+            },
+            {
+              "number": "P18.30",
+              "chapter": 18,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 638,
+              "pdf_page": 661,
+              "focus": "Explica la estabilidad del agua caliente a gran profundidad."
+            },
+            {
+              "number": "P18.31",
+              "chapter": 18,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 638,
+              "pdf_page": 661,
+              "focus": "Relaciona ausencia de atmósfera y ausencia de agua líquida lunar."
+            },
+            {
+              "number": "P18.32",
+              "chapter": 18,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 638,
+              "pdf_page": 661,
+              "focus": "Explica cómo la altitud afecta la cocción de alimentos."
+            }
+          ]
+        },
+        {
+          "title": "Sección 18.1 Ecuaciones de estado",
+          "category": "section",
+          "exercises": [
+            {
+              "number": "18.1",
+              "chapter": 18,
+              "section_title": "Sección 18.1 Ecuaciones de estado",
+              "category": "section",
+              "page": 638,
+              "pdf_page": 661,
+              "focus": "Obtiene cantidad de sustancia y presión de helio almacenado."
+            },
+            {
+              "number": "18.2",
+              "chapter": 18,
+              "section_title": "Sección 18.1 Ecuaciones de estado",
+              "category": "section",
+              "page": 638,
+              "pdf_page": 661,
+              "focus": "Calcula temperatura final y masa al cambiar presión y volumen."
+            },
+            {
+              "number": "18.3",
+              "chapter": 18,
+              "section_title": "Sección 18.1 Ecuaciones de estado",
+              "category": "section",
+              "page": 638,
+              "pdf_page": 661,
+              "focus": "Aplica la relación isotérmica entre volumen y presión."
+            },
+            {
+              "number": "18.4",
+              "chapter": 18,
+              "section_title": "Sección 18.1 Ecuaciones de estado",
+              "category": "section",
+              "page": 638,
+              "pdf_page": 661,
+              "focus": "Combina enfriamiento isocórico y compresión isotérmica."
+            },
+            {
+              "number": "18.5",
+              "chapter": 18,
+              "section_title": "Sección 18.1 Ecuaciones de estado",
+              "category": "section",
+              "page": 638,
+              "pdf_page": 661,
+              "focus": "Estima población molecular y densidad numérica del aire."
+            },
+            {
+              "number": "18.6",
+              "chapter": 18,
+              "section_title": "Sección 18.1 Ecuaciones de estado",
+              "category": "section",
+              "page": 638,
+              "pdf_page": 661,
+              "focus": "Calcula la masa máxima de gas que admite un globo."
+            },
+            {
+              "number": "18.7",
+              "chapter": 18,
+              "section_title": "Sección 18.1 Ecuaciones de estado",
+              "category": "section",
+              "page": 638,
+              "pdf_page": 661,
+              "focus": "Obtiene la temperatura final del aire comprimido en un motor."
+            },
+            {
+              "number": "18.8",
+              "chapter": 18,
+              "section_title": "Sección 18.1 Ecuaciones de estado",
+              "category": "section",
+              "page": 638,
+              "pdf_page": 661,
+              "focus": "Determina la masa de oxígeno perdida por una fuga."
+            },
+            {
+              "number": "18.9",
+              "chapter": 18,
+              "section_title": "Sección 18.1 Ecuaciones de estado",
+              "category": "section",
+              "page": 638,
+              "pdf_page": 661,
+              "focus": "Calcula presión final al cambiar volumen y temperatura."
+            },
+            {
+              "number": "18.10",
+              "chapter": 18,
+              "section_title": "Sección 18.1 Ecuaciones de estado",
+              "category": "section",
+              "page": 638,
+              "pdf_page": 661,
+              "focus": "Determina la capacidad de almacenamiento de oxígeno de un cilindro."
+            },
+            {
+              "number": "18.11",
+              "chapter": 18,
+              "section_title": "Sección 18.1 Ecuaciones de estado",
+              "category": "section",
+              "page": 638,
+              "pdf_page": 661,
+              "focus": "Calcula la contracción isobárica de un globo enfriado."
+            },
+            {
+              "number": "18.12",
+              "chapter": 18,
+              "section_title": "Sección 18.1 Ecuaciones de estado",
+              "category": "section",
+              "page": 638,
+              "pdf_page": 661,
+              "focus": "Compara presiones predichas por gas ideal y Van der Waals."
+            },
+            {
+              "number": "18.13",
+              "chapter": 18,
+              "section_title": "Sección 18.1 Ecuaciones de estado",
+              "category": "section",
+              "page": 638,
+              "pdf_page": 661,
+              "focus": "Calcula la presión pulmonar tras una compresión isotérmica."
+            },
+            {
+              "number": "18.14",
+              "chapter": 18,
+              "section_title": "Sección 18.1 Ecuaciones de estado",
+              "category": "section",
+              "page": 638,
+              "pdf_page": 661,
+              "focus": "Relaciona expansión de una burbuja y cambios de presión y temperatura."
+            },
+            {
+              "number": "18.15",
+              "chapter": 18,
+              "section_title": "Sección 18.1 Ecuaciones de estado",
+              "category": "section",
+              "page": 639,
+              "pdf_page": 662,
+              "focus": "Determina el límite térmico de un tanque por su presión de rotura."
+            },
+            {
+              "number": "18.16",
+              "chapter": 18,
+              "section_title": "Sección 18.1 Ecuaciones de estado",
+              "category": "section",
+              "page": 639,
+              "pdf_page": 662,
+              "focus": "Calcula la fuerza del gas sobre las paredes de una caja."
+            },
+            {
+              "number": "18.17",
+              "chapter": 18,
+              "section_title": "Sección 18.1 Ecuaciones de estado",
+              "category": "section",
+              "page": 639,
+              "pdf_page": 662,
+              "focus": "Obtiene la altura correspondiente a una reducción de presión atmosférica."
+            },
+            {
+              "number": "18.18",
+              "chapter": 18,
+              "section_title": "Sección 18.1 Ecuaciones de estado",
+              "category": "section",
+              "page": 639,
+              "pdf_page": 662,
+              "focus": "Compara variaciones relativas de presión a distintas alturas."
+            },
+            {
+              "number": "18.19",
+              "chapter": 18,
+              "section_title": "Sección 18.1 Ecuaciones de estado",
+              "category": "section",
+              "page": 639,
+              "pdf_page": 662,
+              "focus": "Relaciona altura y densidad atmosférica en un modelo isotérmico."
+            },
+            {
+              "number": "18.20",
+              "chapter": 18,
+              "section_title": "Sección 18.1 Ecuaciones de estado",
+              "category": "section",
+              "page": 639,
+              "pdf_page": 662,
+              "focus": "Calcula la densidad atmosférica relativa a cierta altura."
+            },
+            {
+              "number": "18.21",
+              "chapter": 18,
+              "section_title": "Sección 18.1 Ecuaciones de estado",
+              "category": "section",
+              "page": 639,
+              "pdf_page": 662,
+              "focus": "Obtiene presión atmosférica a partir de densidad y temperatura locales."
+            }
+          ]
+        },
+        {
+          "title": "Sección 18.2 Propiedades moleculares de la materia",
+          "category": "section",
+          "exercises": [
+            {
+              "number": "18.22",
+              "chapter": 18,
+              "section_title": "Sección 18.2 Propiedades moleculares de la materia",
+              "category": "section",
+              "page": 639,
+              "pdf_page": 662,
+              "focus": "Convierte masa molecular individual en masa molar."
+            },
+            {
+              "number": "18.23",
+              "chapter": 18,
+              "section_title": "Sección 18.2 Propiedades moleculares de la materia",
+              "category": "section",
+              "page": 639,
+              "pdf_page": 662,
+              "focus": "Relaciona moles de oro con valor económico y tamaño de una pieza."
+            },
+            {
+              "number": "18.24",
+              "chapter": 18,
+              "section_title": "Sección 18.2 Propiedades moleculares de la materia",
+              "category": "section",
+              "page": 639,
+              "pdf_page": 662,
+              "focus": "Estima el número de moléculas presentes en un vacío de laboratorio."
+            },
+            {
+              "number": "18.25",
+              "chapter": 18,
+              "section_title": "Sección 18.2 Propiedades moleculares de la materia",
+              "category": "section",
+              "page": 639,
+              "pdf_page": 662,
+              "focus": "Calcula la presión de una nebulosa de baja densidad."
+            },
+            {
+              "number": "18.26",
+              "chapter": 18,
+              "section_title": "Sección 18.2 Propiedades moleculares de la materia",
+              "category": "section",
+              "page": 639,
+              "pdf_page": 662,
+              "focus": "Estima el volumen que corresponde a una población molecular dada."
+            },
+            {
+              "number": "18.27",
+              "chapter": 18,
+              "section_title": "Sección 18.2 Propiedades moleculares de la materia",
+              "category": "section",
+              "page": 639,
+              "pdf_page": 662,
+              "focus": "Convierte una masa de agua en moles y moléculas."
+            },
+            {
+              "number": "18.28",
+              "chapter": 18,
+              "section_title": "Sección 18.2 Propiedades moleculares de la materia",
+              "category": "section",
+              "page": 639,
+              "pdf_page": 662,
+              "focus": "Estima la separación molecular en un gas ideal."
+            },
+            {
+              "number": "18.29",
+              "chapter": 18,
+              "section_title": "Sección 18.2 Propiedades moleculares de la materia",
+              "category": "section",
+              "page": 639,
+              "pdf_page": 662,
+              "focus": "Estima la separación molecular en agua líquida."
+            }
+          ]
+        },
+        {
+          "title": "Sección 18.3 Modelo cinético-molecular del gas ideal",
+          "category": "section",
+          "exercises": [
+            {
+              "number": "18.30",
+              "chapter": 18,
+              "section_title": "Sección 18.3 Modelo cinético-molecular del gas ideal",
+              "category": "section",
+              "page": 639,
+              "pdf_page": 662,
+              "focus": "Compara energía media y rapidez eficaz de gases mezclados."
+            },
+            {
+              "number": "18.31",
+              "chapter": 18,
+              "section_title": "Sección 18.3 Modelo cinético-molecular del gas ideal",
+              "category": "section",
+              "page": 639,
+              "pdf_page": 662,
+              "focus": "Relaciona masa isotópica y rapidez molecular en difusión gaseosa."
+            },
+            {
+              "number": "18.32",
+              "chapter": 18,
+              "section_title": "Sección 18.3 Modelo cinético-molecular del gas ideal",
+              "category": "section",
+              "page": 640,
+              "pdf_page": 663,
+              "focus": "Compara media aritmética y media cuadrática de una distribución discreta."
+            },
+            {
+              "number": "18.33",
+              "chapter": 18,
+              "section_title": "Sección 18.3 Modelo cinético-molecular del gas ideal",
+              "category": "section",
+              "page": 640,
+              "pdf_page": 663,
+              "focus": "Evalúa qué propiedades pueden inferirse de temperaturas de gases confinados."
+            },
+            {
+              "number": "18.34",
+              "chapter": 18,
+              "section_title": "Sección 18.3 Modelo cinético-molecular del gas ideal",
+              "category": "section",
+              "page": 640,
+              "pdf_page": 663,
+              "focus": "Compara volúmenes molares bajo diferentes convenciones de presión estándar."
+            },
+            {
+              "number": "18.35",
+              "chapter": 18,
+              "section_title": "Sección 18.3 Modelo cinético-molecular del gas ideal",
+              "category": "section",
+              "page": 640,
+              "pdf_page": 663,
+              "focus": "Relaciona temperatura de un plasma y rapidez eficaz de deuterones."
+            },
+            {
+              "number": "18.36",
+              "chapter": 18,
+              "section_title": "Sección 18.3 Modelo cinético-molecular del gas ideal",
+              "category": "section",
+              "page": 640,
+              "pdf_page": 663,
+              "focus": "Calcula variaciones de rapidez molecular y densidad en la atmósfera marciana."
+            },
+            {
+              "number": "18.37",
+              "chapter": 18,
+              "section_title": "Sección 18.3 Modelo cinético-molecular del gas ideal",
+              "category": "section",
+              "page": 640,
+              "pdf_page": 663,
+              "focus": "Conecta energía molecular, impulsos contra paredes y presión macroscópica."
+            },
+            {
+              "number": "18.38",
+              "chapter": 18,
+              "section_title": "Sección 18.3 Modelo cinético-molecular del gas ideal",
+              "category": "section",
+              "page": 640,
+              "pdf_page": 663,
+              "focus": "Calcula el recorrido libre medio de moléculas en un vacío."
+            },
+            {
+              "number": "18.39",
+              "chapter": 18,
+              "section_title": "Sección 18.3 Modelo cinético-molecular del gas ideal",
+              "category": "section",
+              "page": 640,
+              "pdf_page": 663,
+              "focus": "Determina temperaturas que igualan las velocidades eficaces de dos gases."
+            },
+            {
+              "number": "18.40",
+              "chapter": 18,
+              "section_title": "Sección 18.3 Modelo cinético-molecular del gas ideal",
+              "category": "section",
+              "page": 640,
+              "pdf_page": 663,
+              "focus": "Calcula la rapidez térmica de una partícula browniana."
+            }
+          ]
+        },
+        {
+          "title": "Sección 18.4 Capacidades caloríficas",
+          "category": "section",
+          "exercises": [
+            {
+              "number": "18.41",
+              "chapter": 18,
+              "section_title": "Sección 18.4 Capacidades caloríficas",
+              "category": "section",
+              "page": 640,
+              "pdf_page": 663,
+              "focus": "Compara calentamientos isocóricos de gases monoatómicos y diatómicos."
+            },
+            {
+              "number": "18.42",
+              "chapter": 18,
+              "section_title": "Sección 18.4 Capacidades caloríficas",
+              "category": "section",
+              "page": 640,
+              "pdf_page": 663,
+              "focus": "Compara aumentos de temperatura de gases con diferentes grados de libertad."
+            },
+            {
+              "number": "18.43",
+              "chapter": 18,
+              "section_title": "Sección 18.4 Capacidades caloríficas",
+              "category": "section",
+              "page": 640,
+              "pdf_page": 663,
+              "focus": "Relaciona capacidad calorífica del nitrógeno con masa y volumen de aire."
+            },
+            {
+              "number": "18.44",
+              "chapter": 18,
+              "section_title": "Sección 18.4 Capacidades caloríficas",
+              "category": "section",
+              "page": 640,
+              "pdf_page": 663,
+              "focus": "Estima la contribución rotacional y vibracional al calor específico del vapor."
+            },
+            {
+              "number": "18.45",
+              "chapter": 18,
+              "section_title": "Sección 18.4 Capacidades caloríficas",
+              "category": "section",
+              "page": 640,
+              "pdf_page": 663,
+              "focus": "Contrasta la capacidad calorífica del aluminio con un modelo de sólido."
+            }
+          ]
+        },
+        {
+          "title": "Sección 18.5 Rapideces moleculares",
+          "category": "section",
+          "exercises": [
+            {
+              "number": "18.46",
+              "chapter": 18,
+              "section_title": "Sección 18.5 Rapideces moleculares",
+              "category": "section",
+              "page": 640,
+              "pdf_page": 663,
+              "focus": "Infiere temperatura a partir de una fracción acumulada de velocidades."
+            },
+            {
+              "number": "18.47",
+              "chapter": 18,
+              "section_title": "Sección 18.5 Rapideces moleculares",
+              "category": "section",
+              "page": 641,
+              "pdf_page": 664,
+              "focus": "Reformula la distribución de velocidades mediante variables térmicas."
+            },
+            {
+              "number": "18.48",
+              "chapter": 18,
+              "section_title": "Sección 18.5 Rapideces moleculares",
+              "category": "section",
+              "page": 641,
+              "pdf_page": 664,
+              "focus": "Obtiene la rapidez más probable a partir del máximo de la distribución."
+            },
+            {
+              "number": "18.49",
+              "chapter": 18,
+              "section_title": "Sección 18.5 Rapideces moleculares",
+              "category": "section",
+              "page": 641,
+              "pdf_page": 664,
+              "focus": "Compara velocidades probable, media y eficaz del dióxido de carbono."
+            }
+          ]
+        },
+        {
+          "title": "Sección 18.6 Fases de la materia",
+          "category": "section",
+          "exercises": [
+            {
+              "number": "18.50",
+              "chapter": 18,
+              "section_title": "Sección 18.6 Fases de la materia",
+              "category": "section",
+              "page": 641,
+              "pdf_page": 664,
+              "focus": "Estima la altura de formación de nubes de hielo."
+            },
+            {
+              "number": "18.51",
+              "chapter": 18,
+              "section_title": "Sección 18.6 Fases de la materia",
+              "category": "section",
+              "page": 641,
+              "pdf_page": 664,
+              "focus": "Identifica transiciones del agua según presión y diagrama de fases."
+            },
+            {
+              "number": "18.52",
+              "chapter": 18,
+              "section_title": "Sección 18.6 Fases de la materia",
+              "category": "section",
+              "page": 641,
+              "pdf_page": 664,
+              "focus": "Determina el equilibrio de agua y hielo tras evacuar un recipiente."
+            },
+            {
+              "number": "18.53",
+              "chapter": 18,
+              "section_title": "Sección 18.6 Fases de la materia",
+              "category": "section",
+              "page": 641,
+              "pdf_page": 664,
+              "focus": "Evalúa la existencia de fases líquidas en condiciones marcianas."
+            }
+          ]
+        },
+        {
+          "title": "Problemas",
+          "category": "general",
+          "exercises": [
+            {
+              "number": "18.54",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 641,
+              "pdf_page": 664,
+              "focus": "Compara expansión térmica y compresión de un sólido."
+            },
+            {
+              "number": "18.55",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 641,
+              "pdf_page": 664,
+              "focus": "Determina la masa de propano consumida a partir de presiones del tanque."
+            },
+            {
+              "number": "18.56",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 641,
+              "pdf_page": 664,
+              "focus": "Calcula compresión del aire y presión requerida en una campana de inmersión."
+            },
+            {
+              "number": "18.57",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 641,
+              "pdf_page": 664,
+              "focus": "Compara densidades atmosféricas de Titán y la Tierra."
+            },
+            {
+              "number": "18.58",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 641,
+              "pdf_page": 664,
+              "focus": "Analiza presión con altura y rapidez molecular en Venus."
+            },
+            {
+              "number": "18.59",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 641,
+              "pdf_page": 664,
+              "focus": "Calcula la presión manométrica de un neumático caliente."
+            },
+            {
+              "number": "18.60",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 641,
+              "pdf_page": 664,
+              "focus": "Combina escape de gas durante calentamiento y enfriamiento posterior."
+            },
+            {
+              "number": "18.61",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 641,
+              "pdf_page": 664,
+              "focus": "Calcula suministro gaseoso y capacidad de elevación de un globo."
+            },
+            {
+              "number": "18.62",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 641,
+              "pdf_page": 664,
+              "focus": "Relaciona equilibrio de un pistón y altura de una columna gaseosa."
+            },
+            {
+              "number": "18.63",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 641,
+              "pdf_page": 664,
+              "focus": "Combina expansión del aire y descarga de agua desde un tanque."
+            },
+            {
+              "number": "18.64",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 642,
+              "pdf_page": 665,
+              "focus": "Compara disponibilidad molecular de oxígeno a distintas alturas."
+            },
+            {
+              "number": "18.65",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 642,
+              "pdf_page": 665,
+              "focus": "Estima el número de átomos de un cuerpo mediante su contenido de agua."
+            },
+            {
+              "number": "18.66",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 642,
+              "pdf_page": 665,
+              "focus": "Estima cuándo el tamaño molecular invalida la aproximación ideal."
+            },
+            {
+              "number": "18.67",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 642,
+              "pdf_page": 665,
+              "focus": "Compara temperaturas necesarias para igualar velocidades moleculares."
+            },
+            {
+              "number": "18.68",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 642,
+              "pdf_page": 665,
+              "focus": "Modela distancias y tiempos entre colisiones mediante una población de insectos."
+            },
+            {
+              "number": "18.69",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 642,
+              "pdf_page": 665,
+              "focus": "Resuelve una ecuación de estado no ideal mediante aproximaciones sucesivas."
+            },
+            {
+              "number": "18.70",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 642,
+              "pdf_page": 665,
+              "focus": "Relaciona rapidez molecular y altura balística en un satélite."
+            },
+            {
+              "number": "18.71",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 642,
+              "pdf_page": 665,
+              "focus": "Calcula población molecular y energía cinética en un globo."
+            },
+            {
+              "number": "18.72",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 642,
+              "pdf_page": 665,
+              "focus": "Compara energía gravitatoria y energía térmica de una molécula."
+            },
+            {
+              "number": "18.73",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 642,
+              "pdf_page": 665,
+              "focus": "Analiza fuerzas y equilibrio asociados al potencial de Lennard-Jones."
+            },
+            {
+              "number": "18.74",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 642,
+              "pdf_page": 665,
+              "focus": "Distingue energía cinética térmica y energía del movimiento del recipiente."
+            },
+            {
+              "number": "18.75",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 642,
+              "pdf_page": 665,
+              "focus": "Compara rapidez molecular, componente de velocidad y velocidad del sonido."
+            },
+            {
+              "number": "18.76",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 643,
+              "pdf_page": 666,
+              "focus": "Contrasta rapidez térmica del hidrógeno solar y velocidad de escape."
+            },
+            {
+              "number": "18.77",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 643,
+              "pdf_page": 666,
+              "focus": "Relaciona temperatura molecular y retención gravitatoria planetaria."
+            },
+            {
+              "number": "18.78",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 643,
+              "pdf_page": 666,
+              "focus": "Compara la retención de hidrógeno en atmósferas planetarias."
+            },
+            {
+              "number": "18.79",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 643,
+              "pdf_page": 666,
+              "focus": "Infiere masa y tamaño de una partícula a partir de su rapidez térmica."
+            },
+            {
+              "number": "18.80",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 643,
+              "pdf_page": 666,
+              "focus": "Demuestra la igualdad temporal de energías cinética y potencial en un oscilador."
+            },
+            {
+              "number": "18.81",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 643,
+              "pdf_page": 666,
+              "focus": "Estima la capacidad calorífica de un cristal bidimensional."
+            },
+            {
+              "number": "18.82",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 643,
+              "pdf_page": 666,
+              "focus": "Relaciona equipartición rotacional, momento de inercia y velocidad angular molecular."
+            },
+            {
+              "number": "18.83",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 643,
+              "pdf_page": 666,
+              "focus": "Separa contribuciones rotacionales y vibracionales a capacidades caloríficas."
+            },
+            {
+              "number": "18.84",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 643,
+              "pdf_page": 666,
+              "focus": "Verifica la normalización de la distribución de Maxwell-Boltzmann."
+            },
+            {
+              "number": "18.85",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 643,
+              "pdf_page": 666,
+              "focus": "Obtiene la rapidez cuadrática media integrando la distribución molecular."
+            },
+            {
+              "number": "18.86",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 643,
+              "pdf_page": 666,
+              "focus": "Obtiene la rapidez media mediante integración de la distribución molecular."
+            },
+            {
+              "number": "18.87",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 643,
+              "pdf_page": 666,
+              "focus": "Calcula fracciones moleculares dentro de intervalos de velocidad."
+            },
+            {
+              "number": "18.88",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 643,
+              "pdf_page": 666,
+              "focus": "Relaciona humedad relativa, presión parcial y cantidad de vapor."
+            },
+            {
+              "number": "18.89",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 644,
+              "pdf_page": 667,
+              "focus": "Determina humedad mediante la temperatura de condensación."
+            },
+            {
+              "number": "18.90",
+              "chapter": 18,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 644,
+              "pdf_page": 667,
+              "focus": "Estima la altura de las nubes a partir del punto de rocío."
+            }
+          ]
+        },
+        {
+          "title": "Problemas de desafío",
+          "category": "challenge",
+          "exercises": [
+            {
+              "number": "18.91",
+              "chapter": 18,
+              "section_title": "Problemas de desafío",
+              "category": "challenge",
+              "page": 644,
+              "pdf_page": 667,
+              "focus": "Analiza colisiones, confinamiento gravitatorio y presión de nebulosas oscuras."
+            },
+            {
+              "number": "18.92",
+              "chapter": 18,
+              "section_title": "Problemas de desafío",
+              "category": "challenge",
+              "page": 644,
+              "pdf_page": 667,
+              "focus": "Deduce un perfil barométrico con temperatura variable en altura."
+            },
+            {
+              "number": "18.93",
+              "chapter": 18,
+              "section_title": "Problemas de desafío",
+              "category": "challenge",
+              "page": 644,
+              "pdf_page": 667,
+              "focus": "Obtiene condiciones críticas a partir de la ecuación de Van der Waals."
+            },
+            {
+              "number": "18.94",
+              "chapter": 18,
+              "section_title": "Problemas de desafío",
+              "category": "challenge",
+              "page": 645,
+              "pdf_page": 668,
+              "focus": "Demuestra la desigualdad entre rapidez eficaz y rapidez media."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 19,
+      "sections": [
+        {
+          "title": "Preguntas para análisis",
+          "category": "analysis",
+          "exercises": [
+            {
+              "number": "P19.1",
+              "chapter": 19,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 667,
+              "pdf_page": 690,
+              "focus": "Determina el signo del trabajo en expansiones y compresiones cotidianas."
+            },
+            {
+              "number": "P19.2",
+              "chapter": 19,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 667,
+              "pdf_page": 690,
+              "focus": "Distingue energía interna y transferencia de energía como calor."
+            },
+            {
+              "number": "P19.3",
+              "chapter": 19,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 667,
+              "pdf_page": 690,
+              "focus": "Compara el trabajo de inflar un globo bajo distintas presiones ambientales."
+            },
+            {
+              "number": "P19.4",
+              "chapter": 19,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 667,
+              "pdf_page": 690,
+              "focus": "Distingue información de los estados y de la trayectoria termodinámica."
+            },
+            {
+              "number": "P19.5",
+              "chapter": 19,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 667,
+              "pdf_page": 690,
+              "focus": "Aplica el balance energético al movimiento y metabolismo de una persona."
+            },
+            {
+              "number": "P19.6",
+              "chapter": 19,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 667,
+              "pdf_page": 690,
+              "focus": "Relaciona fusión, cambio de volumen y energía interna."
+            },
+            {
+              "number": "P19.7",
+              "chapter": 19,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 667,
+              "pdf_page": 690,
+              "focus": "Compara calor y trabajo durante calentamiento y enfriamiento de un globo."
+            },
+            {
+              "number": "P19.8",
+              "chapter": 19,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 667,
+              "pdf_page": 690,
+              "focus": "Clasifica el enfriamiento del aire en un recipiente con tapa no hermética."
+            },
+            {
+              "number": "P19.9",
+              "chapter": 19,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 667,
+              "pdf_page": 690,
+              "focus": "Analiza la expansión libre de un sistema con interacciones repulsivas."
+            },
+            {
+              "number": "P19.10",
+              "chapter": 19,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 667,
+              "pdf_page": 690,
+              "focus": "Examina capacidades caloríficas en materiales de expansión anómala."
+            },
+            {
+              "number": "P19.11",
+              "chapter": 19,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 667,
+              "pdf_page": 690,
+              "focus": "Interpreta cambios térmicos del aire exhalado por distintas aberturas."
+            },
+            {
+              "number": "P19.12",
+              "chapter": 19,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 667,
+              "pdf_page": 690,
+              "focus": "Explica cambios de masa en un globo calentado a presión y volumen constantes."
+            },
+            {
+              "number": "P19.13",
+              "chapter": 19,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 667,
+              "pdf_page": 690,
+              "focus": "Interpreta el enfriamiento de un tanque durante la salida de gas."
+            },
+            {
+              "number": "P19.14",
+              "chapter": 19,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 667,
+              "pdf_page": 690,
+              "focus": "Relaciona compresión y expansión del aire con calentamiento de una bomba."
+            },
+            {
+              "number": "P19.15",
+              "chapter": 19,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 667,
+              "pdf_page": 690,
+              "focus": "Explica la formación de hielo durante la expansión en un carburador."
+            },
+            {
+              "number": "P19.16",
+              "chapter": 19,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 667,
+              "pdf_page": 690,
+              "focus": "Justifica la aproximación adiabática para una corriente térmica ascendente."
+            },
+            {
+              "number": "P19.17",
+              "chapter": 19,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 667,
+              "pdf_page": 690,
+              "focus": "Relaciona expansión del aire ascendente y precipitación en una montaña."
+            },
+            {
+              "number": "P19.18",
+              "chapter": 19,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 667,
+              "pdf_page": 690,
+              "focus": "Explica la aridez a sotavento mediante procesos del aire."
+            },
+            {
+              "number": "P19.19",
+              "chapter": 19,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 667,
+              "pdf_page": 690,
+              "focus": "Distingue el papel de las capacidades isocórica e isobárica en la energía interna."
+            },
+            {
+              "number": "P19.20",
+              "chapter": 19,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 667,
+              "pdf_page": 690,
+              "focus": "Identifica la fuente energética del calentamiento por compresión adiabática."
+            },
+            {
+              "number": "P19.21",
+              "chapter": 19,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 667,
+              "pdf_page": 690,
+              "focus": "Identifica la fuente energética del trabajo en una expansión adiabática."
+            },
+            {
+              "number": "P19.22",
+              "chapter": 19,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 667,
+              "pdf_page": 690,
+              "focus": "Compara calentamiento de gases con distinta complejidad molecular."
+            }
+          ]
+        },
+        {
+          "title": "Sección 19.2 Trabajo realizado al cambiar el volumen y Sección 19.3 Trayectoria entre estados termodinámicos",
+          "category": "section",
+          "exercises": [
+            {
+              "number": "19.1",
+              "chapter": 19,
+              "section_title": "Sección 19.2 Trabajo realizado al cambiar el volumen y Sección 19.3 Trayectoria entre estados termodinámicos",
+              "category": "section",
+              "page": 667,
+              "pdf_page": 690,
+              "focus": "Calcula trabajo y trayectoria de un calentamiento isobárico."
+            },
+            {
+              "number": "19.2",
+              "chapter": 19,
+              "section_title": "Sección 19.2 Trabajo realizado al cambiar el volumen y Sección 19.3 Trayectoria entre estados termodinámicos",
+              "category": "section",
+              "page": 667,
+              "pdf_page": 690,
+              "focus": "Obtiene la temperatura final a partir del trabajo isobárico."
+            },
+            {
+              "number": "19.3",
+              "chapter": 19,
+              "section_title": "Sección 19.2 Trabajo realizado al cambiar el volumen y Sección 19.3 Trayectoria entre estados termodinámicos",
+              "category": "section",
+              "page": 667,
+              "pdf_page": 690,
+              "focus": "Calcula el trabajo de compresión isotérmica de un gas."
+            },
+            {
+              "number": "19.4",
+              "chapter": 19,
+              "section_title": "Sección 19.2 Trabajo realizado al cambiar el volumen y Sección 19.3 Trayectoria entre estados termodinámicos",
+              "category": "section",
+              "page": 668,
+              "pdf_page": 691,
+              "focus": "Reconoce el trabajo nulo en un enfriamiento isocórico."
+            },
+            {
+              "number": "19.5",
+              "chapter": 19,
+              "section_title": "Sección 19.2 Trabajo realizado al cambiar el volumen y Sección 19.3 Trayectoria entre estados termodinámicos",
+              "category": "section",
+              "page": 668,
+              "pdf_page": 691,
+              "focus": "Infiere presión inicial a partir del trabajo de compresión isotérmica."
+            },
+            {
+              "number": "19.6",
+              "chapter": 19,
+              "section_title": "Sección 19.2 Trabajo realizado al cambiar el volumen y Sección 19.3 Trayectoria entre estados termodinámicos",
+              "category": "section",
+              "page": 668,
+              "pdf_page": 691,
+              "focus": "Suma el trabajo de una trayectoria isocórica e isobárica."
+            },
+            {
+              "number": "19.7",
+              "chapter": 19,
+              "section_title": "Sección 19.2 Trabajo realizado al cambiar el volumen y Sección 19.3 Trayectoria entre estados termodinámicos",
+              "category": "section",
+              "page": 668,
+              "pdf_page": 691,
+              "focus": "Relaciona trabajo cíclico, área encerrada y sentido de recorrido."
+            }
+          ]
+        },
+        {
+          "title": "Sección 19.4 Energía interna y la primera ley de la termodinámica",
+          "category": "section",
+          "exercises": [
+            {
+              "number": "19.8",
+              "chapter": 19,
+              "section_title": "Sección 19.4 Energía interna y la primera ley de la termodinámica",
+              "category": "section",
+              "page": 668,
+              "pdf_page": 691,
+              "focus": "Analiza signos de calor y trabajo en una compresión isotérmica lenta."
+            },
+            {
+              "number": "19.9",
+              "chapter": 19,
+              "section_title": "Sección 19.4 Energía interna y la primera ley de la termodinámica",
+              "category": "section",
+              "page": 668,
+              "pdf_page": 691,
+              "focus": "Aplica la primera ley a una expansión a presión constante."
+            },
+            {
+              "number": "19.10",
+              "chapter": 19,
+              "section_title": "Sección 19.4 Energía interna y la primera ley de la termodinámica",
+              "category": "section",
+              "page": 668,
+              "pdf_page": 691,
+              "focus": "Deduce la temperatura final a partir de calor y trabajo conocidos."
+            },
+            {
+              "number": "19.11",
+              "chapter": 19,
+              "section_title": "Sección 19.4 Energía interna y la primera ley de la termodinámica",
+              "category": "section",
+              "page": 668,
+              "pdf_page": 691,
+              "focus": "Relaciona compresión rápida de un balón y aumento de energía interna."
+            },
+            {
+              "number": "19.12",
+              "chapter": 19,
+              "section_title": "Sección 19.4 Energía interna y la primera ley de la termodinámica",
+              "category": "section",
+              "page": 668,
+              "pdf_page": 691,
+              "focus": "Calcula calor y trabajo en una contracción isobárica."
+            },
+            {
+              "number": "19.13",
+              "chapter": 19,
+              "section_title": "Sección 19.4 Energía interna y la primera ley de la termodinámica",
+              "category": "section",
+              "page": 668,
+              "pdf_page": 691,
+              "focus": "Compara energía alimentaria, gasto metabólico y energía mecánica."
+            },
+            {
+              "number": "19.14",
+              "chapter": 19,
+              "section_title": "Sección 19.4 Energía interna y la primera ley de la termodinámica",
+              "category": "section",
+              "page": 668,
+              "pdf_page": 691,
+              "focus": "Interpreta el calentamiento por agitación de un líquido aislado."
+            },
+            {
+              "number": "19.15",
+              "chapter": 19,
+              "section_title": "Sección 19.4 Energía interna y la primera ley de la termodinámica",
+              "category": "section",
+              "page": 668,
+              "pdf_page": 691,
+              "focus": "Relaciona aporte de calor, temperatura y energía interna a volumen constante."
+            },
+            {
+              "number": "19.16",
+              "chapter": 19,
+              "section_title": "Sección 19.4 Energía interna y la primera ley de la termodinámica",
+              "category": "section",
+              "page": 668,
+              "pdf_page": 691,
+              "focus": "Compara trabajo y calor en distintas trayectorias entre dos estados."
+            },
+            {
+              "number": "19.17",
+              "chapter": 19,
+              "section_title": "Sección 19.4 Energía interna y la primera ley de la termodinámica",
+              "category": "section",
+              "page": 668,
+              "pdf_page": 691,
+              "focus": "Analiza signos de calor y trabajo en un ciclo con dos lazos."
+            },
+            {
+              "number": "19.18",
+              "chapter": 19,
+              "section_title": "Sección 19.4 Energía interna y la primera ley de la termodinámica",
+              "category": "section",
+              "page": 668,
+              "pdf_page": 691,
+              "focus": "Aplica la primera ley a una combustión confinada en un calorímetro."
+            },
+            {
+              "number": "19.19",
+              "chapter": 19,
+              "section_title": "Sección 19.4 Energía interna y la primera ley de la termodinámica",
+              "category": "section",
+              "page": 668,
+              "pdf_page": 691,
+              "focus": "Separa trabajo de expansión y energía interna durante vaporización a presión elevada."
+            }
+          ]
+        },
+        {
+          "title": "Sección 19.5 Tipos de procesos termodinámicos; Sección 19.6 Energía interna del gas ideal, y Sección 19.7 Capacidad calorífica del gas ideal",
+          "category": "section",
+          "exercises": [
+            {
+              "number": "19.20",
+              "chapter": 19,
+              "section_title": "Sección 19.5 Tipos de procesos termodinámicos; Sección 19.6 Energía interna del gas ideal, y Sección 19.7 Capacidad calorífica del gas ideal",
+              "category": "section",
+              "page": 669,
+              "pdf_page": 692,
+              "focus": "Deduce el trabajo a partir del calor extraído en compresión isotérmica."
+            },
+            {
+              "number": "19.21",
+              "chapter": 19,
+              "section_title": "Sección 19.5 Tipos de procesos termodinámicos; Sección 19.6 Energía interna del gas ideal, y Sección 19.7 Capacidad calorífica del gas ideal",
+              "category": "section",
+              "page": 669,
+              "pdf_page": 692,
+              "focus": "Calcula el balance energético de un calentamiento isobárico de dióxido de carbono."
+            },
+            {
+              "number": "19.22",
+              "chapter": 19,
+              "section_title": "Sección 19.5 Tipos de procesos termodinámicos; Sección 19.6 Energía interna del gas ideal, y Sección 19.7 Capacidad calorífica del gas ideal",
+              "category": "section",
+              "page": 669,
+              "pdf_page": 692,
+              "focus": "Compara calor y energía interna en calentamientos isocórico e isobárico."
+            },
+            {
+              "number": "19.23",
+              "chapter": 19,
+              "section_title": "Sección 19.5 Tipos de procesos termodinámicos; Sección 19.6 Energía interna del gas ideal, y Sección 19.7 Capacidad calorífica del gas ideal",
+              "category": "section",
+              "page": 669,
+              "pdf_page": 692,
+              "focus": "Compara temperaturas finales bajo restricciones de volumen o presión."
+            },
+            {
+              "number": "19.24",
+              "chapter": 19,
+              "section_title": "Sección 19.5 Tipos de procesos termodinámicos; Sección 19.6 Energía interna del gas ideal, y Sección 19.7 Capacidad calorífica del gas ideal",
+              "category": "section",
+              "page": 669,
+              "pdf_page": 692,
+              "focus": "Determina el sentido del calor durante expansión isobárica ideal."
+            },
+            {
+              "number": "19.25",
+              "chapter": 19,
+              "section_title": "Sección 19.5 Tipos de procesos termodinámicos; Sección 19.6 Energía interna del gas ideal, y Sección 19.7 Capacidad calorífica del gas ideal",
+              "category": "section",
+              "page": 669,
+              "pdf_page": 692,
+              "focus": "Obtiene la fracción del calor destinada a trabajo en expansión isobárica."
+            },
+            {
+              "number": "19.26",
+              "chapter": 19,
+              "section_title": "Sección 19.5 Tipos de procesos termodinámicos; Sección 19.6 Energía interna del gas ideal, y Sección 19.7 Capacidad calorífica del gas ideal",
+              "category": "section",
+              "page": 669,
+              "pdf_page": 692,
+              "focus": "Relaciona expansión isobárica y cambio de energía interna monoatómica."
+            },
+            {
+              "number": "19.27",
+              "chapter": 19,
+              "section_title": "Sección 19.5 Tipos de procesos termodinámicos; Sección 19.6 Energía interna del gas ideal, y Sección 19.7 Capacidad calorífica del gas ideal",
+              "category": "section",
+              "page": 669,
+              "pdf_page": 692,
+              "focus": "Compara calentamientos del nitrógeno con igual aporte de calor."
+            },
+            {
+              "number": "19.28",
+              "chapter": 19,
+              "section_title": "Sección 19.5 Tipos de procesos termodinámicos; Sección 19.6 Energía interna del gas ideal, y Sección 19.7 Capacidad calorífica del gas ideal",
+              "category": "section",
+              "page": 669,
+              "pdf_page": 692,
+              "focus": "Calcula estados y balance energético de una expansión isobárica."
+            },
+            {
+              "number": "19.29",
+              "chapter": 19,
+              "section_title": "Sección 19.5 Tipos de procesos termodinámicos; Sección 19.6 Energía interna del gas ideal, y Sección 19.7 Capacidad calorífica del gas ideal",
+              "category": "section",
+              "page": 669,
+              "pdf_page": 692,
+              "focus": "Calcula trabajo, calor y energía interna en compresión isotérmica."
+            },
+            {
+              "number": "19.30",
+              "chapter": 19,
+              "section_title": "Sección 19.5 Tipos de procesos termodinámicos; Sección 19.6 Energía interna del gas ideal, y Sección 19.7 Capacidad calorífica del gas ideal",
+              "category": "section",
+              "page": 669,
+              "pdf_page": 692,
+              "focus": "Obtiene capacidades caloríficas a partir de la razón entre ellas."
+            },
+            {
+              "number": "19.31",
+              "chapter": 19,
+              "section_title": "Sección 19.5 Tipos de procesos termodinámicos; Sección 19.6 Energía interna del gas ideal, y Sección 19.7 Capacidad calorífica del gas ideal",
+              "category": "section",
+              "page": 669,
+              "pdf_page": 692,
+              "focus": "Deduce energía interna y razón de capacidades desde datos de calentamiento."
+            }
+          ]
+        },
+        {
+          "title": "Sección 19.8 Proceso adiabático para el gas ideal",
+          "category": "section",
+          "exercises": [
+            {
+              "number": "19.32",
+              "chapter": 19,
+              "section_title": "Sección 19.8 Proceso adiabático para el gas ideal",
+              "category": "section",
+              "page": 669,
+              "pdf_page": 692,
+              "focus": "Relaciona caída de presión y energía interna en un proceso adiabático."
+            },
+            {
+              "number": "19.33",
+              "chapter": 19,
+              "section_title": "Sección 19.8 Proceso adiabático para el gas ideal",
+              "category": "section",
+              "page": 669,
+              "pdf_page": 692,
+              "focus": "Calcula presión, temperatura y trabajo de compresión adiabática."
+            },
+            {
+              "number": "19.34",
+              "chapter": 19,
+              "section_title": "Sección 19.8 Proceso adiabático para el gas ideal",
+              "category": "section",
+              "page": 669,
+              "pdf_page": 692,
+              "focus": "Calcula condiciones finales de compresión adiabática en un motor."
+            },
+            {
+              "number": "19.35",
+              "chapter": 19,
+              "section_title": "Sección 19.8 Proceso adiabático para el gas ideal",
+              "category": "section",
+              "page": 669,
+              "pdf_page": 692,
+              "focus": "Obtiene el cambio de energía interna de un gas comprimido adiabáticamente."
+            },
+            {
+              "number": "19.36",
+              "chapter": 19,
+              "section_title": "Sección 19.8 Proceso adiabático para el gas ideal",
+              "category": "section",
+              "page": 669,
+              "pdf_page": 692,
+              "focus": "Estima calentamiento y energía interna durante la compresión de un balón."
+            },
+            {
+              "number": "19.37",
+              "chapter": 19,
+              "section_title": "Sección 19.8 Proceso adiabático para el gas ideal",
+              "category": "section",
+              "page": 669,
+              "pdf_page": 692,
+              "focus": "Calcula el trabajo producido por enfriamiento adiabático del argón."
+            },
+            {
+              "number": "19.38",
+              "chapter": 19,
+              "section_title": "Sección 19.8 Proceso adiabático para el gas ideal",
+              "category": "section",
+              "page": 669,
+              "pdf_page": 692,
+              "focus": "Compara estados finales para tres expansiones con distintas restricciones."
+            },
+            {
+              "number": "19.39",
+              "chapter": 19,
+              "section_title": "Sección 19.8 Proceso adiabático para el gas ideal",
+              "category": "section",
+              "page": 669,
+              "pdf_page": 692,
+              "focus": "Estima el enfriamiento adiabático del aire ascendente."
+            }
+          ]
+        },
+        {
+          "title": "Problemas",
+          "category": "general",
+          "exercises": [
+            {
+              "number": "19.40",
+              "chapter": 19,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 670,
+              "pdf_page": 693,
+              "focus": "Calcula calor y trabajo de una expansión isotérmica representada gráficamente."
+            },
+            {
+              "number": "19.41",
+              "chapter": 19,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 670,
+              "pdf_page": 693,
+              "focus": "Analiza temperatura y trabajo a lo largo de una recta en el plano presión-volumen."
+            },
+            {
+              "number": "19.42",
+              "chapter": 19,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 670,
+              "pdf_page": 693,
+              "focus": "Obtiene trabajo y calor en una trayectoria por tramos."
+            },
+            {
+              "number": "19.43",
+              "chapter": 19,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 670,
+              "pdf_page": 693,
+              "focus": "Usa la independencia de trayectoria de la energía interna para comparar procesos."
+            },
+            {
+              "number": "19.44",
+              "chapter": 19,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 670,
+              "pdf_page": 693,
+              "focus": "Calcula el calor en caminos alternativos con energías internas conocidas."
+            },
+            {
+              "number": "19.45",
+              "chapter": 19,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 670,
+              "pdf_page": 693,
+              "focus": "Compara trayectorias de enfriamiento y expansión entre los mismos estados."
+            },
+            {
+              "number": "19.46",
+              "chapter": 19,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 670,
+              "pdf_page": 693,
+              "focus": "Calcula trabajo y calor netos en un ciclo rectangular."
+            },
+            {
+              "number": "19.47",
+              "chapter": 19,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 670,
+              "pdf_page": 693,
+              "focus": "Deduce el trabajo de una etapa a partir del balance de un ciclo."
+            },
+            {
+              "number": "19.48",
+              "chapter": 19,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 670,
+              "pdf_page": 693,
+              "focus": "Calcula trabajo de un ciclo que combina una etapa adiabática y otras restricciones."
+            },
+            {
+              "number": "19.49",
+              "chapter": 19,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 670,
+              "pdf_page": 693,
+              "focus": "Analiza un calentamiento sucesivo a volumen y presión constantes."
+            },
+            {
+              "number": "19.50",
+              "chapter": 19,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 670,
+              "pdf_page": 693,
+              "focus": "Compara balances energéticos del nitrógeno bajo dos restricciones de enfriamiento."
+            },
+            {
+              "number": "19.51",
+              "chapter": 19,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 671,
+              "pdf_page": 694,
+              "focus": "Obtiene una contracción volumétrica con energía interna final inalterada."
+            },
+            {
+              "number": "19.52",
+              "chapter": 19,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 671,
+              "pdf_page": 694,
+              "focus": "Analiza una secuencia de expansión y compresión de helio."
+            },
+            {
+              "number": "19.53",
+              "chapter": 19,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 671,
+              "pdf_page": 694,
+              "focus": "Calcula calor, trabajo y expansión térmica de un líquido bajo carga."
+            },
+            {
+              "number": "19.54",
+              "chapter": 19,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 671,
+              "pdf_page": 694,
+              "focus": "Evalúa trabajo de expansión y energía interna en un sólido calentado."
+            },
+            {
+              "number": "19.55",
+              "chapter": 19,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 671,
+              "pdf_page": 694,
+              "focus": "Aplica el balance térmico al mecanismo defensivo de un insecto."
+            },
+            {
+              "number": "19.56",
+              "chapter": 19,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 671,
+              "pdf_page": 694,
+              "focus": "Analiza expansión y enfriamiento de un globo que asciende rápidamente."
+            },
+            {
+              "number": "19.57",
+              "chapter": 19,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 671,
+              "pdf_page": 694,
+              "focus": "Explica el calentamiento de vientos descendentes mediante compresión."
+            },
+            {
+              "number": "19.58",
+              "chapter": 19,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 671,
+              "pdf_page": 694,
+              "focus": "Calcula trabajo y estados en expansiones isobárica y adiabática consecutivas."
+            },
+            {
+              "number": "19.59",
+              "chapter": 19,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 671,
+              "pdf_page": 694,
+              "focus": "Determina desplazamiento del pistón y calentamiento del aire en una bomba."
+            },
+            {
+              "number": "19.60",
+              "chapter": 19,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 671,
+              "pdf_page": 694,
+              "focus": "Compara compresión y enfriamiento del aire en un sistema de sobrealimentación."
+            },
+            {
+              "number": "19.61",
+              "chapter": 19,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 672,
+              "pdf_page": 695,
+              "focus": "Compara calor y energía interna para expansiones con igual trabajo."
+            },
+            {
+              "number": "19.62",
+              "chapter": 19,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 672,
+              "pdf_page": 695,
+              "focus": "Determina estados y trabajo de un ciclo con expansión isobárica."
+            },
+            {
+              "number": "19.63",
+              "chapter": 19,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 672,
+              "pdf_page": 695,
+              "focus": "Completa los balances por etapa del ciclo de oxígeno del problema anterior."
+            },
+            {
+              "number": "19.64",
+              "chapter": 19,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 672,
+              "pdf_page": 695,
+              "focus": "Determina estados de un ciclo con compresión isobárica y expansión adiabática."
+            },
+            {
+              "number": "19.65",
+              "chapter": 19,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 672,
+              "pdf_page": 695,
+              "focus": "Completa los balances por etapa del ciclo de nitrógeno del problema anterior."
+            },
+            {
+              "number": "19.66",
+              "chapter": 19,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 672,
+              "pdf_page": 695,
+              "focus": "Compara trabajo y calor de expansiones isotérmica, adiabática e isobárica."
+            },
+            {
+              "number": "19.67",
+              "chapter": 19,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 672,
+              "pdf_page": 695,
+              "focus": "Combina compresión rápida y enfriamiento posterior a presión constante."
+            }
+          ]
+        },
+        {
+          "title": "Problemas de desafío",
+          "category": "challenge",
+          "exercises": [
+            {
+              "number": "19.68",
+              "chapter": 19,
+              "section_title": "Problemas de desafío",
+              "category": "challenge",
+              "page": 672,
+              "pdf_page": 695,
+              "focus": "Deduce equilibrio y frecuencia de oscilación de un pistón sostenido por gas."
+            },
+            {
+              "number": "19.69",
+              "chapter": 19,
+              "section_title": "Problemas de desafío",
+              "category": "challenge",
+              "page": 672,
+              "pdf_page": 695,
+              "focus": "Calcula el trabajo isotérmico de un gas no ideal y contrasta el límite ideal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 20,
+      "sections": [
+        {
+          "title": "Preguntas para análisis",
+          "category": "analysis",
+          "exercises": [
+            {
+              "number": "P20.1",
+              "chapter": 20,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 702,
+              "pdf_page": 725,
+              "focus": "Evalúa la reversibilidad de un ciclo de evaporación y condensación."
+            },
+            {
+              "number": "P20.2",
+              "chapter": 20,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 702,
+              "pdf_page": 725,
+              "focus": "Distingue procesos mecánicos reversibles e irreversibles."
+            },
+            {
+              "number": "P20.3",
+              "chapter": 20,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 702,
+              "pdf_page": 725,
+              "focus": "Identifica fuentes de irreversibilidad en un motor de combustión."
+            },
+            {
+              "number": "P20.4",
+              "chapter": 20,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 702,
+              "pdf_page": 725,
+              "focus": "Compara efectos térmicos de un refrigerador abierto y una hielera."
+            },
+            {
+              "number": "P20.5",
+              "chapter": 20,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 702,
+              "pdf_page": 725,
+              "focus": "Evalúa un ciclo de producción y combustión de hidrógeno."
+            },
+            {
+              "number": "P20.6",
+              "chapter": 20,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 702,
+              "pdf_page": 725,
+              "focus": "Examina las restricciones de conversión entre calor y trabajo."
+            },
+            {
+              "number": "P20.7",
+              "chapter": 20,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 702,
+              "pdf_page": 725,
+              "focus": "Relaciona selección de velocidades moleculares y segunda ley."
+            },
+            {
+              "number": "P20.8",
+              "chapter": 20,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 702,
+              "pdf_page": 725,
+              "focus": "Identifica el fallo energético de un motor y generador autoalimentados."
+            },
+            {
+              "number": "P20.9",
+              "chapter": 20,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 702,
+              "pdf_page": 725,
+              "focus": "Interpreta enfriamiento evaporativo mediante la segunda ley."
+            },
+            {
+              "number": "P20.10",
+              "chapter": 20,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 702,
+              "pdf_page": 725,
+              "focus": "Compara las trayectorias de los ciclos Otto y Carnot."
+            },
+            {
+              "number": "P20.11",
+              "chapter": 20,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 702,
+              "pdf_page": 725,
+              "focus": "Explica la utilidad del límite ideal de eficiencia."
+            },
+            {
+              "number": "P20.12",
+              "chapter": 20,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 702,
+              "pdf_page": 725,
+              "focus": "Relaciona diferencia de temperaturas y trabajo requerido por refrigeración."
+            },
+            {
+              "number": "P20.13",
+              "chapter": 20,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 702,
+              "pdf_page": 725,
+              "focus": "Interpreta casos límite de eficiencia de Carnot."
+            },
+            {
+              "number": "P20.14",
+              "chapter": 20,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 702,
+              "pdf_page": 725,
+              "focus": "Distingue ausencia de fricción y conversión completa de calor en trabajo."
+            },
+            {
+              "number": "P20.15",
+              "chapter": 20,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 702,
+              "pdf_page": 725,
+              "focus": "Relaciona temperatura ambiental y consumo de un refrigerador."
+            },
+            {
+              "number": "P20.16",
+              "chapter": 20,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 702,
+              "pdf_page": 725,
+              "focus": "Verifica el balance energético de un refrigerador de Carnot."
+            },
+            {
+              "number": "P20.17",
+              "chapter": 20,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 703,
+              "pdf_page": 726,
+              "focus": "Relaciona irreversibilidad y crecimiento de entropía en distintos procesos."
+            },
+            {
+              "number": "P20.18",
+              "chapter": 20,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 703,
+              "pdf_page": 726,
+              "focus": "Explica por qué una expansión libre requiere una trayectoria reversible auxiliar."
+            },
+            {
+              "number": "P20.19",
+              "chapter": 20,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 703,
+              "pdf_page": 726,
+              "focus": "Analiza la entropía asociada al intercambio radiativo entre Sol y Tierra."
+            },
+            {
+              "number": "P20.20",
+              "chapter": 20,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 703,
+              "pdf_page": 726,
+              "focus": "Interpreta los cambios de entropía al mezclar alimentos a distintas temperaturas."
+            },
+            {
+              "number": "P20.21",
+              "chapter": 20,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 703,
+              "pdf_page": 726,
+              "focus": "Contrasta inversión temporal con conservación y segunda ley."
+            },
+            {
+              "number": "P20.22",
+              "chapter": 20,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 703,
+              "pdf_page": 726,
+              "focus": "Explica por qué la evolución biológica es compatible con la segunda ley."
+            },
+            {
+              "number": "P20.23",
+              "chapter": 20,
+              "section_title": "Preguntas para análisis",
+              "category": "analysis",
+              "page": 703,
+              "pdf_page": 726,
+              "focus": "Analiza orden biológico y suministro energético durante el crecimiento vegetal."
+            }
+          ]
+        },
+        {
+          "title": "Sección 20.2 Máquinas térmicas",
+          "category": "section",
+          "exercises": [
+            {
+              "number": "20.1",
+              "chapter": 20,
+              "section_title": "Sección 20.2 Máquinas térmicas",
+              "category": "section",
+              "page": 703,
+              "pdf_page": 726,
+              "focus": "Determina aporte de calor y eficiencia de un motor a partir de su balance."
+            },
+            {
+              "number": "20.2",
+              "chapter": 20,
+              "section_title": "Sección 20.2 Máquinas térmicas",
+              "category": "section",
+              "page": 703,
+              "pdf_page": 726,
+              "focus": "Calcula trabajo útil y eficiencia de un motor con calores conocidos."
+            },
+            {
+              "number": "20.3",
+              "chapter": 20,
+              "section_title": "Sección 20.2 Máquinas térmicas",
+              "category": "section",
+              "page": 703,
+              "pdf_page": 726,
+              "focus": "Relaciona consumo de combustible, potencia y eficiencia de un motor."
+            },
+            {
+              "number": "20.4",
+              "chapter": 20,
+              "section_title": "Sección 20.2 Máquinas térmicas",
+              "category": "section",
+              "page": 703,
+              "pdf_page": 726,
+              "focus": "Calcula flujos de calor de un motor con potencia y eficiencia conocidas."
+            },
+            {
+              "number": "20.5",
+              "chapter": 20,
+              "section_title": "Sección 20.2 Máquinas térmicas",
+              "category": "section",
+              "page": 703,
+              "pdf_page": 726,
+              "focus": "Obtiene eficiencia y calor rechazado de una central nuclear."
+            }
+          ]
+        },
+        {
+          "title": "Sección 20.3 Motores de combustión interna",
+          "category": "section",
+          "exercises": [
+            {
+              "number": "20.6",
+              "chapter": 20,
+              "section_title": "Sección 20.3 Motores de combustión interna",
+              "category": "section",
+              "page": 703,
+              "pdf_page": 726,
+              "focus": "Relaciona compresión del ciclo Otto, eficiencia y calor rechazado."
+            },
+            {
+              "number": "20.7",
+              "chapter": 20,
+              "section_title": "Sección 20.3 Motores de combustión interna",
+              "category": "section",
+              "page": 703,
+              "pdf_page": 726,
+              "focus": "Determina la compresión requerida para una eficiencia Otto dada."
+            },
+            {
+              "number": "20.8",
+              "chapter": 20,
+              "section_title": "Sección 20.3 Motores de combustión interna",
+              "category": "section",
+              "page": 703,
+              "pdf_page": 726,
+              "focus": "Compara eficiencias ideales de motores con distintas compresiones."
+            }
+          ]
+        },
+        {
+          "title": "Sección 20.4 Refrigeradores",
+          "category": "section",
+          "exercises": [
+            {
+              "number": "20.9",
+              "chapter": 20,
+              "section_title": "Sección 20.4 Refrigeradores",
+              "category": "section",
+              "page": 703,
+              "pdf_page": 726,
+              "focus": "Calcula trabajo y calor rechazado de un refrigerador."
+            },
+            {
+              "number": "20.10",
+              "chapter": 20,
+              "section_title": "Sección 20.4 Refrigeradores",
+              "category": "section",
+              "page": 703,
+              "pdf_page": 726,
+              "focus": "Relaciona potencia eléctrica y flujos térmicos en aire acondicionado."
+            },
+            {
+              "number": "20.11",
+              "chapter": 20,
+              "section_title": "Sección 20.4 Refrigeradores",
+              "category": "section",
+              "page": 703,
+              "pdf_page": 726,
+              "focus": "Determina consumo eléctrico y rendimiento de una unidad frigorífica."
+            },
+            {
+              "number": "20.12",
+              "chapter": 20,
+              "section_title": "Sección 20.4 Refrigeradores",
+              "category": "section",
+              "page": 703,
+              "pdf_page": 726,
+              "focus": "Combina producción de hielo y balance energético de un congelador."
+            }
+          ]
+        },
+        {
+          "title": "Sección 20.6 El ciclo de Carnot",
+          "category": "section",
+          "exercises": [
+            {
+              "number": "20.13",
+              "chapter": 20,
+              "section_title": "Sección 20.6 El ciclo de Carnot",
+              "category": "section",
+              "page": 703,
+              "pdf_page": 726,
+              "focus": "Obtiene trabajo, eficiencia y temperatura fría de un motor de Carnot."
+            },
+            {
+              "number": "20.14",
+              "chapter": 20,
+              "section_title": "Sección 20.6 El ciclo de Carnot",
+              "category": "section",
+              "page": 703,
+              "pdf_page": 726,
+              "focus": "Calcula el balance energético de Carnot entre dos temperaturas conocidas."
+            },
+            {
+              "number": "20.15",
+              "chapter": 20,
+              "section_title": "Sección 20.6 El ciclo de Carnot",
+              "category": "section",
+              "page": 703,
+              "pdf_page": 726,
+              "focus": "Infiere aporte de calor y temperatura caliente desde trabajo y eficiencia."
+            },
+            {
+              "number": "20.16",
+              "chapter": 20,
+              "section_title": "Sección 20.6 El ciclo de Carnot",
+              "category": "section",
+              "page": 703,
+              "pdf_page": 726,
+              "focus": "Calcula energía requerida y calor expulsado al fabricar hielo reversiblemente."
+            },
+            {
+              "number": "20.17",
+              "chapter": 20,
+              "section_title": "Sección 20.6 El ciclo de Carnot",
+              "category": "section",
+              "page": 704,
+              "pdf_page": 727,
+              "focus": "Determina potencia y rendimiento de un refrigerador de Carnot."
+            },
+            {
+              "number": "20.18",
+              "chapter": 20,
+              "section_title": "Sección 20.6 El ciclo de Carnot",
+              "category": "section",
+              "page": 704,
+              "pdf_page": 727,
+              "focus": "Clasifica un dispositivo reversible como motor o refrigerador según sus fuentes."
+            },
+            {
+              "number": "20.19",
+              "chapter": 20,
+              "section_title": "Sección 20.6 El ciclo de Carnot",
+              "category": "section",
+              "page": 704,
+              "pdf_page": 727,
+              "focus": "Estima consumo y capacidad máxima de congelación de un aparato."
+            },
+            {
+              "number": "20.20",
+              "chapter": 20,
+              "section_title": "Sección 20.6 El ciclo de Carnot",
+              "category": "section",
+              "page": 704,
+              "pdf_page": 727,
+              "focus": "Relaciona trabajo de Carnot con elevación de una carga."
+            },
+            {
+              "number": "20.21",
+              "chapter": 20,
+              "section_title": "Sección 20.6 El ciclo de Carnot",
+              "category": "section",
+              "page": 704,
+              "pdf_page": 727,
+              "focus": "Calcula el trabajo de Carnot a partir de eficiencia y calor rechazado."
+            },
+            {
+              "number": "20.22",
+              "chapter": 20,
+              "section_title": "Sección 20.6 El ciclo de Carnot",
+              "category": "section",
+              "page": 704,
+              "pdf_page": 727,
+              "focus": "Deduce trabajo útil mediante el hielo fundido en la fuente fría."
+            },
+            {
+              "number": "20.23",
+              "chapter": 20,
+              "section_title": "Sección 20.6 El ciclo de Carnot",
+              "category": "section",
+              "page": 704,
+              "pdf_page": 727,
+              "focus": "Calcula la potencia máxima de una máquina entre dos fuentes."
+            },
+            {
+              "number": "20.24",
+              "chapter": 20,
+              "section_title": "Sección 20.6 El ciclo de Carnot",
+              "category": "section",
+              "page": 704,
+              "pdf_page": 727,
+              "focus": "Relaciona eficiencia de Carnot y rendimiento frigorífico entre iguales fuentes."
+            }
+          ]
+        },
+        {
+          "title": "Sección 20.7 Entropía",
+          "category": "section",
+          "exercises": [
+            {
+              "number": "20.25",
+              "chapter": 20,
+              "section_title": "Sección 20.7 Entropía",
+              "category": "section",
+              "page": 704,
+              "pdf_page": 727,
+              "focus": "Calcula entropías de fusión y de la fuente que suministra calor."
+            },
+            {
+              "number": "20.26",
+              "chapter": 20,
+              "section_title": "Sección 20.7 Entropía",
+              "category": "section",
+              "page": 704,
+              "pdf_page": 727,
+              "focus": "Calcula equilibrio y generación de entropía al mezclar agua a distintas temperaturas."
+            },
+            {
+              "number": "20.27",
+              "chapter": 20,
+              "section_title": "Sección 20.7 Entropía",
+              "category": "section",
+              "page": 704,
+              "pdf_page": 727,
+              "focus": "Evalúa irreversibilidad y entropía total durante fusión en una habitación."
+            },
+            {
+              "number": "20.28",
+              "chapter": 20,
+              "section_title": "Sección 20.7 Entropía",
+              "category": "section",
+              "page": 704,
+              "pdf_page": 727,
+              "focus": "Calcula cambios de entropía del agua enfriada y del ambiente."
+            },
+            {
+              "number": "20.29",
+              "chapter": 20,
+              "section_title": "Sección 20.7 Entropía",
+              "category": "section",
+              "page": 704,
+              "pdf_page": 727,
+              "focus": "Obtiene el cambio de entropía en una compresión isotérmica reversible."
+            },
+            {
+              "number": "20.30",
+              "chapter": 20,
+              "section_title": "Sección 20.7 Entropía",
+              "category": "section",
+              "page": 704,
+              "pdf_page": 727,
+              "focus": "Calcula la entropía perdida por helio al condensarse."
+            },
+            {
+              "number": "20.31",
+              "chapter": 20,
+              "section_title": "Sección 20.7 Entropía",
+              "category": "section",
+              "page": 704,
+              "pdf_page": 727,
+              "focus": "Compara cambios de entropía en fusión y vaporización del agua."
+            },
+            {
+              "number": "20.32",
+              "chapter": 20,
+              "section_title": "Sección 20.7 Entropía",
+              "category": "section",
+              "page": 704,
+              "pdf_page": 727,
+              "focus": "Contrasta entropías molares de vaporización de varias sustancias."
+            },
+            {
+              "number": "20.33",
+              "chapter": 20,
+              "section_title": "Sección 20.7 Entropía",
+              "category": "section",
+              "page": 704,
+              "pdf_page": 727,
+              "focus": "Analiza entropías del galio y de la mano durante la fusión."
+            }
+          ]
+        },
+        {
+          "title": "Sección 20.8 Interpretación microscópica de la entropía",
+          "category": "section",
+          "exercises": [
+            {
+              "number": "20.34",
+              "chapter": 20,
+              "section_title": "Sección 20.8 Interpretación microscópica de la entropía",
+              "category": "section",
+              "page": 704,
+              "pdf_page": 727,
+              "focus": "Relaciona mezcla de gases, multiplicidad y probabilidad microscópica."
+            },
+            {
+              "number": "20.35",
+              "chapter": 20,
+              "section_title": "Sección 20.8 Interpretación microscópica de la entropía",
+              "category": "section",
+              "page": 704,
+              "pdf_page": 727,
+              "focus": "Compara cálculos microscópico y macroscópico de entropía en expansión isotérmica."
+            },
+            {
+              "number": "20.36",
+              "chapter": 20,
+              "section_title": "Sección 20.8 Interpretación microscópica de la entropía",
+              "category": "section",
+              "page": 705,
+              "pdf_page": 728,
+              "focus": "Calcula la entropía generada al liberarse gas en un recinto evacuado."
+            }
+          ]
+        },
+        {
+          "title": "Problemas",
+          "category": "general",
+          "exercises": [
+            {
+              "number": "20.37",
+              "chapter": 20,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 705,
+              "pdf_page": 728,
+              "focus": "Compara ciclos de Carnot al modificar la temperatura de la fuente fría."
+            },
+            {
+              "number": "20.38",
+              "chapter": 20,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 705,
+              "pdf_page": 728,
+              "focus": "Dimensiona una máquina de Carnot y su efecto sobre una fuente con hielo."
+            },
+            {
+              "number": "20.39",
+              "chapter": 20,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 705,
+              "pdf_page": 728,
+              "focus": "Determina cambios de temperaturas para mejorar la eficiencia de Carnot."
+            },
+            {
+              "number": "20.40",
+              "chapter": 20,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 705,
+              "pdf_page": 728,
+              "focus": "Evalúa balances y eficiencia de un ciclo con una expansión adiabática."
+            },
+            {
+              "number": "20.41",
+              "chapter": 20,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 705,
+              "pdf_page": 728,
+              "focus": "Calcula el rendimiento de un ciclo con compresión isotérmica."
+            },
+            {
+              "number": "20.42",
+              "chapter": 20,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 705,
+              "pdf_page": 728,
+              "focus": "Compara calefacción mediante bomba reversible y resistencia eléctrica."
+            },
+            {
+              "number": "20.43",
+              "chapter": 20,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 705,
+              "pdf_page": 728,
+              "focus": "Calcula balances y eficiencia de un ciclo de helio con expansión isotérmica."
+            },
+            {
+              "number": "20.44",
+              "chapter": 20,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 705,
+              "pdf_page": 728,
+              "focus": "Determina estados y eficiencia de una máquina de Carnot que eleva cargas."
+            },
+            {
+              "number": "20.45",
+              "chapter": 20,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 706,
+              "pdf_page": 729,
+              "focus": "Estima potencia térmica necesaria para aprovechar el gradiente oceánico."
+            },
+            {
+              "number": "20.46",
+              "chapter": 20,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 706,
+              "pdf_page": 729,
+              "focus": "Calcula eficiencia de un ciclo de gas diatómico representado gráficamente."
+            },
+            {
+              "number": "20.47",
+              "chapter": 20,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 706,
+              "pdf_page": 729,
+              "focus": "Analiza una secuencia cerrada de procesos de oxígeno ideal."
+            },
+            {
+              "number": "20.48",
+              "chapter": 20,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 706,
+              "pdf_page": 729,
+              "focus": "Calcula balances de un refrigerador a partir de estados del refrigerante."
+            },
+            {
+              "number": "20.49",
+              "chapter": 20,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 706,
+              "pdf_page": 729,
+              "focus": "Calcula calor, trabajo y eficiencia de un ciclo monoatómico con tramo rectilíneo."
+            },
+            {
+              "number": "20.50",
+              "chapter": 20,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 706,
+              "pdf_page": 729,
+              "focus": "Analiza regeneración y eficiencia en el ciclo Stirling."
+            },
+            {
+              "number": "20.51",
+              "chapter": 20,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 707,
+              "pdf_page": 730,
+              "focus": "Compara una máquina de Carnot con dos máquinas reversibles en cascada."
+            },
+            {
+              "number": "20.52",
+              "chapter": 20,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 707,
+              "pdf_page": 730,
+              "focus": "Relaciona generación eléctrica, consumo de carbón, calentamiento del río y entropía."
+            },
+            {
+              "number": "20.53",
+              "chapter": 20,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 707,
+              "pdf_page": 730,
+              "focus": "Calcula estados, balances y eficiencia de un motor Otto con geometría conocida."
+            },
+            {
+              "number": "20.54",
+              "chapter": 20,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 707,
+              "pdf_page": 730,
+              "focus": "Calcula flujos térmicos y producción total de entropía de un acondicionador."
+            },
+            {
+              "number": "20.55",
+              "chapter": 20,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 707,
+              "pdf_page": 730,
+              "focus": "Relaciona entropía generada y pérdida de trabajo disponible."
+            },
+            {
+              "number": "20.56",
+              "chapter": 20,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 707,
+              "pdf_page": 730,
+              "focus": "Relaciona potencia eólica con área barrida y velocidad del viento."
+            },
+            {
+              "number": "20.57",
+              "chapter": 20,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 707,
+              "pdf_page": 730,
+              "focus": "Compara el trabajo frigorífico requerido a distintas temperaturas exteriores."
+            },
+            {
+              "number": "20.58",
+              "chapter": 20,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 707,
+              "pdf_page": 730,
+              "focus": "Calcula equilibrio y generación de entropía al mezclar hielo frío y agua caliente."
+            },
+            {
+              "number": "20.59",
+              "chapter": 20,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 707,
+              "pdf_page": 730,
+              "focus": "Calcula cambios de entropía de las etapas y del ciclo Otto."
+            },
+            {
+              "number": "20.60",
+              "chapter": 20,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 708,
+              "pdf_page": 731,
+              "focus": "Interpreta áreas en diagramas temperatura-entropía para ciclos reversibles."
+            },
+            {
+              "number": "20.61",
+              "chapter": 20,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 708,
+              "pdf_page": 731,
+              "focus": "Calcula la entropía producida por conducción entre fuentes térmicas."
+            },
+            {
+              "number": "20.62",
+              "chapter": 20,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 708,
+              "pdf_page": 731,
+              "focus": "Calcula entropías del agua y del calentador durante calentamiento irreversible."
+            },
+            {
+              "number": "20.63",
+              "chapter": 20,
+              "section_title": "Problemas",
+              "category": "general",
+              "page": 708,
+              "pdf_page": 731,
+              "focus": "Relaciona equilibrio térmico y máximo de entropía de dos cuerpos."
+            }
+          ]
+        },
+        {
+          "title": "Problema de desafío",
+          "category": "challenge",
+          "exercises": [
+            {
+              "number": "20.64",
+              "chapter": 20,
+              "section_title": "Problema de desafío",
+              "category": "challenge",
+              "page": 708,
+              "pdf_page": 731,
+              "focus": "Deduce y evalúa la eficiencia de un ciclo Diesel."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Fuente: Sears y Zemansky, Física universitaria, volumen 1, 12.ª edición en español; PDF local Fisica Universitaria – Sears – Zemansky – 12ava Edicion ( PDFDrive ).pdf. Se cotejaron investigacion/sears.txt y la extracción directa del original.",
+    "page es la página impresa donde empieza el ejercicio; pdf_page es la página del archivo contando desde 1. Correspondencia confirmada: pdf_page = page + 23. Las continuaciones no generan otra entrada.",
+    "459 identificadores únicos: capítulo 17, 28 preguntas + 78 ejercicios + 43 problemas generales + 6 desafíos; capítulo 18, 32 + 53 + 37 + 4; capítulo 19, 22 + 39 + 28 + 2; capítulo 20, 23 + 36 + 27 + 1.",
+    "Verificación visual de aperturas, encabezados y límites: PDF 623–628, 631–632, 660–664, 667–668, 690–693, 695, 725–728 y 730–731. Impresas 600–609, 637–645, 667–672 y 702–708 delimitan las colecciones respectivas.",
+    "Preguntas para análisis conservan P en el identificador. El rótulo general PROBLEMAS que precede a las preguntas no equivale a la subsección Problemas. Referencias a números dentro de los enunciados y pies de figura no son ejercicios adicionales.",
+    "La extracción raw repite referencias como 17.92, 18.24, 19.30, 19.31, 20.26 y 20.27; se excluyeron esas apariciones referenciales. 17.66 se verificó visualmente en impresa 604/PDF 627 y se incorporó pese a su separación defectuosa en el texto.",
+    "Las secciones 19.2–19.3 comparten encabezado y ejercicios 19.1–7; las secciones 19.5–19.7 comparten encabezado y ejercicios 19.20–31. No existe una subdivisión impresa más fina para esos bloques.",
+    "El asterisco opcional del libro no pertenece al identificador: aparece en P18.26–27, en sección 18.5 y ejercicios 18.46–49, y en sección 20.8 y ejercicios 20.34–36.",
+    "No hay bloque propio de ejercicios para 17.1, 19.1, 20.1 ni 20.5. Su cobertura conceptual debe localizarse en preguntas u otros bloques por contenido, sin inventar una numeración propia.",
+    "Los focus son descripciones breves redactadas para este catálogo, no enunciados ni soluciones. No corrigen silenciosamente los datos numéricos del original.",
+    "Los problemas generales conservan category=general aunque su contenido permita una reserva pedagógica en el plan. Los desafíos y las preguntas no completan los cupos de problemas generales.",
+    "El plan sears-plan-thermal.json es una propuesta de reservas exclusivas entre clases 20–25, no una reclasificación del libro. available indica el tamaño del conjunto pertinente identificado antes del reparto; numbers contiene la reserva efectiva. Las notas especifican reservas competidoras y déficits.",
+    "Entropía: generales pertinentes verificados 20.52, 20.54, 20.55 y 20.58–63, nueve en total; falta uno para diez en clase 24. 20.52 incluye entropía del río en el inciso final. No se añadió 20.56, cuyo foco es potencia eólica.",
+    "La numeración de capítulo 14 y las clases 18–19 quedan fuera de esta auditoría.",
+    "Disponibilidad original, capítulo 17, Preguntas para análisis: 28 entradas (P17.1–P17.28); permite 2 grupo(s) completo(s) de diez sin repetición dentro del bloque.",
+    "Disponibilidad original, capítulo 17, Sección 17.2 Termómetros y escalas de temperatura: 7 entradas (17.1–17.7); faltan 3 para diez dentro de este bloque.",
+    "Disponibilidad original, capítulo 17, Sección 17.3 Termómetros de gas y la escala Kelvin: 8 entradas (17.8–17.15); faltan 2 para diez dentro de este bloque.",
+    "Disponibilidad original, capítulo 17, Sección 17.4 Expansión térmica: 17 entradas (17.16–17.32); permite 1 grupo(s) completo(s) de diez sin repetición dentro del bloque.",
+    "Disponibilidad original, capítulo 17, Sección 17.5 Cantidad de calor: 11 entradas (17.33–17.43); permite 1 grupo(s) completo(s) de diez sin repetición dentro del bloque.",
+    "Disponibilidad original, capítulo 17, Sección 17.6 Calorimetría y cambios de fase: 20 entradas (17.44–17.63); permite 2 grupo(s) completo(s) de diez sin repetición dentro del bloque.",
+    "Disponibilidad original, capítulo 17, Sección 17.7 Mecanismos de transferencia de calor: 15 entradas (17.64–17.78); permite 1 grupo(s) completo(s) de diez sin repetición dentro del bloque.",
+    "Disponibilidad original, capítulo 17, Problemas: 43 entradas (17.79–17.121); permite 4 grupo(s) completo(s) de diez sin repetición dentro del bloque.",
+    "Disponibilidad original, capítulo 17, Problemas de desafío: 6 entradas (17.122–17.127); faltan 4 para diez dentro de este bloque.",
+    "Disponibilidad original, capítulo 18, Preguntas para análisis: 32 entradas (P18.1–P18.32); permite 3 grupo(s) completo(s) de diez sin repetición dentro del bloque.",
+    "Disponibilidad original, capítulo 18, Sección 18.1 Ecuaciones de estado: 21 entradas (18.1–18.21); permite 2 grupo(s) completo(s) de diez sin repetición dentro del bloque.",
+    "Disponibilidad original, capítulo 18, Sección 18.2 Propiedades moleculares de la materia: 8 entradas (18.22–18.29); faltan 2 para diez dentro de este bloque.",
+    "Disponibilidad original, capítulo 18, Sección 18.3 Modelo cinético-molecular del gas ideal: 11 entradas (18.30–18.40); permite 1 grupo(s) completo(s) de diez sin repetición dentro del bloque.",
+    "Disponibilidad original, capítulo 18, Sección 18.4 Capacidades caloríficas: 5 entradas (18.41–18.45); faltan 5 para diez dentro de este bloque.",
+    "Disponibilidad original, capítulo 18, Sección 18.5 Rapideces moleculares: 4 entradas (18.46–18.49); faltan 6 para diez dentro de este bloque.",
+    "Disponibilidad original, capítulo 18, Sección 18.6 Fases de la materia: 4 entradas (18.50–18.53); faltan 6 para diez dentro de este bloque.",
+    "Disponibilidad original, capítulo 18, Problemas: 37 entradas (18.54–18.90); permite 3 grupo(s) completo(s) de diez sin repetición dentro del bloque.",
+    "Disponibilidad original, capítulo 18, Problemas de desafío: 4 entradas (18.91–18.94); faltan 6 para diez dentro de este bloque.",
+    "Disponibilidad original, capítulo 19, Preguntas para análisis: 22 entradas (P19.1–P19.22); permite 2 grupo(s) completo(s) de diez sin repetición dentro del bloque.",
+    "Disponibilidad original, capítulo 19, Sección 19.2 Trabajo realizado al cambiar el volumen y Sección 19.3 Trayectoria entre estados termodinámicos: 7 entradas (19.1–19.7); faltan 3 para diez dentro de este bloque.",
+    "Disponibilidad original, capítulo 19, Sección 19.4 Energía interna y la primera ley de la termodinámica: 12 entradas (19.8–19.19); permite 1 grupo(s) completo(s) de diez sin repetición dentro del bloque.",
+    "Disponibilidad original, capítulo 19, Sección 19.5 Tipos de procesos termodinámicos; Sección 19.6 Energía interna del gas ideal, y Sección 19.7 Capacidad calorífica del gas ideal: 12 entradas (19.20–19.31); permite 1 grupo(s) completo(s) de diez sin repetición dentro del bloque.",
+    "Disponibilidad original, capítulo 19, Sección 19.8 Proceso adiabático para el gas ideal: 8 entradas (19.32–19.39); faltan 2 para diez dentro de este bloque.",
+    "Disponibilidad original, capítulo 19, Problemas: 28 entradas (19.40–19.67); permite 2 grupo(s) completo(s) de diez sin repetición dentro del bloque.",
+    "Disponibilidad original, capítulo 19, Problemas de desafío: 2 entradas (19.68–19.69); faltan 8 para diez dentro de este bloque.",
+    "Disponibilidad original, capítulo 20, Preguntas para análisis: 23 entradas (P20.1–P20.23); permite 2 grupo(s) completo(s) de diez sin repetición dentro del bloque.",
+    "Disponibilidad original, capítulo 20, Sección 20.2 Máquinas térmicas: 5 entradas (20.1–20.5); faltan 5 para diez dentro de este bloque.",
+    "Disponibilidad original, capítulo 20, Sección 20.3 Motores de combustión interna: 3 entradas (20.6–20.8); faltan 7 para diez dentro de este bloque.",
+    "Disponibilidad original, capítulo 20, Sección 20.4 Refrigeradores: 4 entradas (20.9–20.12); faltan 6 para diez dentro de este bloque.",
+    "Disponibilidad original, capítulo 20, Sección 20.6 El ciclo de Carnot: 12 entradas (20.13–20.24); permite 1 grupo(s) completo(s) de diez sin repetición dentro del bloque.",
+    "Disponibilidad original, capítulo 20, Sección 20.7 Entropía: 9 entradas (20.25–20.33); faltan 1 para diez dentro de este bloque.",
+    "Disponibilidad original, capítulo 20, Sección 20.8 Interpretación microscópica de la entropía: 3 entradas (20.34–20.36); faltan 7 para diez dentro de este bloque.",
+    "Disponibilidad original, capítulo 20, Problemas: 27 entradas (20.37–20.63); permite 2 grupo(s) completo(s) de diez sin repetición dentro del bloque.",
+    "Disponibilidad original, capítulo 20, Problema de desafío: 1 entradas (20.64–20.64); faltan 9 para diez dentro de este bloque.",
+    "Reparto exclusivo de generales: clase 20, 17.79 y 18.55–62 y 18.65; clase 21, 17.94–96, 17.98–99 y 17.102–106; clase 22, 17.97, 17.100, 18.80–83 y 19.40–43; clase 23, 20.37–46; clase 24, 20.52, 20.54–55 y 20.58–63; clase 25, 19.58–67. Cantidades: 10, 10, 10, 10, 9 y 10.",
+    "El usuario autorizó completar déficits con ejercicios propios identificados y con solución; esos suplementos no forman parte de este catálogo de Sears ni se generan en esta auditoría. El plan especifica déficit de cada grupo y distingue reservas de disponibilidad original."
+  ]
+}

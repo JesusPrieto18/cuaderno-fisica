@@ -1,0 +1,639 @@
+{
+  "sources": [
+    {
+      "title": "OpenStax: Física universitaria volumen 1",
+      "url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-1/pages/14-introduccion",
+      "sections_reviewed": [
+        {
+          "title": "14.1 Fluidos, densidad y presión",
+          "url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-1/pages/14-1-fluidos-densidad-y-presion",
+          "findings": [
+            "Distingue densidad media y local; deduce el gradiente hidrostático mediante un elemento de fluido.",
+            "Incluye vasos comunicantes y atmósfera ideal isotérmica; esta última coincide con el modelo ya explicado en clase."
+          ],
+          "class_numbers": [
+            18
+          ],
+          "suggestion": "Conservar deducción local y añadir una pregunta sobre la presión a igual altura en recipientes de distinta forma; explicitar fluido conectado, reposo y misma presión superficial."
+        },
+        {
+          "title": "14.2 Medir la presión",
+          "url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-1/pages/14-2-medir-la-presion",
+          "findings": [
+            "Separa presión absoluta y manométrica y muestra lecturas positivas y negativas.",
+            "Relaciona manómetro, barómetro y columnas de líquidos de distinta densidad."
+          ],
+          "class_numbers": [
+            18
+          ],
+          "suggestion": "Añadir un caso de presión manométrica negativa con recorrido firmado; usar diferencia vertical, no longitud del tubo. Conectar con presión absoluta en gas ideal."
+        },
+        {
+          "title": "14.3 Principio de Pascal y la hidráulica",
+          "url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-1/pages/14-3-principio-de-pascal-y-la-hidraulica",
+          "findings": [
+            "Presenta transmisión del incremento de presión y relación fuerza/área en pistones."
+          ],
+          "class_numbers": [
+            18
+          ],
+          "suggestion": "El curso ya deduce fuerza y conservación del volumen desplazado. Enlazar esa deducción y pedir qué ocurre al duplicar el diámetro; no insertar otra explicación idéntica."
+        },
+        {
+          "title": "14.4 Principio de Arquímedes y flotabilidad",
+          "url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-1/pages/14-4-principio-de-arquimedes-y-flotabilidad",
+          "findings": [
+            "Deduce empuje a partir del fluido sustituido y relaciona flotación con densidad media.",
+            "Distingue volumen desplazado, fracción sumergida y peso aparente."
+          ],
+          "class_numbers": [
+            18,
+            19
+          ],
+          "suggestion": "Conservar el balance con fuerzas adicionales y el centro de empuje del curso. Una pregunta breve debe contrastar objeto suspendido y objeto flotando: solo en el segundo caso libre E=mg."
+        }
+      ],
+      "license": {
+        "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (CC BY-NC-SA 4.0), según condiciones y pie actuales",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "verified": true
+      }
+    },
+    {
+      "title": "OpenStax: Física universitaria volumen 2",
+      "url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/1-introduccion",
+      "sections_reviewed": [
+        {
+          "title": "1.1 Temperatura y equilibrio térmico",
+          "url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/1-1-temperatura-y-equilibrio-termico",
+          "findings": [
+            "La ley cero conecta equilibrio térmico y uso de un termómetro.",
+            "El instrumento mide su propia temperatura; el equilibrio permite asociarla a la del objeto."
+          ],
+          "class_numbers": [
+            20
+          ],
+          "suggestion": "Añadir esta última explicación al termómetro de gas; conservar la reconstrucción de clase 20 como inferencia identificada."
+        },
+        {
+          "title": "1.2 Termómetros y escalas de temperatura",
+          "url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/1-2-termometros-y-escalas-de-temperatura",
+          "findings": [
+            "Compara escalas y describe termómetros de gas a volumen constante."
+          ],
+          "class_numbers": [
+            20
+          ],
+          "suggestion": "Usar como lectura sobre instrumentos y conversiones. No reemplazar la actualización local BIPM/NIST del kelvin ni confundir 273,15 K con el punto triple."
+        },
+        {
+          "title": "1.3 Dilatación térmica",
+          "url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/1-3-dilatacion-termica",
+          "findings": [
+            "Desarrolla expansión lineal, superficial y volumétrica y añade tensión térmica."
+          ],
+          "class_numbers": [
+            20,
+            21
+          ],
+          "suggestion": "Conservar dilatación lineal como núcleo. Si se necesita el puente geométrico, deducir beta≈3alpha expandiendo (1+alpha ΔT)^3 a primer orden, solo para sólido isotrópico; no añadir tensión térmica al examen."
+        },
+        {
+          "title": "1.4 Transferencia de calor, calor específico y calorimetría",
+          "url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/1-4-transferencia-de-calor-calor-especifico-y-calorimetria",
+          "findings": [
+            "Distingue calor, temperatura y energía interna; presenta Joule, capacidad calorífica y balances calorimétricos."
+          ],
+          "class_numbers": [
+            21,
+            24
+          ],
+          "suggestion": "La distinción ya es correcta localmente. Priorizar una comprobación de frontera: incluir recipiente cuando tiene capacidad apreciable, y no llamar calor al trabajo de agitación."
+        },
+        {
+          "title": "1.5 Cambios de fase",
+          "url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/1-5-cambios-de-fase",
+          "findings": [
+            "Presenta curva de calentamiento por etapas, calor latente y dependencia de la fase con presión y temperatura."
+          ],
+          "class_numbers": [
+            21,
+            24
+          ],
+          "suggestion": "Proponer una curva T(Q) con fusión parcial; determinar la masa transformada antes de calcular una temperatura posterior. No exigir diagramas de fase completos."
+        },
+        {
+          "title": "1.6 Mecanismos de transferencia de calor",
+          "url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/1-6-mecanismos-de-transferencia-de-calor",
+          "findings": [
+            "Separa conducción, convección y radiación e incluye tasas de transferencia."
+          ],
+          "class_numbers": [],
+          "suggestion": "Solo consulta opcional para interpretar aislamiento y contacto. No incorporar cálculos de conducción o radiación al recorrido 18–25 sin evidencia del programa evaluado."
+        },
+        {
+          "title": "2.1 Modelo molecular de un gas ideal",
+          "url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/2-1-modelo-molecular-de-un-gas-ideal",
+          "findings": [
+            "Conecta leyes empíricas, moléculas, moles y ecuación de estado.",
+            "Incluye van der Waals como ampliación."
+          ],
+          "class_numbers": [
+            20,
+            21
+          ],
+          "suggestion": "Enlazar únicamente el núcleo ideal y el cambio N↔n. Mantener p absoluta y T en K; no añadir problemas de van der Waals."
+        },
+        {
+          "title": "2.2 Presión, temperatura y velocidad media cuadrática (rms)",
+          "url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/2-2-presion-temperatura-y-velocidad-media-cuadratica-rms",
+          "findings": [
+            "Relaciona impulso de choques, presión, energía traslacional y rapidez rms.",
+            "También desarrolla presión parcial y trayectoria libre media, fuera del foco inmediato."
+          ],
+          "class_numbers": [
+            20,
+            21
+          ],
+          "suggestion": "No repetir la deducción molecular completa. Añadir comparación a igual T: misma energía traslacional media, diferente rms para masas diferentes; excluir Dalton y camino libre medio del núcleo."
+        },
+        {
+          "title": "2.3 Capacidad calorífica y equipartición de energía",
+          "url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/2-3-capacidad-calorifica-y-equiparticion-de-energia",
+          "findings": [
+            "Relaciona términos cuadráticos activos con energía y capacidades; muestra variación con temperatura.",
+            "La sección también trata capacidad de sólidos."
+          ],
+          "class_numbers": [
+            22
+          ],
+          "suggestion": "Conservar f=3 y f≈5 con condiciones explícitas. Aclarar que un modo vibratorio armónico aporta dos términos cuadráticos cuando está activo; sin exigir teoría cuántica ni sólidos."
+        },
+        {
+          "title": "2.4 Distribución de las velocidades moleculares",
+          "url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/2-4-distribucion-de-las-velocidades-moleculares",
+          "findings": [
+            "Distingue rapidez más probable, media y rms y muestra el desplazamiento de la distribución con T."
+          ],
+          "class_numbers": [
+            21
+          ],
+          "suggestion": "El catálogo local ya incluye Maxwell y sus momentos. Mantenerlos como ampliación; en la clase basta recordar que rms no es velocidad de todas las partículas."
+        },
+        {
+          "title": "3.1 Sistemas termodinámicos",
+          "url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/3-1-sistemas-termodinamicos",
+          "findings": [
+            "Introduce frontera, entorno, equilibrio y ecuación de estado.",
+            "Cautela concreta: la versión española agrupa sistema aislado y cerrado como separado completamente, y describe abierto por intercambio de energía o materia. Esa clasificación no debe trasladarse al curso."
+          ],
+          "class_numbers": [
+            22,
+            25
+          ],
+          "suggestion": "Conservar: cerrado no intercambia materia pero puede energía; aislado no intercambia ninguna; abierto permite materia. Usar enlace con advertencia editorial si se recomienda la sección."
+        },
+        {
+          "title": "3.2 Trabajo, calor y energía interna",
+          "url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/3-2-trabajo-calor-y-energia-interna",
+          "findings": [
+            "Usa pistón y áreas bajo curvas p–V para explicar trabajo dependiente de trayectoria.",
+            "Separa energía interna de transferencias y condiciona la curva de estados al proceso cuasiestático."
+          ],
+          "class_numbers": [
+            20,
+            22,
+            25
+          ],
+          "suggestion": "Mantener W=integral p_ext dV y sustituir por presión del gas solo bajo equilibrio mecánico apropiado. No representar expansión libre como una curva real de equilibrio."
+        },
+        {
+          "title": "3.3 Primera ley de la termodinámica",
+          "url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/3-3-primera-ley-de-la-termodinamica",
+          "findings": [
+            "Usa calor entrante y trabajo realizado positivos y contrasta caminos con igual cambio de energía interna."
+          ],
+          "class_numbers": [
+            22,
+            25
+          ],
+          "suggestion": "La convención coincide con el curso. Añadir únicamente comprobación Q−W=ΔU por tramo y total; conservar el ejemplo local de caminos A/B."
+        },
+        {
+          "title": "3.4 Procesos termodinámicos",
+          "url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/3-4-procesos-termodinamicos",
+          "findings": [
+            "Distingue procesos cuasiestáticos y no cuasiestáticos, isotérmicos, adiabáticos y cíclicos.",
+            "Explica por qué cuasiestático no implica reversible si existe disipación."
+          ],
+          "class_numbers": [
+            22,
+            23,
+            25
+          ],
+          "suggestion": "Reforzar la pregunta de clasificación: lento no basta para reversible; adiabático no basta para isentrópico. Conectar con expansión libre ya presente."
+        },
+        {
+          "title": "3.5 Capacidades térmicas de un gas ideal",
+          "url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/3-5-capacidades-termicas-de-un-gas-ideal",
+          "findings": [
+            "Contrasta calentamiento con pistón fijo y móvil para obtener la diferencia entre capacidades."
+          ],
+          "class_numbers": [
+            22
+          ],
+          "suggestion": "Mayer ya está desarrollado en unified-22.json y derivations.py. Proponer barras energéticas a igual ΔT para visualizar qué parte adicional del calor realiza trabajo."
+        },
+        {
+          "title": "3.6 Procesos adiabáticos para un gas ideal",
+          "url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/3-6-procesos-adiabaticos-para-un-gas-ideal",
+          "findings": [
+            "Trata expansión libre y expansión adiabática cuasiestática y compara pendientes de adiabática e isoterma."
+          ],
+          "class_numbers": [
+            22,
+            25
+          ],
+          "suggestion": "Mantener las hipótesis locales para pV^gamma constante. Como comprobación breve, desde un mismo estado (dp/dV)_S=−gamma p/V frente a (dp/dV)_T=−p/V, solo gas ideal reversible y capacidades constantes."
+        },
+        {
+          "title": "4.1 Procesos reversibles e irreversibles",
+          "url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/4-1-procesos-reversibles-e-irreversibles",
+          "findings": [
+            "Usa expansión libre y flujo espontáneo de calor para introducir irreversibilidad y Clausius."
+          ],
+          "class_numbers": [
+            23
+          ],
+          "suggestion": "Enlazar el caso ya trabajado en clase 22: conservar energía no decide la dirección. No identificar reversibilidad con poder devolver solamente el sistema al estado inicial."
+        },
+        {
+          "title": "4.2 Máquinas térmicas",
+          "url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/4-2-maquinas-termicas",
+          "findings": [
+            "Representa dos depósitos y un dispositivo cíclico y calcula eficiencia.",
+            "Cambia a magnitudes positivas para calores y trabajo de máquinas."
+          ],
+          "class_numbers": [
+            23
+          ],
+          "suggestion": "Explicitar la traducción Q_neto=Q_h−Q_c al pasar de calor firmado a magnitudes. Ya existe localmente: evitar una segunda convención paralela."
+        },
+        {
+          "title": "4.3 Refrigeradores y bombas de calor",
+          "url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/4-3-refrigeradores-y-bombas-de-calor",
+          "findings": [
+            "Compara finalidad útil del refrigerador y de la bomba de calor."
+          ],
+          "class_numbers": [
+            23
+          ],
+          "suggestion": "Mantener COP_R=Q_c/W_entrada y COP_B=Q_h/W_entrada; deducir COP_B=COP_R+1 para el mismo ciclo. No adoptar la frase española que llama trabajo realizado por la sustancia al denominador del refrigerador."
+        },
+        {
+          "title": "4.4 Enunciados de la segunda ley de la termodinámica",
+          "url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/4-4-enunciados-de-la-segunda-ley-de-la-termodinamica",
+          "findings": [
+            "Compara máquinas imposibles y relaciona los enunciados mediante dispositivos acoplados.",
+            "La condición de ciclo y ausencia de otros efectos es esencial."
+          ],
+          "class_numbers": [
+            23,
+            24
+          ],
+          "suggestion": "Conservar la prueba local por balances de entropía. Añadir una pregunta sobre por qué una expansión isotérmica puede tener Q=W sin violar Kelvin–Planck: no completa un ciclo."
+        },
+        {
+          "title": "4.5 El ciclo de Carnot",
+          "url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/4-5-el-ciclo-de-carnot",
+          "findings": [
+            "Organiza cuatro procesos reversibles y relaciona áreas, calores, temperaturas y límites de rendimiento."
+          ],
+          "class_numbers": [
+            23
+          ],
+          "suggestion": "La cancelación de razones de volumen ya está en unified-23-25.json. Remitir a ella, preservar T absoluta y dos depósitos constantes; no agregar ciclos Otto o Diesel."
+        },
+        {
+          "title": "4.6 Entropía",
+          "url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/4-6-entropia",
+          "findings": [
+            "Construye cambios de entropía mediante intercambio reversible e independencia del camino.",
+            "Usa depósitos sucesivos y distingue variación del sistema y del universo."
+          ],
+          "class_numbers": [
+            24,
+            25
+          ],
+          "suggestion": "Mantener el camino reversible auxiliar aunque el proceso real sea irreversible. Proponer contraste libre/reversible con mismos extremos y balances separados del gas y entorno."
+        },
+        {
+          "title": "4.7 Entropía a escala microscópica",
+          "url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/4-7-entropia-a-escala-microscopica",
+          "findings": [
+            "Relaciona entropía con multiplicidad y desarrolla una interpretación estadística; también incluye expansión libre."
+          ],
+          "class_numbers": [],
+          "suggestion": "Consulta opcional. No convertir desorden en definición operativa ni exigir conteo de microestados o tercera ley para resolver las clases 24–25."
+        }
+      ],
+      "license": {
+        "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (CC BY-NC-SA 4.0), según condiciones y pie actuales",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "verified": true
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "area": "Orden y alcance",
+      "current": "course.py conserva clases 18–25: fluidos; flotación; temperatura/gas; cinética/calor; primera ley; máquinas; entropía; integración. SECTIONS enlaza temas y BRIDGE_AFTER identifica reconstrucciones.",
+      "gap": "OpenStax distribuye temperatura y calor antes de teoría cinética y primera ley; trasladar su orden rompería el recorrido de las clases.",
+      "proposal": "Usar referencias puntuales por clase y explicaciones cortas en los apartados existentes, sin cambiar orden ni atribuir material editorial a videos ausentes.",
+      "source_url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/1-1-temperatura-y-equilibrio-termico"
+    },
+    {
+      "area": "Hidrostática y medición",
+      "current": "Clase 18 deduce dp/dh=rho g, atmósfera exponencial y recorrido firmado. Catálogo hidrostatica incluye referencias absoluta/manométrica, barómetro y capas.",
+      "gap": "Hay figuras separadas; falta una comparación propuesta que conecte simultáneamente el recorrido geométrico y la evolución de p.",
+      "proposal": "Diagrama original manómetro más gráfica por tramos, con caso de gas por debajo de presión atmosférica. No repetir deducción general.",
+      "source_url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-1/pages/14-2-medir-la-presion"
+    },
+    {
+      "area": "Pascal y energía",
+      "current": "derivations.py ya obtiene A1s1=A2s2 y F1s1=F2s2; existen figuras pascal y recorridos.",
+      "gap": "La ganancia de fuerza puede recordarse sin reconocer el coste en desplazamiento.",
+      "proposal": "Enlazar figuras existentes y preguntar por el cambio al duplicar diámetro, aclarando pistones a igual altura y condiciones ideales. No requiere nueva fórmula.",
+      "source_url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-1/pages/14-3-principio-de-pascal-y-la-hidraulica"
+    },
+    {
+      "area": "Empuje y flotación",
+      "current": "Clases 18–19 explican fluido desplazado, centro de empuje, iceberg, bloque en dos líquidos, varilla e hielo/moneda.",
+      "gap": "No falta contenido fundamental de OpenStax; hace falta seleccionar el balance correcto antes de usar fracción sumergida.",
+      "proposal": "Pregunta breve que compare suspensión por cable, flotación libre y cuerpo totalmente sumergido; conservar condiciones de fuerzas adicionales.",
+      "source_url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-1/pages/14-4-principio-de-arquimedes-y-flotabilidad"
+    },
+    {
+      "area": "Temperatura y licencia histórica de las escalas",
+      "current": "Clases 20–21 y reconstrucción identificada distinguen escalas, punto triple y kelvin actualizado con BIPM/NIST.",
+      "gap": "Un enlace externo genérico podría deshacer las correcciones históricas locales.",
+      "proposal": "Enlazar 1.1 y 1.2 como apoyo instrumental; conservar explícita la actualización vigente del curso.",
+      "source_url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/1-2-termometros-y-escalas-de-temperatura"
+    },
+    {
+      "area": "Calorimetría y fase",
+      "current": "Clase 21 separa mcΔT y mL; catálogo calor incluye capacidad del recipiente, masa transformada y verificación de transiciones.",
+      "gap": "Conviene hacer visible la fusión incompleta; no es ausencia de la fórmula sino de una comparación integrada propuesta.",
+      "proposal": "Curva T(Q) y tres balances de masa en la meseta, antes de permitir calcular calentamiento posterior.",
+      "source_url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/1-5-cambios-de-fase"
+    },
+    {
+      "area": "Cinética y equipartición",
+      "current": "Clases 20–22 deducen impulso, isotropía, rms y modos; catálogo cinetica ya contiene Maxwell, momentos y demostración gaussiana.",
+      "gap": "El catálogo supera lo necesario para el recorrido principal; importar todo el capítulo aumentaría esa carga.",
+      "proposal": "Conservar comparación de masas a igual T y advertencia de modos activos. Dejar distribución completa, sólidos, van der Waals y camino libre medio como ampliación.",
+      "source_url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/2-2-presion-temperatura-y-velocidad-media-cuadratica-rms"
+    },
+    {
+      "area": "Frontera y terminología",
+      "current": "unified-22.json explicita sistema cerrado, energía macroscópica y trabajo; clase 25 separa cámaras y conjunto.",
+      "gap": "La traducción oficial 3.1 confunde cerrado/aislado y describe abierto como intercambio de energía o materia.",
+      "proposal": "No adoptar esa taxonomía. Cerrado: no materia, sí posible energía. Aislado: ni materia ni energía. Abierto: permite materia. Acompañar enlace con cautela editorial.",
+      "source_url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/3-1-sistemas-termodinamicos"
+    },
+    {
+      "area": "Trabajo y primera ley",
+      "current": "Clases 20,22,25 y unified-22.json distinguen p_ext y presión del gas; comparan rutas con igual ΔU.",
+      "gap": "No falta deducción. Una gráfica de equilibrio aplicada a expansión libre induciría un error.",
+      "proposal": "Mantener integral con presión resistente real; curva p(V) del gas solo cuando representa estados y presión de frontera apropiados. Conservar U función de estado y Q,W transferencias.",
+      "source_url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/3-2-trabajo-calor-y-energia-interna"
+    },
+    {
+      "area": "Capacidades y adiabáticas",
+      "current": "Mayer y pV^gamma están deducidas con condiciones en unified-22.json y derivations.py.",
+      "gap": "Puede fortalecerse interpretación de Cp−Cv sin agregar álgebra duplicada.",
+      "proposal": "Comparar igual ΔT en volumen fijo y presión fija mediante barras Q,ΔU,W. Añadir solo como comprobación la razón gamma entre pendientes adiabática e isoterma.",
+      "source_url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/3-5-capacidades-termicas-de-un-gas-ideal"
+    },
+    {
+      "area": "Máquinas y segunda ley",
+      "current": "Clase 23, unified-23-25.json y catálogo entropia contienen balances, COP, Carnot y cancelación de razones de volumen.",
+      "gap": "Hay riesgo de mezclar calores firmados y magnitudes positivas al seguir otra fuente.",
+      "proposal": "Usar una sola notación, explicitar signos al entrar a máquinas y conservar el significado de trabajo de entrada del refrigerador. No duplicar el ciclo.",
+      "source_url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/4-3-refrigeradores-y-bombas-de-calor"
+    },
+    {
+      "area": "Entropía y camino auxiliar",
+      "current": "Clase 24 ya obtiene nR ln(Vf/Vi) para expansión libre y distingue entorno; clase 25 incluye cambios de temperatura y volumen. Catálogo ofrece balance y Clausius.",
+      "gap": "La explicación está completa, pero un contraste visual simultáneo ayuda a evitar ΔS=Q_real/T.",
+      "proposal": "Figura original con dos realizaciones y mismos extremos: iguales ΔSgas, distintos ΔSentorno y ΔStotal. Preservar el camino reversible ficticio de cálculo.",
+      "source_url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/4-6-entropia"
+    }
+  ],
+  "implementation": [
+    {
+      "type": "alcance_y_evidencia",
+      "status": "Revisión y propuestas; no se modificó el curso",
+      "date": "2026-12-07",
+      "navigation": "Se abrieron ambas introducciones, las introducciones de capítulos 2–4, las 27 secciones registradas y los enlaces de licencia. Lectura mediante web oficial y solicitudes HTTP concurrentes con BeautifulSoup; las secciones respondieron HTTP 200. Se inspeccionaron cuerpo, estructura y pies de figuras; no se descargaron ni reutilizaron imágenes. No fue necesaria sesión de navegador.",
+      "local_files_reviewed": [
+        "plataforma/content/course.py",
+        "conocimiento/base-conocimiento.json",
+        "plataforma/content/unified-18-19.json",
+        "plataforma/content/unified-20-21.json",
+        "plataforma/content/unified-22.json",
+        "plataforma/content/unified-23-25.json",
+        "plataforma/content/section-guides.json",
+        "plataforma/content/derivations.py",
+        "plataforma/content/diagrams.py",
+        "plataforma/content/course_diagrams.py",
+        "plataforma/dist/modulos/hidrostatica.json",
+        "plataforma/dist/modulos/calor.json",
+        "plataforma/dist/modulos/cinetica.json",
+        "plataforma/dist/modulos/entropia.json"
+      ],
+      "local_root": "/home/sondeluz/Documentos/fisica/cuaderno-fisica",
+      "limits": [
+        "Los catálogos consultados son los JSON distribuidos existentes, junto con los archivos de selección e integración; no se reconstruyó el sitio.",
+        "Lectura focalizada en conceptos, deducciones, hipótesis y figuras pertinentes; no auditoría exhaustiva de todos los problemas, tablas numéricas o erratas de los libros.",
+        "La correspondencia al examen se limita a clases 18–25 y catálogos locales; no se dispone aquí de un examen concreto para ampliar el temario.",
+        "La inspección de figuras fue mediante pies y descripciones HTML; las propuestas siguientes son originales, no réplicas visuales."
+      ]
+    },
+    {
+      "type": "licencia",
+      "verified_scope": "Verificados pie actual y enlace CC BY-NC-SA 4.0 en ambos volúmenes; no autorización individual de cada imagen.",
+      "evidence_urls": [
+        "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-1/pages/14-introduccion",
+        "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/1-introduccion",
+        "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://openstax.org/blog/openstax-licensing"
+      ],
+      "finding": "El pie y las condiciones actuales declaran atribución, uso no comercial y compartir igual. Hay un enlace residual titulado Creative Commons Attribution License que resuelve a CC BY 4.0; no usarlo para concluir que las condiciones actuales son BY solamente. La página de actualización de licencia fue alcanzada por redirección pero web no devolvió cuerpo legible; no se infiere de ella una cronología.",
+      "action": "Preparar explicaciones y figuras independientes con enlaces bibliográficos. No copiar ni calcar imágenes OpenStax. Una eventual reutilización exige revisar la licencia aplicable y los créditos específicos de terceros, además de las condiciones visibles. Los pies también contienen condiciones sobre IA; esta revisión no acredita permiso de redistribución o incorporación de contenido a productos de IA."
+    },
+    {
+      "type": "seleccion_por_clase",
+      "classes": [
+        {
+          "class_number": 18,
+          "urls": [
+            "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-1/pages/14-1-fluidos-densidad-y-presion",
+            "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-1/pages/14-2-medir-la-presion",
+            "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-1/pages/14-3-principio-de-pascal-y-la-hidraulica",
+            "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-1/pages/14-4-principio-de-arquimedes-y-flotabilidad"
+          ]
+        },
+        {
+          "class_number": 19,
+          "urls": [
+            "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-1/pages/14-4-principio-de-arquimedes-y-flotabilidad"
+          ]
+        },
+        {
+          "class_number": 20,
+          "urls": [
+            "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/1-1-temperatura-y-equilibrio-termico",
+            "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/1-2-termometros-y-escalas-de-temperatura",
+            "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/2-1-modelo-molecular-de-un-gas-ideal",
+            "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/2-2-presion-temperatura-y-velocidad-media-cuadratica-rms"
+          ]
+        },
+        {
+          "class_number": 21,
+          "urls": [
+            "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/1-3-dilatacion-termica",
+            "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/1-4-transferencia-de-calor-calor-especifico-y-calorimetria",
+            "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/1-5-cambios-de-fase",
+            "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/2-2-presion-temperatura-y-velocidad-media-cuadratica-rms"
+          ]
+        },
+        {
+          "class_number": 22,
+          "urls": [
+            "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/2-3-capacidad-calorifica-y-equiparticion-de-energia",
+            "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/3-2-trabajo-calor-y-energia-interna",
+            "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/3-3-primera-ley-de-la-termodinamica",
+            "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/3-5-capacidades-termicas-de-un-gas-ideal",
+            "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/3-6-procesos-adiabaticos-para-un-gas-ideal"
+          ]
+        },
+        {
+          "class_number": 23,
+          "urls": [
+            "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/3-4-procesos-termodinamicos",
+            "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/4-1-procesos-reversibles-e-irreversibles",
+            "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/4-2-maquinas-termicas",
+            "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/4-3-refrigeradores-y-bombas-de-calor",
+            "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/4-4-enunciados-de-la-segunda-ley-de-la-termodinamica",
+            "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/4-5-el-ciclo-de-carnot"
+          ]
+        },
+        {
+          "class_number": 24,
+          "urls": [
+            "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/4-6-entropia"
+          ]
+        },
+        {
+          "class_number": 25,
+          "urls": [
+            "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/3-2-trabajo-calor-y-energia-interna",
+            "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/3-6-procesos-adiabaticos-para-un-gas-ideal",
+            "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/4-6-entropia"
+          ]
+        }
+      ],
+      "link_label_rule": "Mostrar volumen y sección, y advertir si la página también contiene ampliaciones fuera del núcleo. No adoptar 3.1 como autoridad de la clasificación de sistemas."
+    },
+    {
+      "type": "diagrama_original",
+      "id": "manometro-perfil-presion",
+      "priority": 1,
+      "class_numbers": [
+        18
+      ],
+      "placement": "Manómetros y líquidos inmiscibles; junto al recorrido firmado existente",
+      "specification": "Dos paneles alineados. Izquierda: tubo U con puntos A–D, interfaces, alturas verticales h1,h2, gas y rama abierta. Derecha: p frente a z, con z ascendente y segmentos de pendiente −rho_i g; marcar las mismas alturas y las presiones de extremos. La curva es continua en la interfaz sin tensión superficial. Caso alternativo de p_gas<p_atm cambia qué superficie queda más alta.",
+      "conceptual_connection": "Geometría → signos al recorrer → suma de diferencias → lectura manométrica; la igualdad de presión se aplica al mismo fluido conectado en equilibrio.",
+      "validation": [
+        "No usar longitud inclinada como altura.",
+        "Con rho1=rho2 se recupera un único gradiente.",
+        "Sumar un mismo incremento de presión a ambos extremos desplaza p sin cambiar diferencias."
+      ],
+      "source_url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-1/pages/14-2-medir-la-presion",
+      "reuse": "Dibujo independiente a partir del balance local; no copia de figuras del libro."
+    },
+    {
+      "type": "diagrama_original",
+      "id": "fase-masa-transformada",
+      "priority": 1,
+      "class_numbers": [
+        21
+      ],
+      "placement": "Calor latente y separación de etapas",
+      "specification": "Ejes Q añadido (J) y T (K). Para masa m inicialmente sólida, tramo lineal hasta Tfusión, meseta de ancho mLf y tramo líquido. Debajo de tres puntos de la meseta, mostrar fracciones de hielo/agua 1/4,1/2,3/4 transformadas, con m_fundida=(Q−Q_previo)/Lf. Etiquetar pendientes 1/(m c_s) y 1/(m c_l).",
+      "conceptual_connection": "Balance energético por etapas → energía en transición → masa transformada; temperatura constante no implica energía interna constante.",
+      "validation": [
+        "Q previo=m c_s(Tfusión−Ti).",
+        "El calor de la meseta llega a mLf solo al fundir toda la masa.",
+        "Sustancia pura, presión fija, capacidades aproximadas constantes, sin pérdidas ni trabajo adicional apreciable."
+      ],
+      "source_url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/1-5-cambios-de-fase",
+      "reuse": "Gráfico calculado de ecuaciones locales y datos propios explícitos."
+    },
+    {
+      "type": "diagrama_original",
+      "id": "mayer-barras-energia",
+      "priority": 1,
+      "class_numbers": [
+        22
+      ],
+      "placement": "Junto a la deducción de Mayer ya existente",
+      "specification": "Dos montajes con igual n, gas ideal y aumento de temperatura ΔT. Uno rígido y otro con pistón contra presión constante. Barras en la misma escala: rígido Q=ΔU=nCv,mΔT y W=0; móvil Q=nCp,mΔT, ΔU=nCv,mΔT y W=nRΔT. Para ejemplo monoatómico usar barras proporcionales 3/2,5/2,1 en unidades nRΔT.",
+      "conceptual_connection": "Mismo cambio de T implica mismo ΔU del gas ideal aunque los estados finales tengan diferente V; el exceso de Q se destina a trabajo.",
+      "validation": [
+        "No etiquetar los dos estados finales como idénticos.",
+        "Cerrar Q=ΔU+W en ambos paneles.",
+        "Cantidad fija, solo trabajo de volumen, capacidades constantes y proceso isobárico cuasiestático."
+      ],
+      "source_url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/3-5-capacidades-termicas-de-un-gas-ideal",
+      "reuse": "Composición y barras originales; reutilizar matemáticas locales."
+    },
+    {
+      "type": "diagrama_original",
+      "id": "entropia-mismos-extremos",
+      "priority": 1,
+      "class_numbers": [
+        24
+      ],
+      "placement": "Expansión libre de un gas ideal, con enlace de retorno a clase 22",
+      "specification": "Dos filas parten de (Ti,Vi) y terminan en (Ti,2Vi) con misma cantidad de gas ideal. Fila libre: recipiente rígido aislado con tabique retirado, Q=W=0, ΔU=0; tarjetas ΔSgas=nR ln2, ΔSentorno=0, ΔStotal=nR ln2. Fila reversible: pistón con depósito a Ti, Q=W=nRTi ln2, ΔU=0; tarjetas ΔSgas=nR ln2, ΔSentorno=−nR ln2, ΔStotal=0. Marcar estados extremos y no una curva pV real para la expansión libre.",
+      "conceptual_connection": "Entropía es función de estado; su cálculo por camino reversible no convierte al proceso real en reversible.",
+      "validation": [
+        "Para Vi=Vf todos los cambios se anulan.",
+        "La temperatura permanece igual entre extremos por el modelo ideal, no por una afirmación general sobre gases reales.",
+        "El gas y el entorno tienen fronteras explícitas; no usar Q_real/T para calcular ΔSgas de la expansión libre."
+      ],
+      "source_url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/4-6-entropia",
+      "reuse": "Montaje original con resultados del curso, no adaptación visual de OpenStax."
+    },
+    {
+      "type": "integracion_minima",
+      "steps": [
+        "Añadir referencias exactas seleccionadas al apartado correspondiente sin reordenar clases.",
+        "Comprobar duplicados frente a unified-*.json, derivations.py y catálogo antes de añadir ecuaciones; el usuario informa que las fórmulas ya se integran por otra vía.",
+        "Implementar las figuras como SVG accesible con título, descripción, unidades, hipótesis y explicación textual equivalente. Se pueden sustituir figuras redundantes en lugar de acumularlas.",
+        "Mantener independientes texto recuperado, reconstrucción inferida y complemento editorial.",
+        "No copiar enunciados ni figuras. Proponer comprobaciones originales breves sin aumentar el conjunto de temas evaluables."
+      ],
+      "not_performed": [
+        "Build",
+        "Operaciones git",
+        "Cambios en curso, catálogo o figuras",
+        "Publicación"
+      ]
+    }
+  ]
+}

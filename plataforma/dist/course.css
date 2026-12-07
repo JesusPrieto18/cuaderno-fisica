@@ -58,3 +58,20 @@
 .course-lesson figure.course-figure img[src]{
  width:100%;max-width:100%;min-width:0;height:auto;max-height:none;
 }
+
+/* Desarrollo universitario con ecuaciones locales y pasos legibles en móvil. */
+.formula-development{min-width:0}
+.formula-development h3{font-size:1.12rem;margin-block:1.4rem .6rem}
+.derivation-steps{padding-left:1.5rem}
+.derivation-steps>li{padding-left:.3rem;margin-block:1rem;min-width:0}
+.derivation-steps>li::marker{font-weight:700;color:#8a2030}
+.development-result{border-left:3px solid #8a2030;background:#faf7f2;padding:.1rem 1rem 1rem;margin-block:1.3rem}
+.development-result .equation{background:#fff}
+.exercise-group{margin-block:1.8rem}
+.exercise-group h3{border-bottom:1px solid #ddd;padding-bottom:.5rem}
+@media(max-width:600px){.derivation-steps{padding-left:1.1rem}.derivation-steps>li{padding-left:0}.development-result{padding-inline:.65rem}}
+
+.own-exercise,.self-check{border-top:1px solid #d4d0c9;padding-top:1rem;margin-block:1.6rem;min-width:0}.own-exercise details,.self-check details{padding:.8rem 1rem;background:#f6f3ed}.own-exercise summary,.self-check summary{cursor:pointer;min-height:44px;display:list-item;align-content:center}.own-exercise h4{font-size:1.1rem}.own-exercise .meta{font-size:.9rem}
+.course-lesson .equation{border:1px solid var(--line);background:#f4f1eb;border-radius:2px}
+.course-lesson .development-result .equation{border-color:#b69a9c;background:#fff}
+.course-lesson span.equation{display:block}

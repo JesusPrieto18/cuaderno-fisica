@@ -1,0 +1,25 @@
+{
+  "classes": 8,
+  "developed_sections": 42,
+  "developed_inferred_sections": 3,
+  "practice_groups": 32,
+  "minimum_activities_per_group": 10,
+  "unique_sears_references": 303,
+  "own_solved_problems": 75,
+  "own_concept_checks": 8,
+  "openstax_sections_reviewed": 27,
+  "browser_widths": [
+    320,
+    390,
+    768,
+    1024,
+    1280
+  ],
+  "class_viewport_checks": 40,
+  "browser_errors": 0,
+  "horizontal_page_overflow": false,
+  "solution_disclosures": "passed",
+  "math_expressions": 4193,
+  "math_errors": 0,
+  "offline_archive": "verified"
+}

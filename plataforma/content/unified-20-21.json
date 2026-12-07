@@ -69,68 +69,6 @@
           "title": "Presión y densidad",
           "section": 5
         }
-      ],
-      "recommendations": [
-        {
-          "topic": "temperatura-equilibrio-escalas",
-          "number": "17.1"
-        },
-        {
-          "topic": "temperatura-equilibrio-escalas",
-          "number": "17.3"
-        },
-        {
-          "topic": "temperatura-equilibrio-escalas",
-          "number": "17.9"
-        },
-        {
-          "topic": "temperatura-equilibrio-escalas",
-          "number": "17.8"
-        },
-        {
-          "topic": "gas-ideal-mol-avogadro",
-          "number": "18.1"
-        },
-        {
-          "topic": "gas-ideal-mol-avogadro",
-          "number": "18.3"
-        },
-        {
-          "topic": "gas-ideal-mol-avogadro",
-          "number": "18.5"
-        },
-        {
-          "topic": "gas-ideal-mol-avogadro",
-          "number": "18.2"
-        },
-        {
-          "topic": "gas-ideal-mol-avogadro",
-          "number": "18.7"
-        },
-        {
-          "topic": "gas-ideal-mol-avogadro",
-          "number": "18.4"
-        },
-        {
-          "topic": "modelo-molecular-presion",
-          "number": "18.16"
-        },
-        {
-          "topic": "modelo-molecular-presion",
-          "number": "18.24"
-        },
-        {
-          "topic": "modelo-molecular-presion",
-          "number": "18.37"
-        },
-        {
-          "topic": "trabajo-pv-trayectoria",
-          "number": "19.3"
-        },
-        {
-          "topic": "trabajo-pv-trayectoria",
-          "number": "19.5"
-        }
       ]
     },
     "21": {
@@ -271,64 +209,6 @@
           "topic": "calorimetria-cambios-fase",
           "title": "Transición de fase",
           "section": 5
-        }
-      ],
-      "recommendations": [
-        {
-          "topic": "temperatura-rapidez-rms",
-          "number": "18.32"
-        },
-        {
-          "topic": "temperatura-rapidez-rms",
-          "number": "18.30"
-        },
-        {
-          "topic": "temperatura-rapidez-rms",
-          "number": "18.33"
-        },
-        {
-          "topic": "temperatura-rapidez-rms",
-          "number": "18.39"
-        },
-        {
-          "topic": "temperatura-rapidez-rms",
-          "number": "18.36"
-        },
-        {
-          "topic": "calor-capacidad-equivalente",
-          "number": "17.33"
-        },
-        {
-          "topic": "calor-capacidad-equivalente",
-          "number": "17.35"
-        },
-        {
-          "topic": "calor-capacidad-equivalente",
-          "number": "17.38"
-        },
-        {
-          "topic": "calor-capacidad-equivalente",
-          "number": "17.42"
-        },
-        {
-          "topic": "calorimetria-cambios-fase",
-          "number": "17.48"
-        },
-        {
-          "topic": "calorimetria-cambios-fase",
-          "number": "17.44"
-        },
-        {
-          "topic": "calorimetria-cambios-fase",
-          "number": "17.49"
-        },
-        {
-          "topic": "calorimetria-cambios-fase",
-          "number": "17.52"
-        },
-        {
-          "topic": "calorimetria-cambios-fase",
-          "number": "17.53"
         }
       ]
     }

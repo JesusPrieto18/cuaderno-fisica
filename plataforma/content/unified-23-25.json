@@ -49,68 +49,6 @@
           "title": "Límite de Carnot",
           "section": 5
         }
-      ],
-      "recommendations": [
-        {
-          "topic": "enunciados-y-maquinas",
-          "number": "20.1"
-        },
-        {
-          "topic": "enunciados-y-maquinas",
-          "number": "20.2"
-        },
-        {
-          "topic": "enunciados-y-maquinas",
-          "number": "20.4"
-        },
-        {
-          "topic": "enunciados-y-maquinas",
-          "number": "20.3"
-        },
-        {
-          "topic": "refrigeradores-y-bombas",
-          "number": "20.9"
-        },
-        {
-          "topic": "refrigeradores-y-bombas",
-          "number": "20.10"
-        },
-        {
-          "topic": "refrigeradores-y-bombas",
-          "number": "20.12"
-        },
-        {
-          "topic": "carnot-y-limites",
-          "number": "20.13"
-        },
-        {
-          "topic": "carnot-y-limites",
-          "number": "20.14"
-        },
-        {
-          "topic": "carnot-y-limites",
-          "number": "20.15"
-        },
-        {
-          "topic": "carnot-y-limites",
-          "number": "20.16"
-        },
-        {
-          "topic": "carnot-y-limites",
-          "number": "20.20"
-        },
-        {
-          "topic": "carnot-y-limites",
-          "number": "20.24"
-        },
-        {
-          "topic": "carnot-y-limites",
-          "number": "20.37"
-        },
-        {
-          "topic": "carnot-y-limites",
-          "number": "20.51"
-        }
       ]
     },
     "24": {
@@ -187,60 +125,6 @@
           "title": "Temperatura de equilibrio",
           "section": 5
         }
-      ],
-      "recommendations": [
-        {
-          "topic": "calcular-entropia",
-          "number": "20.25"
-        },
-        {
-          "topic": "calcular-entropia",
-          "number": "20.30"
-        },
-        {
-          "topic": "calcular-entropia",
-          "number": "20.31"
-        },
-        {
-          "topic": "calcular-entropia",
-          "number": "20.29"
-        },
-        {
-          "topic": "balances-y-desigualdad",
-          "number": "20.27"
-        },
-        {
-          "topic": "calcular-entropia",
-          "number": "20.36"
-        },
-        {
-          "topic": "calcular-entropia",
-          "number": "20.26"
-        },
-        {
-          "topic": "calcular-entropia",
-          "number": "20.28"
-        },
-        {
-          "topic": "calcular-entropia",
-          "number": "20.32"
-        },
-        {
-          "topic": "calcular-entropia",
-          "number": "20.33"
-        },
-        {
-          "topic": "calcular-entropia",
-          "number": "20.62"
-        },
-        {
-          "topic": "calcular-entropia",
-          "number": "20.58"
-        },
-        {
-          "topic": "balances-y-desigualdad",
-          "number": "20.63"
-        }
       ]
     },
     "25": {
@@ -297,60 +181,6 @@
           "topic": "calcular-entropia",
           "title": "Cambio de entropía del gas ideal",
           "section": 6
-        }
-      ],
-      "recommendations": [
-        {
-          "topic": "trabajo-pv-trayectoria",
-          "number": "19.1"
-        },
-        {
-          "topic": "trabajo-pv-trayectoria",
-          "number": "19.4"
-        },
-        {
-          "topic": "trabajo-pv-trayectoria",
-          "number": "19.3"
-        },
-        {
-          "topic": "trabajo-pv-trayectoria",
-          "number": "19.6"
-        },
-        {
-          "topic": "primera-ley-signos",
-          "number": "19.9"
-        },
-        {
-          "topic": "primera-ley-signos",
-          "number": "19.10"
-        },
-        {
-          "topic": "primera-ley-signos",
-          "number": "19.12"
-        },
-        {
-          "topic": "primera-ley-signos",
-          "number": "19.16"
-        },
-        {
-          "topic": "procesos-termodinamicos",
-          "number": "19.22"
-        },
-        {
-          "topic": "procesos-termodinamicos",
-          "number": "19.26"
-        },
-        {
-          "topic": "procesos-termodinamicos",
-          "number": "19.28"
-        },
-        {
-          "topic": "procesos-termodinamicos",
-          "number": "19.33"
-        },
-        {
-          "topic": "balances-y-desigualdad",
-          "number": "20.59"
         }
       ]
     }

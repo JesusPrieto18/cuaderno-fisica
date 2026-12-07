@@ -1,0 +1,2152 @@
+{
+  "18": [
+    {
+      "title": "Densidad",
+      "category": "section",
+      "sears": [
+        {
+          "number": "14.1",
+          "page": 478,
+          "pdf_page": 501,
+          "section": "14.1 Densidad"
+        },
+        {
+          "number": "14.2",
+          "page": 479,
+          "pdf_page": 502,
+          "section": "14.1 Densidad"
+        },
+        {
+          "number": "14.3",
+          "page": 479,
+          "pdf_page": 502,
+          "section": "14.1 Densidad"
+        },
+        {
+          "number": "14.4",
+          "page": 479,
+          "pdf_page": 502,
+          "section": "14.1 Densidad"
+        },
+        {
+          "number": "14.5",
+          "page": 479,
+          "pdf_page": 502,
+          "section": "14.1 Densidad"
+        },
+        {
+          "number": "14.6",
+          "page": 479,
+          "pdf_page": 502,
+          "section": "14.1 Densidad"
+        },
+        {
+          "number": "14.7",
+          "page": 479,
+          "pdf_page": 502,
+          "section": "14.1 Densidad"
+        }
+      ],
+      "own": [
+        "propio-18-densidad-1",
+        "propio-18-densidad-2",
+        "propio-18-densidad-3"
+      ]
+    },
+    {
+      "title": "Presión en un fluido",
+      "category": "section",
+      "sears": [
+        {
+          "number": "14.8",
+          "page": 479,
+          "pdf_page": 502,
+          "section": "14.2 Presión en un fluido"
+        },
+        {
+          "number": "14.9",
+          "page": 479,
+          "pdf_page": 502,
+          "section": "14.2 Presión en un fluido"
+        },
+        {
+          "number": "14.10",
+          "page": 479,
+          "pdf_page": 502,
+          "section": "14.2 Presión en un fluido"
+        },
+        {
+          "number": "14.11",
+          "page": 479,
+          "pdf_page": 502,
+          "section": "14.2 Presión en un fluido"
+        },
+        {
+          "number": "14.12",
+          "page": 479,
+          "pdf_page": 502,
+          "section": "14.2 Presión en un fluido"
+        },
+        {
+          "number": "14.13",
+          "page": 479,
+          "pdf_page": 502,
+          "section": "14.2 Presión en un fluido"
+        },
+        {
+          "number": "14.14",
+          "page": 479,
+          "pdf_page": 502,
+          "section": "14.2 Presión en un fluido"
+        },
+        {
+          "number": "14.15",
+          "page": 479,
+          "pdf_page": 502,
+          "section": "14.2 Presión en un fluido"
+        },
+        {
+          "number": "14.16",
+          "page": 479,
+          "pdf_page": 502,
+          "section": "14.2 Presión en un fluido"
+        },
+        {
+          "number": "14.17",
+          "page": 479,
+          "pdf_page": 502,
+          "section": "14.2 Presión en un fluido"
+        },
+        {
+          "number": "14.18",
+          "page": 479,
+          "pdf_page": 502,
+          "section": "14.2 Presión en un fluido"
+        },
+        {
+          "number": "14.19",
+          "page": 479,
+          "pdf_page": 502,
+          "section": "14.2 Presión en un fluido"
+        },
+        {
+          "number": "14.20",
+          "page": 479,
+          "pdf_page": 502,
+          "section": "14.2 Presión en un fluido"
+        },
+        {
+          "number": "14.21",
+          "page": 479,
+          "pdf_page": 502,
+          "section": "14.2 Presión en un fluido"
+        },
+        {
+          "number": "14.22",
+          "page": 480,
+          "pdf_page": 503,
+          "section": "14.2 Presión en un fluido"
+        },
+        {
+          "number": "14.23",
+          "page": 480,
+          "pdf_page": 503,
+          "section": "14.2 Presión en un fluido"
+        },
+        {
+          "number": "14.24",
+          "page": 480,
+          "pdf_page": 503,
+          "section": "14.2 Presión en un fluido"
+        },
+        {
+          "number": "14.25",
+          "page": 480,
+          "pdf_page": 503,
+          "section": "14.2 Presión en un fluido"
+        }
+      ],
+      "own": []
+    },
+    {
+      "title": "Problemas generales de hidrostática",
+      "category": "general",
+      "sears": [
+        {
+          "number": "14.47",
+          "page": 481,
+          "pdf_page": 504,
+          "section": "Problemas"
+        },
+        {
+          "number": "14.49",
+          "page": 481,
+          "pdf_page": 504,
+          "section": "Problemas"
+        },
+        {
+          "number": "14.50",
+          "page": 481,
+          "pdf_page": 504,
+          "section": "Problemas"
+        },
+        {
+          "number": "14.51",
+          "page": 481,
+          "pdf_page": 504,
+          "section": "Problemas"
+        },
+        {
+          "number": "14.57",
+          "page": 482,
+          "pdf_page": 505,
+          "section": "Problemas"
+        },
+        {
+          "number": "14.58",
+          "page": 482,
+          "pdf_page": 505,
+          "section": "Problemas"
+        },
+        {
+          "number": "14.71",
+          "page": 483,
+          "pdf_page": 506,
+          "section": "Problemas"
+        },
+        {
+          "number": "14.72",
+          "page": 483,
+          "pdf_page": 506,
+          "section": "Problemas"
+        },
+        {
+          "number": "14.75",
+          "page": 483,
+          "pdf_page": 506,
+          "section": "Problemas"
+        },
+        {
+          "number": "14.77",
+          "page": 483,
+          "pdf_page": 506,
+          "section": "Problemas"
+        }
+      ],
+      "own": []
+    }
+  ],
+  "19": [
+    {
+      "title": "Flotación",
+      "category": "section",
+      "sears": [
+        {
+          "number": "14.26",
+          "page": 480,
+          "pdf_page": 503,
+          "section": "14.3 Flotación"
+        },
+        {
+          "number": "14.27",
+          "page": 480,
+          "pdf_page": 503,
+          "section": "14.3 Flotación"
+        },
+        {
+          "number": "14.28",
+          "page": 480,
+          "pdf_page": 503,
+          "section": "14.3 Flotación"
+        },
+        {
+          "number": "14.29",
+          "page": 480,
+          "pdf_page": 503,
+          "section": "14.3 Flotación"
+        },
+        {
+          "number": "14.30",
+          "page": 480,
+          "pdf_page": 503,
+          "section": "14.3 Flotación"
+        },
+        {
+          "number": "14.31",
+          "page": 480,
+          "pdf_page": 503,
+          "section": "14.3 Flotación"
+        },
+        {
+          "number": "14.32",
+          "page": 480,
+          "pdf_page": 503,
+          "section": "14.3 Flotación"
+        },
+        {
+          "number": "14.33",
+          "page": 480,
+          "pdf_page": 503,
+          "section": "14.3 Flotación"
+        }
+      ],
+      "own": [
+        "propio-19-flotacion-1",
+        "propio-19-flotacion-2"
+      ]
+    },
+    {
+      "title": "Problemas generales de flotación",
+      "category": "general",
+      "sears": [
+        {
+          "number": "14.54",
+          "page": 481,
+          "pdf_page": 504,
+          "section": "Problemas"
+        },
+        {
+          "number": "14.59",
+          "page": 482,
+          "pdf_page": 505,
+          "section": "Problemas"
+        },
+        {
+          "number": "14.60",
+          "page": 482,
+          "pdf_page": 505,
+          "section": "Problemas"
+        },
+        {
+          "number": "14.61",
+          "page": 482,
+          "pdf_page": 505,
+          "section": "Problemas"
+        },
+        {
+          "number": "14.62",
+          "page": 482,
+          "pdf_page": 505,
+          "section": "Problemas"
+        },
+        {
+          "number": "14.63",
+          "page": 482,
+          "pdf_page": 505,
+          "section": "Problemas"
+        },
+        {
+          "number": "14.64",
+          "page": 482,
+          "pdf_page": 505,
+          "section": "Problemas"
+        },
+        {
+          "number": "14.65",
+          "page": 482,
+          "pdf_page": 505,
+          "section": "Problemas"
+        },
+        {
+          "number": "14.66",
+          "page": 482,
+          "pdf_page": 505,
+          "section": "Problemas"
+        },
+        {
+          "number": "14.67",
+          "page": 483,
+          "pdf_page": 506,
+          "section": "Problemas"
+        }
+      ],
+      "own": []
+    }
+  ],
+  "20": [
+    {
+      "title": "Temperatura, equilibrio y escalas",
+      "category": "section",
+      "sears": [
+        {
+          "number": "17.1",
+          "page": 601,
+          "pdf_page": 624,
+          "section": "Sección 17.2 Termómetros y escalas de temperatura"
+        },
+        {
+          "number": "17.2",
+          "page": 601,
+          "pdf_page": 624,
+          "section": "Sección 17.2 Termómetros y escalas de temperatura"
+        },
+        {
+          "number": "17.3",
+          "page": 601,
+          "pdf_page": 624,
+          "section": "Sección 17.2 Termómetros y escalas de temperatura"
+        },
+        {
+          "number": "17.4",
+          "page": 601,
+          "pdf_page": 624,
+          "section": "Sección 17.2 Termómetros y escalas de temperatura"
+        },
+        {
+          "number": "17.5",
+          "page": 601,
+          "pdf_page": 624,
+          "section": "Sección 17.2 Termómetros y escalas de temperatura"
+        },
+        {
+          "number": "17.6",
+          "page": 601,
+          "pdf_page": 624,
+          "section": "Sección 17.2 Termómetros y escalas de temperatura"
+        },
+        {
+          "number": "17.7",
+          "page": 601,
+          "pdf_page": 624,
+          "section": "Sección 17.2 Termómetros y escalas de temperatura"
+        },
+        {
+          "number": "17.8",
+          "page": 601,
+          "pdf_page": 624,
+          "section": "Sección 17.3 Termómetros de gas y la escala Kelvin"
+        },
+        {
+          "number": "17.9",
+          "page": 601,
+          "pdf_page": 624,
+          "section": "Sección 17.3 Termómetros de gas y la escala Kelvin"
+        },
+        {
+          "number": "17.10",
+          "page": 601,
+          "pdf_page": 624,
+          "section": "Sección 17.3 Termómetros de gas y la escala Kelvin"
+        },
+        {
+          "number": "17.11",
+          "page": 601,
+          "pdf_page": 624,
+          "section": "Sección 17.3 Termómetros de gas y la escala Kelvin"
+        },
+        {
+          "number": "17.12",
+          "page": 601,
+          "pdf_page": 624,
+          "section": "Sección 17.3 Termómetros de gas y la escala Kelvin"
+        },
+        {
+          "number": "17.13",
+          "page": 601,
+          "pdf_page": 624,
+          "section": "Sección 17.3 Termómetros de gas y la escala Kelvin"
+        },
+        {
+          "number": "17.14",
+          "page": 601,
+          "pdf_page": 624,
+          "section": "Sección 17.3 Termómetros de gas y la escala Kelvin"
+        },
+        {
+          "number": "17.15",
+          "page": 601,
+          "pdf_page": 624,
+          "section": "Sección 17.3 Termómetros de gas y la escala Kelvin"
+        }
+      ],
+      "own": []
+    },
+    {
+      "title": "Dilatación térmica",
+      "category": "section",
+      "sears": [
+        {
+          "number": "17.16",
+          "page": 601,
+          "pdf_page": 624,
+          "section": "Sección 17.4 Expansión térmica"
+        },
+        {
+          "number": "17.17",
+          "page": 601,
+          "pdf_page": 624,
+          "section": "Sección 17.4 Expansión térmica"
+        },
+        {
+          "number": "17.18",
+          "page": 601,
+          "pdf_page": 624,
+          "section": "Sección 17.4 Expansión térmica"
+        },
+        {
+          "number": "17.19",
+          "page": 601,
+          "pdf_page": 624,
+          "section": "Sección 17.4 Expansión térmica"
+        },
+        {
+          "number": "17.20",
+          "page": 601,
+          "pdf_page": 624,
+          "section": "Sección 17.4 Expansión térmica"
+        },
+        {
+          "number": "17.21",
+          "page": 602,
+          "pdf_page": 625,
+          "section": "Sección 17.4 Expansión térmica"
+        },
+        {
+          "number": "17.22",
+          "page": 602,
+          "pdf_page": 625,
+          "section": "Sección 17.4 Expansión térmica"
+        },
+        {
+          "number": "17.23",
+          "page": 602,
+          "pdf_page": 625,
+          "section": "Sección 17.4 Expansión térmica"
+        },
+        {
+          "number": "17.24",
+          "page": 602,
+          "pdf_page": 625,
+          "section": "Sección 17.4 Expansión térmica"
+        },
+        {
+          "number": "17.25",
+          "page": 602,
+          "pdf_page": 625,
+          "section": "Sección 17.4 Expansión térmica"
+        },
+        {
+          "number": "17.26",
+          "page": 602,
+          "pdf_page": 625,
+          "section": "Sección 17.4 Expansión térmica"
+        },
+        {
+          "number": "17.27",
+          "page": 602,
+          "pdf_page": 625,
+          "section": "Sección 17.4 Expansión térmica"
+        },
+        {
+          "number": "17.28",
+          "page": 602,
+          "pdf_page": 625,
+          "section": "Sección 17.4 Expansión térmica"
+        },
+        {
+          "number": "17.29",
+          "page": 602,
+          "pdf_page": 625,
+          "section": "Sección 17.4 Expansión térmica"
+        },
+        {
+          "number": "17.30",
+          "page": 602,
+          "pdf_page": 625,
+          "section": "Sección 17.4 Expansión térmica"
+        },
+        {
+          "number": "17.31",
+          "page": 602,
+          "pdf_page": 625,
+          "section": "Sección 17.4 Expansión térmica"
+        },
+        {
+          "number": "17.32",
+          "page": 602,
+          "pdf_page": 625,
+          "section": "Sección 17.4 Expansión térmica"
+        }
+      ],
+      "own": []
+    },
+    {
+      "title": "Gas ideal, mol y número de Avogadro",
+      "category": "section",
+      "sears": [
+        {
+          "number": "18.1",
+          "page": 638,
+          "pdf_page": 661,
+          "section": "Sección 18.1 Ecuaciones de estado"
+        },
+        {
+          "number": "18.2",
+          "page": 638,
+          "pdf_page": 661,
+          "section": "Sección 18.1 Ecuaciones de estado"
+        },
+        {
+          "number": "18.3",
+          "page": 638,
+          "pdf_page": 661,
+          "section": "Sección 18.1 Ecuaciones de estado"
+        },
+        {
+          "number": "18.4",
+          "page": 638,
+          "pdf_page": 661,
+          "section": "Sección 18.1 Ecuaciones de estado"
+        },
+        {
+          "number": "18.5",
+          "page": 638,
+          "pdf_page": 661,
+          "section": "Sección 18.1 Ecuaciones de estado"
+        },
+        {
+          "number": "18.6",
+          "page": 638,
+          "pdf_page": 661,
+          "section": "Sección 18.1 Ecuaciones de estado"
+        },
+        {
+          "number": "18.7",
+          "page": 638,
+          "pdf_page": 661,
+          "section": "Sección 18.1 Ecuaciones de estado"
+        },
+        {
+          "number": "18.8",
+          "page": 638,
+          "pdf_page": 661,
+          "section": "Sección 18.1 Ecuaciones de estado"
+        },
+        {
+          "number": "18.9",
+          "page": 638,
+          "pdf_page": 661,
+          "section": "Sección 18.1 Ecuaciones de estado"
+        },
+        {
+          "number": "18.10",
+          "page": 638,
+          "pdf_page": 661,
+          "section": "Sección 18.1 Ecuaciones de estado"
+        },
+        {
+          "number": "18.11",
+          "page": 638,
+          "pdf_page": 661,
+          "section": "Sección 18.1 Ecuaciones de estado"
+        },
+        {
+          "number": "18.12",
+          "page": 638,
+          "pdf_page": 661,
+          "section": "Sección 18.1 Ecuaciones de estado"
+        },
+        {
+          "number": "18.13",
+          "page": 638,
+          "pdf_page": 661,
+          "section": "Sección 18.1 Ecuaciones de estado"
+        },
+        {
+          "number": "18.14",
+          "page": 638,
+          "pdf_page": 661,
+          "section": "Sección 18.1 Ecuaciones de estado"
+        },
+        {
+          "number": "18.15",
+          "page": 639,
+          "pdf_page": 662,
+          "section": "Sección 18.1 Ecuaciones de estado"
+        },
+        {
+          "number": "18.16",
+          "page": 639,
+          "pdf_page": 662,
+          "section": "Sección 18.1 Ecuaciones de estado"
+        },
+        {
+          "number": "18.17",
+          "page": 639,
+          "pdf_page": 662,
+          "section": "Sección 18.1 Ecuaciones de estado"
+        },
+        {
+          "number": "18.18",
+          "page": 639,
+          "pdf_page": 662,
+          "section": "Sección 18.1 Ecuaciones de estado"
+        },
+        {
+          "number": "18.19",
+          "page": 639,
+          "pdf_page": 662,
+          "section": "Sección 18.1 Ecuaciones de estado"
+        },
+        {
+          "number": "18.20",
+          "page": 639,
+          "pdf_page": 662,
+          "section": "Sección 18.1 Ecuaciones de estado"
+        },
+        {
+          "number": "18.21",
+          "page": 639,
+          "pdf_page": 662,
+          "section": "Sección 18.1 Ecuaciones de estado"
+        },
+        {
+          "number": "18.22",
+          "page": 639,
+          "pdf_page": 662,
+          "section": "Sección 18.2 Propiedades moleculares de la materia"
+        },
+        {
+          "number": "18.23",
+          "page": 639,
+          "pdf_page": 662,
+          "section": "Sección 18.2 Propiedades moleculares de la materia"
+        },
+        {
+          "number": "18.24",
+          "page": 639,
+          "pdf_page": 662,
+          "section": "Sección 18.2 Propiedades moleculares de la materia"
+        },
+        {
+          "number": "18.25",
+          "page": 639,
+          "pdf_page": 662,
+          "section": "Sección 18.2 Propiedades moleculares de la materia"
+        },
+        {
+          "number": "18.26",
+          "page": 639,
+          "pdf_page": 662,
+          "section": "Sección 18.2 Propiedades moleculares de la materia"
+        },
+        {
+          "number": "18.27",
+          "page": 639,
+          "pdf_page": 662,
+          "section": "Sección 18.2 Propiedades moleculares de la materia"
+        },
+        {
+          "number": "18.28",
+          "page": 639,
+          "pdf_page": 662,
+          "section": "Sección 18.2 Propiedades moleculares de la materia"
+        },
+        {
+          "number": "18.29",
+          "page": 639,
+          "pdf_page": 662,
+          "section": "Sección 18.2 Propiedades moleculares de la materia"
+        },
+        {
+          "number": "18.34",
+          "page": 640,
+          "pdf_page": 663,
+          "section": "Sección 18.3 Modelo cinético-molecular del gas ideal"
+        }
+      ],
+      "own": []
+    },
+    {
+      "title": "Trabajo presión-volumen y trayectorias introductorias",
+      "category": "section",
+      "sears": [
+        {
+          "number": "19.1",
+          "page": 667,
+          "pdf_page": 690,
+          "section": "Sección 19.2 Trabajo realizado al cambiar el volumen y Sección 19.3 Trayectoria entre estados termodinámicos"
+        },
+        {
+          "number": "19.2",
+          "page": 667,
+          "pdf_page": 690,
+          "section": "Sección 19.2 Trabajo realizado al cambiar el volumen y Sección 19.3 Trayectoria entre estados termodinámicos"
+        },
+        {
+          "number": "19.3",
+          "page": 667,
+          "pdf_page": 690,
+          "section": "Sección 19.2 Trabajo realizado al cambiar el volumen y Sección 19.3 Trayectoria entre estados termodinámicos"
+        },
+        {
+          "number": "19.4",
+          "page": 668,
+          "pdf_page": 691,
+          "section": "Sección 19.2 Trabajo realizado al cambiar el volumen y Sección 19.3 Trayectoria entre estados termodinámicos"
+        },
+        {
+          "number": "19.5",
+          "page": 668,
+          "pdf_page": 691,
+          "section": "Sección 19.2 Trabajo realizado al cambiar el volumen y Sección 19.3 Trayectoria entre estados termodinámicos"
+        },
+        {
+          "number": "19.6",
+          "page": 668,
+          "pdf_page": 691,
+          "section": "Sección 19.2 Trabajo realizado al cambiar el volumen y Sección 19.3 Trayectoria entre estados termodinámicos"
+        },
+        {
+          "number": "19.7",
+          "page": 668,
+          "pdf_page": 691,
+          "section": "Sección 19.2 Trabajo realizado al cambiar el volumen y Sección 19.3 Trayectoria entre estados termodinámicos"
+        }
+      ],
+      "own": [
+        "propio-20-trabajo-1",
+        "propio-20-trabajo-2",
+        "propio-20-trabajo-3"
+      ]
+    },
+    {
+      "title": "Modelo molecular de la presión",
+      "category": "section",
+      "sears": [
+        {
+          "number": "18.33",
+          "page": 640,
+          "pdf_page": 663,
+          "section": "Sección 18.3 Modelo cinético-molecular del gas ideal"
+        },
+        {
+          "number": "18.37",
+          "page": 640,
+          "pdf_page": 663,
+          "section": "Sección 18.3 Modelo cinético-molecular del gas ideal"
+        },
+        {
+          "number": "18.38",
+          "page": 640,
+          "pdf_page": 663,
+          "section": "Sección 18.3 Modelo cinético-molecular del gas ideal"
+        }
+      ],
+      "own": [
+        "propio-20-molecular-1",
+        "propio-20-molecular-2",
+        "propio-20-molecular-3",
+        "propio-20-molecular-4",
+        "propio-20-molecular-5",
+        "propio-20-molecular-6",
+        "propio-20-molecular-7"
+      ]
+    },
+    {
+      "title": "Problemas generales de temperatura y gases",
+      "category": "general",
+      "sears": [
+        {
+          "number": "17.79",
+          "page": 605,
+          "pdf_page": 628,
+          "section": "Problemas"
+        },
+        {
+          "number": "18.55",
+          "page": 641,
+          "pdf_page": 664,
+          "section": "Problemas"
+        },
+        {
+          "number": "18.56",
+          "page": 641,
+          "pdf_page": 664,
+          "section": "Problemas"
+        },
+        {
+          "number": "18.57",
+          "page": 641,
+          "pdf_page": 664,
+          "section": "Problemas"
+        },
+        {
+          "number": "18.58",
+          "page": 641,
+          "pdf_page": 664,
+          "section": "Problemas"
+        },
+        {
+          "number": "18.59",
+          "page": 641,
+          "pdf_page": 664,
+          "section": "Problemas"
+        },
+        {
+          "number": "18.60",
+          "page": 641,
+          "pdf_page": 664,
+          "section": "Problemas"
+        },
+        {
+          "number": "18.61",
+          "page": 641,
+          "pdf_page": 664,
+          "section": "Problemas"
+        },
+        {
+          "number": "18.62",
+          "page": 641,
+          "pdf_page": 664,
+          "section": "Problemas"
+        },
+        {
+          "number": "18.65",
+          "page": 642,
+          "pdf_page": 665,
+          "section": "Problemas"
+        }
+      ],
+      "own": []
+    }
+  ],
+  "21": [
+    {
+      "title": "Temperatura y rapidez molecular",
+      "category": "section",
+      "sears": [
+        {
+          "number": "18.30",
+          "page": 639,
+          "pdf_page": 662,
+          "section": "Sección 18.3 Modelo cinético-molecular del gas ideal"
+        },
+        {
+          "number": "18.31",
+          "page": 639,
+          "pdf_page": 662,
+          "section": "Sección 18.3 Modelo cinético-molecular del gas ideal"
+        },
+        {
+          "number": "18.32",
+          "page": 640,
+          "pdf_page": 663,
+          "section": "Sección 18.3 Modelo cinético-molecular del gas ideal"
+        },
+        {
+          "number": "18.35",
+          "page": 640,
+          "pdf_page": 663,
+          "section": "Sección 18.3 Modelo cinético-molecular del gas ideal"
+        },
+        {
+          "number": "18.36",
+          "page": 640,
+          "pdf_page": 663,
+          "section": "Sección 18.3 Modelo cinético-molecular del gas ideal"
+        },
+        {
+          "number": "18.39",
+          "page": 640,
+          "pdf_page": 663,
+          "section": "Sección 18.3 Modelo cinético-molecular del gas ideal"
+        },
+        {
+          "number": "18.40",
+          "page": 640,
+          "pdf_page": 663,
+          "section": "Sección 18.3 Modelo cinético-molecular del gas ideal"
+        },
+        {
+          "number": "18.46",
+          "page": 640,
+          "pdf_page": 663,
+          "section": "Sección 18.5 Rapideces moleculares"
+        },
+        {
+          "number": "18.47",
+          "page": 641,
+          "pdf_page": 664,
+          "section": "Sección 18.5 Rapideces moleculares"
+        },
+        {
+          "number": "18.48",
+          "page": 641,
+          "pdf_page": 664,
+          "section": "Sección 18.5 Rapideces moleculares"
+        },
+        {
+          "number": "18.49",
+          "page": 641,
+          "pdf_page": 664,
+          "section": "Sección 18.5 Rapideces moleculares"
+        }
+      ],
+      "own": []
+    },
+    {
+      "title": "Calor, capacidad calorífica y equivalente mecánico",
+      "category": "section",
+      "sears": [
+        {
+          "number": "17.33",
+          "page": 602,
+          "pdf_page": 625,
+          "section": "Sección 17.5 Cantidad de calor"
+        },
+        {
+          "number": "17.34",
+          "page": 602,
+          "pdf_page": 625,
+          "section": "Sección 17.5 Cantidad de calor"
+        },
+        {
+          "number": "17.35",
+          "page": 602,
+          "pdf_page": 625,
+          "section": "Sección 17.5 Cantidad de calor"
+        },
+        {
+          "number": "17.36",
+          "page": 602,
+          "pdf_page": 625,
+          "section": "Sección 17.5 Cantidad de calor"
+        },
+        {
+          "number": "17.37",
+          "page": 602,
+          "pdf_page": 625,
+          "section": "Sección 17.5 Cantidad de calor"
+        },
+        {
+          "number": "17.38",
+          "page": 602,
+          "pdf_page": 625,
+          "section": "Sección 17.5 Cantidad de calor"
+        },
+        {
+          "number": "17.39",
+          "page": 602,
+          "pdf_page": 625,
+          "section": "Sección 17.5 Cantidad de calor"
+        },
+        {
+          "number": "17.40",
+          "page": 602,
+          "pdf_page": 625,
+          "section": "Sección 17.5 Cantidad de calor"
+        },
+        {
+          "number": "17.41",
+          "page": 603,
+          "pdf_page": 626,
+          "section": "Sección 17.5 Cantidad de calor"
+        },
+        {
+          "number": "17.42",
+          "page": 603,
+          "pdf_page": 626,
+          "section": "Sección 17.5 Cantidad de calor"
+        },
+        {
+          "number": "17.43",
+          "page": 603,
+          "pdf_page": 626,
+          "section": "Sección 17.5 Cantidad de calor"
+        }
+      ],
+      "own": []
+    },
+    {
+      "title": "Calorimetría, cambios de fase y equilibrio de fases",
+      "category": "section",
+      "sears": [
+        {
+          "number": "17.44",
+          "page": 603,
+          "pdf_page": 626,
+          "section": "Sección 17.6 Calorimetría y cambios de fase"
+        },
+        {
+          "number": "17.45",
+          "page": 603,
+          "pdf_page": 626,
+          "section": "Sección 17.6 Calorimetría y cambios de fase"
+        },
+        {
+          "number": "17.46",
+          "page": 603,
+          "pdf_page": 626,
+          "section": "Sección 17.6 Calorimetría y cambios de fase"
+        },
+        {
+          "number": "17.47",
+          "page": 603,
+          "pdf_page": 626,
+          "section": "Sección 17.6 Calorimetría y cambios de fase"
+        },
+        {
+          "number": "17.48",
+          "page": 603,
+          "pdf_page": 626,
+          "section": "Sección 17.6 Calorimetría y cambios de fase"
+        },
+        {
+          "number": "17.49",
+          "page": 603,
+          "pdf_page": 626,
+          "section": "Sección 17.6 Calorimetría y cambios de fase"
+        },
+        {
+          "number": "17.50",
+          "page": 603,
+          "pdf_page": 626,
+          "section": "Sección 17.6 Calorimetría y cambios de fase"
+        },
+        {
+          "number": "17.51",
+          "page": 603,
+          "pdf_page": 626,
+          "section": "Sección 17.6 Calorimetría y cambios de fase"
+        },
+        {
+          "number": "17.52",
+          "page": 603,
+          "pdf_page": 626,
+          "section": "Sección 17.6 Calorimetría y cambios de fase"
+        },
+        {
+          "number": "17.53",
+          "page": 603,
+          "pdf_page": 626,
+          "section": "Sección 17.6 Calorimetría y cambios de fase"
+        },
+        {
+          "number": "17.54",
+          "page": 603,
+          "pdf_page": 626,
+          "section": "Sección 17.6 Calorimetría y cambios de fase"
+        },
+        {
+          "number": "17.55",
+          "page": 603,
+          "pdf_page": 626,
+          "section": "Sección 17.6 Calorimetría y cambios de fase"
+        },
+        {
+          "number": "17.56",
+          "page": 604,
+          "pdf_page": 627,
+          "section": "Sección 17.6 Calorimetría y cambios de fase"
+        },
+        {
+          "number": "17.57",
+          "page": 604,
+          "pdf_page": 627,
+          "section": "Sección 17.6 Calorimetría y cambios de fase"
+        },
+        {
+          "number": "17.58",
+          "page": 604,
+          "pdf_page": 627,
+          "section": "Sección 17.6 Calorimetría y cambios de fase"
+        },
+        {
+          "number": "17.59",
+          "page": 604,
+          "pdf_page": 627,
+          "section": "Sección 17.6 Calorimetría y cambios de fase"
+        },
+        {
+          "number": "17.60",
+          "page": 604,
+          "pdf_page": 627,
+          "section": "Sección 17.6 Calorimetría y cambios de fase"
+        },
+        {
+          "number": "17.61",
+          "page": 604,
+          "pdf_page": 627,
+          "section": "Sección 17.6 Calorimetría y cambios de fase"
+        },
+        {
+          "number": "17.62",
+          "page": 604,
+          "pdf_page": 627,
+          "section": "Sección 17.6 Calorimetría y cambios de fase"
+        },
+        {
+          "number": "17.63",
+          "page": 604,
+          "pdf_page": 627,
+          "section": "Sección 17.6 Calorimetría y cambios de fase"
+        },
+        {
+          "number": "18.50",
+          "page": 641,
+          "pdf_page": 664,
+          "section": "Sección 18.6 Fases de la materia"
+        },
+        {
+          "number": "18.51",
+          "page": 641,
+          "pdf_page": 664,
+          "section": "Sección 18.6 Fases de la materia"
+        },
+        {
+          "number": "18.52",
+          "page": 641,
+          "pdf_page": 664,
+          "section": "Sección 18.6 Fases de la materia"
+        },
+        {
+          "number": "18.53",
+          "page": 641,
+          "pdf_page": 664,
+          "section": "Sección 18.6 Fases de la materia"
+        }
+      ],
+      "own": []
+    },
+    {
+      "title": "Problemas generales de calor y calorimetría",
+      "category": "general",
+      "sears": [
+        {
+          "number": "17.94",
+          "page": 606,
+          "pdf_page": 629,
+          "section": "Problemas"
+        },
+        {
+          "number": "17.95",
+          "page": 606,
+          "pdf_page": 629,
+          "section": "Problemas"
+        },
+        {
+          "number": "17.96",
+          "page": 606,
+          "pdf_page": 629,
+          "section": "Problemas"
+        },
+        {
+          "number": "17.98",
+          "page": 606,
+          "pdf_page": 629,
+          "section": "Problemas"
+        },
+        {
+          "number": "17.99",
+          "page": 606,
+          "pdf_page": 629,
+          "section": "Problemas"
+        },
+        {
+          "number": "17.102",
+          "page": 607,
+          "pdf_page": 630,
+          "section": "Problemas"
+        },
+        {
+          "number": "17.103",
+          "page": 607,
+          "pdf_page": 630,
+          "section": "Problemas"
+        },
+        {
+          "number": "17.104",
+          "page": 607,
+          "pdf_page": 630,
+          "section": "Problemas"
+        },
+        {
+          "number": "17.105",
+          "page": 607,
+          "pdf_page": 630,
+          "section": "Problemas"
+        },
+        {
+          "number": "17.106",
+          "page": 607,
+          "pdf_page": 630,
+          "section": "Problemas"
+        }
+      ],
+      "own": []
+    }
+  ],
+  "22": [
+    {
+      "title": "Equipartición y grados de libertad",
+      "category": "section",
+      "sears": [
+        {
+          "number": "18.41",
+          "page": 640,
+          "pdf_page": 663,
+          "section": "Sección 18.4 Capacidades caloríficas"
+        },
+        {
+          "number": "18.42",
+          "page": 640,
+          "pdf_page": 663,
+          "section": "Sección 18.4 Capacidades caloríficas"
+        },
+        {
+          "number": "18.43",
+          "page": 640,
+          "pdf_page": 663,
+          "section": "Sección 18.4 Capacidades caloríficas"
+        },
+        {
+          "number": "18.44",
+          "page": 640,
+          "pdf_page": 663,
+          "section": "Sección 18.4 Capacidades caloríficas"
+        },
+        {
+          "number": "18.45",
+          "page": 640,
+          "pdf_page": 663,
+          "section": "Sección 18.4 Capacidades caloríficas"
+        }
+      ],
+      "own": [
+        "propio-22-equip-energia",
+        "propio-22-equip-comparar",
+        "propio-22-equip-inferir",
+        "propio-22-equip-masa",
+        "propio-22-equip-igual-energia"
+      ]
+    },
+    {
+      "title": "Capacidades caloríficas a volumen y presión constantes",
+      "category": "section",
+      "sears": [
+        {
+          "number": "19.22",
+          "page": 669,
+          "pdf_page": 692,
+          "section": "Sección 19.5 Tipos de procesos termodinámicos; Sección 19.6 Energía interna del gas ideal, y Sección 19.7 Capacidad calorífica del gas ideal"
+        },
+        {
+          "number": "19.23",
+          "page": 669,
+          "pdf_page": 692,
+          "section": "Sección 19.5 Tipos de procesos termodinámicos; Sección 19.6 Energía interna del gas ideal, y Sección 19.7 Capacidad calorífica del gas ideal"
+        },
+        {
+          "number": "19.27",
+          "page": 669,
+          "pdf_page": 692,
+          "section": "Sección 19.5 Tipos de procesos termodinámicos; Sección 19.6 Energía interna del gas ideal, y Sección 19.7 Capacidad calorífica del gas ideal"
+        }
+      ],
+      "own": [
+        "propio-22-cap-rigido",
+        "propio-22-cap-piston",
+        "propio-22-cap-mismo-calor",
+        "propio-22-cap-inferir-moles",
+        "propio-22-cap-variable",
+        "propio-22-cap-enfriar",
+        "propio-22-cap-datos-mecanicos"
+      ]
+    },
+    {
+      "title": "Primera ley, energía interna y signos",
+      "category": "section",
+      "sears": [
+        {
+          "number": "19.8",
+          "page": 668,
+          "pdf_page": 691,
+          "section": "Sección 19.4 Energía interna y la primera ley de la termodinámica"
+        },
+        {
+          "number": "19.9",
+          "page": 668,
+          "pdf_page": 691,
+          "section": "Sección 19.4 Energía interna y la primera ley de la termodinámica"
+        },
+        {
+          "number": "19.10",
+          "page": 668,
+          "pdf_page": 691,
+          "section": "Sección 19.4 Energía interna y la primera ley de la termodinámica"
+        },
+        {
+          "number": "19.11",
+          "page": 668,
+          "pdf_page": 691,
+          "section": "Sección 19.4 Energía interna y la primera ley de la termodinámica"
+        },
+        {
+          "number": "19.12",
+          "page": 668,
+          "pdf_page": 691,
+          "section": "Sección 19.4 Energía interna y la primera ley de la termodinámica"
+        },
+        {
+          "number": "19.13",
+          "page": 668,
+          "pdf_page": 691,
+          "section": "Sección 19.4 Energía interna y la primera ley de la termodinámica"
+        },
+        {
+          "number": "19.14",
+          "page": 668,
+          "pdf_page": 691,
+          "section": "Sección 19.4 Energía interna y la primera ley de la termodinámica"
+        },
+        {
+          "number": "19.15",
+          "page": 668,
+          "pdf_page": 691,
+          "section": "Sección 19.4 Energía interna y la primera ley de la termodinámica"
+        },
+        {
+          "number": "19.16",
+          "page": 668,
+          "pdf_page": 691,
+          "section": "Sección 19.4 Energía interna y la primera ley de la termodinámica"
+        },
+        {
+          "number": "19.17",
+          "page": 668,
+          "pdf_page": 691,
+          "section": "Sección 19.4 Energía interna y la primera ley de la termodinámica"
+        },
+        {
+          "number": "19.18",
+          "page": 668,
+          "pdf_page": 691,
+          "section": "Sección 19.4 Energía interna y la primera ley de la termodinámica"
+        },
+        {
+          "number": "19.19",
+          "page": 668,
+          "pdf_page": 691,
+          "section": "Sección 19.4 Energía interna y la primera ley de la termodinámica"
+        }
+      ],
+      "own": []
+    },
+    {
+      "title": "Procesos del gas y reparto entre calor y trabajo",
+      "category": "section",
+      "sears": [
+        {
+          "number": "19.20",
+          "page": 669,
+          "pdf_page": 692,
+          "section": "Sección 19.5 Tipos de procesos termodinámicos; Sección 19.6 Energía interna del gas ideal, y Sección 19.7 Capacidad calorífica del gas ideal"
+        },
+        {
+          "number": "19.21",
+          "page": 669,
+          "pdf_page": 692,
+          "section": "Sección 19.5 Tipos de procesos termodinámicos; Sección 19.6 Energía interna del gas ideal, y Sección 19.7 Capacidad calorífica del gas ideal"
+        },
+        {
+          "number": "19.24",
+          "page": 669,
+          "pdf_page": 692,
+          "section": "Sección 19.5 Tipos de procesos termodinámicos; Sección 19.6 Energía interna del gas ideal, y Sección 19.7 Capacidad calorífica del gas ideal"
+        },
+        {
+          "number": "19.25",
+          "page": 669,
+          "pdf_page": 692,
+          "section": "Sección 19.5 Tipos de procesos termodinámicos; Sección 19.6 Energía interna del gas ideal, y Sección 19.7 Capacidad calorífica del gas ideal"
+        },
+        {
+          "number": "19.26",
+          "page": 669,
+          "pdf_page": 692,
+          "section": "Sección 19.5 Tipos de procesos termodinámicos; Sección 19.6 Energía interna del gas ideal, y Sección 19.7 Capacidad calorífica del gas ideal"
+        }
+      ],
+      "own": [
+        "propio-22-proc-isoterma",
+        "propio-22-proc-libre",
+        "propio-22-proc-dos-caminos",
+        "propio-22-proc-adiabatica",
+        "propio-22-proc-trayectoria"
+      ]
+    },
+    {
+      "title": "Problemas generales de capacidades y primera ley",
+      "category": "general",
+      "sears": [
+        {
+          "number": "17.97",
+          "page": 606,
+          "pdf_page": 629,
+          "section": "Problemas"
+        },
+        {
+          "number": "17.100",
+          "page": 606,
+          "pdf_page": 629,
+          "section": "Problemas"
+        },
+        {
+          "number": "18.80",
+          "page": 643,
+          "pdf_page": 666,
+          "section": "Problemas"
+        },
+        {
+          "number": "18.81",
+          "page": 643,
+          "pdf_page": 666,
+          "section": "Problemas"
+        },
+        {
+          "number": "18.82",
+          "page": 643,
+          "pdf_page": 666,
+          "section": "Problemas"
+        },
+        {
+          "number": "18.83",
+          "page": 643,
+          "pdf_page": 666,
+          "section": "Problemas"
+        },
+        {
+          "number": "19.40",
+          "page": 670,
+          "pdf_page": 693,
+          "section": "Problemas"
+        },
+        {
+          "number": "19.41",
+          "page": 670,
+          "pdf_page": 693,
+          "section": "Problemas"
+        },
+        {
+          "number": "19.42",
+          "page": 670,
+          "pdf_page": 693,
+          "section": "Problemas"
+        },
+        {
+          "number": "19.43",
+          "page": 670,
+          "pdf_page": 693,
+          "section": "Problemas"
+        }
+      ],
+      "own": []
+    }
+  ],
+  "23": [
+    {
+      "title": "Máquinas térmicas y motores de combustión",
+      "category": "section",
+      "sears": [
+        {
+          "number": "20.1",
+          "page": 703,
+          "pdf_page": 726,
+          "section": "Sección 20.2 Máquinas térmicas"
+        },
+        {
+          "number": "20.2",
+          "page": 703,
+          "pdf_page": 726,
+          "section": "Sección 20.2 Máquinas térmicas"
+        },
+        {
+          "number": "20.3",
+          "page": 703,
+          "pdf_page": 726,
+          "section": "Sección 20.2 Máquinas térmicas"
+        },
+        {
+          "number": "20.4",
+          "page": 703,
+          "pdf_page": 726,
+          "section": "Sección 20.2 Máquinas térmicas"
+        },
+        {
+          "number": "20.5",
+          "page": 703,
+          "pdf_page": 726,
+          "section": "Sección 20.2 Máquinas térmicas"
+        },
+        {
+          "number": "20.6",
+          "page": 703,
+          "pdf_page": 726,
+          "section": "Sección 20.3 Motores de combustión interna"
+        },
+        {
+          "number": "20.7",
+          "page": 703,
+          "pdf_page": 726,
+          "section": "Sección 20.3 Motores de combustión interna"
+        },
+        {
+          "number": "20.8",
+          "page": 703,
+          "pdf_page": 726,
+          "section": "Sección 20.3 Motores de combustión interna"
+        }
+      ],
+      "own": [
+        "propio-23-balance-1",
+        "propio-23-periodico-2"
+      ]
+    },
+    {
+      "title": "Refrigeradores y rendimiento frigorífico",
+      "category": "section",
+      "sears": [
+        {
+          "number": "20.9",
+          "page": 703,
+          "pdf_page": 726,
+          "section": "Sección 20.4 Refrigeradores"
+        },
+        {
+          "number": "20.10",
+          "page": 703,
+          "pdf_page": 726,
+          "section": "Sección 20.4 Refrigeradores"
+        },
+        {
+          "number": "20.11",
+          "page": 703,
+          "pdf_page": 726,
+          "section": "Sección 20.4 Refrigeradores"
+        },
+        {
+          "number": "20.12",
+          "page": 703,
+          "pdf_page": 726,
+          "section": "Sección 20.4 Refrigeradores"
+        },
+        {
+          "number": "20.16",
+          "page": 703,
+          "pdf_page": 726,
+          "section": "Sección 20.6 El ciclo de Carnot"
+        },
+        {
+          "number": "20.17",
+          "page": 704,
+          "pdf_page": 727,
+          "section": "Sección 20.6 El ciclo de Carnot"
+        },
+        {
+          "number": "20.18",
+          "page": 704,
+          "pdf_page": 727,
+          "section": "Sección 20.6 El ciclo de Carnot"
+        },
+        {
+          "number": "20.19",
+          "page": 704,
+          "pdf_page": 727,
+          "section": "Sección 20.6 El ciclo de Carnot"
+        },
+        {
+          "number": "20.24",
+          "page": 704,
+          "pdf_page": 727,
+          "section": "Sección 20.6 El ciclo de Carnot"
+        }
+      ],
+      "own": [
+        "propio-23-frigorifico-1"
+      ]
+    },
+    {
+      "title": "Ciclo de Carnot y límites de eficiencia",
+      "category": "section",
+      "sears": [
+        {
+          "number": "20.13",
+          "page": 703,
+          "pdf_page": 726,
+          "section": "Sección 20.6 El ciclo de Carnot"
+        },
+        {
+          "number": "20.14",
+          "page": 703,
+          "pdf_page": 726,
+          "section": "Sección 20.6 El ciclo de Carnot"
+        },
+        {
+          "number": "20.15",
+          "page": 703,
+          "pdf_page": 726,
+          "section": "Sección 20.6 El ciclo de Carnot"
+        },
+        {
+          "number": "20.20",
+          "page": 704,
+          "pdf_page": 727,
+          "section": "Sección 20.6 El ciclo de Carnot"
+        },
+        {
+          "number": "20.21",
+          "page": 704,
+          "pdf_page": 727,
+          "section": "Sección 20.6 El ciclo de Carnot"
+        },
+        {
+          "number": "20.22",
+          "page": 704,
+          "pdf_page": 727,
+          "section": "Sección 20.6 El ciclo de Carnot"
+        },
+        {
+          "number": "20.23",
+          "page": 704,
+          "pdf_page": 727,
+          "section": "Sección 20.6 El ciclo de Carnot"
+        }
+      ],
+      "own": [
+        "propio-23-mejora-1",
+        "propio-23-geometria-2",
+        "propio-23-auditoria-3"
+      ]
+    },
+    {
+      "title": "Problemas generales de máquinas y Carnot",
+      "category": "general",
+      "sears": [
+        {
+          "number": "20.37",
+          "page": 705,
+          "pdf_page": 728,
+          "section": "Problemas"
+        },
+        {
+          "number": "20.38",
+          "page": 705,
+          "pdf_page": 728,
+          "section": "Problemas"
+        },
+        {
+          "number": "20.39",
+          "page": 705,
+          "pdf_page": 728,
+          "section": "Problemas"
+        },
+        {
+          "number": "20.40",
+          "page": 705,
+          "pdf_page": 728,
+          "section": "Problemas"
+        },
+        {
+          "number": "20.41",
+          "page": 705,
+          "pdf_page": 728,
+          "section": "Problemas"
+        },
+        {
+          "number": "20.42",
+          "page": 705,
+          "pdf_page": 728,
+          "section": "Problemas"
+        },
+        {
+          "number": "20.43",
+          "page": 705,
+          "pdf_page": 728,
+          "section": "Problemas"
+        },
+        {
+          "number": "20.44",
+          "page": 705,
+          "pdf_page": 728,
+          "section": "Problemas"
+        },
+        {
+          "number": "20.45",
+          "page": 706,
+          "pdf_page": 729,
+          "section": "Problemas"
+        },
+        {
+          "number": "20.46",
+          "page": 706,
+          "pdf_page": 729,
+          "section": "Problemas"
+        }
+      ],
+      "own": []
+    }
+  ],
+  "24": [
+    {
+      "title": "Cálculo de entropía en cambios térmicos y de fase",
+      "category": "section",
+      "sears": [
+        {
+          "number": "20.25",
+          "page": 704,
+          "pdf_page": 727,
+          "section": "Sección 20.7 Entropía"
+        },
+        {
+          "number": "20.28",
+          "page": 704,
+          "pdf_page": 727,
+          "section": "Sección 20.7 Entropía"
+        },
+        {
+          "number": "20.30",
+          "page": 704,
+          "pdf_page": 727,
+          "section": "Sección 20.7 Entropía"
+        },
+        {
+          "number": "20.31",
+          "page": 704,
+          "pdf_page": 727,
+          "section": "Sección 20.7 Entropía"
+        },
+        {
+          "number": "20.32",
+          "page": 704,
+          "pdf_page": 727,
+          "section": "Sección 20.7 Entropía"
+        },
+        {
+          "number": "20.33",
+          "page": 704,
+          "pdf_page": 727,
+          "section": "Sección 20.7 Entropía"
+        }
+      ],
+      "own": [
+        "propio-24-calentamiento-1",
+        "propio-24-capacidad-2",
+        "propio-24-fase-3",
+        "propio-24-etapas-4"
+      ]
+    },
+    {
+      "title": "Balances de entropía, dirección y reversibilidad",
+      "category": "section",
+      "sears": [
+        {
+          "number": "20.26",
+          "page": 704,
+          "pdf_page": 727,
+          "section": "Sección 20.7 Entropía"
+        },
+        {
+          "number": "20.27",
+          "page": 704,
+          "pdf_page": 727,
+          "section": "Sección 20.7 Entropía"
+        },
+        {
+          "number": "20.34",
+          "page": 704,
+          "pdf_page": 727,
+          "section": "Sección 20.8 Interpretación microscópica de la entropía"
+        }
+      ],
+      "own": [
+        "propio-24-contacto-1",
+        "propio-24-depositos-2",
+        "propio-24-motor-3",
+        "propio-24-frigorifico-4",
+        "propio-24-libre-5",
+        "propio-24-agitacion-6",
+        "propio-24-comparacion-7"
+      ]
+    },
+    {
+      "title": "Problemas generales de entropía e irreversibilidad",
+      "category": "general",
+      "sears": [
+        {
+          "number": "20.52",
+          "page": 707,
+          "pdf_page": 730,
+          "section": "Problemas"
+        },
+        {
+          "number": "20.54",
+          "page": 707,
+          "pdf_page": 730,
+          "section": "Problemas"
+        },
+        {
+          "number": "20.55",
+          "page": 707,
+          "pdf_page": 730,
+          "section": "Problemas"
+        },
+        {
+          "number": "20.58",
+          "page": 707,
+          "pdf_page": 730,
+          "section": "Problemas"
+        },
+        {
+          "number": "20.59",
+          "page": 707,
+          "pdf_page": 730,
+          "section": "Problemas"
+        },
+        {
+          "number": "20.60",
+          "page": 708,
+          "pdf_page": 731,
+          "section": "Problemas"
+        },
+        {
+          "number": "20.61",
+          "page": 708,
+          "pdf_page": 731,
+          "section": "Problemas"
+        },
+        {
+          "number": "20.62",
+          "page": 708,
+          "pdf_page": 731,
+          "section": "Problemas"
+        },
+        {
+          "number": "20.63",
+          "page": 708,
+          "pdf_page": 731,
+          "section": "Problemas"
+        }
+      ],
+      "own": [
+        "propio-24-fusionaislada-1"
+      ]
+    }
+  ],
+  "25": [
+    {
+      "title": "Capacidades caloríficas y razón de capacidades",
+      "category": "section",
+      "sears": [
+        {
+          "number": "19.30",
+          "page": 669,
+          "pdf_page": 692,
+          "section": "Sección 19.5 Tipos de procesos termodinámicos; Sección 19.6 Energía interna del gas ideal, y Sección 19.7 Capacidad calorífica del gas ideal"
+        },
+        {
+          "number": "19.31",
+          "page": 669,
+          "pdf_page": 692,
+          "section": "Sección 19.5 Tipos de procesos termodinámicos; Sección 19.6 Energía interna del gas ideal, y Sección 19.7 Capacidad calorífica del gas ideal"
+        }
+      ],
+      "own": [
+        "propio-25-cap-01",
+        "propio-25-cap-02",
+        "propio-25-cap-03",
+        "propio-25-cap-04",
+        "propio-25-cap-05",
+        "propio-25-cap-06",
+        "propio-25-cap-07",
+        "propio-25-cap-08"
+      ]
+    },
+    {
+      "title": "Trabajo y balance de procesos isotérmicos e isobáricos",
+      "category": "section",
+      "sears": [
+        {
+          "number": "19.28",
+          "page": 669,
+          "pdf_page": 692,
+          "section": "Sección 19.5 Tipos de procesos termodinámicos; Sección 19.6 Energía interna del gas ideal, y Sección 19.7 Capacidad calorífica del gas ideal"
+        },
+        {
+          "number": "19.29",
+          "page": 669,
+          "pdf_page": 692,
+          "section": "Sección 19.5 Tipos de procesos termodinámicos; Sección 19.6 Energía interna del gas ideal, y Sección 19.7 Capacidad calorífica del gas ideal"
+        }
+      ],
+      "own": [
+        "propio-25-trab-01",
+        "propio-25-trab-02",
+        "propio-25-trab-03",
+        "propio-25-trab-04",
+        "propio-25-trab-05",
+        "propio-25-trab-06",
+        "propio-25-trab-07",
+        "propio-25-trab-08"
+      ]
+    },
+    {
+      "title": "Procesos adiabáticos y comparación de transformaciones",
+      "category": "section",
+      "sears": [
+        {
+          "number": "19.32",
+          "page": 669,
+          "pdf_page": 692,
+          "section": "Sección 19.8 Proceso adiabático para el gas ideal"
+        },
+        {
+          "number": "19.33",
+          "page": 669,
+          "pdf_page": 692,
+          "section": "Sección 19.8 Proceso adiabático para el gas ideal"
+        },
+        {
+          "number": "19.34",
+          "page": 669,
+          "pdf_page": 692,
+          "section": "Sección 19.8 Proceso adiabático para el gas ideal"
+        },
+        {
+          "number": "19.35",
+          "page": 669,
+          "pdf_page": 692,
+          "section": "Sección 19.8 Proceso adiabático para el gas ideal"
+        },
+        {
+          "number": "19.36",
+          "page": 669,
+          "pdf_page": 692,
+          "section": "Sección 19.8 Proceso adiabático para el gas ideal"
+        },
+        {
+          "number": "19.37",
+          "page": 669,
+          "pdf_page": 692,
+          "section": "Sección 19.8 Proceso adiabático para el gas ideal"
+        },
+        {
+          "number": "19.38",
+          "page": 669,
+          "pdf_page": 692,
+          "section": "Sección 19.8 Proceso adiabático para el gas ideal"
+        },
+        {
+          "number": "19.39",
+          "page": 669,
+          "pdf_page": 692,
+          "section": "Sección 19.8 Proceso adiabático para el gas ideal"
+        }
+      ],
+      "own": [
+        "propio-25-adia-01",
+        "propio-25-adia-02"
+      ]
+    },
+    {
+      "title": "Entropía de gases y expansión libre",
+      "category": "section",
+      "sears": [
+        {
+          "number": "20.29",
+          "page": 704,
+          "pdf_page": 727,
+          "section": "Sección 20.7 Entropía"
+        },
+        {
+          "number": "20.35",
+          "page": 704,
+          "pdf_page": 727,
+          "section": "Sección 20.8 Interpretación microscópica de la entropía"
+        },
+        {
+          "number": "20.36",
+          "page": 705,
+          "pdf_page": 728,
+          "section": "Sección 20.8 Interpretación microscópica de la entropía"
+        }
+      ],
+      "own": [
+        "propio-25-entr-01",
+        "propio-25-entr-02",
+        "propio-25-entr-03",
+        "propio-25-entr-04",
+        "propio-25-entr-05",
+        "propio-25-entr-06",
+        "propio-25-entr-07"
+      ]
+    },
+    {
+      "title": "Problemas generales de procesos y ciclos del gas",
+      "category": "general",
+      "sears": [
+        {
+          "number": "19.58",
+          "page": 671,
+          "pdf_page": 694,
+          "section": "Problemas"
+        },
+        {
+          "number": "19.59",
+          "page": 671,
+          "pdf_page": 694,
+          "section": "Problemas"
+        },
+        {
+          "number": "19.60",
+          "page": 671,
+          "pdf_page": 694,
+          "section": "Problemas"
+        },
+        {
+          "number": "19.61",
+          "page": 672,
+          "pdf_page": 695,
+          "section": "Problemas"
+        },
+        {
+          "number": "19.62",
+          "page": 672,
+          "pdf_page": 695,
+          "section": "Problemas"
+        },
+        {
+          "number": "19.63",
+          "page": 672,
+          "pdf_page": 695,
+          "section": "Problemas"
+        },
+        {
+          "number": "19.64",
+          "page": 672,
+          "pdf_page": 695,
+          "section": "Problemas"
+        },
+        {
+          "number": "19.65",
+          "page": 672,
+          "pdf_page": 695,
+          "section": "Problemas"
+        },
+        {
+          "number": "19.66",
+          "page": 672,
+          "pdf_page": 695,
+          "section": "Problemas"
+        },
+        {
+          "number": "19.67",
+          "page": 672,
+          "pdf_page": 695,
+          "section": "Problemas"
+        }
+      ],
+      "own": []
+    }
+  ]
+}

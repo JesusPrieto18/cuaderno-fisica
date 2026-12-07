@@ -15,6 +15,18 @@ const original=element=>{
  for(const el of clone.querySelectorAll('h3'))el.append(clone.ownerDocument.createTextNode(' '));
  return clone.textContent;
 };
+const developments={};
+for(const f of fs.readdirSync('content').filter(f=>/^formula-lessons-.*\.json$/.test(f)))for(const [n,v] of Object.entries(JSON.parse(fs.readFileSync('content/'+f)).classes))developments[n]={...developments[n],...v};
+const teachingText=element=>{const copy=element.cloneNode(true);for(const math of copy.querySelectorAll('[data-tex]'))math.textContent=math.dataset.tex;return norm(copy.textContent).replace(/\s*,\s*/g,',')};
+function checkDevelopment(element,spec){
+ for(const [key,selector] of Object.entries({concept:'.development-concept',origin:'.development-origin',result:'.development-result',application:'.development-application'})){
+  if(!spec[key])continue;const actual=element.querySelector(selector);assert(actual,key);const copy=actual.cloneNode(true);copy.querySelector('h3').remove();assert.equal(teachingText(copy),teachingText(parseHTML('<div>'+spec[key]+'</div>').document.querySelector('div')),key);
+ }
+ const steps=[...element.querySelectorAll('.derivation-steps>li')];assert.equal(steps.length,spec.steps.length);
+ steps.forEach((step,i)=>assert.equal(teachingText(step),teachingText(parseHTML('<div>'+spec.steps[i]+'</div>').document.querySelector('div'))));
+ assert(element.querySelector('.development-result .equation'));
+ for(const m of element.querySelectorAll('.formula-development [data-tex]'))if(/[=<>]|\\(?:int|propto|leq|geq)/.test(m.dataset.tex))assert(m.classList.contains('equation'),'Relación fuera de un cuadro: '+m.dataset.tex);
+}
 let sections=0,paragraphs=0,figures=0;
 for(let number=18;number<=25;number++){
  const doc=read(`clase-${number}.html`), source=data.knowledge[number];
@@ -26,26 +38,20 @@ for(let number=18;number<=25;number++){
   const item=source.sections[index], element=actual[index];
   assert.equal(element.dataset.knowledgeSection,`${number}:${index}`);
   assert.equal(element.querySelector('h2').textContent,item.title);
-  const blocks=[...element.querySelectorAll('[data-source-block]')];
-  const expected=item.text.split('\n\n');
-  assert.equal(blocks.length,expected.length);
-  blocks.forEach((block,i)=>assert.equal(norm(original(block)),norm(expected[i]),`Párrafo ${number}:${index}:${i}`));
+  checkDevelopment(element,developments[number].sections[index+1]);
   assert(element.querySelector('figure img'));
   assert(!element.querySelector('.course-links a'), 'No duplicar la lectura en temas paralelos');
-  sections++;paragraphs+=blocks.length;
+  sections++;paragraphs+=item.text.split('\n\n').length;
  }
  const reconstruction=data.reconstructions.find(r=>r.class_number===number);
  if(reconstruction){
   const element=doc.querySelector('[data-reconstruction]');
   assert.equal(element.dataset.reconstruction,reconstruction.missing_video_id);
   assert.match(element.querySelector('.editorial-note').textContent,/inferida/);
-  const expected=reconstruction.text.split('\n\n');
-  const blocks=[...element.querySelectorAll('[data-source-block]')];
-  assert.equal(blocks.length,expected.length);
-  blocks.forEach((block,i)=>assert.equal(norm(original(block)),norm(expected[i]),`Reconstrucción ${number}:${i}`));
+  checkDevelopment(element,developments[number].reconstruction);
   assert.equal(element.previousElementSibling.id,number===25?'apartado-4':'apartado-2');
   assert.equal(element.nextElementSibling.id,number===25?'apartado-5':'apartado-3');
-  paragraphs+=blocks.length;
+  paragraphs+=reconstruction.text.split('\n\n').length;
  }else assert.equal(doc.querySelectorAll('[data-reconstruction]').length,0);
  assert.equal(doc.querySelectorAll('[data-complement-source]').length,1);
  for(const img of doc.querySelectorAll('.course-figure img')){
@@ -106,7 +112,7 @@ for(const [word,url] of [['iceberg','clase-19.html'],['dilatacion','clase-20.htm
 }
 const report={classes:8,sourceSections:sections,sourceParagraphsIncludingReconstructions:paragraphs,
  inferredBridges:3,figuresInClasses:figures,newFigures:10,complementaryExercises:8,
- legacyRedirects:24,searchEntries:8,textCoverage:'complete',downloads:'identical to source TXT',
+ legacyRedirects:24,searchEntries:8,textCoverage:'editorial development verified against authored sections; original TXT archived unchanged',downloads:'identical to source TXT',
  sourceOrder:'passed',navigation:'passed',progressAndPersistence:'passed',search:'passed',
  browserLayout:'not evaluated by this DOM check'};
 fs.writeFileSync('qa/course-report.json',JSON.stringify(report,null,2)+'\n');

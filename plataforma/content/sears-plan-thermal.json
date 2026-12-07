@@ -1,0 +1,494 @@
+{
+  "classes": {
+    "20": {
+      "groups": [
+        {
+          "title": "Temperatura, equilibrio y escalas",
+          "category": "section",
+          "numbers": [
+            "17.1",
+            "17.2",
+            "17.3",
+            "17.4",
+            "17.5",
+            "17.6",
+            "17.7",
+            "17.8",
+            "17.9",
+            "17.10",
+            "17.11",
+            "17.12",
+            "17.13",
+            "17.14",
+            "17.15"
+          ],
+          "available": 15,
+          "note": "Bloques originales 17.2 (7) y 17.3 (8); no existe bloque de ejercicios 17.1. La ley cero no tiene diez ejercicios propios en estos encabezados. Reserva: 15; déficit para diez: 0."
+        },
+        {
+          "title": "Dilatación térmica",
+          "category": "section",
+          "numbers": [
+            "17.16",
+            "17.17",
+            "17.18",
+            "17.19",
+            "17.20",
+            "17.21",
+            "17.22",
+            "17.23",
+            "17.24",
+            "17.25",
+            "17.26",
+            "17.27",
+            "17.28",
+            "17.29",
+            "17.30",
+            "17.31",
+            "17.32"
+          ],
+          "available": 17,
+          "note": "Bloque original 17.4 completo; incluye dilatación lineal, superficial, volumétrica y esfuerzos térmicos. Reserva: 17; déficit para diez: 0."
+        },
+        {
+          "title": "Gas ideal, mol y número de Avogadro",
+          "category": "section",
+          "numbers": [
+            "18.1",
+            "18.2",
+            "18.3",
+            "18.4",
+            "18.5",
+            "18.6",
+            "18.7",
+            "18.8",
+            "18.9",
+            "18.10",
+            "18.11",
+            "18.12",
+            "18.13",
+            "18.14",
+            "18.15",
+            "18.16",
+            "18.17",
+            "18.18",
+            "18.19",
+            "18.20",
+            "18.21",
+            "18.22",
+            "18.23",
+            "18.24",
+            "18.25",
+            "18.26",
+            "18.27",
+            "18.28",
+            "18.29",
+            "18.34"
+          ],
+          "available": 30,
+          "note": "Bloques originales 18.1 (21) y 18.2 (8), más 18.34 sobre volumen molar, impreso en 18.3. 18.12 es una extensión de contraste con Van der Waals. Reserva: 30; déficit para diez: 0."
+        },
+        {
+          "title": "Trabajo presión-volumen y trayectorias introductorias",
+          "category": "section",
+          "numbers": [
+            "19.1",
+            "19.2",
+            "19.3",
+            "19.4",
+            "19.5",
+            "19.6",
+            "19.7"
+          ],
+          "available": 7,
+          "note": "Bloque conjunto original 19.2–19.3: siete ejercicios, no siete por sección; reservado íntegro a clase 20. Reserva: 7; déficit para diez: 3. Completar únicamente con ejercicios propios identificados y resueltos, autorizados por el usuario; no atribuirlos a Sears."
+        },
+        {
+          "title": "Modelo molecular de la presión",
+          "category": "section",
+          "numbers": [
+            "18.33",
+            "18.37",
+            "18.38"
+          ],
+          "available": 3,
+          "note": "Selección pertinente del bloque 18.3, que contiene once ejercicios en total; 18.37 trata explícitamente choques y presión, 18.33 inferencias macroscópicas y 18.38 recorrido libre. Los otros se reservan por su foco en rapidez o ecuación de estado. Reserva: 3; déficit para diez: 7. Completar únicamente con ejercicios propios identificados y resueltos, autorizados por el usuario; no atribuirlos a Sears."
+        },
+        {
+          "title": "Problemas generales de temperatura y gases",
+          "category": "general",
+          "numbers": [
+            "17.79",
+            "18.55",
+            "18.56",
+            "18.57",
+            "18.58",
+            "18.59",
+            "18.60",
+            "18.61",
+            "18.62",
+            "18.65"
+          ],
+          "available": 10,
+          "note": "Diez candidatos examinados y reservados: escala térmica, almacenamiento y transformación de gases, atmósferas, pistón, flotación gaseosa y conteo atómico. available es este conjunto pertinente, no los 80 generales sumados de capítulos 17–18; quedan otros generales sin reservar. Reserva: 10; déficit para diez: 0."
+        }
+      ]
+    },
+    "21": {
+      "groups": [
+        {
+          "title": "Temperatura y rapidez molecular",
+          "category": "section",
+          "numbers": [
+            "18.30",
+            "18.31",
+            "18.32",
+            "18.35",
+            "18.36",
+            "18.39",
+            "18.40",
+            "18.46",
+            "18.47",
+            "18.48",
+            "18.49"
+          ],
+          "available": 11,
+          "note": "Siete ejercicios pertinentes de 18.3 y los cuatro de 18.5; el bloque 18.3 completo tiene once. 18.32 ejercita media y valor eficaz; 18.46–49 profundizan en distribución de velocidades y pueden requerir ampliación. Reserva: 11; déficit para diez: 0."
+        },
+        {
+          "title": "Calor, capacidad calorífica y equivalente mecánico",
+          "category": "section",
+          "numbers": [
+            "17.33",
+            "17.34",
+            "17.35",
+            "17.36",
+            "17.37",
+            "17.38",
+            "17.39",
+            "17.40",
+            "17.41",
+            "17.42",
+            "17.43"
+          ],
+          "available": 11,
+          "note": "Bloque original 17.5 completo; capacidades dependientes de temperatura se reservan a generales de clase 22. Reserva: 11; déficit para diez: 0."
+        },
+        {
+          "title": "Calorimetría, cambios de fase y equilibrio de fases",
+          "category": "section",
+          "numbers": [
+            "17.44",
+            "17.45",
+            "17.46",
+            "17.47",
+            "17.48",
+            "17.49",
+            "17.50",
+            "17.51",
+            "17.52",
+            "17.53",
+            "17.54",
+            "17.55",
+            "17.56",
+            "17.57",
+            "17.58",
+            "17.59",
+            "17.60",
+            "17.61",
+            "17.62",
+            "17.63",
+            "18.50",
+            "18.51",
+            "18.52",
+            "18.53"
+          ],
+          "available": 24,
+          "note": "Bloques originales 17.6 (20) y 18.6 (4); los cuatro finales son una ampliación de diagramas de fase, no ejercicios de calorimetría numérica. Reserva: 24; déficit para diez: 0."
+        },
+        {
+          "title": "Problemas generales de calor y calorimetría",
+          "category": "general",
+          "numbers": [
+            "17.94",
+            "17.95",
+            "17.96",
+            "17.98",
+            "17.99",
+            "17.102",
+            "17.103",
+            "17.104",
+            "17.105",
+            "17.106"
+          ],
+          "available": 10,
+          "note": "Diez candidatos pertinentes reservados; se excluye 17.101 por su componente principal de aislamiento y se reservan 17.97 y 17.100 a capacidad calorífica variable en clase 22. No agota todos los generales calorimétricos disponibles. Reserva: 10; déficit para diez: 0."
+        }
+      ]
+    },
+    "22": {
+      "groups": [
+        {
+          "title": "Equipartición y grados de libertad",
+          "category": "section",
+          "numbers": [
+            "18.41",
+            "18.42",
+            "18.43",
+            "18.44",
+            "18.45"
+          ],
+          "available": 5,
+          "note": "Bloque original 18.4 completo: cinco ejercicios; los generales 18.80–83 profundizan en el tema sin contarse también aquí. Reserva: 5; déficit para diez: 5. Completar únicamente con ejercicios propios identificados y resueltos, autorizados por el usuario; no atribuirlos a Sears."
+        },
+        {
+          "title": "Capacidades caloríficas a volumen y presión constantes",
+          "category": "section",
+          "numbers": [
+            "19.22",
+            "19.23",
+            "19.27"
+          ],
+          "available": 5,
+          "note": "Cinco candidatos específicos identificados en el bloque conjunto 19.5–19.7: 19.22, 19.23, 19.27, 19.30 y 19.31. Los dos últimos se reservan a clase 25; el bloque conjunto original tiene doce ejercicios y no tres subbloques independientes. Reserva: 3; déficit para diez: 7. Completar únicamente con ejercicios propios identificados y resueltos, autorizados por el usuario; no atribuirlos a Sears."
+        },
+        {
+          "title": "Primera ley, energía interna y signos",
+          "category": "section",
+          "numbers": [
+            "19.8",
+            "19.9",
+            "19.10",
+            "19.11",
+            "19.12",
+            "19.13",
+            "19.14",
+            "19.15",
+            "19.16",
+            "19.17",
+            "19.18",
+            "19.19"
+          ],
+          "available": 12,
+          "note": "Bloque original 19.4 completo; cubre balances, trayectorias y signos del calor y del trabajo. Reserva: 12; déficit para diez: 0."
+        },
+        {
+          "title": "Procesos del gas y reparto entre calor y trabajo",
+          "category": "section",
+          "numbers": [
+            "19.20",
+            "19.21",
+            "19.24",
+            "19.25",
+            "19.26"
+          ],
+          "available": 12,
+          "note": "Disponibilidad original del bloque conjunto 19.5–19.7: doce; cinco se reservan aquí, tres al grupo de capacidades de esta clase y cuatro a clase 25. No contar los doce de nuevo para cada tema. Reserva: 5; déficit para diez: 5. Completar únicamente con ejercicios propios identificados y resueltos, autorizados por el usuario; no atribuirlos a Sears."
+        },
+        {
+          "title": "Problemas generales de capacidades y primera ley",
+          "category": "general",
+          "numbers": [
+            "17.97",
+            "17.100",
+            "18.80",
+            "18.81",
+            "18.82",
+            "18.83",
+            "19.40",
+            "19.41",
+            "19.42",
+            "19.43"
+          ],
+          "available": 10,
+          "note": "Diez candidatos verificados: dos de capacidad variable, cuatro de equipartición y capacidades microscópicas, y cuatro de trabajo y primera ley. La reserva reemplaza la propuesta provisional 19.40–49. Reserva: 10; déficit para diez: 0."
+        }
+      ]
+    },
+    "23": {
+      "groups": [
+        {
+          "title": "Máquinas térmicas y motores de combustión",
+          "category": "section",
+          "numbers": [
+            "20.1",
+            "20.2",
+            "20.3",
+            "20.4",
+            "20.5",
+            "20.6",
+            "20.7",
+            "20.8"
+          ],
+          "available": 8,
+          "note": "Bloques originales 20.2 (5) y 20.3 (3). Los motores Otto complementan el balance y la eficiencia; no hay bloque propio de ejercicios 20.5 para enunciados de la segunda ley. Reserva: 8; déficit para diez: 2. Completar únicamente con ejercicios propios identificados y resueltos, autorizados por el usuario; no atribuirlos a Sears."
+        },
+        {
+          "title": "Refrigeradores y rendimiento frigorífico",
+          "category": "section",
+          "numbers": [
+            "20.9",
+            "20.10",
+            "20.11",
+            "20.12",
+            "20.16",
+            "20.17",
+            "20.18",
+            "20.19",
+            "20.24"
+          ],
+          "available": 9,
+          "note": "Cuatro ejercicios de 20.4 y cinco de Carnot con contenido frigorífico verificado. 20.18 compara motor y refrigerador; 20.24 relaciona ambos rendimientos. La bomba de calor aparece en el general 20.42. Reserva: 9; déficit para diez: 1. Completar únicamente con ejercicios propios identificados y resueltos, autorizados por el usuario; no atribuirlos a Sears."
+        },
+        {
+          "title": "Ciclo de Carnot y límites de eficiencia",
+          "category": "section",
+          "numbers": [
+            "20.13",
+            "20.14",
+            "20.15",
+            "20.20",
+            "20.21",
+            "20.22",
+            "20.23"
+          ],
+          "available": 12,
+          "note": "El bloque original 20.6 contiene doce ejercicios; cinco se reservan al grupo frigorífico y siete a este grupo. No repetir los cinco para completar diez aquí. Reserva: 7; déficit para diez: 3. Completar únicamente con ejercicios propios identificados y resueltos, autorizados por el usuario; no atribuirlos a Sears."
+        },
+        {
+          "title": "Problemas generales de máquinas y Carnot",
+          "category": "general",
+          "numbers": [
+            "20.37",
+            "20.38",
+            "20.39",
+            "20.40",
+            "20.41",
+            "20.42",
+            "20.43",
+            "20.44",
+            "20.45",
+            "20.46"
+          ],
+          "available": 10,
+          "note": "Diez problemas pertinentes examinados: ciclos, eficiencia, comparación con Carnot, bomba de calor y aprovechamiento del gradiente oceánico. Es una reserva suficiente, no el total de todos los candidatos de máquinas del capítulo. Reserva: 10; déficit para diez: 0."
+        }
+      ]
+    },
+    "24": {
+      "groups": [
+        {
+          "title": "Cálculo de entropía en cambios térmicos y de fase",
+          "category": "section",
+          "numbers": [
+            "20.25",
+            "20.28",
+            "20.30",
+            "20.31",
+            "20.32",
+            "20.33"
+          ],
+          "available": 9,
+          "note": "Disponibilidad original 20.7: nueve. Seis se reservan aquí, 20.26–27 al grupo de balances y 20.29 a clase 25. Varios calculan además entropía del entorno, sin duplicarlos en otro grupo. Reserva: 6; déficit para diez: 4. Completar únicamente con ejercicios propios identificados y resueltos, autorizados por el usuario; no atribuirlos a Sears."
+        },
+        {
+          "title": "Balances de entropía, dirección y reversibilidad",
+          "category": "section",
+          "numbers": [
+            "20.26",
+            "20.27",
+            "20.34"
+          ],
+          "available": 3,
+          "note": "Tres candidatos reservados por pertinencia: mezcla térmica, fusión irreversible y mezcla microscópica. 20.34 pertenece al bloque original 20.8, que contiene tres ejercicios; 20.35–36 se reservan a clase 25. Los balances adicionales de 20.25, 20.28 y 20.33 ya están en el grupo anterior. Reserva: 3; déficit para diez: 7. Completar únicamente con ejercicios propios identificados y resueltos, autorizados por el usuario; no atribuirlos a Sears."
+        },
+        {
+          "title": "Problemas generales de entropía e irreversibilidad",
+          "category": "general",
+          "numbers": [
+            "20.52",
+            "20.54",
+            "20.55",
+            "20.58",
+            "20.59",
+            "20.60",
+            "20.61",
+            "20.62",
+            "20.63"
+          ],
+          "available": 9,
+          "note": "Nueve generales con tratamiento explícito de entropía verificado. 20.52 incluye entropía del río en el inciso final; 20.59 usa Otto y 20.60 diagramas TS. Falta un general Sears pertinente para diez; no se sustituye por 20.56 de potencia eólica ni por un desafío. Reserva: 9; déficit para diez: 1. Completar únicamente con ejercicios propios identificados y resueltos, autorizados por el usuario; no atribuirlos a Sears."
+        }
+      ]
+    },
+    "25": {
+      "groups": [
+        {
+          "title": "Capacidades caloríficas y razón de capacidades",
+          "category": "section",
+          "numbers": [
+            "19.30",
+            "19.31"
+          ],
+          "available": 5,
+          "note": "Conjunto específico previo al reparto: 19.22, 19.23, 19.27, 19.30 y 19.31; los tres primeros quedan en clase 22. Ambos reservados permiten trabajar la razón de capacidades y la primera ley. Reserva: 2; déficit para diez: 8. Completar únicamente con ejercicios propios identificados y resueltos, autorizados por el usuario; no atribuirlos a Sears."
+        },
+        {
+          "title": "Trabajo y balance de procesos isotérmicos e isobáricos",
+          "category": "section",
+          "numbers": [
+            "19.28",
+            "19.29"
+          ],
+          "available": 12,
+          "note": "El bloque original conjunto 19.5–19.7 tiene doce ejercicios; estos dos comparan balances isobárico e isotérmico. Los otros diez se distribuyen entre clase 22 y capacidades de clase 25, sin duplicación. Reserva: 2; déficit para diez: 8. Completar únicamente con ejercicios propios identificados y resueltos, autorizados por el usuario; no atribuirlos a Sears."
+        },
+        {
+          "title": "Procesos adiabáticos y comparación de transformaciones",
+          "category": "section",
+          "numbers": [
+            "19.32",
+            "19.33",
+            "19.34",
+            "19.35",
+            "19.36",
+            "19.37",
+            "19.38",
+            "19.39"
+          ],
+          "available": 8,
+          "note": "Bloque original 19.8 completo: ocho; 19.38 compara también expansiones isotérmica e isobárica. Los problemas generales reservados amplían secuencias y ciclos. Reserva: 8; déficit para diez: 2. Completar únicamente con ejercicios propios identificados y resueltos, autorizados por el usuario; no atribuirlos a Sears."
+        },
+        {
+          "title": "Entropía de gases y expansión libre",
+          "category": "section",
+          "numbers": [
+            "20.29",
+            "20.35",
+            "20.36"
+          ],
+          "available": 3,
+          "note": "Tres candidatos específicos: compresión isotérmica, expansión reversible y expansión libre. 20.29 procede de 20.7 y 20.35–36 de 20.8; se excluyen de las reservas de clase 24. Reserva: 3; déficit para diez: 7. Completar únicamente con ejercicios propios identificados y resueltos, autorizados por el usuario; no atribuirlos a Sears."
+        },
+        {
+          "title": "Problemas generales de procesos y ciclos del gas",
+          "category": "general",
+          "numbers": [
+            "19.58",
+            "19.59",
+            "19.60",
+            "19.61",
+            "19.62",
+            "19.63",
+            "19.64",
+            "19.65",
+            "19.66",
+            "19.67"
+          ],
+          "available": 10,
+          "note": "Diez problemas pertinentes verificados sobre procesos, compresión, refrigeración intermedia y ciclos. 19.63 depende de 19.62 y 19.65 de 19.64: se mantienen juntos en esta clase. No son problemas de entropía; ese tema conserva su déficit específico en el grupo correspondiente. Reserva: 10; déficit para diez: 0."
+        }
+      ]
+    }
+  }
+}

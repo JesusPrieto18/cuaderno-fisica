@@ -104,68 +104,6 @@
           "title": "Trabajo adiabático",
           "section": 5
         }
-      ],
-      "recommendations": [
-        {
-          "topic": "capacidades-calorificas",
-          "number": "18.41"
-        },
-        {
-          "topic": "capacidades-calorificas",
-          "number": "18.42"
-        },
-        {
-          "topic": "capacidades-calorificas",
-          "number": "18.43"
-        },
-        {
-          "topic": "trabajo-pv-trayectoria",
-          "number": "19.4"
-        },
-        {
-          "topic": "trabajo-pv-trayectoria",
-          "number": "19.1"
-        },
-        {
-          "topic": "primera-ley-signos",
-          "number": "19.8"
-        },
-        {
-          "topic": "primera-ley-signos",
-          "number": "19.12"
-        },
-        {
-          "topic": "primera-ley-signos",
-          "number": "19.16"
-        },
-        {
-          "topic": "procesos-termodinamicos",
-          "number": "19.20"
-        },
-        {
-          "topic": "procesos-termodinamicos",
-          "number": "19.22"
-        },
-        {
-          "topic": "procesos-termodinamicos",
-          "number": "19.23"
-        },
-        {
-          "topic": "procesos-termodinamicos",
-          "number": "19.25"
-        },
-        {
-          "topic": "capacidades-calorificas",
-          "number": "19.30"
-        },
-        {
-          "topic": "procesos-termodinamicos",
-          "number": "19.28"
-        },
-        {
-          "topic": "procesos-termodinamicos",
-          "number": "19.33"
-        }
       ]
     }
   }

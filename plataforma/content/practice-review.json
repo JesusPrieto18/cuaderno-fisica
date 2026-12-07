@@ -1,0 +1,722 @@
+{
+  "status": "Revisión completa del alcance asignado; todos los hallazgos resueltos.",
+  "date": "2026-12-07",
+  "expected_total": 40,
+  "reviewed_count": 40,
+  "pending_count": 0,
+  "scope": "SOLO hydro (5), clase 22 (17), clases 23–24 (18). Lectura completa de enunciados y soluciones y recálculo independiente de los 40 ejercicios. Física, hipótesis, números, unidades, símbolos y completitud. No se realizaron pruebas HTML/KaTeX.",
+  "files": [
+    {
+      "file": "practice-own-hydro.json",
+      "sha256": "fec1cd7c4902cdd319be7f241afbfa89940694b1433c67831e33ffb52e7cd3bd",
+      "reviewed_ids": [
+        "propio-18-densidad-1",
+        "propio-18-densidad-2",
+        "propio-18-densidad-3",
+        "propio-19-flotacion-1",
+        "propio-19-flotacion-2"
+      ],
+      "note": "Hash final tras confirmación de autores y cotejo de correcciones editoriales; no se repitió auditoría numérica.",
+      "initial_review_sha256": "d57a0751f2bed1808d09ef92a965de2124c3b538c3ed6c446acc007f44a87896"
+    },
+    {
+      "file": "practice-own-22.json",
+      "sha256": "fe3ccc927e4b1b3af00af428665a02487f684307173a40bf0095f96f558c112d",
+      "reviewed_ids": [
+        "propio-22-equip-energia",
+        "propio-22-equip-comparar",
+        "propio-22-equip-inferir",
+        "propio-22-equip-masa",
+        "propio-22-equip-igual-energia",
+        "propio-22-cap-rigido",
+        "propio-22-cap-piston",
+        "propio-22-cap-mismo-calor",
+        "propio-22-cap-inferir-moles",
+        "propio-22-cap-variable",
+        "propio-22-cap-enfriar",
+        "propio-22-cap-datos-mecanicos",
+        "propio-22-proc-isoterma",
+        "propio-22-proc-libre",
+        "propio-22-proc-dos-caminos",
+        "propio-22-proc-adiabatica",
+        "propio-22-proc-trayectoria"
+      ],
+      "note": "Hash final tras confirmación de autores y cotejo de correcciones editoriales; no se repitió auditoría numérica.",
+      "initial_review_sha256": "d800f911f6452fe4f8fd0274b711175822092d369a471af02e587c00c3af7de9"
+    },
+    {
+      "file": "practice-own-23-24.json",
+      "sha256": "bc6022cd603be45f2440c311e42a65d48ca1fea158c475eaf6cc29af8fc05adb",
+      "reviewed_ids": [
+        "propio-23-balance-1",
+        "propio-23-periodico-2",
+        "propio-23-frigorifico-1",
+        "propio-23-mejora-1",
+        "propio-23-geometria-2",
+        "propio-23-auditoria-3",
+        "propio-24-calentamiento-1",
+        "propio-24-capacidad-2",
+        "propio-24-fase-3",
+        "propio-24-etapas-4",
+        "propio-24-contacto-1",
+        "propio-24-depositos-2",
+        "propio-24-motor-3",
+        "propio-24-frigorifico-4",
+        "propio-24-libre-5",
+        "propio-24-agitacion-6",
+        "propio-24-comparacion-7",
+        "propio-24-fusionaislada-1"
+      ],
+      "note": "Hash final tras confirmación de autores y cotejo de correcciones editoriales; no se repitió auditoría numérica.",
+      "previous_review_sha256": "ae5b99715c8d246a404f301d5d443b3df13b3a1eb324109f7771983140eecaac",
+      "initial_review_sha256": "bc6022cd603be45f2440c311e42a65d48ca1fea158c475eaf6cc29af8fc05adb"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "propio-18-densidad-1",
+      "class_number": 18,
+      "group": "Densidad",
+      "status": "correcto",
+      "checks": [
+        "Masa total 7,20 kg; densidad media 1200 kg/m³.",
+        "Mitad densa 4,275 kg; fracción 19/32=59,375 %. Integral, límites y conversión de área correctos."
+      ],
+      "units": "Coherentes; conversiones SI verificadas.",
+      "symbols": "Símbolos usados definidos en solución.",
+      "completeness": "Responde todos los apartados del enunciado.",
+      "findings": [],
+      "exercise_sha256": "2dce566f1bdbbce0aebd80ad2cb3a1f4d71103b50bb20f5e460f5904706cb30a"
+    },
+    {
+      "id": "propio-18-densidad-2",
+      "class_number": 18,
+      "group": "Densidad",
+      "status": "correcto",
+      "checks": [
+        "Volúmenes 0,600 L y 1,00 L; masas 0,480 kg y 1,20 kg.",
+        "Masas iguales dan media armónica 960 kg/m³, no cumplen objetivo. Aditividad de volumen explícita."
+      ],
+      "units": "Coherentes; conversiones SI verificadas.",
+      "symbols": "Símbolos usados definidos en solución.",
+      "completeness": "Responde todos los apartados del enunciado.",
+      "findings": [],
+      "exercise_sha256": "c3c13daaf2cb6caadaf86bb62a6f1c0764e3f094469a835283879cda82c02b71"
+    },
+    {
+      "id": "propio-18-densidad-3",
+      "class_number": 18,
+      "group": "Densidad",
+      "status": "correcto",
+      "checks": [
+        "Cavidad 0,000750 m³; fracción hueca 0,500.",
+        "Densidad media vacía 1200 y llena 1650 kg/m³; masa añadida 0,675 kg. Se distingue volumen exterior del de pared."
+      ],
+      "units": "Coherentes; conversiones SI verificadas.",
+      "symbols": "Símbolos usados definidos en solución.",
+      "completeness": "Responde todos los apartados del enunciado.",
+      "findings": [],
+      "exercise_sha256": "53d069f6d9e661ed97b20a5310f0d7ca8e8365998572bb3aaf8f55fff08ec05c"
+    },
+    {
+      "id": "propio-19-flotacion-1",
+      "class_number": 19,
+      "group": "Flotación",
+      "status": "correcto",
+      "checks": [
+        "Tensión inicial 82,404 N; carga umbral 8,40 kg.",
+        "A 10,0 kg añadidos la tensión formal −15,696 N descarta cable tenso; calado final 0,200 m y altura emergida 0,0500 m.",
+        "Cable inferior tracciona hacia abajo; al descender se afloja. Se verifica ausencia de inmersión completa."
+      ],
+      "units": "Coherentes; conversiones SI verificadas.",
+      "symbols": "Símbolos usados definidos en solución.",
+      "completeness": "Responde todos los apartados del enunciado.",
+      "findings": [
+        {
+          "severity": "menor",
+          "category": "hipotesis_enunciado",
+          "finding": "Nivel de agua constante, cable inextensible y espacio para descender figuran en condiciones de la solución, pero no en el enunciado. En particular, cable tenso fija altura absoluta; solo con nivel constante fija el calado.",
+          "proposal": "Añadir al enunciado: Supón nivel de agua constante, cable inextensible y espacio suficiente para que el flotador descienda sin tocar el fondo.",
+          "blocking": false,
+          "status": "corregido por parent y cotejado en enunciado final"
+        }
+      ],
+      "exercise_sha256": "551a0e28339d34a158ab033c6cfa274fb50be16fe9fc806b72f40d1db2e87d91"
+    },
+    {
+      "id": "propio-19-flotacion-2",
+      "class_number": 19,
+      "group": "Flotación",
+      "status": "correcto",
+      "checks": [
+        "Empuje de sonda 39,24 N; tensión 78,48 N.",
+        "Calados 0,160 y 0,200 m; descenso 0,0400 m.",
+        "Desplazamiento total constante 0,0200 m³: la plataforma reemplaza el volumen antes desplazado por la sonda."
+      ],
+      "units": "Coherentes; conversiones SI verificadas.",
+      "symbols": "Símbolos usados definidos en solución.",
+      "completeness": "Responde todos los apartados del enunciado.",
+      "findings": [],
+      "exercise_sha256": "a0c28fc5230ade02a0e4c50125a4ef91c061d5b0e1af3c046bda57667e4e10c7"
+    },
+    {
+      "id": "propio-22-equip-energia",
+      "class_number": 22,
+      "group": "Equipartición y grados de libertad",
+      "status": "correcto",
+      "checks": [
+        "Energía molecular 1,1045192e−20 J; contribución de muestra 2660,48 J; Cv,m=20,785 J/(mol K). Referencia de U explícita."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [],
+      "exercise_sha256": "678f963184113b4acdfdd68e4a1716602a40483b4a7f8bc51d8acf43df8a9b14"
+    },
+    {
+      "id": "propio-22-equip-comparar",
+      "class_number": 22,
+      "group": "Equipartición y grados de libertad",
+      "status": "correcto",
+      "checks": [
+        "Incrementos 20 K y 12 K; cociente 5/3. Recipientes rígidos: W=0."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [],
+      "exercise_sha256": "9650ffecc20fb8b67564f1104ba23257f1114ea285e9e05db28d3af2356d36d4"
+    },
+    {
+      "id": "propio-22-equip-inferir",
+      "class_number": 22,
+      "group": "Equipartición y grados de libertad",
+      "status": "correcto",
+      "checks": [
+        "Cv,m=20,785 J/(mol K); f=5. Correcta advertencia: no identifica especie química."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [],
+      "exercise_sha256": "3387e8a1538e4a307fa08a48b2cf74e2a0d4892aa13da55e75f0dd81990650ae"
+    },
+    {
+      "id": "propio-22-equip-masa",
+      "class_number": 22,
+      "group": "Equipartición y grados de libertad",
+      "status": "correcto",
+      "checks": [
+        "cv=311,775 J/(kg K), n=0,50 mol, Q=249,42 J por ambas bases."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [],
+      "exercise_sha256": "ff14ed2f08f6f7bca6b23edbb36734485049810ae9b1bb28dbe1e72984f9a6ac"
+    },
+    {
+      "id": "propio-22-equip-igual-energia",
+      "class_number": 22,
+      "group": "Equipartición y grados de libertad",
+      "status": "correcto",
+      "checks": [
+        "Energía térmica 3741,3 J; n_diatómico=0,60 mol. No compara referencias químicas absolutas."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [],
+      "exercise_sha256": "3b60fd0f6e978ccd18d4e3b3a71308b90cf6ffe28ebe063d738d71fa6f5b1949"
+    },
+    {
+      "id": "propio-22-cap-rigido",
+      "class_number": 22,
+      "group": "Capacidades caloríficas a volumen y presión constantes",
+      "status": "correcto",
+      "checks": [
+        "ΔT=80 K; W=0; ΔU=Q=249,42 J."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [],
+      "exercise_sha256": "11e13e6523beb30852acaddf7acbc70f664fab8aa274b66c727a775bd5759502"
+    },
+    {
+      "id": "propio-22-cap-piston",
+      "class_number": 22,
+      "group": "Capacidades caloríficas a volumen y presión constantes",
+      "status": "correcto",
+      "checks": [
+        "Cv,m=20,785 y Cp,m=29,099 J/(mol K); Q=581,98 J, ΔU=415,70 J, W=166,28 J."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [],
+      "exercise_sha256": "e3416bf55d1589bfc6d69dc6101e2c26c979a3464e9e4e9eebf7e7bcbfb851ff"
+    },
+    {
+      "id": "propio-22-cap-mismo-calor",
+      "class_number": 22,
+      "group": "Capacidades caloríficas a volumen y presión constantes",
+      "status": "correcto",
+      "checks": [
+        "Tf,V=333,3333 K; Tf,p=320 K; ΔUV=207,85 J, ΔUp=124,71 J, Wp=83,14 J."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [],
+      "exercise_sha256": "cffca045cc67491d13af2940db8e33dce3707c20eceec15f9ef6987bf9bc642d"
+    },
+    {
+      "id": "propio-22-cap-inferir-moles",
+      "class_number": 22,
+      "group": "Capacidades caloríficas a volumen y presión constantes",
+      "status": "correcto",
+      "checks": [
+        "n=0,50 mol; Cv,m=20,785 y Cp,m=29,099 J/(mol K). Mayer y datos compatibles."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [],
+      "exercise_sha256": "20684b341c06789f4cbbd5e95bd17b2c08838dcb050dfe4004c770770097e021"
+    },
+    {
+      "id": "propio-22-cap-variable",
+      "class_number": 22,
+      "group": "Capacidades caloríficas a volumen y presión constantes",
+      "status": "correcto",
+      "checks": [
+        "Integral de Cv(T): ΔU=QV=850 J; Wp=415,70 J; Qp=1265,70 J. Unidades de b correctas; no usa capacidad constante."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [
+        {
+          "severity": "menor",
+          "category": "precision_enunciado",
+          "finding": "Los extremos comunes son temperaturas, no los estados termodinámicos completos: una isócora y una isóbara no unen los mismos dos estados distintos.",
+          "proposal": "Cambiar «entre esos mismos extremos» por «entre esos mismos extremos de temperatura».",
+          "blocking": false,
+          "status": "corregido y confirmado por Bernoulli; cotejado en enunciado final"
+        }
+      ],
+      "exercise_sha256": "71df12b8c32d49250e8b34583a8764cb1e1180d6b5f0f514d78eb3fef1864270"
+    },
+    {
+      "id": "propio-22-cap-enfriar",
+      "class_number": 22,
+      "group": "Capacidades caloríficas a volumen y presión constantes",
+      "status": "correcto",
+      "checks": [
+        "ΔU=−299,304 J; W=−199,536 J; Q=−498,84 J. Explica aporte de trabajo durante compresión."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [],
+      "exercise_sha256": "c6982c42c98cbcbcffb0c68093c56d2a9b50813d23d4ad84f7eb784fb071cef5"
+    },
+    {
+      "id": "propio-22-cap-datos-mecanicos",
+      "class_number": 22,
+      "group": "Capacidades caloríficas a volumen y presión constantes",
+      "status": "correcto",
+      "checks": [
+        "W=83,14 J; ΔU=208,85 J; Cv,m=20,885 y Cp,m=29,199 J/(mol K). Datos consistentes sin exigir f entero; no sustituir erróneamente Cv por 5R/2."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [],
+      "exercise_sha256": "bb0e3d003a86ab34085b644d1d59ca17967aa468fe9195358b34454186c26cda"
+    },
+    {
+      "id": "propio-22-proc-isoterma",
+      "class_number": 22,
+      "group": "Procesos del gas y reparto entre calor y trabajo",
+      "status": "correcto",
+      "checks": [
+        "W=Q=−1037,30861865 J; ΔU=0. Gas recibe trabajo y fuente recibe calor."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [],
+      "exercise_sha256": "84a0532f30afe359de0d6a81913d85b7d8bde558df022227f59008c28ccf0879"
+    },
+    {
+      "id": "propio-22-proc-libre",
+      "class_number": 22,
+      "group": "Procesos del gas y reparto entre calor y trabajo",
+      "status": "correcto",
+      "checks": [
+        "Proceso real Q=W=ΔU=0, Tf=320 K; camino reversible Q=W=1169,13440870 J. No confunde estados extremos con trayectoria real."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [],
+      "exercise_sha256": "43d50b018406ff92e27a6a9cb060ddbf01c4a5708e34721da59dfc1f24e7395a"
+    },
+    {
+      "id": "propio-22-proc-dos-caminos",
+      "class_number": 22,
+      "group": "Procesos del gas y reparto entre calor y trabajo",
+      "status": "correcto",
+      "checks": [
+        "ΔU=4500 J; WA=1000, WB=2000, QA=5500, QB=6500 J. Ciclo A y B inverso: W=Q=−1000 J."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [],
+      "exercise_sha256": "a4b19c7be284dda4ac3d641eb0b5e03cfca599706fa5ac71f87fe175189514bd"
+    },
+    {
+      "id": "propio-22-proc-adiabatica",
+      "class_number": 22,
+      "group": "Procesos del gas y reparto entre calor y trabajo",
+      "status": "correcto",
+      "checks": [
+        "gamma=5/3, Tf=120 K, pf/pi=1/32, W=897,912 J y ΔU=−897,912 J. Idealidad, reversibilidad y capacidades constantes declaradas."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [],
+      "exercise_sha256": "0ba1845854f599aff8cd246be9e5a79e2d00b706d976ba194202ca4c7f9ca790"
+    },
+    {
+      "id": "propio-22-proc-trayectoria",
+      "class_number": 22,
+      "group": "Procesos del gas y reparto entre calor y trabajo",
+      "status": "correcto",
+      "checks": [
+        "pi=100000 y pf=200000 Pa; integral W=3000 J; ΔU=7500 J; Q=10500 J. Estimación con pi da 2000 J y subestima por 1000 J."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [],
+      "exercise_sha256": "a525e2af7efe2a1d448f6fe15d5fc11f9ae264eb6df55c13e64abf72ef1fc369"
+    },
+    {
+      "id": "propio-23-balance-1",
+      "class_number": 23,
+      "group": "Máquinas térmicas y motores de combustión",
+      "status": "correcto",
+      "checks": [
+        "Rechazo 1260 J, rendimiento 0,30. Datos simultáneos del informe exigirían ΔU=660 J, incompatible con ciclo."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [],
+      "exercise_sha256": "5ffdb66f22793e9cd51020645f8d3138a13ef3360ee0d853308e5856d43a1346"
+    },
+    {
+      "id": "propio-23-periodico-2",
+      "class_number": 23,
+      "group": "Máquinas térmicas y motores de combustión",
+      "status": "correcto",
+      "checks": [
+        "W=300 J/ciclo; rendimiento 0,375; potencia en marcha 1200 W, útil 1140 W; promedio con pausa 760 W."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [],
+      "exercise_sha256": "4a2401aced2e546d4b29e6eeb0f7265892169097304fa953485f6f2bd8666fc0"
+    },
+    {
+      "id": "propio-23-frigorifico-1",
+      "class_number": 23,
+      "group": "Refrigeradores y rendimiento frigorífico",
+      "status": "correcto",
+      "checks": [
+        "Extracción 240 W encendido; fracción 0,375; trabajo 108000 J, calor frío 324000 J y rechazo 432000 J por hora. Balance medio correcto."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [],
+      "exercise_sha256": "5723d0a26acf31d5c55ad872c69747f0657fc2ee3f3ec707abfc1e6debbaf21a"
+    },
+    {
+      "id": "propio-23-mejora-1",
+      "class_number": 23,
+      "group": "Ciclo de Carnot y límites de eficiencia",
+      "status": "correcto",
+      "checks": [
+        "Ganancias 28,57142857 J al elevar Th y 60 J al bajar Tc; calores absorbidos iguales y temperaturas absolutas."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [],
+      "exercise_sha256": "c1792c784c2416abfb4ebcf62d1c79e80c02ef8516c79fc535df213d23cc17f1"
+    },
+    {
+      "id": "propio-23-geometria-2",
+      "class_number": 23,
+      "group": "Ciclo de Carnot y límites de eficiencia",
+      "status": "correcto",
+      "checks": [
+        "VC=0,03674234614 m³; VD=0,01837117307 m³; Qh=2766,1563164 J; Qc=1844,10421094 J; W=922,05210547 J. Se resta antes de redondear."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [
+        {
+          "severity": "menor",
+          "category": "redondeo",
+          "finding": "La primera versión mostraba Qc≈1844,11 J; el recálculo da 1844,10421094 J.",
+          "proposal": "Usar Qc≈1844,10 J y calcular W con valores sin redondear.",
+          "blocking": false,
+          "status": "corregido por otra parte y verificado en archivo actual"
+        }
+      ],
+      "exercise_sha256": "0296e9805810812cefcfe2b70d93e17c57bcba6ca1769ec87dfdcd807e09e997"
+    },
+    {
+      "id": "propio-23-auditoria-3",
+      "class_number": 23,
+      "group": "Ciclo de Carnot y límites de eficiencia",
+      "status": "correcto",
+      "checks": [
+        "W anunciado 360 J, eta=0,40 excede 1/3. Wmax=300 J y Qc,min=600 J. Comprobación adicional ΔStotal anuncio=−0,2 J/K."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [],
+      "exercise_sha256": "498b2a1175a9bc71a309729b151cd194bebcdbd3a75445549719cc303abbd406"
+    },
+    {
+      "id": "propio-24-calentamiento-1",
+      "class_number": 24,
+      "group": "Cálculo de entropía en cambios térmicos y de fase",
+      "status": "correcto",
+      "checks": [
+        "Ambos calores 12000 J; ΔS12=43,75717363 y ΔS23=36,99616316 J/K. Camino auxiliar y entorno diferenciados."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [],
+      "exercise_sha256": "42168e16415fca39825392aea723a2b5bbaa8f33875d0369290af8c55f7e38ed"
+    },
+    {
+      "id": "propio-24-capacidad-2",
+      "class_number": 24,
+      "group": "Cálculo de entropía en cambios térmicos y de fase",
+      "status": "correcto",
+      "checks": [
+        "C=199,99994963 J/K con dato redondeado; Q≈−20000 J. Signos y positividad de capacidad correctos."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [],
+      "exercise_sha256": "0049260788b641609b1a96f4b3b01230b2e6d3f71f3bcb7e4c9cee48b0f455b5"
+    },
+    {
+      "id": "propio-24-fase-3",
+      "class_number": 24,
+      "group": "Cálculo de entropía en cambios térmicos y de fase",
+      "status": "correcto",
+      "checks": [
+        "Q=27000 J; masa fundida 0,15 kg y fracción 0,30. Comprueba fusión parcial."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [],
+      "exercise_sha256": "ca3c197c39b167493a8e0fa28340fa6d802fd0f59935fbe2001aa14a696202f3"
+    },
+    {
+      "id": "propio-24-etapas-4",
+      "class_number": 24,
+      "group": "Cálculo de entropía en cambios térmicos y de fase",
+      "status": "correcto",
+      "checks": [
+        "Q sensible=9000 J, fusión=24000 J, total=33000 J. ΔS=31,60815470+80=111,60815470 J/K; Q/Tfus=110 J/K no es correcto para todo el cambio."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [
+        {
+          "severity": "menor",
+          "category": "precision_enunciado",
+          "finding": "El enunciado pide entropía y la solución obtiene variaciones ΔS; no se dispone de una referencia para calcular entropía absoluta.",
+          "proposal": "Pedir explícitamente «cambio de entropía» de la muestra o del gas y del entorno.",
+          "blocking": false,
+          "status": "corregido por revisor tras liberación del autor"
+        }
+      ],
+      "exercise_sha256": "17b7daee4191a141c5c8c615a8946e49dd06d305b6f39c2387cc775e8aa4be60"
+    },
+    {
+      "id": "propio-24-contacto-1",
+      "class_number": 24,
+      "group": "Balances de entropía, dirección y reversibilidad",
+      "status": "correcto",
+      "checks": [
+        "Tf=325 K; ΔS1=−20,76393648, ΔS2=24,01281230, total=3,24887582 J/K. Conserva energía y responde a objeción sobre cuerpo caliente."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [],
+      "exercise_sha256": "3111dcde3da30271dea2c3f4e34c02f492882546619067c42dc350302ac529da"
+    },
+    {
+      "id": "propio-24-depositos-2",
+      "class_number": 24,
+      "group": "Balances de entropía, dirección y reversibilidad",
+      "status": "correcto",
+      "checks": [
+        "Cambios −6 y +8 J/K; total +2. Inversión sin otros efectos daría −2 J/K y es imposible."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [],
+      "exercise_sha256": "45f23552a4018897bf52a28c4038183d01418a0399a74291544bb5cd9be2d113"
+    },
+    {
+      "id": "propio-24-motor-3",
+      "class_number": 24,
+      "group": "Balances de entropía, dirección y reversibilidad",
+      "status": "correcto",
+      "checks": [
+        "W=480 J; ΔSfluido=0; ΔStotal=0,4 J/K; Wmax=600 J, diferencia 120 J. Incluye contactos y fuente mecánica sin disipación."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [],
+      "exercise_sha256": "23078a22d9eb5f2ba959dd4384253815d2e74ae54ff520f11dc0798f37c7e1b8"
+    },
+    {
+      "id": "propio-24-frigorifico-4",
+      "class_number": 24,
+      "group": "Balances de entropía, dirección y reversibilidad",
+      "status": "correcto",
+      "checks": [
+        "Rechazo 650 J y ΔStotal=−0,2333333 J/K invalidan anuncio. Wmin=120 J para extraer 600 J."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [],
+      "exercise_sha256": "200a876227bcffce71f70e390c452acb342536810aefab792d489cf6b7a428c4"
+    },
+    {
+      "id": "propio-24-libre-5",
+      "class_number": 24,
+      "group": "Balances de entropía, dirección y reversibilidad",
+      "status": "correcto",
+      "checks": [
+        "Tf=300 K, ΔSgas=4,566931284 J/K, entorno=0. Correcta distinción calor real nulo/camino reversible auxiliar."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [
+        {
+          "severity": "menor",
+          "category": "precision_enunciado",
+          "finding": "El enunciado pide entropía y la solución obtiene variaciones ΔS; no se dispone de una referencia para calcular entropía absoluta.",
+          "proposal": "Pedir explícitamente «cambio de entropía» de la muestra o del gas y del entorno.",
+          "blocking": false,
+          "status": "corregido por revisor tras liberación del autor"
+        }
+      ],
+      "exercise_sha256": "346477f2c076aa3e0809f82d1913b6ddcd9cd244fe1ba0266db24817fa4d854c"
+    },
+    {
+      "id": "propio-24-agitacion-6",
+      "class_number": 24,
+      "group": "Balances de entropía, dirección y reversibilidad",
+      "status": "correcto",
+      "checks": [
+        "Tf=330 K; ΔS=Sgen=47,65508990 J/K. La paleta sí hace trabajo pese a volumen fijo; fuente mecánica ideal sin entropía."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [],
+      "exercise_sha256": "49eb947666088de9e7e42e7c5a23aaa0b9fcd611b33fb2a8da592b9dd603491d"
+    },
+    {
+      "id": "propio-24-comparacion-7",
+      "class_number": 24,
+      "group": "Balances de entropía, dirección y reversibilidad",
+      "status": "correcto",
+      "checks": [
+        "Q sólido=−20000 J y ΔS sólido=−57,53641449 J/K en ambas rutas. A: entorno=66,66666667,total=9,13025218 J/K. B: entorno=57,53641449,total=0."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [],
+      "exercise_sha256": "4d3ec534ea464261bce20c8aa54bb36fc2b8e6acce93131c24807ea1ef518b0b"
+    },
+    {
+      "id": "propio-24-fusionaislada-1",
+      "class_number": 24,
+      "group": "Problemas generales de entropía e irreversibilidad",
+      "status": "correcto",
+      "checks": [
+        "Energía disponible 25200 J menor que 33400 J; Tf=273 K según datos idealizados. Masa fundida 0,07544910 kg, hielo restante 0,02455090 kg, líquido final 0,27544910 kg. ΔSa=−87,57924867, ΔSh=92,30769231,total=4,72844364 J/K. Sin entropía adicional de mezcla de especies."
+      ],
+      "units": "Unidades físicas y conversiones verificadas; razones de logaritmos adimensionales.",
+      "symbols": "Símbolos requeridos definidos; se conserva convención de trabajo y base molar/másica indicada.",
+      "completeness": "Solución responde los apartados físicos y numéricos; precisiones del enunciado, si aplican, constan en hallazgos.",
+      "findings": [],
+      "exercise_sha256": "364f6d9d928758451a41cfa2c6df1b0760c3da7412723c82b8b6c406c9cc4fc3"
+    }
+  ],
+  "pending_batches": [],
+  "author_files_modified": true,
+  "project_expected_total": 75,
+  "excluded_from_scope": {
+    "20–21": "Asignado a Tesla; no revisado aquí.",
+    "25": "Asignado a Bernoulli; no revisado aquí."
+  },
+  "blocking_findings": 0,
+  "summary": "40/40 ejercicios revisados; sin errores físicos importantes. Redondeo de Carnot y cuatro precisiones editoriales resueltos y verificados. Glosarios de clase 22 completados por Bernoulli, quien confirmó que no modificó soluciones, datos ni ecuaciones. Se actualizaron hashes tras confirmación y cotejo de correcciones, sin repetir auditoría numérica.",
+  "changes_applied": [
+    {
+      "file": "practice-own-23-24.json",
+      "id": "propio-24-etapas-4",
+      "before": "Calcula el calor total y la entropía de la muestra.",
+      "after": "Calcula el calor total y el cambio de entropía de la muestra."
+    },
+    {
+      "file": "practice-own-23-24.json",
+      "id": "propio-24-libre-5",
+      "before": "Calcula su temperatura final, su entropía y la del entorno.",
+      "after": "Calcula su temperatura final y los cambios de entropía del gas y del entorno."
+    }
+  ],
+  "pending_findings": 0,
+  "final_update": {
+    "confirmation": "Bernoulli confirmó corrección de extremos de temperatura en propio-22-cap-variable.",
+    "verified_changes": [
+      "Hipótesis de nivel constante, cable inextensible y espacio inferior añadidas al enunciado propio-19-flotacion-1 por parent.",
+      "Extremos de temperatura explícitos en propio-22-cap-variable por Bernoulli."
+    ],
+    "numerical_audit_repeated": false,
+    "exercise_files_modified_in_final_update": false
+  }
+}

@@ -23,17 +23,27 @@ for(const title of selection.optional){
 }
 assert(optional.body.textContent.includes('No se consideran excluidas del examen'));
 const sourceRecommendations=new Map();
-for(const name of ['hidrostatica','calor','cinetica','entropia']){
- const m=JSON.parse(fs.readFileSync(`dist/modulos/${name}.json`));
- for(const p of m.pages)for(const r of p.recommendations)sourceRecommendations.set(`${r.number}:${r.page}`,true);
+for(const name of fs.readdirSync('content').filter(n=>n.startsWith('sears-inventory-'))){
+ for(const c of JSON.parse(fs.readFileSync('content/'+name)).chapters)for(const section of c.sections)for(const r of section.exercises)sourceRecommendations.set(r.number,r);
 }
+const usedExercises=new Set();
 for(let n=18;n<=25;n++){
  const d=read(`clase-${n}.html`);
  const recommendations=[...d.querySelectorAll('.sears-recommendations [data-exercise]')];
  assert(new Set(recommendations.map(e=>e.dataset.exercise)).size>=10);
  for(const r of recommendations){
-  const page=r.textContent.match(/p\. (\d+)/)[1];
-  assert(sourceRecommendations.has(`${r.dataset.exercise}:${page}`),'Referencia de Sears preservada');
+  const page=Number(r.textContent.match(/p\. (\d+)/)[1]);const original=sourceRecommendations.get(r.dataset.exercise);
+  assert(original && original.page===page,'Página impresa verificada');
+  assert.equal(r.dataset.category,original.category,'Categoría original conservada');
+  assert(!usedExercises.has(r.dataset.exercise),'Referencia repetida entre clases: '+r.dataset.exercise);usedExercises.add(r.dataset.exercise);
+ }
+ const groups=[...d.querySelectorAll('.exercise-group')];
+ assert(groups.some(g=>g.dataset.category==='section'));assert(groups.some(g=>g.dataset.category==='general'));
+ for(const g of groups){assert(g.querySelectorAll('[data-exercise],[data-own-exercise]').length>=10,'Diez por grupo');if(g.querySelectorAll('[data-exercise]').length<10)assert(g.querySelector('.editorial-note'),'Suplemento identificado');}
+ for(const e of d.querySelectorAll('[data-own-exercise]')){assert(e.querySelector('details .equation'));assert.match(e.textContent,/Ejercicio propio/);}
+ for(const e of d.querySelectorAll('.own-exercise [data-tex],.self-check [data-tex],.course-practice [data-tex]')){
+  assert(!/[\x00-\x09\x0B-\x1F]/.test(e.dataset.tex),'Escape de control en TeX');
+  if(/[=<>]|\\(?:int|approx|propto|leq|geq)/.test(e.dataset.tex))assert(e.classList.contains('equation'),'Relación de práctica fuera de cuadro: '+e.dataset.tex);
  }
  assert(!d.querySelector('.masthead a[href="temas.html"]'));
  for(const img of d.querySelectorAll('.course-figure img')){

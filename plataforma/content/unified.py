@@ -8,6 +8,7 @@ from html import escape
 import json
 import re
 import unicodedata
+from sears import assign as assign_exercises, render as render_exercises
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -63,15 +64,7 @@ def load(modules):
             entry = seen[key]
             if where not in entry['contexts']: entry['contexts'].append(where)
             selected.setdefault((number,item['section']), []).append(entry)
-        unique = {}
-        for ref in spec['recommendations']:
-            rec = next(r for r in topics[ref['topic']]['recommendations'] if r['number'] == ref['number'])
-            unique.setdefault(rec['number'], dict(rec))
-        assert len(unique) >= 10, f'Clase {number}: faltan recomendaciones únicas'
-        def difficulty(rec):
-            focus=rec['focus'].lower()
-            return 0 if 'básico' in focus else (2 if any(w in focus for w in ['avanzado','reto','integrador']) else 1)
-        spec['resolved_recommendations'] = sorted(unique.values(), key=difficulty)
+    assign_exercises(classes)
     for topic in topics.values():
         for f in topic['formulas']:
             if f['title'] in OPTIONAL:
@@ -97,13 +90,7 @@ def section_reference(selection, number, section):
     return '<details class="section-reference"><summary>Símbolos, unidades y condiciones de este apartado</summary>'+symbols_html({'symbols':list(symbols.values())})+'<ul>'+''.join(conditions)+'</ul><p>Relaciones en el formulario:</p><ul>'+items+'</ul></details>'
 
 def recommendations_html(selection, number):
-    recs = selection['classes'][str(number)]['resolved_recommendations']
-    items=[]
-    for r in recs:
-        focus=r['focus']
-        difficulty = 'Básico' if 'básico' in focus.lower() else ('Avanzado' if any(w in focus.lower() for w in ['avanzado','reto','integrador']) else 'Aplicación')
-        items.append(f'<li data-exercise="{escape(r["number"])}"><strong>Sears {escape(r["number"])}</strong> · p. {r["page"]} · {difficulty}<p>{escape(focus)}</p></li>')
-    return '<section class="sears-recommendations" id="ejercicios-sears"><h2>Práctica recomendada de Sears</h2><p>Física universitaria, volumen 1, 12.ª edición. Numeración y páginas impresas de la edición consultada. Resuelve primero los ejercicios directos y luego los que combinan ideas; son recomendaciones de estudio, no una lista confirmada del examen.</p><ol class="recommendations">'+''.join(items)+'</ol></section>'
+    return render_exercises(selection, number)
 
 def compendium(selection, modules):
     sections=[]
